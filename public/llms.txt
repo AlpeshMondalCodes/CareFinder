@@ -1,0 +1,24 @@
+# CareFinder
+
+> CareFinder helps people discover community-mapped healthcare places across India. Listings depend on available public data and are not medically verified.
+
+## Product and data
+
+CareFinder searches OpenStreetMap through Overpass and supplements hospital listings with Wikidata. Place-name search uses Nominatim. Approved result sources run in parallel and update progressively; source chips report searching, found counts, or failures, with per-source retry. Shrinking a radius filters fetched results locally; expanding it keeps current results visible while fetching the larger radius. Every mapped specialty is shown as a highlighted tag on its result card. Each result links to each source record and is merged only by exact identifiers or strict proximity/name/category/ward checks. Selection is tracked by source-record identity across merges. Data are queried on demand and merged in memory; no merged directory is stored or exported.
+
+Only registry-approved sources can fetch. The Karnataka TB KML adapter is implemented, but remains disabled: the resource page identifies its licence as `Other (Public Domain)`, its data source as KSRSAC, and its credit as OpenCity.in; publisher confirmation is pending because the OpenCity FAQ says ODbL applies unless a resource explicitly specifies otherwise. A real browser-origin request was blocked by CORS. Its `Tuberculosis services` tag describes the facility scope, not an individual doctor's credentials. The other OpenCity KML/GeoJSON adapters are lazy, but all four tested KML downloads lacked browser CORS permission and licence clarification remains pending. Healthsites.io has a mocked-fetch-tested adapter, but remains disabled because API-key browser use, quota, attribution, and API reuse terms are not established; no live request is made without a key. The optional key is blank in `.env.example`. The HOT/HDX PMTiles snapshot remains disabled while its package is marked `isopen=false` despite ODbL metadata. The data.gov.in hospital directory and ABDM remain disabled because reuse/access terms are unresolved. Overpass alternative endpoints listed by the OSM wiki were policy/CORS-tested from the app origin but returned HTTP 504, so no secondary mirror is active.
+
+## Official sources and policies
+
+- [OpenStreetMap copyright and ODbL attribution](https://www.openstreetmap.org/copyright): attribution and data-license information for OpenStreetMap data.
+- [Overpass API public-instance guidance](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html): shared-service usage guidance; availability is not guaranteed.
+- [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/): restrictions for the public geocoding service.
+- [OpenStreetMap tile usage policy](https://operations.osmfoundation.org/policies/tiles/): requirements for the standard map-tile service.
+- [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing): licensing information for Wikidata content.
+- [Wikidata Query Service user manual](https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual): query-service guidance.
+- [National Hospital Directory resource](https://www.data.gov.in/resource/national-hospital-directory-geo-code-and-additional-parameters-updated-till-last-month): government dataset resource; not currently used by CareFinder.
+- [data.gov.in Terms of Use](https://www.data.gov.in/terms-of-use): portal terms; they do not resolve the resource's missing license metadata.
+
+## Limitations
+
+Public endpoints are shared, best-effort services and may time out or return incomplete results. CareFinder does not claim that listings are complete, current, or medically verified. Do not infer a provider's registration or quality from a map listing.

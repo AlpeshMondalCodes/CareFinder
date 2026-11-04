@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f5" />
+    <script>
+      (() => {
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = prefersDark ? "dark" : "light";
+      document.documentElement.style.colorScheme = prefersDark ? "dark" : "light";
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      if (themeColor && prefersDark) themeColor.setAttribute("content", "#111917");
+      })();
+    </script>
+    <meta
+      name="description"
+      content="Find community-mapped clinics, hospitals, and doctor practices near you in India."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://tile.openstreetmap.org" />
+    <title>Doctor Finder — Nearby care, clearly mapped</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
