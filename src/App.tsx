@@ -361,6 +361,7 @@ function App() {
   const [specialty, setSpecialty] = useState("");
   const [selectedPlaceKey, setSelectedPlaceKey] = useState<string | null>(null);
   const [isGeocoding, setIsGeocoding] = useState(false);
+  const [isSearchAnimating, setIsSearchAnimating] = useState(false);
   const [isDark, setIsDark] = useState(
     () => document.documentElement.dataset.theme === "dark",
   );
@@ -369,6 +370,7 @@ function App() {
   const [currentTime, setCurrentTime] = useState(Date.now());
   const locationLoadingTimerRef = useRef<number | null>(null);
   const radiusDebounceRef = useRef<number | null>(null);
+  const searchAnimationTimerRef = useRef<number | null>(null);
   const resultsListRef = useRef<HTMLDivElement>(null);
 
   const sourceQueries = useQueries({
@@ -496,6 +498,9 @@ function App() {
       if (radiusDebounceRef.current !== null) {
         window.clearTimeout(radiusDebounceRef.current);
       }
+      if (searchAnimationTimerRef.current !== null) {
+        window.clearTimeout(searchAnimationTimerRef.current);
+      }
     },
     [],
   );
@@ -523,6 +528,14 @@ function App() {
     const query = placeText.trim();
     if (!query || isGeocoding) return;
 
+    if (searchAnimationTimerRef.current !== null) {
+      window.clearTimeout(searchAnimationTimerRef.current);
+    }
+    setIsSearchAnimating(true);
+    searchAnimationTimerRef.current = window.setTimeout(() => {
+      setIsSearchAnimating(false);
+      searchAnimationTimerRef.current = null;
+    }, 900);
     setIsGeocoding(true);
     setCandidates([]);
     setGeocodeError("");
@@ -712,8 +725,21 @@ function App() {
                 value={placeText}
               />
             </div>
-            <button className="search-button" disabled={isGeocoding || !placeText.trim()} type="submit">
-              {isGeocoding ? <span className="button-spinner" /> : "Search"}
+            <button
+              aria-busy={isGeocoding}
+              className="search-button"
+              disabled={isGeocoding || !placeText.trim()}
+              type="submit"
+            >
+              <span className={`search-button-label${isSearchAnimating || isGeocoding ? " is-fading" : ""}`}>
+                Search
+              </span>
+              <Search
+                aria-hidden="true"
+                className={`search-button-doodle${isSearchAnimating ? " is-active" : ""}`}
+                size={16}
+              />
+              {isGeocoding && !isSearchAnimating && <span className="button-spinner" />}
             </button>
           </div>
           <p className="input-hint">Submitted once to Nominatim. No autocomplete; public search is limited to 1 request/second per app.</p>

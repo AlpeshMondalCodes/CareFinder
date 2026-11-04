@@ -333,11 +333,12 @@ a {
   border: 1px solid #dfe6e1;
   border-radius: 7px;
   color: #82918e;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
 }
 
 .search-input-wrap:focus-within {
   border-color: #63a995;
-  box-shadow: 0 0 0 3px #147d6d13;
+  box-shadow: 0 0 0 3px #147d6d14, 0 0 13px #147d6d14;
 }
 
 .search-input-wrap input {
@@ -369,6 +370,56 @@ a {
   font-weight: 700;
   cursor: pointer;
   transition: background 140ms ease, transform 140ms ease;
+}
+
+.search-button {
+  position: relative;
+  min-width: 70px;
+}
+
+.search-button-label {
+  transition: opacity 600ms ease-in-out;
+}
+
+.search-button-label.is-fading {
+  opacity: 0;
+}
+
+.search-button-doodle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 14px);
+}
+
+.search-button-doodle.is-active {
+  animation: search-doodle-rise 900ms ease-in-out both;
+}
+
+.search-button > .button-spinner {
+  position: absolute;
+  top: calc(50% - 7px);
+  left: calc(50% - 7px);
+}
+
+@keyframes search-doodle-rise {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 14px) rotate(0);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, 14px) rotate(0);
+  }
+  58% {
+    transform: translate(-50%, -6px) rotate(-210deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -27px) rotate(-360deg);
+  }
 }
 
 .search-button:hover,
@@ -2317,9 +2368,9 @@ a {
   }
 
   .results-panel {
-    height: 390px;
-    min-height: 390px;
-    order: 2;
+    height: min(72vh, 640px);
+    min-height: min(520px, 72vh);
+    order: 1;
   }
 
   .filter-bottom {
@@ -2365,7 +2416,7 @@ a {
 
   .map-panel {
     min-height: 400px;
-    order: 1;
+    order: 2;
   }
 
   .map-wrap {
@@ -2408,6 +2459,19 @@ a {
   .site-footer {
     flex-direction: column;
     padding-top: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .search-input-wrap,
+  .search-button-label {
+    transition: none;
+  }
+
+  .search-button-doodle.is-active {
+    animation: none;
+    opacity: 1;
+    transform: translate(-50%, -50%);
   }
 }
 
