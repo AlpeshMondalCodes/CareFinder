@@ -7,7 +7,11 @@
     "dev": "vite --host 127.0.0.1",
     "build": "tsc -b && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test tests/core.test.ts"
+    "test": "node --test tests/core.test.ts",
+    "opencity:refresh": "node scripts/build-opencity-data.mjs",
+    "hospital-directory:build": "node scripts/build-hospital-directory.mjs",
+    "osm-delhi:refresh": "node scripts/build-delhi-osm-cache.mjs",
+    "osm-delhi:check-expiry": "node scripts/check-delhi-osm-cache-expiry.mjs"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.83.0",

@@ -31,49 +31,22 @@ export function summarizeSourceProgress(states: SourceQueryProgress[]) {
   };
 }
 
-export function expandQueryRadius(currentRadiusKm: number, requestedRadiusKm: number): number {
-  return Math.max(currentRadiusKm, requestedRadiusKm);
+export function queryRadiusForSelection(radiusKm: number): number {
+  return radiusKm + 1;
 }
 
-export function shouldRetrySourceSearch(failureCount: number, errorMessage: string): boolean {
-  return (
-    failureCount < 1 &&
-    !errorMessage.startsWith("The public map-data service is busy.")
-  );
+export function shouldRetrySourceSearch(failureCount: number, error: Error): boolean {
+  if (error.name === "AbortError") return false;
+  const retryAfterMs =
+    "retryAfterMs" in error && typeof error.retryAfterMs === "number"
+      ? error.retryAfterMs
+      : undefined;
+  return failureCount < (retryAfterMs === undefined ? 2 : 1);
 }
 
-export type RadiusSuggestion = {
-  radiusKm: number;
-  currentCount: number;
-  suggestedCount: number;
-};
-
-export function recommendSearchRadius(
-  distancesKm: number[],
-  currentRadiusKm: number,
-  availableRadiusKm: number,
-): RadiusSuggestion | null {
-  if (availableRadiusKm <= currentRadiusKm) return null;
-
-  const currentCount = distancesKm.filter((distance) => distance <= currentRadiusKm).length;
-  const minimumGain = Math.max(5, Math.ceil(currentCount * 0.25));
-  let best: RadiusSuggestion | null = null;
-  let bestYieldPerKm = 0;
-
-  for (let radiusKm = Math.floor(currentRadiusKm) + 1; radiusKm <= availableRadiusKm; radiusKm += 1) {
-    const suggestedCount = distancesKm.filter((distance) => distance <= radiusKm).length;
-    const gain = suggestedCount - currentCount;
-    if (gain < minimumGain) continue;
-
-    const yieldPerKm = gain / (radiusKm - currentRadiusKm);
-    if (
-      yieldPerKm > bestYieldPerKm ||
-      (yieldPerKm === bestYieldPerKm && (!best || radiusKm < best.radiusKm))
-    ) {
-      bestYieldPerKm = yieldPerKm;
-      best = { radiusKm, currentCount, suggestedCount };
-    }
+export function sourceSearchRetryDelay(failureCount: number, error: Error): number {
+  if ("retryAfterMs" in error && typeof error.retryAfterMs === "number") {
+    return Math.max(1000, error.retryAfterMs);
   }
-
-  return best;
+  return Math.min(1200 * 2 ** failureCount, 4800);
 }

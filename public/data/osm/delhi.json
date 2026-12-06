@@ -1,0 +1,3482 @@
+{
+  "version": 1,
+  "retrievedAt": "2026-12-06T11:48:27.082Z",
+  "origin": {
+    "lat": 28.6139,
+    "lon": 77.209
+  },
+  "radiusKm": 6,
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "elements": [
+    {
+      "type": "node",
+      "id": 928491343,
+      "lat": 28.6416777,
+      "lon": 77.2052683,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Delhi Heart and Lung Institute Super Speciality Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2318172256,
+      "lat": 28.5647144,
+      "lon": 77.1893283,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "B-1/12",
+        "addr:postcode": "110029",
+        "addr:street": "Safdarjung Enclave",
+        "amenity": "hospital",
+        "name": "Goyal MRI & Diagnostic Centre",
+        "phone": "+91-11-40771234"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3093873338,
+      "lat": 28.6454365,
+      "lon": 77.2251207,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "1/8B",
+        "addr:postcode": "110002",
+        "addr:street": "Asaf Ali Road",
+        "amenity": "clinic",
+        "name": "R D Jindal Charitable Clinic",
+        "opening_hours": "10:00-14:00",
+        "phone": "+91 11 3218206"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3424259566,
+      "lat": 28.6292249,
+      "lon": 77.2322767,
+      "tags": {
+        "amenity": "doctors",
+        "name": "Dr. Gandhi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3424264696,
+      "lat": 28.6293653,
+      "lon": 77.2319405,
+      "tags": {
+        "amenity": "doctors",
+        "name": "Dr. Kundan Lal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3947460096,
+      "lat": 28.6491348,
+      "lon": 77.2164415,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "15",
+        "addr:postcode": "201301",
+        "addr:street": "Qutab Road",
+        "amenity": "hospital",
+        "name": "Surbhi hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4076670789,
+      "lat": 28.6467122,
+      "lon": 77.212921,
+      "tags": {
+        "amenity": "clinic",
+        "name": "Dr. Krishan Gola"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4481183892,
+      "lat": 28.5703187,
+      "lon": 77.2369366,
+      "tags": {
+        "addr:street": "Cinema Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Gamca"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4866617321,
+      "lat": 28.6433247,
+      "lon": 77.1838674,
+      "tags": {
+        "addr:housenumber": "125",
+        "addr:street": "Pusa Road",
+        "amenity": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5246751221,
+      "lat": 28.643492,
+      "lon": 77.187296,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110060",
+        "amenity": "hospital",
+        "contact:phone": "1145099999",
+        "healthcare": "hospital",
+        "name": "Sir Ganga Ram Kolmet Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5544380960,
+      "lat": 28.5667966,
+      "lon": 77.2088857,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Doctor Rajendra Prasad Centre for Opthalmic Sciences"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5595955621,
+      "lat": 28.5663672,
+      "lon": 77.207556,
+      "tags": {
+        "amenity": "hospital",
+        "name": "Safdarjung H back gate"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5758573849,
+      "lat": 28.6439995,
+      "lon": 77.1912841,
+      "tags": {
+        "amenity": "hospital",
+        "name": "City Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5784310847,
+      "lat": 28.6337914,
+      "lon": 77.217038,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "8",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy",
+        "opening_hours": "24/7",
+        "phone": "+91 88269 92200"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5799063063,
+      "lat": 28.6296322,
+      "lon": 77.2170566,
+      "tags": {
+        "addr:city": "New Delhi",
+        "healthcare": "laboratory",
+        "name": "Doctor Lal Pathlabs",
+        "phone": "+91-11-4152-8033"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5885381449,
+      "lat": 28.5881105,
+      "lon": 77.1687372,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Doctor Yadav's Medicare"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5885381450,
+      "lat": 28.5880799,
+      "lon": 77.1687667,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "S.S. Medicos",
+        "phone": "+91-96436-41111"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6053796781,
+      "lat": 28.5752251,
+      "lon": 77.2415558,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy",
+        "opening_hours": "Mo-Su 07:00-23:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6507350887,
+      "lat": 28.6581566,
+      "lon": 77.1940384,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6553126790,
+      "lat": 28.5773235,
+      "lon": 77.2390168,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Doctor Dubey's Dental Clinic",
+        "opening_hours": "Mo-Su,PH 11:00-19:00",
+        "phone": "+91 11 4106 4644;+91 99993 35502;+91 78384 52234"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6640868219,
+      "lat": 28.5691403,
+      "lon": 77.2376172,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy",
+        "opening_hours": "Mo-Su 08:00-23:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6771396260,
+      "lat": 28.5660178,
+      "lon": 77.1946519,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Diyos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6771782352,
+      "lat": 28.5688735,
+      "lon": 77.1990573,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "303",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "BLK Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6885031740,
+      "lat": 28.6354223,
+      "lon": 77.2131895,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:district": "CENTRAL DELHI",
+        "addr:postcode": "110001",
+        "contact:phone": "1123408271",
+        "healthcare": "blood_donation",
+        "name": "Sucheta Kriplani Hospital's Blood Bank",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7130306819,
+      "lat": 28.567441,
+      "lon": 77.2096335,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "AIIMS Emergency"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493129,
+      "lat": 28.6208562,
+      "lon": 77.2004083,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110001",
+        "amenity": "clinic",
+        "contact:phone": "011-23092781",
+        "healthcare": "centre",
+        "name": "President Estate Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493139,
+      "lat": 28.5751776,
+      "lon": 77.1906756,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "amenity": "clinic",
+        "contact:phone": "011-24671333",
+        "healthcare": "centre",
+        "name": "ESI Dispensary Factory Road"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493142,
+      "lat": 28.5769468,
+      "lon": 77.2011958,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "contact:phone": "011-24670555",
+        "healthcare": "centre",
+        "name": "CGHS Sarojini Nagar-I"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493147,
+      "lat": 28.5862718,
+      "lon": 77.1684265,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "hospital",
+        "contact:phone": "011-24105298",
+        "name": "Dr B R Sur Homoeopathic Medical college and Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493150,
+      "lat": 28.6001742,
+      "lon": 77.230795,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110003",
+        "amenity": "clinic",
+        "contact:phone": "011-24646844",
+        "healthcare": "centre",
+        "name": "NDMC Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493152,
+      "lat": 28.6039009,
+      "lon": 77.1952236,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "clinic",
+        "contact:phone": "011 - 23013631",
+        "healthcare": "centre",
+        "name": "Vishwa Yuvak Kendra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493163,
+      "lat": 28.633024,
+      "lon": 77.2111811,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110001",
+        "amenity": "clinic",
+        "contact:phone": "011-23365482",
+        "name": "New Delhi Municipal Council Polyclinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493167,
+      "lat": 28.5685701,
+      "lon": 77.2064068,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110029",
+        "amenity": "hospital",
+        "contact:phone": "011-26707282; 011-26265060",
+        "name": "Vardhman Mahavir Medical College (VMMC) & Safdarjung Hospital, New Delhi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493169,
+      "lat": 28.5739982,
+      "lon": 77.1773627,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110022",
+        "amenity": "hospital",
+        "contact:phone": "011-26195636",
+        "name": "Prem Chiktsa Kendra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493170,
+      "lat": 28.5758536,
+      "lon": 77.1913276,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "amenity": "clinic",
+        "contact:phone": "011-24670666",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary L Block Sarojini Nagar New Delhi India"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493172,
+      "lat": 28.5809522,
+      "lon": 77.2249977,
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110003",
+        "amenity": "clinic",
+        "contact:phone": "011-24611442",
+        "healthcare": "centre",
+        "name": "CGHS Wellness Centre Lodhi Road II"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493175,
+      "lat": 28.5859822,
+      "lon": 77.1962103,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110029",
+        "amenity": "clinic",
+        "contact:phone": "011-24673777",
+        "healthcare": "centre",
+        "name": "CGHS Wellness Centre Chankyapuri"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493180,
+      "lat": 28.6033779,
+      "lon": 77.189242,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "clinic",
+        "contact:phone": "011-24121015",
+        "healthcare": "centre",
+        "name": "Dharam Marg Dispensary Complex"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493182,
+      "lat": 28.6092512,
+      "lon": 77.1998329,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110011",
+        "amenity": "clinic",
+        "contact:phone": "011-23013490",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary South Avenue"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493190,
+      "lat": 28.6295482,
+      "lon": 77.234083,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110001",
+        "amenity": "clinic",
+        "contact:phone": "011-23739285",
+        "healthcare": "centre",
+        "name": "Babar Road Allopathic Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493193,
+      "lat": 28.6357652,
+      "lon": 77.2110664,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110001",
+        "amenity": "hospital",
+        "contact:phone": "011 2334 4147",
+        "name": "Kalawati Saran Children's Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493195,
+      "lat": 28.5681531,
+      "lon": 77.2054264,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "amenity": "hospital",
+        "contact:phone": "011-26181908",
+        "name": "Sports Injury Centre, Safdarjung Hospital (Part of SJH), New Delhi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493196,
+      "lat": 28.6371532,
+      "lon": 77.236999,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "contact:phone": "1123239279",
+        "healthcare": "hospital",
+        "name": "Maulana Azad Institute of Dental Sciences"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493198,
+      "lat": 28.5735728,
+      "lon": 77.2173311,
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110023",
+        "amenity": "clinic",
+        "contact:phone": "+91 11 2464 6094",
+        "healthcare": "centre",
+        "name": "Kidwai Nagar Allopathic Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493200,
+      "lat": 28.5756033,
+      "lon": 77.1876419,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "amenity": "clinic",
+        "contact:phone": "011-24673479",
+        "healthcare": "centre",
+        "name": "Netaji Nagar Allopathic Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493203,
+      "lat": 28.5822643,
+      "lon": 77.2198427,
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110003",
+        "amenity": "clinic",
+        "contact:phone": "011-24611538",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary Lodhi Road Aliganj"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493205,
+      "lat": 28.5853147,
+      "lon": 77.1770243,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "hospital",
+        "contact:phone": "011-24156218",
+        "name": "Charak Palika Hospital NDMC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493207,
+      "lat": 28.595138,
+      "lon": 77.1773,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "clinic",
+        "contact:phone": "011-24101218",
+        "healthcare": "centre",
+        "name": "Bapudham Allopathic Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493208,
+      "lat": 28.6457952,
+      "lon": 77.159466,
+      "tags": {
+        "addr:district": "West",
+        "addr:postcode": "110008",
+        "amenity": "clinic",
+        "contact:phone": "25705777",
+        "healthcare": "centre",
+        "name": "DGD New Ranjeet Nagar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493210,
+      "lat": 28.603382,
+      "lon": 77.2279162,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110003",
+        "amenity": "clinic",
+        "contact:phone": "011-23385040",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary Pandara Road"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493213,
+      "lat": 28.6090129,
+      "lon": 77.2360929,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110503",
+        "amenity": "clinic",
+        "contact:phone": "011-23070962",
+        "healthcare": "centre",
+        "name": "DGD Delhi High Court"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493217,
+      "lat": 28.622596,
+      "lon": 77.1994817,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110004",
+        "amenity": "clinic",
+        "contact:phone": "011-23094420",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary North Avenue"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493226,
+      "lat": 28.6364792,
+      "lon": 77.1634061,
+      "tags": {
+        "addr:district": "West",
+        "addr:postcode": "110012",
+        "amenity": "clinic",
+        "contact:phone": "011-26183201",
+        "healthcare": "centre",
+        "name": "Dispensary Pusa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493231,
+      "lat": 28.5754186,
+      "lon": 77.2051091,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "amenity": "clinic",
+        "contact:phone": "011-26874643",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary Laxmibai Nagar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493233,
+      "lat": 28.5817248,
+      "lon": 77.168648,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "clinic",
+        "contact:phone": "011-24102402",
+        "healthcare": "centre",
+        "name": "CGHS Dispensery Moti Bagh"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493236,
+      "lat": 28.5843695,
+      "lon": 77.177838,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "clinic",
+        "contact:phone": "011-24670444",
+        "healthcare": "centre",
+        "name": "CGHS Wellness Centre Nanakpura"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493247,
+      "lat": 28.6227119,
+      "lon": 77.2227032,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110001",
+        "amenity": "clinic",
+        "contact:phone": "011-23717670 , 011-23326601",
+        "healthcare": "centre",
+        "name": "H.C.M. Lane Allopathic Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493252,
+      "lat": 28.6288565,
+      "lon": 77.2001398,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110001",
+        "amenity": "clinic",
+        "contact:phone": "011-23743142",
+        "healthcare": "centre",
+        "name": "CGHS Wellness Centre Kali Bari"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493258,
+      "lat": 28.6365867,
+      "lon": 77.2173905,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110055",
+        "amenity": "hospital",
+        "contact:phone": "011- 2334 4092",
+        "healthcare": "hospital",
+        "name": "Central Hospital (Northern Railways)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493262,
+      "lat": 28.575289,
+      "lon": 77.200555,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "amenity": "clinic",
+        "contact:phone": "011-24672666",
+        "healthcare": "centre",
+        "name": "M.C.W. Center, NDMC Dispensary, Sarojini Nagar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493271,
+      "lat": 28.6002912,
+      "lon": 77.2306526,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110003",
+        "amenity": "clinic",
+        "contact:phone": "011-24652762",
+        "healthcare": "centre",
+        "name": "Golf Link Allopathic Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138493274,
+      "lat": 28.6055299,
+      "lon": 77.2346183,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110003",
+        "amenity": "clinic",
+        "contact:phone": "011-23383724",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary Zakir Husain Road"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534287,
+      "lat": 28.634138,
+      "lon": 77.212909,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110001",
+        "amenity": "hospital",
+        "contact:phone": "1123363728",
+        "healthcare": "hospital",
+        "name": "Lady Hardinge Medical College & Associated Hospitals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534291,
+      "lat": 28.6520034,
+      "lon": 77.1855285,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "clinic",
+        "contact:phone": "25736101",
+        "name": "NGO Parivar Sewa Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534296,
+      "lat": 28.6472649,
+      "lon": 77.2308534,
+      "tags": {
+        "addr:district": "Central",
+        "addr:housenumber": "3870",
+        "addr:postcode": "110006",
+        "addr:street": "Sarak Prem Narain",
+        "amenity": "hospital",
+        "contact:phone": "+91 23272611",
+        "healthcare": "birthing_centre",
+        "name": "Free Maternity & Child Welfare Centeri"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534297,
+      "lat": 28.664396,
+      "lon": 77.212246,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110006",
+        "amenity": "clinic",
+        "contact:phone": "1123532753",
+        "healthcare": "centre",
+        "name": "DGD Pulbangash"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534298,
+      "lat": 28.6447506,
+      "lon": 77.2351031,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110006",
+        "amenity": "clinic",
+        "contact:phone": "23243145",
+        "healthcare": "centre",
+        "name": "DGD, Suiwalan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534302,
+      "lat": 28.6495013,
+      "lon": 77.2098206,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110055",
+        "amenity": "hospital",
+        "contact:phone": "1123671231",
+        "name": "Sunder Lal Jain Eye Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534310,
+      "lat": 28.649831,
+      "lon": 77.2359282,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110006",
+        "amenity": "hospital",
+        "contact:phone": "23275023",
+        "name": "Kasturba Hospital",
+        "wikidata": "Q50517763"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534318,
+      "lat": 28.5686672,
+      "lon": 77.2067292,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110029",
+        "amenity": "hospital",
+        "contact:phone": "1126165060",
+        "name": "VMMC & SAFDARJANG HOSPITAL"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534324,
+      "lat": 28.6545609,
+      "lon": 77.2255581,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110006",
+        "amenity": "clinic",
+        "contact:phone": "23971413",
+        "healthcare": "centre",
+        "name": "Unani Dispensary, Ballimaran"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534330,
+      "lat": 28.6543709,
+      "lon": 77.1835213,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "clinic",
+        "contact:phone": "25860275",
+        "healthcare": "centre",
+        "name": "CGHS, Dev Nagar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534335,
+      "lat": 28.650165,
+      "lon": 77.21111,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110055",
+        "amenity": "clinic",
+        "contact:phone": "011-23622310",
+        "healthcare": "centre",
+        "name": "DGD, Nabi Karim"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534340,
+      "lat": 28.629808,
+      "lon": 77.2387009,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "contact:phone": "23235505",
+        "name": "NGO Lok Kalyan Samiti"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534350,
+      "lat": 28.644386,
+      "lon": 77.189502,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "clinic",
+        "contact:phone": "28758071",
+        "healthcare": "centre",
+        "name": "CGHS, Pusa Road"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534360,
+      "lat": 28.6357855,
+      "lon": 77.1841395,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110060",
+        "amenity": "clinic",
+        "contact:phone": "011 2874 2850",
+        "healthcare": "centre",
+        "name": "CGHS, New Rajinder Nagar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534362,
+      "lat": 28.6427947,
+      "lon": 77.2098113,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110055",
+        "amenity": "clinic",
+        "contact:phone": "23580679",
+        "healthcare": "centre",
+        "name": "ESI Dispensary, Chuna Mandi Paharganj"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534364,
+      "lat": 28.6529654,
+      "lon": 77.1994853,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "hospital",
+        "contact:phone": "011-2362 2498",
+        "name": "Dr. N. C. Joshi Memorial Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534367,
+      "lat": 28.6579998,
+      "lon": 77.1943948,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "hospital",
+        "contact:phone": "23511474",
+        "name": "Shree Jeewan Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534368,
+      "lat": 28.6431266,
+      "lon": 77.1906871,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110060",
+        "amenity": "hospital",
+        "contact:phone": "1125787655",
+        "name": "Mohan Eye Institute"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534371,
+      "lat": 28.665984,
+      "lon": 77.195321,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110007",
+        "amenity": "clinic",
+        "contact:phone": "23692478",
+        "healthcare": "centre",
+        "name": "DGD, Sarai Rohilla"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534372,
+      "lat": 28.6435226,
+      "lon": 77.2424612,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "contact:phone": "23280018",
+        "healthcare": "hospital",
+        "name": "Navjoyti Eye Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534378,
+      "lat": 28.6486581,
+      "lon": 77.1860862,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "clinic",
+        "contact:phone": "011-25860557",
+        "healthcare": "centre",
+        "name": "DGD, RegarPura"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534392,
+      "lat": 28.6494565,
+      "lon": 77.209831,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110035",
+        "amenity": "hospital",
+        "contact:phone": "011-23651395",
+        "name": "Sharma Medical Center"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534396,
+      "lat": 28.642259,
+      "lon": 77.2084424,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110055",
+        "amenity": "clinic",
+        "contact:phone": "23676019",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary, C.G. Road"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534399,
+      "lat": 28.660396,
+      "lon": 77.18014,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "clinic",
+        "contact:phone": "28764106",
+        "healthcare": "centre",
+        "name": "DGD, Anand Parbat"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534406,
+      "lat": 28.6525064,
+      "lon": 77.2133906,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110055",
+        "contact:phone": "011-23541230",
+        "healthcare": "centre",
+        "name": "Mother & Child Welfare Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534428,
+      "lat": 28.6409635,
+      "lon": 77.2454679,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "contact:phone": "23270516",
+        "healthcare": "centre",
+        "name": "MCW, Daryaganj"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534435,
+      "lat": 28.6424432,
+      "lon": 77.2427645,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "contact:phone": "1123270775",
+        "healthcare": "hospital",
+        "name": "Neera Eye Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534440,
+      "lat": 28.6598583,
+      "lon": 77.2157522,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110017",
+        "amenity": "hospital",
+        "contact:phone": "1123510770",
+        "healthcare": "hospital",
+        "name": "Mahavir International Eye Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138632147,
+      "lat": 28.588109,
+      "lon": 77.255874,
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110013",
+        "amenity": "clinic",
+        "healthcare": "centre",
+        "name": "Urban UPC Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138632176,
+      "lat": 28.5706874,
+      "lon": 77.2199599,
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110049",
+        "amenity": "hospital",
+        "contact:phone": "011 2469 0655",
+        "name": "Manav Medicare Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138632241,
+      "lat": 28.577053,
+      "lon": 77.226043,
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110003",
+        "amenity": "hospital",
+        "healthcare": "centre",
+        "name": "MCW Sewa Nagar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138632269,
+      "lat": 28.572314,
+      "lon": 77.231729,
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110024",
+        "healthcare": "centre",
+        "name": "SDMC Maternity Home, Defence Colony"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7543715702,
+      "lat": 28.646316,
+      "lon": 77.165748,
+      "tags": {
+        "addr:district": "West Delhi",
+        "addr:postcode": "110008",
+        "amenity": "hospital",
+        "name": "Nijhara Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7543715718,
+      "lat": 28.6376486,
+      "lon": 77.1778655,
+      "tags": {
+        "addr:district": "West Delhi",
+        "addr:postcode": "110060",
+        "amenity": "clinic",
+        "name": "Saaol Heart Center"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955437,
+      "lat": 28.6443841,
+      "lon": 77.2385497,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sabharwal Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955441,
+      "lat": 28.6418873,
+      "lon": 77.2450734,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "name": "Dehli Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955443,
+      "lat": 28.6583838,
+      "lon": 77.1936638,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110005",
+        "amenity": "hospital",
+        "name": "Apollo Spectra Hospitals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955445,
+      "lat": 28.6432419,
+      "lon": 77.2424546,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110002",
+        "amenity": "clinic",
+        "name": "Dr. P.N. Behl Skin Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955471,
+      "lat": 28.5773794,
+      "lon": 77.1774582,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110023",
+        "amenity": "hospital",
+        "name": "Safdarjung Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955473,
+      "lat": 28.6458494,
+      "lon": 77.1785571,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110008",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "New Delhi Medical Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955477,
+      "lat": 28.649289,
+      "lon": 77.199157,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110005",
+        "amenity": "clinic",
+        "name": "Jan Kalyan Health Care Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955483,
+      "lat": 28.566466,
+      "lon": 77.198976,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110029",
+        "amenity": "hospital",
+        "name": "Aashlok Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955487,
+      "lat": 28.6651197,
+      "lon": 77.1952107,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110007",
+        "amenity": "hospital",
+        "name": "Curewell Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955507,
+      "lat": 28.6412816,
+      "lon": 77.2429413,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sanjeevan Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955510,
+      "lat": 28.643625,
+      "lon": 77.188255,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110005",
+        "amenity": "hospital",
+        "name": "Jeewan Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7544955523,
+      "lat": 28.6437984,
+      "lon": 77.2381596,
+      "tags": {
+        "addr:district": "Central Delhi",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Khadija National Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7896363171,
+      "lat": 28.6392018,
+      "lon": 77.2271812,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "healthcare": "centre",
+        "name": "Government Dispensary, CGHS Minto Road"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7904357331,
+      "lat": 28.6348044,
+      "lon": 77.2133625,
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110001",
+        "healthcare": "centre",
+        "name": "Primary Health Centre, Lady Hardinge Medical College"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7915344524,
+      "lat": 28.6349268,
+      "lon": 77.202698,
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110003",
+        "healthcare": "centre",
+        "name": "Government Dispensary, CGHS Wellness Centre Gole Market"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8151246340,
+      "lat": 28.6311711,
+      "lon": 77.2170294,
+      "tags": {
+        "addr:city": "New Delhi",
+        "amenity": "hospital",
+        "name": "Arvind Medicare"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8151246349,
+      "lat": 28.6267808,
+      "lon": 77.2182706,
+      "tags": {
+        "addr:city": "New Delhi",
+        "amenity": "hospital",
+        "name": "General Williams Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8916577191,
+      "lat": 28.6337619,
+      "lon": 77.1700493,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sanjay Gandi Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9504594657,
+      "lat": 28.562112,
+      "lon": 77.2077732,
+      "tags": {
+        "amenity": "pharmacy",
+        "contact:phone": "+91-11-4666-5301;+91-11-4666-5302;+91-11-4666-5303;+91-11-2658-9896;+91-11-2658-8210",
+        "healthcare": "pharmacy",
+        "name": "All India Medicos",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10264783705,
+      "lat": 28.5697622,
+      "lon": 77.2267424,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Oncoplus Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10299807155,
+      "lat": 28.5896915,
+      "lon": 77.2525296,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:postcode": "110013",
+        "amenity": "pharmacy",
+        "contact:phone": "+91-11-4182-5113",
+        "healthcare": "pharmacy",
+        "name": "Luthra Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10308480092,
+      "lat": 28.5895222,
+      "lon": 77.2525243,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Parkash Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10570545209,
+      "lat": 28.6002519,
+      "lon": 77.2270265,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Preet Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10570545409,
+      "lat": 28.600632,
+      "lon": 77.2271857,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Youplus"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10576036741,
+      "lat": 28.6001292,
+      "lon": 77.2274321,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Anand Drug Store",
+        "phone": "9310353839"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10589065506,
+      "lat": 28.5916336,
+      "lon": 77.2434618,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Chemist Shop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10718641324,
+      "lat": 28.567165,
+      "lon": 77.2280573,
+      "tags": {
+        "addr:housenumber": "19",
+        "addr:street": "Main Ring Road",
+        "healthcare": "yes",
+        "name": "Mahajan Imaging",
+        "website": "https://www.mahajanimaging.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10945664767,
+      "lat": 28.6267693,
+      "lon": 77.2092035,
+      "tags": {
+        "amenity": "hospital",
+        "name": "Guru Harkrishan Polyclinic Bangla Sahib",
+        "phone": "011 23340171"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11207804324,
+      "lat": 28.582994,
+      "lon": 77.2450769,
+      "tags": {
+        "addr:street": "Jangpura extension",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Sitara pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11207867419,
+      "lat": 28.5829724,
+      "lon": 77.2449404,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Life Line Medicos",
+        "phone": "+919953548317"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11207893846,
+      "lat": 28.5828995,
+      "lon": 77.2448449,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "U.A. Medicos",
+        "phone": "+919910026636"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11299681569,
+      "lat": 28.5730696,
+      "lon": 77.2380564,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11773657377,
+      "lat": 28.5673384,
+      "lon": 77.216987,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Proderm Skin & Hair clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11813654139,
+      "lat": 28.5878707,
+      "lon": 77.168874,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Medi Derma Laser Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11818675681,
+      "lat": 28.5875719,
+      "lon": 77.1689867,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "pharmacy",
+        "contact:phone": "+917827856055",
+        "healthcare": "pharmacy",
+        "name": "Medicine House"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11854079824,
+      "lat": 28.5701242,
+      "lon": 77.2396269,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "gynaecology",
+        "name": "Dr. Goyal's Clinic",
+        "opening_hours": "Tu,Th,Sa 10:00-14:00",
+        "phone": "29834194"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11971462034,
+      "lat": 28.6449856,
+      "lon": 77.2021219,
+      "tags": {
+        "amenity": "dentist",
+        "contact:website": "www.indident.com",
+        "healthcare": "dentist",
+        "name": "Indident Dental Clinic And Implantology Research Centre",
+        "opening_hours": "Mo-Su 10:30-18:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982469296,
+      "lat": 28.5722116,
+      "lon": 77.24167,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor;psychotherapist",
+        "healthcare:speciality": "psychiatry",
+        "name": "Centre For Behavioural Sciences",
+        "opening_hours": "Mo-Su 13:00-17:00",
+        "website": "https://cbsindia.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12030680998,
+      "lat": 28.5775886,
+      "lon": 77.1950195,
+      "tags": {
+        "addr:housenumber": "57",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Doctor Khanna Dental Clinic",
+        "opening_hours": "Mo-Su 10:00-14:00; Mo-Su 17:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12052451552,
+      "lat": 28.6420044,
+      "lon": 77.2042941,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Banwari Lal Charitable Trust Diagnostic Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12052465818,
+      "lat": 28.6377937,
+      "lon": 77.2114515,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Vinod Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12052474063,
+      "lat": 28.6337258,
+      "lon": 77.2085135,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12135643544,
+      "lat": 28.6478782,
+      "lon": 77.1886384,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "SR Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12135662432,
+      "lat": 28.6480158,
+      "lon": 77.1887282,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Geeta Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12145835859,
+      "lat": 28.5675021,
+      "lon": 77.2284846,
+      "tags": {
+        "addr:housenumber": "584",
+        "healthcare": "yes",
+        "name": "The ultrasound Lab"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12334823941,
+      "lat": 28.5876151,
+      "lon": 77.2166248,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12441108176,
+      "lat": 28.6485447,
+      "lon": 77.2385223,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kasturba Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12535451200,
+      "lat": 28.6252803,
+      "lon": 77.2062335,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Doctor Bishamber Das Vishwambar Clinic",
+        "opening_hours": "Mo-Su 08:00-09:45; Mo-Su 17:00-18:45"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12535573542,
+      "lat": 28.6573516,
+      "lon": 77.2033725,
+      "tags": {
+        "amenity": "dentist",
+        "contact:website": "www.clovedental.in",
+        "healthcare": "dentist",
+        "name": "Clove Dental"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12535573543,
+      "lat": 28.6572596,
+      "lon": 77.2034195,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "SGD Diagnostic Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12752311326,
+      "lat": 28.6568226,
+      "lon": 77.2252891,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Shiv Pharmaceuticals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12753521540,
+      "lat": 28.6587821,
+      "lon": 77.224527,
+      "tags": {
+        "addr:housenumber": "27",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Rai Sahab Seth Girdhari Lal",
+        "opening_hours": "Mo-Su 10:00-12:00,17:00-19:30; PH closed"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12839647616,
+      "lat": 28.6398853,
+      "lon": 77.2039711,
+      "tags": {
+        "healthcare": "vaccination_centre",
+        "name": "International Inoculation Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12839647640,
+      "lat": 28.6399323,
+      "lon": 77.2040074,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Ayush Polyclinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12896513993,
+      "lat": 28.6324933,
+      "lon": 77.2067303,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "R. K. Health Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12896591906,
+      "lat": 28.6334958,
+      "lon": 77.2071356,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "The Pearl White Dental Clinic",
+        "phone": "+91-85951-09391"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12896611359,
+      "lat": 28.6325356,
+      "lon": 77.207086,
+      "tags": {
+        "amenity": "clinic",
+        "contact:phone": "+91 113442424",
+        "healthcare": "clinic",
+        "name": "Apollo Diagnostica Bones & Joints Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12896628034,
+      "lat": 28.6328201,
+      "lon": 77.2073014,
+      "tags": {
+        "amenity": "doctors",
+        "contact:phone": "+91 1122742",
+        "healthcare": "doctor",
+        "name": "Ballani Skin Aesthetics"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12896628035,
+      "lat": 28.6328049,
+      "lon": 77.2072974,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Medsurg Pharma"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12912482322,
+      "lat": 28.6329446,
+      "lon": 77.2073777,
+      "tags": {
+        "amenity": "dentist",
+        "contact:phone": "+91 11 4476 4701",
+        "healthcare": "dentist",
+        "name": "Jain Dental Centre",
+        "opening_hours": "09:00-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12916014656,
+      "lat": 28.5734943,
+      "lon": 77.2304511,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13063080683,
+      "lat": 28.5730013,
+      "lon": 77.2414853,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "U.K. MEDICOS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13071034770,
+      "lat": 28.5749779,
+      "lon": 77.2415284,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "DR O.P. DAWAR",
+        "opening_hours": "Mo-Su 10:00-01:00,17:00-19:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13073521198,
+      "lat": 28.5621244,
+      "lon": 77.2076578,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "INDER MEDICOS",
+        "opening_hours": "Mo-Su,PH 08:30-23:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13073526114,
+      "lat": 28.562139,
+      "lon": 77.2076539,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "AGGARWAL MEDICOS",
+        "opening_hours": "Mo-Su,PH 09:00-22:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13077719600,
+      "lat": 28.6459381,
+      "lon": 77.242051,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Shroff Charity Eye Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13097409633,
+      "lat": 28.5706298,
+      "lon": 77.229985,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Dr. Charu Kohli clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13283780227,
+      "lat": 28.5808578,
+      "lon": 77.2388748,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Reliable Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13684861381,
+      "lat": 28.5735606,
+      "lon": 77.2170339,
+      "tags": {
+        "addr:housenumber": "G-63",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Dr. (Capt.) N. K. Sagar's Clinic",
+        "opening_hours": "Mo-Sa 10:30-13:00,17:30-20:00",
+        "phone": "+91 87439 05980"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13705276520,
+      "lat": 28.6338607,
+      "lon": 77.2170799,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "7",
+        "addr:postcode": "110001",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Metro City Pharmacy",
+        "phone": "+91-11-403-955-86",
+        "website": "https://www.metrocitypharmacy.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814084307,
+      "lat": 28.5625467,
+      "lon": 77.1941395,
+      "tags": {
+        "healthcare": "yes",
+        "name": "Ayushman Arogya Mandir Humayupur Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814213767,
+      "lat": 28.5645179,
+      "lon": 77.19266,
+      "tags": {
+        "healthcare": "yes",
+        "name": "Sang Nirankari homeopathy charitable dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814216429,
+      "lat": 28.5627318,
+      "lon": 77.193694,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Shri Shyam Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814216439,
+      "lat": 28.5618893,
+      "lon": 77.1939543,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Sweet Tooth Dental Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814217525,
+      "lat": 28.562067,
+      "lon": 77.1932781,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Shri Shyam Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814321441,
+      "lat": 28.5614969,
+      "lon": 77.1968031,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "gynaecology",
+        "name": "R.B. Medical Center"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814331011,
+      "lat": 28.5620989,
+      "lon": 77.1973755,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Jan Aushadhi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814373695,
+      "lat": 28.5612637,
+      "lon": 77.1970301,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Anand Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13833575919,
+      "lat": 28.5741539,
+      "lon": 77.2100593,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13935160052,
+      "lat": 28.5658344,
+      "lon": 77.1958101,
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:district": "Safdarjung Enclave",
+        "addr:housenumber": "A 1/19",
+        "addr:postcode": "110029",
+        "addr:street": "Naoroji Road",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "orthodontics",
+        "name": "Bharti Dental Care",
+        "opening_hours": "Mo-Sa 10:00-19:30",
+        "website": "https://www.bhartidental.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13969467529,
+      "lat": 28.5737345,
+      "lon": 77.2176811,
+      "tags": {
+        "addr:housenumber": "G-15",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Med Square Plus",
+        "phone": "+91 83688 38889"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13969467569,
+      "lat": 28.5737547,
+      "lon": 77.2176393,
+      "tags": {
+        "addr:housenumber": "G-14",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Good Dental Clinic",
+        "phone": "+91 83682 76099;+91 93105 61300"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13979485975,
+      "lat": 28.581979,
+      "lon": 77.2527646,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "orthodontics",
+        "name": "Nayar's clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13982684000,
+      "lat": 28.5684833,
+      "lon": 77.219493,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Agroha Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13982741903,
+      "lat": 28.5737874,
+      "lon": 77.2171546,
+      "tags": {
+        "addr:housenumber": "G-99",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Cosmedo",
+        "phone": "+91 98916 77799;+91 98737 61916"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13982741957,
+      "lat": 28.573694,
+      "lon": 77.2171524,
+      "tags": {
+        "addr:housenumber": "G-60",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Akash Medicos",
+        "phone": "+91 98104 73787;+91 95182 24692"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13997784676,
+      "lat": 28.5683579,
+      "lon": 77.2171554,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14002488866,
+      "lat": 28.5684029,
+      "lon": 77.2252006,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "HealthSy Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14008764596,
+      "lat": 28.58467,
+      "lon": 77.2232501,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Yamuna Chemists"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14016820489,
+      "lat": 28.5840114,
+      "lon": 77.2151743,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Ayushman Arogya Mandir"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14017793454,
+      "lat": 28.5662667,
+      "lon": 77.2305335,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Eye Veda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14039794510,
+      "lat": 28.5825947,
+      "lon": 77.225009,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Central Government Health Scheme (Dispensary)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14041377387,
+      "lat": 28.5687224,
+      "lon": 77.2424344,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Baxico Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14046155231,
+      "lat": 28.5793831,
+      "lon": 77.2149839,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Semwal Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14066036854,
+      "lat": 28.5902303,
+      "lon": 77.1685141,
+      "tags": {
+        "healthcare": "laboratory"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14066036895,
+      "lat": 28.5981777,
+      "lon": 77.1637609,
+      "tags": {
+        "healthcare": "laboratory"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14066041305,
+      "lat": 28.598228,
+      "lon": 77.1638367,
+      "tags": {
+        "healthcare": "laboratory"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14076163807,
+      "lat": 28.6094967,
+      "lon": 77.2116967,
+      "tags": {
+        "addr:city": "ghaziabd",
+        "addr:district": "Ghaziabad",
+        "addr:housenumber": "B-202",
+        "addr:postcode": "201002",
+        "addr:street": "sanjay Namr",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Jayprakash Infotech"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100919722,
+      "lat": 28.5697889,
+      "lon": 77.2205445,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Doctor Chakravarty's Dental Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100919759,
+      "lat": 28.5701229,
+      "lon": 77.2198363,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Hearing Aid Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954455,
+      "lat": 28.5701811,
+      "lon": 77.2198506,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Sharma Multispeciality Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954468,
+      "lat": 28.5703856,
+      "lon": 77.2198783,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Link Drug Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954473,
+      "lat": 28.5701327,
+      "lon": 77.2196604,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "dermatology",
+        "name": "365 Dentistry & Dermatology"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954507,
+      "lat": 28.5716615,
+      "lon": 77.2186286,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Bakson's Homoeopathy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954523,
+      "lat": 28.5689788,
+      "lon": 77.2207844,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "dermatology",
+        "name": "Isaac Luxe",
+        "opening_hours": "Mo-Su,PH 11:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954554,
+      "lat": 28.5678245,
+      "lon": 77.2211675,
+      "tags": {
+        "healthcare": "laboratory"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954559,
+      "lat": 28.5702342,
+      "lon": 77.2209733,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "NIMS Women Clinic & Maternity Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954570,
+      "lat": 28.5701545,
+      "lon": 77.221104,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Hahnemann Homoeo Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954587,
+      "lat": 28.567621,
+      "lon": 77.221063,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Fruit Corner Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954607,
+      "lat": 28.5672602,
+      "lon": 77.2212185,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Mini Mart"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14100954610,
+      "lat": 28.5700598,
+      "lon": 77.220962,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Clove",
+        "opening_hours": "Tu-Sa,PH 09:00-20:00; Su 10:00-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14105466590,
+      "lat": 28.573476,
+      "lon": 77.2177893,
+      "tags": {
+        "addr:housenumber": "G-29",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Dr. Tripti's Diet Clinic",
+        "opening_hours": "Mo-Sa 09:30-13:00,16:00-18:00",
+        "website": "https://drtriptidietclinic.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14162780394,
+      "lat": 28.570759,
+      "lon": 77.2199408,
+      "tags": {
+        "addr:street": "Rajeswar Arya Marg",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy",
+        "opening_hours": "Mo-Su 07:00-23:00",
+        "phone": "+91 11 4100 1675"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14162787072,
+      "lat": 28.5676912,
+      "lon": 77.2247496,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "fertility",
+        "name": "Gaudiam IVF"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14170488352,
+      "lat": 28.5889177,
+      "lon": 77.1770334,
+      "tags": {
+        "amenity": "doctors",
+        "name": "School Infirmary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14175271409,
+      "lat": 28.5738255,
+      "lon": 77.2171635,
+      "tags": {
+        "addr:housenumber": "G-100",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Mahto Physiotherapy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14177569071,
+      "lat": 28.5748748,
+      "lon": 77.2101851,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Bhutani Medical Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14177569087,
+      "lat": 28.5747246,
+      "lon": 77.2099579,
+      "tags": {
+        "addr:housenumber": "252",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Nagpal Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14201258142,
+      "lat": 28.5705244,
+      "lon": 77.2196669,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Dr. Dipika Women Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14201308591,
+      "lat": 28.5705835,
+      "lon": 77.2196756,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Arogya Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14201314903,
+      "lat": 28.5706539,
+      "lon": 77.2196878,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "dermatology",
+        "name": "Panemori Aesthetic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14201430641,
+      "lat": 28.5707749,
+      "lon": 77.2196876,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Dr. Sharad Garg",
+        "opening_hours": "Mo-Su 17:00-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14318533443,
+      "lat": 28.5797535,
+      "lon": 77.2012133,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Navjeevan Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14318533462,
+      "lat": 28.5743198,
+      "lon": 77.1789831,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Sharp Sight Eye Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14318533472,
+      "lat": 28.5796594,
+      "lon": 77.2004835,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Jeewan Parkash Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14321473343,
+      "lat": 28.5763019,
+      "lon": 77.1968248,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14321473372,
+      "lat": 28.5774882,
+      "lon": 77.19646,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Lakshmi Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14384519664,
+      "lat": 28.645885,
+      "lon": 77.1784993,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Gulf Medical Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14384519676,
+      "lat": 28.6442471,
+      "lon": 77.1784703,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Gandhi Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14384519688,
+      "lat": 28.6443643,
+      "lon": 77.1784752,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "New Crown Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14384519699,
+      "lat": 28.644182,
+      "lon": 77.1784648,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Jan Seva Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14387467744,
+      "lat": 28.6442,
+      "lon": 77.1762973,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr. Selia's Dental Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14397972395,
+      "lat": 28.6424229,
+      "lon": 77.1787302,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Pradhan Mantri Jan Aushadhi Kendra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14397972396,
+      "lat": 28.6424283,
+      "lon": 77.1787644,
+      "tags": {
+        "healthcare": "laboratory",
+        "healthcare:speciality": "blood_check",
+        "name": "House of Diagnostics"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14398243515,
+      "lat": 28.6424519,
+      "lon": 77.1789712,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "dermatology",
+        "name": "Glamour World"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14398243524,
+      "lat": 28.6431448,
+      "lon": 77.1784624,
+      "tags": {
+        "amenity": "pharmacy",
+        "contact:phone": "+91 98990 02829;+91 98105 18709;+91 93134 77855;+91 99116 18709",
+        "healthcare": "pharmacy",
+        "name": "Oberai Medico Private Limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14398243541,
+      "lat": 28.642429,
+      "lon": 77.1787971,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Crown Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14398243552,
+      "lat": 28.6424176,
+      "lon": 77.1786887,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "New Delhi Medicos Private Limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14398243555,
+      "lat": 28.6424495,
+      "lon": 77.1789261,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Care Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14412247721,
+      "lat": 28.5749946,
+      "lon": 77.1756891,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14437078769,
+      "lat": 28.5747062,
+      "lon": 77.1758724,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "DoctorX Labs"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14437078789,
+      "lat": 28.5744248,
+      "lon": 77.1758963,
+      "tags": {
+        "healthcare": "laboratory"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14437163722,
+      "lat": 28.5749383,
+      "lon": 77.1757966,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Kamakhya Dental And Implant Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14437163725,
+      "lat": 28.5748688,
+      "lon": 77.1757663,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Green Oak Pharmacy",
+        "phone": "+91 70119 12632"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14437163746,
+      "lat": 28.5744109,
+      "lon": 77.176126,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Chaudhary Chemist & Cosmetics"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14443653874,
+      "lat": 28.642711,
+      "lon": 77.1751353,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Perfect 5 Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14443653877,
+      "lat": 28.6420724,
+      "lon": 77.1774789,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Delhi Dental & Implant Centers"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14443653878,
+      "lat": 28.6420187,
+      "lon": 77.1770268,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Mahajan Imaging & Labs"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14443653882,
+      "lat": 28.6435935,
+      "lon": 77.1758574,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "urology",
+        "name": "Uroclinic"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5275213,
+      "center": {
+        "lat": 28.5732685,
+        "lon": 77.1761494
+      },
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110022",
+        "amenity": "clinic",
+        "contact:phone": "+91 11 2617 0472",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary R.K.Puram Sec-12"
+      }
+    },
+    {
+      "type": "way",
+      "id": 34404757,
+      "center": {
+        "lat": 28.6260617,
+        "lon": 77.2007463
+      },
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110001",
+        "amenity": "hospital",
+        "contact:phone": "011-22344470;23404040;23365525;23404325",
+        "healthcare": "hospital",
+        "name": "Dr. Ram Manohar Lohia Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 44263455,
+      "center": {
+        "lat": 28.6352161,
+        "lon": 77.2127416
+      },
+      "tags": {
+        "addr:housenumber": "C-604",
+        "addr:postcode": "110001",
+        "addr:street": "Shaheed Baghat Singh Marg",
+        "amenity": "college",
+        "healthcare": "hospital",
+        "name": "Lady Hardinge Medical College",
+        "wikidata": "Q6470215"
+      }
+    },
+    {
+      "type": "way",
+      "id": 44316348,
+      "center": {
+        "lat": 28.5666901,
+        "lon": 77.2355355
+      },
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110024",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Moolchand Khairati Ram Hospital",
+        "phone": "+91 42000102"
+      }
+    },
+    {
+      "type": "way",
+      "id": 80940708,
+      "center": {
+        "lat": 28.6620693,
+        "lon": 77.2197946
+      },
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110006",
+        "amenity": "hospital",
+        "contact:phone": "9717631546",
+        "healthcare": "hospital",
+        "name": "Northern Railway Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 158038115,
+      "center": {
+        "lat": 28.6386014,
+        "lon": 77.189509
+      },
+      "tags": {
+        "addr:postcode": "110060",
+        "addr:street": "Sir Ganga Ram Hospital Marg",
+        "amenity": "hospital",
+        "contact:phone": "+91 11 3512 5600;+91 11 4225 4000",
+        "healthcare": "hospital",
+        "name": "Sir Ganga Ram Hospital",
+        "opening_hours": "mo-sa 08:00-20:00",
+        "website": "https://sgrh.com",
+        "wikidata": "Q7526817"
+      }
+    },
+    {
+      "type": "way",
+      "id": 206564482,
+      "center": {
+        "lat": 28.6434628,
+        "lon": 77.1798663
+      },
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110005",
+        "amenity": "hospital",
+        "contact:phone": "1130653767",
+        "name": "Doctor B.L. Kapoor Memorial Hospital",
+        "opening_hours": "24/7",
+        "phone": "+91-11-3040-3040"
+      }
+    },
+    {
+      "type": "way",
+      "id": 262439881,
+      "center": {
+        "lat": 28.5931317,
+        "lon": 77.1812336
+      },
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110021",
+        "amenity": "hospital",
+        "contact:phone": "011-66206620",
+        "name": "Primus Super Specialty Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 264247764,
+      "center": {
+        "lat": 28.6459024,
+        "lon": 77.1960357
+      },
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "1",
+        "addr:postcode": "110055",
+        "addr:street": "Arya Samaj Road",
+        "amenity": "hospital",
+        "name": "Ramakrishna Mission T.B.Clinic and Medical Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265804042,
+      "center": {
+        "lat": 28.647023,
+        "lon": 77.1690532
+      },
+      "tags": {
+        "addr:district": "West",
+        "addr:postcode": "110008",
+        "amenity": "hospital",
+        "contact:phone": "25881201",
+        "name": "Sardar Vallabh Bhai Patel Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265825061,
+      "center": {
+        "lat": 28.6457857,
+        "lon": 77.2421267
+      },
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "contact:phone": "9899287970",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 266888510,
+      "center": {
+        "lat": 28.5878284,
+        "lon": 77.2515018
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Tibetan Medical and Astro Institute"
+      }
+    },
+    {
+      "type": "way",
+      "id": 289405076,
+      "center": {
+        "lat": 28.6389002,
+        "lon": 77.2341742
+      },
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "addr:street": "Jawaharlal Nehru Marg",
+        "contact:phone": "1123234242",
+        "healthcare": "hospital",
+        "name": "Govind Ballabh Pant Hospital",
+        "phone": "+91 11 2323 2400",
+        "wikidata": "Q30254208"
+      }
+    },
+    {
+      "type": "way",
+      "id": 289405078,
+      "center": {
+        "lat": 28.6383024,
+        "lon": 77.2322347
+      },
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "contact:phone": "1123235145",
+        "healthcare": "hospital",
+        "name": "Guru Nanak Eye Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 289405081,
+      "center": {
+        "lat": 28.6388976,
+        "lon": 77.2386681
+      },
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "addr:street": "Jawaharlal Nehru Marg",
+        "contact:phone": "23236000",
+        "healthcare": "hospital",
+        "name": "Lok Nayak Hospital",
+        "phone": "+91 11 2323 2400",
+        "wikidata": "Q30279844"
+      }
+    },
+    {
+      "type": "way",
+      "id": 294522137,
+      "center": {
+        "lat": 28.6433234,
+        "lon": 77.2245015
+      },
+      "tags": {
+        "addr:district": "Central",
+        "addr:postcode": "110002",
+        "amenity": "hospital",
+        "contact:phone": "+91 11 2323 1649",
+        "healthcare": "hospital",
+        "name": "Mrs. Girdhar Lal Maternity Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 348200592,
+      "center": {
+        "lat": 28.5969548,
+        "lon": 77.2318585
+      },
+      "tags": {
+        "addr:housenumber": "B-38",
+        "addr:street": "Archbishop Makarios Marg",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "East West Medical Center"
+      }
+    },
+    {
+      "type": "way",
+      "id": 350570153,
+      "center": {
+        "lat": 28.5671524,
+        "lon": 77.2282896
+      },
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "E-18",
+        "addr:postcode": "110024",
+        "addr:street": "Defence Colony",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Medanta Mediclinic",
+        "opening_hours": "Mo-Sa 08:00-20:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 426529419,
+      "center": {
+        "lat": 28.6420359,
+        "lon": 77.2436745
+      },
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:district": "Central",
+        "addr:housenumber": "4802/24, Bharat Ram Road",
+        "addr:postcode": "110002",
+        "addr:street": "Ansari Road",
+        "amenity": "hospital",
+        "contact:phone": "1123243717",
+        "healthcare": "hospital",
+        "name": "Chaudhary Eye Centre",
+        "phone": "+91 97 17 896104",
+        "website": "https://www.eye7.in/network-hospitals/eye7-chaudhary-eye-centre-darya-ganj/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 454523330,
+      "center": {
+        "lat": 28.5672495,
+        "lon": 77.2050872
+      },
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:postcode": "110029",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Safdarjung Hospital",
+        "opening_hours": "24/7",
+        "phone": "+91 011 2616 5060",
+        "website": "https://vmmc-sjh.mohfw.gov.in"
+      }
+    },
+    {
+      "type": "way",
+      "id": 454523333,
+      "center": {
+        "lat": 28.5677392,
+        "lon": 77.2008859
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 464265895,
+      "center": {
+        "lat": 28.6659998,
+        "lon": 77.2139404
+      },
+      "tags": {
+        "addr:district": "New Delhi",
+        "addr:postcode": "110054",
+        "amenity": "hospital",
+        "contact:phone": "+91 11 2396 6021;+91 11 2396 6022;+91 11 2396 6023;+91 11 2396 6024;+91 11 2396 6025;+91 11 2396 6026;+91 11 2396 6027;+91 11 2397 7930;+91 11 2395 7977;+91 11 2398 3573;+91 11 2398 3580;+91 11 2398 2978;+91 11 2395 8005",
+        "name": "Saint Stephen's Hospital",
+        "website": "https://www.ststephenshospital.org",
+        "wikidata": "Q30281076"
+      }
+    },
+    {
+      "type": "way",
+      "id": 764108613,
+      "center": {
+        "lat": 28.5676699,
+        "lon": 77.2340119
+      },
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110024",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "MCW Defence Colony"
+      }
+    },
+    {
+      "type": "way",
+      "id": 961276647,
+      "center": {
+        "lat": 28.5844408,
+        "lon": 77.246948
+      },
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "SDMC Polyclinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1097656462,
+      "center": {
+        "lat": 28.5604747,
+        "lon": 77.2074813
+      },
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:housenumber": "50/4-6 Yusuf Sarai Market",
+        "addr:postcode": "110016",
+        "addr:street": "Aurobindo Marg",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "radiology;pathology;diagnostic_radiology;clinical_pathology",
+        "name": "HOD Green Park - House Of Diagnostics",
+        "website": "https://www.hod.care/locate-us/south-delhi/yusuf-sarai"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1163845332,
+      "center": {
+        "lat": 28.5838587,
+        "lon": 77.221808
+      },
+      "tags": {
+        "addr:district": "South East",
+        "addr:postcode": "110003",
+        "amenity": "hospital",
+        "contact:phone": "011- 2465 4902",
+        "name": "Palika Maternity Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1251507784,
+      "center": {
+        "lat": 28.6442299,
+        "lon": 77.1712456
+      },
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Goyal Eye Institute"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1297323011,
+      "center": {
+        "lat": 28.5715245,
+        "lon": 77.2285303
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "alternative",
+        "wikidata": "Q104855659"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1360343076,
+      "center": {
+        "lat": 28.5654783,
+        "lon": 77.188891
+      },
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "general",
+        "name": "Mohalla Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1541060801,
+      "center": {
+        "lat": 28.5725774,
+        "lon": 77.1972746
+      },
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      }
+    }
+  ]
+}

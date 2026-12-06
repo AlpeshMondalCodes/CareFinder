@@ -1,9 +1,16 @@
 import {
   normalizeOverpassResults,
   type Coordinates,
+  type HealthcarePlace,
   type OverpassElement,
 } from "../places.ts";
 import { sourceDescriptor } from "../sourceRegistry.ts";
+import {
+  isCacheableResponseSize,
+  localResponseCache,
+  MIN_CACHEABLE_RESPONSE_ELEMENTS,
+  type LocalResponseCache,
+} from "../localResponseCache.ts";
 import type { SourceRequest } from "./types.ts";
 
 const OVERPASS_OVERRIDE =
@@ -18,9 +25,29 @@ type OverpassEndpoint = {
   corsVerifiedAt: string | null;
 };
 
-function busyMessage(retryAfterMs?: number): string {
-  const wait = retryAfterMs ? ` Retry in about ${Math.ceil(retryAfterMs / 1000)} seconds.` : "";
+type BundledDelhiCache = {
+  version: 1;
+  retrievedAt: string;
+  origin: Coordinates;
+  radiusKm: 6;
+  license: "ODbL-1.0";
+  attribution: "© OpenStreetMap contributors";
+  elements: unknown[];
+};
+
+const DELHI_CACHE_ORIGIN: Coordinates = { lat: 28.6139, lon: 77.209 };
+const DELHI_CACHE_RADIUS_KM = 6;
+const DELHI_CACHE_MAX_AGE_MS = 30 * 24 * 60 * 60 * 1000;
+const DELHI_CACHE_MAX_FUTURE_SKEW_MS = 5 * 60 * 1000;
+
+function busyMessage(retryAfterMs: number): string {
+  const wait = ` Retry in about ${Math.ceil(retryAfterMs / 1000)} seconds.`;
   return `The public map-data service is busy. Please wait before retrying.${wait}`;
+}
+
+function busyError(retryAfterMs: number): Error & { retryAfterMs: number } {
+  const delay = Math.max(1000, Math.ceil(retryAfterMs));
+  return Object.assign(new Error(busyMessage(delay)), { retryAfterMs: delay });
 }
 
 function retryAfterMilliseconds(value: string | null): number | undefined {
@@ -42,7 +69,7 @@ export async function fetchOverpassResponse(
   request: typeof fetch = fetch,
 ): Promise<Response> {
   const blockedFor = rateLimitedUntil - Date.now();
-  if (blockedFor > 0) throw new Error(busyMessage(blockedFor));
+  if (blockedFor > 0) throw busyError(blockedFor);
 
   let lastError: unknown;
   for (const endpoint of endpoints) {
@@ -59,8 +86,9 @@ export async function fetchOverpassResponse(
       if (response.ok) return response;
       if (response.status === 429) {
         const retryAfter = retryAfterMilliseconds(response.headers.get("Retry-After"));
-        rateLimitedUntil = Date.now() + (retryAfter ?? 30_000);
-        throw new Error(busyMessage(retryAfter));
+        const delay = retryAfter ?? 30_000;
+        rateLimitedUntil = Date.now() + delay;
+        throw busyError(delay);
       }
       if (![502, 503, 504].includes(response.status)) {
         throw new Error(`Nearby search failed (HTTP ${response.status}). Please try again later.`);
@@ -143,6 +171,148 @@ function parseElements(value: unknown): OverpassElement[] {
   });
 }
 
+function parseResponseText(body: string, origin: Coordinates): {
+  elementCount: number;
+  places: HealthcarePlace[];
+} {
+  const data: unknown = JSON.parse(body);
+  const elements = parseElements(data);
+  return {
+    elementCount: elements.length,
+    places: normalizeOverpassResults(elements, origin),
+  };
+}
+
+function isBundledDelhiCache(value: unknown): value is BundledDelhiCache {
+  if (!isRecord(value) || !isCoordinates(value.origin)) return false;
+  const retrievedAt = typeof value.retrievedAt === "string" ? Date.parse(value.retrievedAt) : NaN;
+  const cacheAge = Date.now() - retrievedAt;
+  return (
+    value.version === 1 &&
+    Number.isFinite(retrievedAt) &&
+    cacheAge >= -DELHI_CACHE_MAX_FUTURE_SKEW_MS &&
+    cacheAge < DELHI_CACHE_MAX_AGE_MS &&
+    value.origin.lat === DELHI_CACHE_ORIGIN.lat &&
+    value.origin.lon === DELHI_CACHE_ORIGIN.lon &&
+    value.radiusKm === DELHI_CACHE_RADIUS_KM &&
+    value.license === "ODbL-1.0" &&
+    value.attribution === "© OpenStreetMap contributors" &&
+    Array.isArray(value.elements)
+  );
+}
+
+export async function fetchBundledDelhiPlaces(
+  origin: Coordinates,
+  radiusKm: number,
+  options: { request?: typeof fetch; signal?: AbortSignal } = {},
+): Promise<HealthcarePlace[] | undefined> {
+  if (
+    origin.lat !== DELHI_CACHE_ORIGIN.lat ||
+    origin.lon !== DELHI_CACHE_ORIGIN.lon ||
+    radiusKm > DELHI_CACHE_RADIUS_KM ||
+    typeof window === "undefined"
+  ) {
+    return undefined;
+  }
+
+  const request = options.request ?? fetch;
+  try {
+    const basePath = typeof import.meta.env === "undefined" ? "./" : import.meta.env.BASE_URL;
+    const url = new URL(`${basePath}data/osm/delhi.json`, window.location.href);
+    if (url.origin !== window.location.origin) {
+      throw new Error("The bundled Delhi cache must be loaded from the application origin.");
+    }
+    const response = await request(url, {
+      headers: { Accept: "application/json" },
+      signal: options.signal,
+    });
+    if (!response.ok) {
+      throw new Error(`Bundled Delhi OpenStreetMap cache failed to load (HTTP ${response.status}).`);
+    }
+    const value: unknown = await response.json();
+    if (!isBundledDelhiCache(value)) {
+      throw new Error("Bundled Delhi OpenStreetMap cache has invalid metadata.");
+    }
+    const parsedResponse = parseResponseText(JSON.stringify({ elements: value.elements }), origin);
+    if (
+      parsedResponse.elementCount < MIN_CACHEABLE_RESPONSE_ELEMENTS ||
+      parsedResponse.places.length === 0 ||
+      parsedResponse.places.some((place) => place.distanceKm > DELHI_CACHE_RADIUS_KM)
+    ) {
+      throw new Error("Bundled Delhi OpenStreetMap cache failed its location or feature-count checks.");
+    }
+    return parsedResponse.places.filter((place) => place.distanceKm <= radiusKm);
+  } catch (error) {
+    if (error instanceof DOMException && error.name === "AbortError") throw error;
+    console.warn("Bundled Delhi OpenStreetMap cache is unavailable; using Overpass.", error);
+    return undefined;
+  }
+}
+
+export async function fetchOverpassPlaces(
+  endpoints: OverpassEndpoint[],
+  query: string,
+  origin: Coordinates,
+  signal: AbortSignal,
+  options: {
+    request?: typeof fetch;
+    cache?: LocalResponseCache;
+  } = {},
+): Promise<HealthcarePlace[]> {
+  const cache = options.cache ?? localResponseCache;
+  const request = options.request ?? fetch;
+  const cacheKey = `overpass:v1:${query}`;
+  let cachedBody: string | undefined;
+
+  try {
+    cachedBody = await cache.get(cacheKey);
+  } catch (error) {
+    console.warn("Could not read the local OpenStreetMap response cache.", error);
+  }
+
+  if (cachedBody !== undefined) {
+    let cachedResponse: ReturnType<typeof parseResponseText> | undefined;
+    try {
+      cachedResponse = parseResponseText(cachedBody, origin);
+    } catch (error) {
+      console.warn("Discarding an invalid cached OpenStreetMap response.", error);
+      try {
+        await cache.delete(cacheKey);
+      } catch (deleteError) {
+        console.warn("Could not remove the invalid local OpenStreetMap response.", deleteError);
+      }
+    }
+    if (
+      cachedResponse &&
+      cachedResponse.elementCount >= MIN_CACHEABLE_RESPONSE_ELEMENTS
+    ) {
+      return cachedResponse.places;
+    }
+    if (cachedResponse) {
+      try {
+        await cache.delete(cacheKey);
+      } catch (error) {
+        console.warn("Could not remove an undersized local OpenStreetMap response.", error);
+      }
+    }
+  }
+
+  const response = await fetchOverpassResponse(endpoints, query, signal, request);
+  const body = await response.text();
+  const parsedResponse = parseResponseText(body, origin);
+  if (
+    parsedResponse.elementCount >= MIN_CACHEABLE_RESPONSE_ELEMENTS &&
+    isCacheableResponseSize(new Blob([body]).size)
+  ) {
+    try {
+      await cache.put(cacheKey, body);
+    } catch (error) {
+      console.warn("Could not save the local OpenStreetMap response cache.", error);
+    }
+  }
+  return parsedResponse.places;
+}
+
 export async function fetchOverpass({
   origin,
   radiusKm,
@@ -160,6 +330,8 @@ out center tags;
 
   try {
     const descriptor = sourceDescriptor("osm");
+    const bundledPlaces = await fetchBundledDelhiPlaces(origin, radiusKm, { signal });
+    if (bundledPlaces !== undefined) return bundledPlaces;
     const registeredEndpoints = descriptor.endpoints ?? [];
     const overrideIsVerified = registeredEndpoints.some(
       (endpoint) => endpoint.url === OVERPASS_OVERRIDE,
@@ -172,9 +344,7 @@ out center tags;
             ...registeredEndpoints.filter((endpoint) => endpoint.url !== OVERPASS_OVERRIDE),
           ]
         : registeredEndpoints;
-    const response = await fetchOverpassResponse(endpoints, query, signal);
-    const data: unknown = await response.json();
-    return normalizeOverpassResults(parseElements(data), origin);
+    return await fetchOverpassPlaces(endpoints, query, origin, signal);
   } catch (error) {
     if (error instanceof DOMException && error.name === "AbortError") throw error;
     if (error instanceof SyntaxError) {

@@ -3,8 +3,8 @@ import {
   type Coordinates,
   type HealthcarePlace,
   type SourceRecord,
-} from "../places";
-import type { SourceRequest } from "./types";
+} from "../places.ts";
+import type { SourceRequest } from "./types.ts";
 
 const WIKIDATA_QUERY_URL = "https://query.wikidata.org/sparql";
 
@@ -16,6 +16,14 @@ type WikidataBinding = {
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null;
+}
+
+function retryAfterMilliseconds(value: string | null): number | undefined {
+  if (!value) return undefined;
+  const seconds = Number(value);
+  if (Number.isFinite(seconds) && seconds >= 0) return seconds * 1000;
+  const date = Date.parse(value);
+  return Number.isFinite(date) ? Math.max(0, date - Date.now()) : undefined;
 }
 
 function bindingFrom(value: Record<string, unknown>): WikidataBinding {
@@ -82,7 +90,7 @@ export async function fetchWikidata({
   origin,
   radiusKm,
   signal,
-}: SourceRequest): Promise<HealthcarePlace[]> {
+}: SourceRequest, requestFetch: typeof fetch = fetch): Promise<HealthcarePlace[]> {
   const query = `
 SELECT DISTINCT ?item ?itemLabel ?coord ?distance WHERE {
   SERVICE wikibase:around {
@@ -102,16 +110,22 @@ LIMIT 100
   url.searchParams.set("format", "json");
 
   try {
-    const response = await fetch(url, {
+    const response = await requestFetch(url, {
       headers: { Accept: "application/sparql-results+json" },
       signal,
     });
     if (!response.ok) {
-      throw new Error(
-        response.status === 429
-          ? "Wikidata is temporarily rate-limited. Please wait before retrying."
-          : `Wikidata search failed (HTTP ${response.status}).`,
-      );
+      if (response.status === 429) {
+        const retryAfterMs = Math.max(
+          1000,
+          retryAfterMilliseconds(response.headers.get("Retry-After")) ?? 30_000,
+        );
+        throw Object.assign(
+          new Error(`Wikidata is temporarily rate-limited. Retrying in about ${Math.ceil(retryAfterMs / 1000)} seconds.`),
+          { retryAfterMs },
+        );
+      }
+      throw new Error(`Wikidata search failed (HTTP ${response.status}).`);
     }
 
     const data: unknown = await response.json();

@@ -35,11 +35,31 @@ async function waitForGeocoderSlot(): Promise<void> {
   lastGeocodeAt = Date.now();
 }
 
-export async function geocodePlace(query: string): Promise<LocationCandidate[]> {
+function retryAfterMilliseconds(value: string | null): number | undefined {
+  if (!value) return undefined;
+  const seconds = Number(value);
+  if (Number.isFinite(seconds) && seconds >= 0) return seconds * 1000;
+  const date = Date.parse(value);
+  return Number.isFinite(date) ? Math.max(0, date - Date.now()) : undefined;
+}
+
+function wait(milliseconds: number): Promise<void> {
+  return new Promise((resolve) => window.setTimeout(resolve, milliseconds));
+}
+
+type GeocodeOptions = {
+  request?: typeof fetch;
+  waitForSlot?: () => Promise<void>;
+  wait?: (milliseconds: number) => Promise<void>;
+};
+
+export async function geocodePlace(
+  query: string,
+  options: GeocodeOptions = {},
+): Promise<LocationCandidate[]> {
   if (sourceDescriptor("nominatim").status !== "approved") {
     throw new Error("Place-name search is disabled by the source registry.");
   }
-  await waitForGeocoderSlot();
   const url = new URL(NOMINATIM_URL);
   url.searchParams.set("q", query);
   url.searchParams.set("format", "jsonv2");
@@ -47,36 +67,55 @@ export async function geocodePlace(query: string): Promise<LocationCandidate[]> 
   url.searchParams.set("countrycodes", "in");
   url.searchParams.set("addressdetails", "0");
 
-  try {
-    const response = await fetch(url, { headers: { Accept: "application/json" } });
-    if (!response.ok) {
-      throw new Error(
-        response.status === 429
-          ? "The place search is temporarily rate-limited. Please wait before trying again."
-          : `Place search failed (HTTP ${response.status}). Please try again later.`,
-      );
-    }
+  const request = options.request ?? fetch;
+  const waitForSlot = options.waitForSlot ?? waitForGeocoderSlot;
+  const waitBeforeRetry = options.wait ?? wait;
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    await waitForSlot();
+    try {
+      const response = await request(url, { headers: { Accept: "application/json" } });
+      if (!response.ok) {
+        const retryAfterMs = response.status === 429
+          ? retryAfterMilliseconds(response.headers.get("Retry-After")) ?? 30_000
+          : response.status >= 500
+            ? 1200
+            : undefined;
+        const message = response.status === 429
+          ? "The place search is temporarily rate-limited."
+          : `Place search failed (HTTP ${response.status}). Please try again later.`;
+        if (attempt === 0 && retryAfterMs !== undefined) {
+          await waitBeforeRetry(retryAfterMs);
+          continue;
+        }
+        throw new Error(message);
+      }
 
-    const results: unknown = await response.json();
-    if (!Array.isArray(results) || !results.every(isNominatimResult)) {
-      throw new Error("The place search service returned an unexpected response.");
-    }
+      const results: unknown = await response.json();
+      if (!Array.isArray(results) || !results.every(isNominatimResult)) {
+        throw new Error("The place search service returned an unexpected response.");
+      }
 
-    return results.flatMap((result) => {
-      const lat = Number(result.lat);
-      const lon = Number(result.lon);
-      return Number.isFinite(lat) && Number.isFinite(lon)
-        ? [{ label: result.display_name, coordinates: { lat, lon } }]
-        : [];
-    });
-  } catch (error) {
-    if (error instanceof TypeError) {
-      throw new Error(
-        "Could not reach the place search service. It may be unavailable or block this connection; please retry later.",
-      );
+      return results.flatMap((result) => {
+        const lat = Number(result.lat);
+        const lon = Number(result.lon);
+        return Number.isFinite(lat) && Number.isFinite(lon)
+          ? [{ label: result.display_name, coordinates: { lat, lon } }]
+          : [];
+      });
+    } catch (error) {
+      if (attempt === 0 && (error instanceof TypeError || error instanceof SyntaxError)) {
+        await waitBeforeRetry(1200);
+        continue;
+      }
+      if (error instanceof TypeError) {
+        throw new Error(
+          "Could not reach the place search service. It may be unavailable or block this connection; please retry later.",
+        );
+      }
+      throw error;
     }
-    throw error;
   }
+  throw new Error("Place search failed after an automatic retry.");
 }
 
 export async function fetchHealthcareSource(

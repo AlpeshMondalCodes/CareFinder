@@ -31,9 +31,9 @@ import {
 } from "./lib/places";
 import { fetchHealthcareSource, geocodePlace } from "./lib/sources";
 import {
-  expandQueryRadius,
-  recommendSearchRadius,
+  queryRadiusForSelection,
   shouldRetrySourceSearch,
+  sourceSearchRetryDelay,
   sourceSearchQueryKey,
   summarizeSourceProgress,
 } from "./lib/searchProgress";
@@ -60,6 +60,7 @@ const categoryFilters: Array<{ value: CategoryFilter; label: string }> = [
   { value: "practice", label: "Doctor practices" },
   { value: "clinic", label: "Clinics" },
   { value: "hospital", label: "Hospitals" },
+  { value: "government", label: "Government" },
   { value: "other", label: "Other" },
 ];
 
@@ -228,6 +229,8 @@ function ResultCard({
       ]
     : place.specialties;
   const extraSpecialties = selectedSpecialty ? visibleSpecialties.slice(1) : [];
+  const openCitySources = place.sources.filter((source) => source.sourceId === "opencity");
+  const isGovernmentListed = openCitySources.some((source) => source.governmentListed);
 
   useEffect(() => {
     setMoreTagsOpen(false);
@@ -244,12 +247,15 @@ function ResultCard({
             {place.category === "hospital" ? <Activity size={18} /> : <Stethoscope size={18} />}
           </span>
           <span className="result-title-block">
+            <span className="result-name">{place.name}</span>
             <span className="result-meta result-priority">
-              <strong>{place.categoryLabel}</strong>
+              <span>{place.categoryLabel}</span>
               <span className="meta-dot" />
-              <strong>{place.distanceKm.toFixed(1)} km</strong>
+              <span>{place.distanceKm.toFixed(1)} km</span>
             </span>
-            <span className="result-name">{place.name}{place.address ? ` · ${place.address}` : ""}</span>
+            {isGovernmentListed && (
+              <span className="government-listed-badge">Government-listed</span>
+            )}
           </span>
         </button>
         {visibleSpecialties.length > 0 && (
@@ -336,10 +342,16 @@ function ResultCard({
             const descriptor = sourceDescriptor(source.sourceId);
             return (
               <a href={source.url} key={`${source.sourceId}:${source.url}`} rel="noreferrer" target="_blank">
-                {descriptor.name} ({descriptor.license}) <ExternalLink size={10} />
+                {source.sourceId === "opencity" ? source.layerName : descriptor.name}
+                {source.sourceId !== "opencity" && ` (${descriptor.license})`} <ExternalLink size={10} />
               </a>
             );
           })}
+          {openCitySources.map((source) => (
+            <span className="opencity-freshness" key={`${source.layerId}:${source.retrievedAt}`}>
+              OpenCity data as of {source.retrievedAt?.slice(0, 10)}
+            </span>
+          ))}
           {place.approximate && <span> · approximate map centre</span>}
         </div>
       </div>
@@ -356,7 +368,7 @@ function App() {
   const [draftMapLocation, setDraftMapLocation] = useState<Coordinates | null>(null);
   const [locationError, setLocationError] = useState("");
   const [radiusKm, setRadiusKm] = useState(5);
-  const [queryRadiusKm, setQueryRadiusKm] = useState(5);
+  const [queryRadiusKm, setQueryRadiusKm] = useState(queryRadiusForSelection(5));
   const [category, setCategory] = useState<CategoryFilter>("all");
   const [specialty, setSpecialty] = useState("");
   const [selectedPlaceKey, setSelectedPlaceKey] = useState<string | null>(null);
@@ -366,8 +378,6 @@ function App() {
     () => document.documentElement.dataset.theme === "dark",
   );
   const [showFetchingLocation, setShowFetchingLocation] = useState(false);
-  const [radiusSuggestionDismissedUntil, setRadiusSuggestionDismissedUntil] = useState(0);
-  const [currentTime, setCurrentTime] = useState(Date.now());
   const locationLoadingTimerRef = useRef<number | null>(null);
   const radiusDebounceRef = useRef<number | null>(null);
   const searchAnimationTimerRef = useRef<number | null>(null);
@@ -388,8 +398,9 @@ function App() {
           isSourceApprovedForQuery(sourceId, coordinates),
         staleTime: descriptor.staleTimeMs ?? 0,
         retry: (failureCount: number, error: Error) =>
-          shouldRetrySourceSearch(failureCount, error.message),
-        retryDelay: 1200,
+          shouldRetrySourceSearch(failureCount, error),
+        retryDelay: (failureCount: number, error: Error) =>
+          sourceSearchRetryDelay(failureCount, error),
         retryOnMount: false,
         refetchOnMount: false,
         refetchInterval: false as const,
@@ -452,6 +463,9 @@ function App() {
       practice: placesInRadius.filter((place) => place.category === "practice").length,
       clinic: placesInRadius.filter((place) => place.category === "clinic").length,
       hospital: placesInRadius.filter((place) => place.category === "hospital").length,
+      government: placesInRadius.filter((place) =>
+        place.sources.some((source) => source.sourceId === "opencity" && source.governmentListed),
+      ).length,
       other: placesInRadius.filter((place) => place.category === "other").length,
     }),
     [placesInRadius],
@@ -463,17 +477,6 @@ function App() {
   const filteredPlaces = useMemo(
     () => categoryMatchedPlaces.filter((place) => place.distanceKm <= radiusKm),
     [categoryMatchedPlaces, radiusKm],
-  );
-  const radiusSuggestion = useMemo(
-    () =>
-      !sourcesLoading && hasSourceResults
-        ? recommendSearchRadius(
-            categoryMatchedPlaces.map((place) => place.distanceKm),
-            radiusKm,
-            queryRadiusKm,
-          )
-        : null,
-    [categoryMatchedPlaces, hasSourceResults, queryRadiusKm, radiusKm, sourcesLoading],
   );
   const specialties = useMemo(
     () => Array.from(new Set(placesInRadius.flatMap((place) => place.specialties))).sort(),
@@ -504,16 +507,6 @@ function App() {
     },
     [],
   );
-
-  useEffect(() => {
-    if (radiusSuggestionDismissedUntil <= Date.now()) return;
-    const timer = window.setInterval(() => {
-      const now = Date.now();
-      setCurrentTime(now);
-      if (now >= radiusSuggestionDismissedUntil) window.clearInterval(timer);
-    }, 1000);
-    return () => window.clearInterval(timer);
-  }, [radiusSuggestionDismissedUntil]);
 
   useEffect(() => {
     if (specialty && !specialties.includes(specialty)) setSpecialty("");
@@ -560,9 +553,8 @@ function App() {
       radiusDebounceRef.current = null;
     }
     setSearchRevision((revision) => revision + 1);
-    setRadiusSuggestionDismissedUntil(0);
     setSelectedLocation(candidate);
-    setQueryRadiusKm(radiusKm);
+    setQueryRadiusKm(queryRadiusForSelection(radiusKm));
     setPlaceText(candidate.label);
     setCandidates([]);
     setGeocodeError("");
@@ -642,25 +634,13 @@ function App() {
 
   function changeRadius(radius: number) {
     setRadiusKm(radius);
-    setRadiusSuggestionDismissedUntil(0);
     if (radiusDebounceRef.current !== null) {
       window.clearTimeout(radiusDebounceRef.current);
     }
     radiusDebounceRef.current = window.setTimeout(() => {
-      setQueryRadiusKm((current) => expandQueryRadius(current, radius));
+      setQueryRadiusKm(queryRadiusForSelection(radius));
       radiusDebounceRef.current = null;
     }, 500);
-  }
-
-  function applyRadiusSuggestion() {
-    if (!radiusSuggestion) return;
-    setRadiusKm(radiusSuggestion.radiusKm);
-    setQueryRadiusKm((current) => expandQueryRadius(current, radiusSuggestion.radiusKm));
-    setRadiusSuggestionDismissedUntil(0);
-  }
-
-  function dismissRadiusSuggestion() {
-    setRadiusSuggestionDismissedUntil(Date.now() + 30_000);
   }
 
   return (
@@ -742,7 +722,7 @@ function App() {
               {isGeocoding && !isSearchAnimating && <span className="button-spinner" />}
             </button>
           </div>
-          <p className="input-hint">Submitted once to Nominatim. No autocomplete; public search is limited to 1 request/second per app.</p>
+          <p className="input-hint">Submitted to Nominatim only when you search. No autocomplete; transient failures retry automatically, with at least 1 second between requests.</p>
         </form>
         <div className="search-divider"><span>OR</span></div>
         <div className="location-actions">
@@ -913,7 +893,7 @@ function App() {
               <div className="empty-state compact">
                 <span className="empty-icon"><Search size={21} /></span>
                 <h3>No mapped places found nearby</h3>
-                <p>Coverage varies by area. Try a larger radius or another nearby location.</p>
+                <p>Coverage varies by area. Try another nearby location.</p>
               </div>
             )}
             {progress.canShowEmptyState && hasSourceResults && placesInRadius.length > 0 && filteredPlaces.length === 0 && (
@@ -933,41 +913,6 @@ function App() {
               />
             ))}
           </div>
-
-          {radiusSuggestion && (
-            <div className="radius-suggestion" role="status">
-              {currentTime < radiusSuggestionDismissedUntil ? (
-                <span className="radius-cooldown">
-                  We’ll suggest a wider range again in{" "}
-                  {Math.ceil((radiusSuggestionDismissedUntil - currentTime) / 1000)}s.
-                </span>
-              ) : (
-                <>
-                  <p>
-                    <strong>
-                      {radiusSuggestion.currentCount} {category === "hospital" ? "hospitals" : category === "clinic" ? "clinics" : category === "practice" ? "doctor practices" : "places"} within {radiusKm} km
-                      {" · "}
-                      {radiusSuggestion.suggestedCount} within {radiusSuggestion.radiusKm} km
-                    </strong>
-                    <span>
-                      {" "}({radiusSuggestion.suggestedCount - radiusSuggestion.currentCount} more)
-                    </span>
-                  </p>
-                  <button className="radius-suggestion-apply" onClick={applyRadiusSuggestion} type="button">
-                    Use {radiusSuggestion.radiusKm} km
-                  </button>
-                  <button
-                    aria-label="Dismiss range suggestion for 30 seconds"
-                    className="radius-suggestion-dismiss"
-                    onClick={dismissRadiusSuggestion}
-                    type="button"
-                  >
-                    Later
-                  </button>
-                </>
-              )}
-            </div>
-          )}
 
           {hasSourceResults && specialties.length === 0 && (
             <p className="specialty-note">No specialty information was mapped for these results. This does not mean specialists are unavailable.</p>
@@ -1016,7 +961,7 @@ function App() {
       <section className="data-sources" aria-labelledby="data-sources-title">
         <div className="data-sources-heading">
           <span className="section-kicker">DATA PROVENANCE</span>
-          <h2 id="data-sources-title">Free sources, credited individually</h2>
+          <h2 id="data-sources-title">Data sources, credited individually</h2>
           <p>Results retain source links. Records merge only by matching stable identifiers or strict proximity, name, category, ward, and identifier checks.</p>
         </div>
         <div className="data-source-cards">
@@ -1028,7 +973,10 @@ function App() {
               key={source.id}
             >
               <strong>{source.name}</strong>
-              <span>{source.role} · {source.license}</span>
+              <span>
+                {source.role}
+                {source.id === "dataGovHospitals" ? "" : ` · ${source.license}`}
+              </span>
               <a href={source.attributionUrl} rel="noreferrer" target="_blank">
                 <small>{source.creditText} <ExternalLink size={12} /></small>
               </a>
@@ -1042,7 +990,7 @@ function App() {
         </div>
       </section>
       <footer className="site-footer">
-        <span>Doctor Finder <span className="footer-dot">·</span> An independent community data explorer</span>
+        <span>CareFinder <span className="footer-dot">·</span> An independent community data explorer</span>
         <span>Not medical advice or a verified doctor directory.</span>
       </footer>
     </main>

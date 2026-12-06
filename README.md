@@ -1,83 +1,151 @@
 # CareFinder
 
+CareFinder is an experimental healthcare-place discovery website for India. It helps people find nearby facilities from community and public datasets; it is not medical advice, a verified provider directory, or confirmation that a facility is open or accepting patients.
 
+## Purpose and current features
 
-CareFinder is an prototype for finding nearby, community-mapped healthcare places(only in india). It is a place-discovery tool, not a verified doctor directory, medical advice service, or confirmation that a provider is open or accepting patients.
-This is made using AI - an AI Assistive Project
- 
+CareFinder addresses the difficulty of locating nearby healthcare facilities in one place. The current website supports:
 
+- Search from browser location, a submitted place name, a chosen map point, or the built-in Delhi exploration location.
+- Nearby OpenStreetMap results, supplementary Wikidata hospital results, and self-hosted OpenCity and sanitized National Hospital Directory data.
+- Distance, facility-category, mapped-specialty, and Government-listed filters.
+- A Leaflet map, source links, per-source status and retry, and progressive results while independent sources load.
+- Record merging that retains provenance; OpenCity layers remain distinct within themselves and may merge across layers or with other sources only under the existing identity/proximity, category, name, and identifier checks.
+- Light and dark themes.
 
-## What it does
-
-- Search by browser location, a submitted place name, a selected point on the map, or the built-in Delhi demo location.
-- Search nearby healthcare places from OpenStreetMap (OSM) and supplement hospital results with Wikidata records.
-- Filter results by distance and place category; show specialties only when supplied by the source.
-- View results on a Leaflet map, with source links and OSM attribution.
-- Show per-source progress and errors while independent searches run; merge results in memory while retaining source links and field provenance.
-- Switch between light and dark themes.
-
-Results depend on public community data and may be incomplete, outdated, or incorrectly categorized. A mapped doctor practice is not evidence that a specific physician is registered or medically qualified. Confirm details directly with the provider.
+Data coverage is uneven and listings may be incomplete, inaccurate, or out of date. OpenCity records are labelled with their layer and retrieval date. No reviews or ratings are provided.
 
 ## Technology
 
-- React 19, TypeScript, and Vite
-- Tailwind CSS 4
+- React 19, TypeScript, Vite 6, and Tailwind CSS 4
 - TanStack Query
 - Leaflet and React Leaflet
-- Lucide React icons
+- Lucide React
+- Node.js built-in modules for the OpenCity refresh/sanitization script
 
 ## Project structure
 
 ```text
-public/                  Static assets, favicon, robots.txt, and llms.txt
+public/
+  data/opencity/        Sanitized static layers, generated manifest, and NOTICE
+  data/hospital-directory/ Sanitized state layers, generated manifest, and NOTICE
+  llms.txt              Product and data-source notes
 src/
-  components/            Map UI
-  lib/                   Place handling, source registry, and data adapters
-  App.tsx                Main application
-  main.tsx               React entry point
-  styles.css             Application styles
-tests/                   Core behavior tests
-index.html               Vite HTML entry point
-package.json             Scripts and dependency manifest
-package-lock.json        Locked npm dependency graph
-vite.config.ts           Vite configuration
-tsconfig*.json           TypeScript configuration
+  components/           Map UI
+  lib/                  Source registry, place merging, and adapters
+  App.tsx               Search, filters, results, and attribution
+  styles.css            Application styles
+scripts/
+  opencity-layers.config.mjs
+  build-opencity-data.mjs
+  build-hospital-directory.mjs
+tests/
+  core.test.ts
+.github/workflows/pages.yml
+index.html
+package.json
+package-lock.json
+vite.config.ts
+tsconfig*.json
 ```
 
 ## Prerequisites
 
-- Node.js compatible with the installed Vite 6 toolchain (Node.js 18 or newer recommended)
+- Node.js 20 LTS or newer
 - npm
 
-## Install and run
+## Install, configure, and run
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Vite prints the local development URL. To use location search, allow the browser to access your location. Place-name search is submitted manually; the application does not provide autocomplete.
+No credentials are required. The optional `VITE_OVERPASS_URL` in `.env.example` changes the public Overpass endpoint; Vite variables are delivered to the browser and must never contain secrets. Healthsites and other unresolved sources remain disabled, and no API key is needed for the website.
 
+Run the core tests and production build with:
+
+```sh
+npm test
+npm run build
+```
+
+The production files are written to `dist/`.
+
+## OpenCity data and refresh
+
+The static site bundles 23 sanitized point layers covering Chennai, Hyderabad, Bengaluru, Mumbai, Pune, and Karnataka. The generated index is `public/data/opencity/index.json`; only layers whose bounding boxes contain the searched point are fetched. Raw downloads are not stored in the repository. The refresh configuration is the single source of layer definitions.
+
+To refresh:
+
+1. Review the source resource pages and the layer definitions in `scripts/opencity-layers.config.mjs`. Add or update one entry per layer; do not infer missing source or credit fields.
+2. Run `npm run opencity:refresh`. It downloads layers sequentially with an identifying User-Agent and a delay between requests, validates India coordinates, trims names, removes duplicate source IDs without collapsing distinct nearby facilities, applies the field allowlist, reports row-rejection counts, and enforces per-layer and total size limits.
+3. Build and serve the preview (`npm run build`, then `npm run preview`) and verify that the manifest and layer files load from the same origin. Only after that verification, record the date and regenerate the manifest:
+
+   PowerShell:
+
+   ```powershell
+   $env:OPENCITY_CORS_VERIFIED_AT = Get-Date -Format yyyy-MM-dd
+   npm run opencity:refresh
+   Remove-Item Env:OPENCITY_CORS_VERIFIED_AT
+   ```
+
+4. Rebuild, test, inspect `public/data/opencity/NOTICE.md`, and review the generated files before publishing.
+
+OpenCity can apply anti-bot controls to automated downloads. The script reports request failures rather than silently accepting missing data. If a resource cannot be fetched, resolve access with OpenCity and provide a local input directory with one source file per configured layer, named `<layer-id>.<format>`, then run `npm run opencity:refresh -- --input-dir=<directory>`.
+
+Each layer records its resource page, resource-level licence label, source/credit as shown, permission reference date, same-origin verification date, policy, retrieval date, count, and bounding box. Resource-level licence metadata is used instead of the parent dataset label; when the resource field is blank, the FAQ default is recorded as ODbL with share-alike obligations. The permission email dated 2026-11-16 is not included in this repository. OpenCity use is non-commercial; contact OpenCity again before any commercial use. Specialty values are not inferred from layer names; they are included only when present in an explicitly mapped source field. Preserve the required credit: “sourced from OpenCity.in where relevant”. See the generated [OpenCity NOTICE](./public/data/opencity/NOTICE.md) and [OpenCity FAQ](https://opencity.in/faqs/).
+
+The refresh guardrails are 512 KiB raw per layer / 5 MiB raw total and 256 KiB sanitized per layer / 2 MiB sanitized total. The source refresh used 1,476,799 raw bytes and currently contains 368,869 sanitized layer bytes across 23 layers (2,301 records).
+
+## National Hospital Directory data and refresh
+
+The app uses the National Hospital Directory as a same-origin static source. The raw CSV is git-ignored and is not included in the website. The refresh script validates India coordinates, removes exact duplicate facility rows by name, category, sanitized address, and coordinates, creates padded state bounding boxes, and enforces a 25 MiB raw, 1 MiB per-state, and 5 MiB total sanitized size limit.
+
+ To refresh the sanitized files, place the source CSV at the repository root and run `npm run hospital-directory:build`. For a new source copy, first verify its generated manifest and state files load from the same origin in a production preview; the adapter intentionally ignores layers without a recorded preview-verification date:
+
+```powershell
+ npm run hospital-directory:build
+ npm run build
+ npm run preview
+ ```
+
+ Open the preview's `/data/hospital-directory/index.json` and one listed state file; confirm both load. Stop the preview before rebuilding with the verification date:
+
+ ```powershell
+$env:HOSPITAL_DIRECTORY_CORS_VERIFIED_AT = Get-Date -Format yyyy-MM-dd
+npm run hospital-directory:build
+Remove-Item Env:HOSPITAL_DIRECTORY_CORS_VERIFIED_AT
+npm run build
+```
+
+Only facility name, broad facility category, coordinates, and a sanitized address are published. Phone numbers, email addresses, websites, named contacts, staffing, bed counts, registration identifiers, and other source fields are excluded. Results are not classified as government-listed because the directory contains mixed ownership and does not provide a verified ownership flag. The local adapter loads only state layers whose padded bounds contain the search point and filters results to the search radius.
+
+Nearby searches request one additional kilometre as a data buffer; for example, selecting 5 km queries sources to 6 km and displays results within 5 km. The application does not search beyond that buffer or suggest wider radii.
+
+## Data sources and attribution
+
+- **OpenStreetMap:** nearby facilities are queried through Overpass. Responses with more than 10 elements and smaller than 50 MB are cached in this browser's IndexedDB for 30 days; the total local cache is capped at 50 MB and is not uploaded. The Explore Delhi button uses a bundled, sanitized 6 km OSM snapshot at `public/data/osm/delhi.json` when the selected query is within that coverage and the snapshot is less than 30 days old; larger radii, other locations, or an expired snapshot use live Overpass data. Refresh the tracked snapshot with `npm run osm-delhi:refresh`; the monthly workflow refreshes it and a weekly check refreshes it early if it expires. Both workflows upload a reviewable artifact only and do not update the repository copy. Preserve “© OpenStreetMap contributors” and the ODbL share-alike terms; see `public/data/osm/NOTICE.md` and the [OSM copyright page](https://www.openstreetmap.org/copyright). Overpass is a shared service; follow its [public-instance guidance](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html).
+- **OpenCity:** sanitized, self-hosted facility layers, with layer-specific metadata and notices under `public/data/opencity/`. The general credit is “sourced from OpenCity.in where relevant”; each resource page's listed source and credit are shown in the generated notice.
+- **National Hospital Directory:** sanitized static records from the [data.gov.in directory resource](https://www.data.gov.in/resource/national-hospital-directory-geo-code-and-additional-parameters-updated-till-last-month). Credit: “Source: data.gov.in National Hospital Directory.”
+- **Wikidata:** supplementary hospital records; structured data is dedicated to the public domain under [CC0](https://www.wikidata.org/wiki/Wikidata:Licensing).
+- **Nominatim:** one-shot submitted place-name search; comply with its [usage policy](https://operations.osmfoundation.org/policies/nominatim/). It is not used for autocomplete or bulk geocoding.
+- **OpenStreetMap tiles:** standard tiles include visible attribution; tile-service terms are separate from data licensing. Follow the [tile usage policy](https://operations.osmfoundation.org/policies/tiles/).
+
+Healthsites, ABDM, and HOT/HDX remain disabled. The National Hospital Directory is enabled as the sanitized static dataset described above.
 
 ## Deployment
 
-CareFinder relies on public services such as Overpass, Nominatim, Wikidata Query Service, and OpenStreetMap tiles. These services have their own usage policies, rate limits, and availability constraints. Search results and map functionality may be affected by service interruptions or restrictions. This prototype is intended for experimentation and demonstration, not unrestricted public traffic.
-
-
-## Data sources, licenses, and attribution
-
-- **OpenStreetMap data:** nearby healthcare places are fetched on demand from Overpass. OSM data is available under the Open Database License (ODbL). Keep the visible “© OpenStreetMap contributors” attribution and follow the [OSM copyright and license requirements](https://www.openstreetmap.org/copyright). Overpass is a separate, best-effort query service; see its [public-instance guidance](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html).
-- **Nominatim:** used for one-shot, user-submitted place-name searches. Search results are OpenStreetMap-derived; follow the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/). The public service does not permit autocomplete or bulk geocoding.
-- **Wikidata:** queried for supplementary, nearby hospital records. Wikidata structured data is dedicated to the public domain under [CC0](https://www.wikidata.org/wiki/Wikidata:Licensing). Results link to their Wikidata records.
-- **Map tiles:** the map uses the standard OpenStreetMap tile service and displays its attribution. Tile-service terms are separate from the ODbL data license; follow the [tile usage policy](https://operations.osmfoundation.org/policies/tiles/).
-
-Other source adapters (including Healthsites and selected OpenCity, government, and HOT/HDX sources) are present in the code but disabled. Their data are not queried by the default app. They must not be enabled or bundled without resolving the source-specific access, license, attribution, and service-policy requirements documented in the source registry.
-
+The repository includes a manually triggered GitHub Pages workflow at `.github/workflows/pages.yml`. It builds the static site and deploys `dist/` when explicitly started from GitHub Actions. This does not deploy automatically. The Delhi OSM snapshot refreshes monthly, with a weekly expiry check that refreshes it as soon as its 30-day validity expires. Both upload artifacts only and do not change the tracked cache. To update the version served by the site, replace `public/data/osm/delhi.json` with the reviewed artifact and publish a new site build. A public deployment still depends on third-party services (Overpass, Nominatim, Wikidata Query Service, and OpenStreetMap tiles), whose availability and policies must be respected.
 
 ## Project status
 
-This is an experimental prototype. Nearby place discovery and the core interface are implemented, but source coverage and public-service reliability are not guaranteed. Public deployment requires a service-policy and traffic review.
+CareFinder is a working prototype, not a medical service or comprehensive directory. Confirm facility details directly with the provider. A mapped practice is not evidence that a specific clinician is registered or qualified.
 
-## License
+## Contributions
 
-This project is currently not licensed for reuse or redistribution. 
+Bug reports and focused pull requests are welcome. Include relevant tests, preserve source attribution and licensing, keep secrets and raw contact/personal data out of commits, and document the evidence before enabling a data source.
+
+## Licence
+
+All Rights Reserved. No licence to reuse or redistribute this project is granted.

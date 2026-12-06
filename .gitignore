@@ -4,6 +4,7 @@ dist/
 coverage/
 *.tsbuildinfo
 *.log
+.opencity-cache/
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
@@ -12,6 +13,9 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+hospital_directory.csv
+# Local downloaded input; publish only the sanitized generated dataset.
+something u downloaded @copilot.csv
 
 # Local research notes and source-data sample; not required by the application.
 Doctor-Finder-Plan.md

@@ -1,0 +1,673 @@
+{
+  "version": 1,
+  "retrievedAt": "2026-11-20T14:17:11.771Z",
+  "layers": [
+    {
+      "id": "chennai-uphcs",
+      "name": "Chennai UPHCs",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "bbox": {
+        "minLat": 12.8552287,
+        "minLon": 80.1335,
+        "maxLat": 13.238101,
+        "maxLon": 80.339929
+      },
+      "file": "layers/chennai-uphcs.json",
+      "count": 140,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/5a81427f-0aa1-4270-8df4-5d4cef250912",
+      "source": "GCC",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: GCC; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/5a81427f-0aa1-4270-8df4-5d4cef250912",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "chennai-uchcs",
+      "name": "Chennai UCHCs",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "bbox": {
+        "minLat": 12.8675911,
+        "minLon": 80.1497598,
+        "maxLat": 13.211296299999999,
+        "maxLon": 80.3294394
+      },
+      "file": "layers/chennai-uchcs.json",
+      "count": 14,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/cd4effee-997f-4fe0-b376-8801080c6962",
+      "source": "GCC",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: GCC; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/cd4effee-997f-4fe0-b376-8801080c6962",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "chennai-tb-centres",
+      "name": "Chennai Tuberculosis Centres",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "bbox": {
+        "minLat": 12.8552287,
+        "minLon": 80.14647670000001,
+        "maxLat": 13.1885842,
+        "maxLon": 80.3212841
+      },
+      "file": "layers/chennai-tb-centres.json",
+      "count": 28,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/d598f3e2-fe70-4cfb-a083-b1c180e22b08",
+      "source": "GCC",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: GCC; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "other"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/d598f3e2-fe70-4cfb-a083-b1c180e22b08",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "chennai-maternity-hospitals",
+      "name": "Chennai Maternity Hospitals",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "bbox": {
+        "minLat": 12.9283634,
+        "minLon": 80.1469806,
+        "maxLat": 13.1085878,
+        "maxLon": 80.2768023
+      },
+      "file": "layers/chennai-maternity-hospitals.json",
+      "count": 5,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/4e57c154-eaf1-4738-ae6f-aa96df0c9d0d",
+      "source": "GCC",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: GCC; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "hospital"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/e08b7485-40ab-4401-861f-f790ed8e5328/resource/4e57c154-eaf1-4738-ae6f-aa96df0c9d0d",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "hyderabad-health-centres",
+      "name": "Hyderabad Health Centres",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "bbox": {
+        "minLat": 16.834777000000102,
+        "minLon": 78.0684950000001,
+        "maxLat": 17.7879000000001,
+        "maxLon": 78.8918000000001
+      },
+      "file": "layers/hyderabad-health-centres.json",
+      "count": 388,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/b5ba02a1-450b-456d-a7ea-bf1cf29c0198/resource/4872026f-6c15-4097-a90a-e77588b5c781",
+      "source": "TRAC Telangana",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: TRAC Telangana; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/b5ba02a1-450b-456d-a7ea-bf1cf29c0198/resource/4872026f-6c15-4097-a90a-e77588b5c781",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "bengaluru-uphcs",
+      "name": "BBMP Urban Public Health Centres",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 12.837864,
+        "minLon": 77.45507,
+        "maxLat": 13.143417,
+        "maxLon": 77.781837
+      },
+      "file": "layers/bengaluru-uphcs.json",
+      "count": 139,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/6a3d171d-dd83-490d-95c3-81f748b2d292",
+      "source": "BBMP",
+      "credit": "Vivek Mathew",
+      "creditText": "Source: BBMP; Credit: Vivek Mathew; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/6a3d171d-dd83-490d-95c3-81f748b2d292",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "bengaluru-namma-clinics",
+      "name": "Bengaluru Namma Clinics",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 12.827849,
+        "minLon": 77.45781600000001,
+        "maxLat": 13.099789999999999,
+        "maxLon": 77.7810619
+      },
+      "file": "layers/bengaluru-namma-clinics.json",
+      "count": 109,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/ad2b1a08-6e2b-48af-9f75-22d6ca285cec",
+      "source": "KSRSAC",
+      "credit": "Vivek Mathew",
+      "creditText": "Source: KSRSAC; Credit: Vivek Mathew; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/ad2b1a08-6e2b-48af-9f75-22d6ca285cec",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "bengaluru-referral-hospitals",
+      "name": "Bengaluru UCHC Referral Hospitals",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 12.8901563004134,
+        "minLon": 77.4639384000628,
+        "maxLat": 13.010915000397599,
+        "maxLon": 77.6463457998658
+      },
+      "file": "layers/bengaluru-referral-hospitals.json",
+      "count": 7,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/8db365cf-ab88-47f0-914c-558e4bdab904",
+      "source": "BBMP",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: BBMP; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "hospital"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/8db365cf-ab88-47f0-914c-558e4bdab904",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "bengaluru-namma-clinics-2026",
+      "name": "Bengaluru Namma Clinics 2026",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 12.829325260000001,
+        "minLon": 77.0345915,
+        "maxLat": 13.1313169,
+        "maxLon": 77.787284
+      },
+      "file": "layers/bengaluru-namma-clinics-2026.json",
+      "count": 240,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "ODbL (OpenCity FAQ default; resource-level license blank)",
+      "resourcePageUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/9005167b-69f2-4448-abd9-03df4c7613f1",
+      "source": null,
+      "credit": null,
+      "creditText": "sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/b7a0a3ea-36b4-4706-9f63-b139097e089e/resource/9005167b-69f2-4448-abd9-03df4c7613f1",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "mumbai-dispensaries",
+      "name": "Mumbai City Dispensaries",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.900000000000002,
+        "minLon": 72.77000000000001,
+        "maxLat": 19.2805,
+        "maxLon": 72.97
+      },
+      "file": "layers/mumbai-dispensaries.json",
+      "count": 186,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/1db8a954-6802-4f28-82a6-706bfa98e3ee",
+      "source": "https://portal.mcgm.gov.in",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: https://portal.mcgm.gov.in; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/1db8a954-6802-4f28-82a6-706bfa98e3ee",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "mumbai-uphcs",
+      "name": "Mumbai City UPHCs",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.900000000000002,
+        "minLon": 72.78,
+        "maxLat": 19.2805,
+        "maxLon": 72.97999999999999
+      },
+      "file": "layers/mumbai-uphcs.json",
+      "count": 211,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/7162b31a-fd4a-4f70-b73a-9a690b2b4f06",
+      "source": "https://portal.mcgm.gov.in",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: https://portal.mcgm.gov.in; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/7162b31a-fd4a-4f70-b73a-9a690b2b4f06",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "mumbai-public-hospitals",
+      "name": "Mumbai City Public Hospitals",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.91,
+        "minLon": 72.8,
+        "maxLat": 19.259999999999998,
+        "maxLon": 72.97999999999999
+      },
+      "file": "layers/mumbai-public-hospitals.json",
+      "count": 31,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/a0e84658-483d-45bf-8637-fa09a8f4ba98",
+      "source": "https://portal.mcgm.gov.in",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: https://portal.mcgm.gov.in; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "hospital"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/a0e84658-483d-45bf-8637-fa09a8f4ba98",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "mumbai-maternity-hospitals",
+      "name": "Mumbai City Public Maternity Hospitals",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.93,
+        "minLon": 72.8,
+        "maxLat": 19.25,
+        "maxLon": 72.97
+      },
+      "file": "layers/mumbai-maternity-hospitals.json",
+      "count": 27,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/22e98b01-82ca-43cc-8bce-f82797ff0a1c",
+      "source": "https://portal.mcgm.gov.in",
+      "credit": "Vaidyanathan R",
+      "creditText": "Source: https://portal.mcgm.gov.in; Credit: Vaidyanathan R; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "hospital"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/739b0e74-04a5-467b-b356-75374b5ab156/resource/22e98b01-82ca-43cc-8bce-f82797ff0a1c",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "pune-government-hospitals",
+      "name": "Pune Ward-wise Government Hospitals",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.441404000000002,
+        "minLon": 73.77259612,
+        "maxLat": 18.598015,
+        "maxLon": 73.947257
+      },
+      "file": "layers/pune-government-hospitals.json",
+      "count": 50,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/b7c847bc-2074-48fc-9197-09128ead3a58",
+      "source": "http://opendata.punecorporation.org",
+      "credit": "OpenCity.in",
+      "creditText": "Source: http://opendata.punecorporation.org; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "hospital"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/b7c847bc-2074-48fc-9197-09128ead3a58",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "pune-dispensaries",
+      "name": "Pune Ward-wise Dispensaries",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.4609111,
+        "minLon": 73.77459300000001,
+        "maxLat": 18.585275,
+        "maxLon": 73.935375
+      },
+      "file": "layers/pune-dispensaries.json",
+      "count": 30,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/cccc71d4-f154-4279-bde5-12cee90cfc7d",
+      "source": "https://opendata.punecorporation.org",
+      "credit": "OpenCity.in",
+      "creditText": "Source: https://opendata.punecorporation.org; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/cccc71d4-f154-4279-bde5-12cee90cfc7d",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "pune-private-clinics",
+      "name": "Pune Ward-wise Private Clinics",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.4422284,
+        "minLon": 73.74977390000001,
+        "maxLat": 18.597979,
+        "maxLon": 73.973214
+      },
+      "file": "layers/pune-private-clinics.json",
+      "count": 161,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/20deed39-1a57-42d2-b39d-57656b589c55",
+      "source": "https://opendata.punecorporation.org",
+      "credit": "OpenCity.in",
+      "creditText": "Source: https://opendata.punecorporation.org; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": false,
+      "categoryMapping": {
+        "default": "clinic"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/20deed39-1a57-42d2-b39d-57656b589c55",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "pune-private-hospitals",
+      "name": "Pune Ward-wise Private Hospitals",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "bbox": {
+        "minLat": 18.4388916,
+        "minLon": 73.77677714000001,
+        "maxLat": 18.61711,
+        "maxLon": 73.96433468
+      },
+      "file": "layers/pune-private-hospitals.json",
+      "count": 228,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/04e33225-235d-47fb-ace9-0388640b772a",
+      "source": "https://opendata.punecorporation.org",
+      "credit": "OpenCity.in",
+      "creditText": "Source: https://opendata.punecorporation.org; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": false,
+      "categoryMapping": {
+        "default": "hospital"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/f76361d3-d7f0-4d25-a62b-255053775f0b/resource/04e33225-235d-47fb-ace9-0388640b772a",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "karnataka-tb-units",
+      "name": "Karnataka Tuberculosis Units",
+      "city": "Karnataka",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 11.7852567521824,
+        "minLon": 74.1115114640279,
+        "maxLat": 18.271014762228,
+        "maxLon": 78.4126999997349
+      },
+      "file": "layers/karnataka-tb-units.json",
+      "count": 200,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/ecb728e9-9f79-409a-8076-b25369515a2f",
+      "source": "KSRSAC",
+      "credit": "OpenCity.in",
+      "creditText": "Source: KSRSAC; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "other"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/ecb728e9-9f79-409a-8076-b25369515a2f",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "karnataka-nutrition-rehabilitation",
+      "name": "Karnataka Nutrition Rehabilitation Centres",
+      "city": "Karnataka",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 11.906799999980601,
+        "minLon": 74.10920000024251,
+        "maxLat": 17.9402897000723,
+        "maxLon": 78.1542999998854
+      },
+      "file": "layers/karnataka-nutrition-rehabilitation.json",
+      "count": 32,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/5a7f6bc0-b5b2-456c-b631-7d781aa660d3",
+      "source": "KSRSAC",
+      "credit": "OpenCity.in",
+      "creditText": "Source: KSRSAC; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "other"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/5a7f6bc0-b5b2-456c-b631-7d781aa660d3",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "karnataka-loop-recorder",
+      "name": "Karnataka Implantable Loop Recorder Centres",
+      "city": "Karnataka",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 12.917619412263601,
+        "minLon": 75.1099242999971,
+        "maxLat": 16.2424999998565,
+        "maxLon": 77.6191361183793
+      },
+      "file": "layers/karnataka-loop-recorder.json",
+      "count": 3,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/1d226daf-aaab-472f-8ceb-88429a55a992",
+      "source": "KSRSAC",
+      "credit": "OpenCity.in",
+      "creditText": "Source: KSRSAC; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "other"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/1d226daf-aaab-472f-8ceb-88429a55a992",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "karnataka-drug-resistant-tb",
+      "name": "Karnataka Drug Resistant TB Centres",
+      "city": "Karnataka",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 12.3083646003068,
+        "minLon": 74.8180999997253,
+        "maxLat": 17.3492000003791,
+        "maxLon": 77.6191361183793
+      },
+      "file": "layers/karnataka-drug-resistant-tb.json",
+      "count": 7,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/3c3d510e-95c7-4940-9f32-3b2f4dcc934c",
+      "source": "KSRSAC",
+      "credit": "OpenCity.in",
+      "creditText": "Source: KSRSAC; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "other"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/3c3d510e-95c7-4940-9f32-3b2f4dcc934c",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "karnataka-district-tb",
+      "name": "Karnataka District Tuberculosis Centres",
+      "city": "Karnataka",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 11.906799999980601,
+        "minLon": 74.10920000024251,
+        "maxLat": 17.9383000004054,
+        "maxLon": 78.1542999998854
+      },
+      "file": "layers/karnataka-district-tb.json",
+      "count": 31,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/05ff4443-2473-4776-92c6-093a3e574800",
+      "source": "KSRSAC",
+      "credit": "OpenCity.in",
+      "creditText": "Source: KSRSAC; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "other"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/05ff4443-2473-4776-92c6-093a3e574800",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    },
+    {
+      "id": "karnataka-cbnaat",
+      "name": "Karnataka CBNAAT Centres",
+      "city": "Karnataka",
+      "state": "Karnataka",
+      "bbox": {
+        "minLat": 11.906799999980601,
+        "minLon": 74.10920000024251,
+        "maxLat": 17.9383000004054,
+        "maxLon": 78.1542999998854
+      },
+      "file": "layers/karnataka-cbnaat.json",
+      "count": 34,
+      "retrievedAt": "2026-11-20T14:17:11.771Z",
+      "license": "Public Domain",
+      "resourcePageUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/77b93a8e-e76f-479e-a09b-d96b0fd4d2b3",
+      "source": "KSRSAC",
+      "credit": "OpenCity.in",
+      "creditText": "Source: KSRSAC; Credit: OpenCity.in; sourced from OpenCity.in where relevant",
+      "governmentListed": true,
+      "categoryMapping": {
+        "default": "other"
+      },
+      "rightsEvidenceUrl": "https://data.opencity.in/dataset/22958894-8de2-47d8-8252-5d58b8e5c291/resource/77b93a8e-e76f-479e-a09b-d96b0fd4d2b3",
+      "permissionNote": "Written permission email dated 2026-11-16; email not included in this repository. Re-confirm before commercial use.",
+      "rightsVerifiedAt": "2026-11-16",
+      "corsVerifiedAt": "2026-11-20",
+      "policyUrl": "https://opencity.in/faqs/"
+    }
+  ]
+}

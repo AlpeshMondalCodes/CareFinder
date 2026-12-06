@@ -1,24 +1,42 @@
 # CareFinder
 
-> CareFinder helps people discover community-mapped healthcare places across India. Listings depend on available public data and are not medically verified.
+> CareFinder is an experimental India-focused healthcare-place discovery website. Its listings may be incomplete or out of date and are not medical advice or a verified provider directory.
 
-## Product and data
+## Features
 
-CareFinder searches OpenStreetMap through Overpass and supplements hospital listings with Wikidata. Place-name search uses Nominatim. Approved result sources run in parallel and update progressively; source chips report searching, found counts, or failures, with per-source retry. Shrinking a radius filters fetched results locally; expanding it keeps current results visible while fetching the larger radius. Every mapped specialty is shown as a highlighted tag on its result card. Each result links to each source record and is merged only by exact identifiers or strict proximity/name/category/ward checks. Selection is tracked by source-record identity across merges. Data are queried on demand and merged in memory; no merged directory is stored or exported.
+- Search from browser location, a submitted place name, a selected map point, or the built-in Delhi exploration location.
+- Nearby OpenStreetMap results, supplementary Wikidata hospital results, and self-hosted OpenCity and sanitized National Hospital Directory data.
+- Category, Government-listed, distance, and source-provided specialty filters.
+- Leaflet map, source links, progressive results, per-source status and retry, and light/dark themes.
+- Provenance-aware merging. OpenCity records from the same layer never merge with one another; cross-layer or cross-source merges require the existing identifier or strict distance, category, name, and conflict checks.
 
-Only registry-approved sources can fetch. The Karnataka TB KML adapter is implemented, but remains disabled: the resource page identifies its licence as `Other (Public Domain)`, its data source as KSRSAC, and its credit as OpenCity.in; publisher confirmation is pending because the OpenCity FAQ says ODbL applies unless a resource explicitly specifies otherwise. A real browser-origin request was blocked by CORS. Its `Tuberculosis services` tag describes the facility scope, not an individual doctor's credentials. The other OpenCity KML/GeoJSON adapters are lazy, but all four tested KML downloads lacked browser CORS permission and licence clarification remains pending. Healthsites.io has a mocked-fetch-tested adapter, but remains disabled because API-key browser use, quota, attribution, and API reuse terms are not established; no live request is made without a key. The optional key is blank in `.env.example`. The HOT/HDX PMTiles snapshot remains disabled while its package is marked `isopen=false` despite ODbL metadata. The data.gov.in hospital directory and ABDM remain disabled because reuse/access terms are unresolved. Overpass alternative endpoints listed by the OSM wiki were policy/CORS-tested from the app origin but returned HTTP 504, so no secondary mirror is active.
+## Data
 
-## Official sources and policies
+The OpenCity manifest is `data/opencity/index.json`. It covers 23 sanitized point layers for Chennai, Hyderabad, Bengaluru, Mumbai, Pune, and Karnataka. Layer files load only if the search point is within the layer bounding box. The adapter accepts only stable IDs, facility names/categories, coordinates, addresses, administrative wards, and specialties explicitly provided by a mapped source field. It does not infer specialties from dataset titles or import phone numbers, staff names, email addresses, or social handles.
 
-- [OpenStreetMap copyright and ODbL attribution](https://www.openstreetmap.org/copyright): attribution and data-license information for OpenStreetMap data.
-- [Overpass API public-instance guidance](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html): shared-service usage guidance; availability is not guaranteed.
-- [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/): restrictions for the public geocoding service.
-- [OpenStreetMap tile usage policy](https://operations.osmfoundation.org/policies/tiles/): requirements for the standard map-tile service.
-- [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing): licensing information for Wikidata content.
-- [Wikidata Query Service user manual](https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual): query-service guidance.
-- [National Hospital Directory resource](https://www.data.gov.in/resource/national-hospital-directory-geo-code-and-additional-parameters-updated-till-last-month): government dataset resource; not currently used by CareFinder.
-- [data.gov.in Terms of Use](https://www.data.gov.in/terms-of-use): portal terms; they do not resolve the resource's missing license metadata.
+OpenCity attribution: “sourced from OpenCity.in where relevant”. Per-layer licence, resource page, listed source and credit, retrieval date, and share-alike notes appear in `data/opencity/NOTICE.md`. Written permission is dated 2026-11-16; the email is not in this repository. Use is non-commercial; contact OpenCity again before commercial use. A blank resource licence is treated as the OpenCity FAQ's ODbL default rather than silently assumed to be public domain.
 
-## Limitations
+OpenStreetMap data is retrieved through Overpass under ODbL; retain “© OpenStreetMap contributors” and follow the Overpass usage guidance. Successful Overpass responses with more than 10 elements and under 50 MB are cached in the browser's local IndexedDB for 30 days; total cache storage is capped at 50 MB and is not uploaded. No other source uses this persistent response cache. The Explore Delhi button can use the bundled sanitized 6 km snapshot in `data/osm/delhi.json` while it is under 30 days old; other places, larger radii, or an expired snapshot use live Overpass. A monthly refresh and weekly expiry check upload refreshed artifacts only, not the repository copy. Nominatim is used only for submitted place-name searches and not autocomplete. Wikidata supplies supplementary hospital records under CC0. The standard OpenStreetMap tile service has separate usage terms and visible attribution.
 
-Public endpoints are shared, best-effort services and may time out or return incomplete results. CareFinder does not claim that listings are complete, current, or medically verified. Do not infer a provider's registration or quality from a map listing.
+The National Hospital Directory is sanitized into `data/hospital-directory/` state layers. Only facility name/category, coordinates, and sanitized address are retained; contact details, named contacts, staffing, beds, registration identifiers, and other fields are excluded. The app loads only state files whose padded bounding boxes contain the search point and filters results to the search radius. Searches use a one-kilometre fetch buffer (5 km selected means 6 km queried), while displayed results remain within the selected radius. Credit: “Source: data.gov.in National Hospital Directory.” See `data/hospital-directory/NOTICE.md` and run `npm run hospital-directory:build` to refresh from the git-ignored root input. Verify the preview before setting `HOSPITAL_DIRECTORY_CORS_VERIFIED_AT`.
+
+Healthsites, ABDM, and HOT/HDX remain disabled. Their data are not queried or bundled.
+
+## Development
+
+- Install: `npm ci`
+- Develop: `npm run dev`
+- Test: `npm test`
+- Build: `npm run build`
+- Refresh OpenCity: `npm run opencity:refresh`
+- Build sanitized hospital directory: `npm run hospital-directory:build`
+
+The refresh script downloads sources sequentially, sanitizes an explicit field allowlist, validates coordinates, removes duplicates, and regenerates the manifest and notice. Verify the preview build's same-origin file loads before recording `corsVerifiedAt`.
+
+## Deployment and limitations
+
+GitHub Pages is supported by a manually triggered workflow in `.github/workflows/pages.yml`. Deployment is not automatic. Public endpoints are shared and may be incomplete, rate-limited, or unavailable. Verify facility details directly with the provider; a mapped listing does not establish registration or qualifications.
+
+## Project status and licence
+
+CareFinder is an experimental prototype. All Rights Reserved; no reuse or redistribution licence is granted.

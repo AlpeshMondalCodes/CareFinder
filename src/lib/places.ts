@@ -6,7 +6,7 @@ export type Coordinates = {
 };
 
 export type PlaceCategory = "practice" | "clinic" | "hospital" | "other";
-export type CategoryFilter = "all" | PlaceCategory;
+export type CategoryFilter = "all" | PlaceCategory | "government";
 
 export type HealthcarePlace = {
   id: string;
@@ -39,6 +39,10 @@ export type SourceRecord = {
   sourceId: SourceId;
   recordId: string;
   url: string;
+  layerId?: string;
+  layerName?: string;
+  retrievedAt?: string;
+  governmentListed?: boolean;
 };
 
 export function sourceRecordKey(source: SourceRecord): string {
@@ -322,10 +326,18 @@ function stableIdentifiers(place: HealthcarePlace): string[] {
 function normalizedName(value: string): string {
   const expansions: Record<string, string[]> = {
     chc: ["community", "health", "centre"],
+    chcs: ["community", "health", "centre"],
+    center: ["centre"],
+    centers: ["centre"],
+    centres: ["centre"],
     phc: ["primary", "health", "centre"],
+    phcs: ["primary", "health", "centre"],
     uphc: ["urban", "public", "health", "centre"],
+    uphcs: ["urban", "public", "health", "centre"],
     uchc: ["urban", "community", "health", "centre"],
+    uchcs: ["urban", "community", "health", "centre"],
     hsc: ["health", "sub", "centre"],
+    clinics: ["clinic"],
   };
   return value
     .normalize("NFD")
@@ -386,12 +398,25 @@ function hasConflictingWard(a: HealthcarePlace, b: HealthcarePlace): boolean {
   return Boolean(a.ward && b.ward && normalizedWard(a.ward) !== normalizedWard(b.ward));
 }
 
+function shareOpenCityLayer(a: HealthcarePlace, b: HealthcarePlace): boolean {
+  const aLayers = a.sources
+    .filter((source) => source.sourceId === "opencity")
+    .map((source) => source.layerId);
+  const bLayers = b.sources
+    .filter((source) => source.sourceId === "opencity")
+    .map((source) => source.layerId);
+  return aLayers.some((layerId) => bLayers.some((otherLayerId) =>
+    layerId === undefined || otherLayerId === undefined || layerId === otherLayerId,
+  ));
+}
+
 function canMergeByIdentity(a: HealthcarePlace, b: HealthcarePlace): boolean {
   const aIds = new Set(stableIdentifiers(a));
   const sharesStableId = stableIdentifiers(b).some((identifier) => aIds.has(identifier));
   return (
     sharesStableId &&
     a.category === b.category &&
+    !shareOpenCityLayer(a, b) &&
     !hasConflictingIdentifiers(a, b) &&
     !hasConflictingWard(a, b)
   );
@@ -400,6 +425,7 @@ function canMergeByIdentity(a: HealthcarePlace, b: HealthcarePlace): boolean {
 function canMergeHeuristically(a: HealthcarePlace, b: HealthcarePlace): boolean {
   return (
     a.category === b.category &&
+    !shareOpenCityLayer(a, b) &&
     !hasConflictingIdentifiers(a, b) &&
     !hasConflictingWard(a, b) &&
     distanceBetween(a.coordinates, b.coordinates) <= MERGE_DISTANCE_KM &&
@@ -570,7 +596,11 @@ export function filterPlaces(
   specialty: string,
 ): HealthcarePlace[] {
   return places.filter((place) => {
-    const matchesCategory = category === "all" || place.category === category;
+    const matchesCategory =
+      category === "all" ||
+      (category === "government"
+        ? place.sources.some((source) => source.sourceId === "opencity" && source.governmentListed)
+        : place.category === category);
     const matchesSpecialty =
       !specialty || place.specialties.some((item) => item.toLowerCase() === specialty.toLowerCase());
     return matchesCategory && matchesSpecialty;

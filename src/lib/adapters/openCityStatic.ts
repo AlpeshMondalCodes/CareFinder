@@ -5,284 +5,306 @@ import {
   type PlaceCategory,
   type SourceRecord,
 } from "../places.ts";
-import {
-  isWithinCoverageBbox,
-  sourceDescriptor,
-} from "../sourceRegistry.ts";
+import type { GeographicBounds } from "../sourceRegistry.ts";
 import type { SourceRequest } from "./types.ts";
 
-type StaticFeature = {
-  id?: string | number;
-  properties: Record<string, unknown>;
+type OpenCityRecord = {
+  id: string;
+  name: string;
+  category: PlaceCategory;
   coordinates: Coordinates;
+  address?: string;
+  adminWard?: string;
+  specialties?: string[];
 };
 
-const sessionCache = new Map<SourceRequest["sourceId"], Promise<StaticFeature[]>>();
-const nameKeys = ["name", "facility_name", "hospital_name", "tbuname", "tbu_name", "uphc", "facility", "institution"];
-const categoryKeys = ["category", "facility_type", "type", "subtype", "health_facility_type"];
-const addressKeys = ["address", "address_line", "full_address", "location_address"];
-const wardKeys = ["ward", "ward_name", "admin_ward"];
-const phoneKeys = ["facility_phone", "facility_telephone"];
+type OpenCityLayer = {
+  id: string;
+  name: string;
+  city: string;
+  state: string;
+  bbox: GeographicBounds;
+  file: string;
+  count: number;
+  retrievedAt: string;
+  license: string;
+  resourcePageUrl: string;
+  source: string | null;
+  credit: string | null;
+  creditText: string;
+  governmentListed: boolean;
+  categoryMapping: { default: PlaceCategory };
+  rightsEvidenceUrl: string;
+  permissionNote: string;
+  rightsVerifiedAt: string;
+  corsVerifiedAt: string;
+  policyUrl: string;
+};
+
+type OpenCityManifest = {
+  version: number;
+  retrievedAt: string;
+  layers: OpenCityLayer[];
+};
+
+const policyUrl = "https://opencity.in/faqs/";
+const layerFetchTimeoutMs = 12_000;
+const manifestFetchTimeoutMs = 10_000;
+let manifestPromise: Promise<OpenCityManifest> | undefined;
+const layerCache = new Map<string, Promise<OpenCityRecord[]>>();
+const categoryLabels: Record<PlaceCategory, string> = {
+  practice: "Doctor practice",
+  clinic: "Clinic",
+  hospital: "Hospital",
+  other: "Healthcare place",
+};
 
 function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null;
+  return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
-function normalizedKey(value: string): string {
-  return value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, "_");
+function isNonEmptyString(value: unknown): value is string {
+  return typeof value === "string" && value.trim().length > 0;
 }
 
-function stringProperties(value: unknown): Record<string, unknown> {
-  if (!isRecord(value)) return {};
-  return Object.fromEntries(
-    Object.entries(value).map(([key, item]) => [normalizedKey(key), item]),
+function isBounds(value: unknown): value is GeographicBounds {
+  if (!isRecord(value)) return false;
+  return (
+    typeof value.minLat === "number" &&
+    typeof value.minLon === "number" &&
+    typeof value.maxLat === "number" &&
+    typeof value.maxLon === "number" &&
+    value.minLat <= value.maxLat &&
+    value.minLon <= value.maxLon
   );
 }
 
-function firstString(properties: Record<string, unknown>, keys: string[]): string | undefined {
-  for (const key of keys) {
-    const value = properties[key];
-    if (typeof value === "string" && value.trim()) return value.trim();
-    if (typeof value === "number") return String(value);
-  }
-  return undefined;
-}
-
-function coordinatesFrom(value: unknown): Coordinates | undefined {
-  if (
-    Array.isArray(value) &&
-    typeof value[0] === "number" &&
-    typeof value[1] === "number" &&
-    Number.isFinite(value[0]) &&
-    Number.isFinite(value[1])
-  ) {
-    return { lon: value[0], lat: value[1] };
-  }
-  return undefined;
-}
-
-export function parseStaticGeoJson(value: unknown): StaticFeature[] {
-  if (!isRecord(value) || value.type !== "FeatureCollection" || !Array.isArray(value.features)) {
-    throw new Error("The OpenCity layer returned an unexpected GeoJSON response.");
-  }
-  return value.features.flatMap((feature): StaticFeature[] => {
-    if (!isRecord(feature) || feature.type !== "Feature" || !isRecord(feature.geometry)) return [];
-    if (feature.geometry.type !== "Point") return [];
-    const coordinates = coordinatesFrom(feature.geometry.coordinates);
-    if (!coordinates) return [];
-    return [{
-      ...(typeof feature.id === "string" || typeof feature.id === "number" ? { id: feature.id } : {}),
-      properties: stringProperties(feature.properties),
-      coordinates,
-    }];
-  });
-}
-
-export function parseStaticKml(text: string): StaticFeature[] {
-  const document = new DOMParser().parseFromString(text, "application/xml");
-  if (document.querySelector("parsererror")) {
-    throw new Error("The OpenCity layer returned invalid KML.");
-  }
-
-  const placemarks = Array.from(
-    document.getElementsByTagNameNS("*", "Placemark"),
+export function isOpenCityLayerEligible(value: unknown): value is OpenCityLayer {
+  if (!isRecord(value) || !isRecord(value.categoryMapping)) return false;
+  return (
+    isNonEmptyString(value.id) &&
+    isNonEmptyString(value.name) &&
+    isNonEmptyString(value.city) &&
+    isNonEmptyString(value.state) &&
+    isBounds(value.bbox) &&
+    isNonEmptyString(value.file) &&
+    value.file.startsWith("layers/") &&
+    !value.file.includes("..") &&
+    typeof value.count === "number" &&
+    Number.isInteger(value.count) &&
+    value.count > 0 &&
+    isNonEmptyString(value.retrievedAt) &&
+    isNonEmptyString(value.license) &&
+    isNonEmptyString(value.resourcePageUrl) &&
+    isNonEmptyString(value.rightsEvidenceUrl) &&
+    isNonEmptyString(value.permissionNote) &&
+    isNonEmptyString(value.rightsVerifiedAt) &&
+    isNonEmptyString(value.corsVerifiedAt) &&
+    isNonEmptyString(value.creditText) &&
+    typeof value.governmentListed === "boolean" &&
+    value.policyUrl === policyUrl &&
+    isNonEmptyString(value.categoryMapping.default) &&
+    ["practice", "clinic", "hospital", "other"].includes(value.categoryMapping.default)
   );
-  return placemarks.flatMap((placemark, index): StaticFeature[] => {
-    const nameElement = placemark.getElementsByTagNameNS("*", "name").item(0);
-    const properties: Record<string, unknown> = {};
-    if (nameElement?.textContent?.trim()) properties.name = nameElement.textContent.trim();
-
-    for (const data of Array.from(placemark.getElementsByTagNameNS("*", "Data"))) {
-      const key = data.getAttribute("name");
-      const value = data.getElementsByTagNameNS("*", "value").item(0)?.textContent?.trim();
-      if (key && value) properties[normalizedKey(key)] = value;
-    }
-    for (const data of Array.from(placemark.getElementsByTagNameNS("*", "SimpleData"))) {
-      const key = data.getAttribute("name");
-      const value = data.textContent?.trim();
-      if (key && value) properties[normalizedKey(key)] = value;
-    }
-
-    const coordinateText = placemark
-      .getElementsByTagNameNS("*", "Point")
-      .item(0)
-      ?.getElementsByTagNameNS("*", "coordinates")
-      .item(0)
-      ?.textContent?.trim();
-    const coordinate = coordinateText?.split(/\s+/)[0]?.split(",").map(Number);
-    const coordinates = coordinatesFrom(coordinate);
-    if (!coordinates) return [];
-
-    const placemarkId = placemark.getAttribute("id");
-    return [{
-      ...(placemarkId ? { id: placemarkId } : { id: `feature-${index + 1}` }),
-      properties: stringProperties(properties),
-      coordinates,
-    }];
-  });
 }
 
-function parseStaticResponse(
-  text: string,
-  format: "kml" | "geojson",
-): StaticFeature[] {
-  if (format === "geojson") {
-    let value: unknown;
-    try {
-      value = JSON.parse(text);
-    } catch {
-      throw new Error("The OpenCity layer returned invalid JSON.");
-    }
-    return parseStaticGeoJson(value);
-  }
-  return parseStaticKml(text);
+function isCoordinates(value: unknown): value is Coordinates {
+  if (!isRecord(value)) return false;
+  return (
+    typeof value.lat === "number" &&
+    typeof value.lon === "number" &&
+    Number.isFinite(value.lat) &&
+    Number.isFinite(value.lon) &&
+    value.lat >= 6 &&
+    value.lat <= 37.2 &&
+    value.lon >= 68 &&
+    value.lon <= 97.5
+  );
 }
 
-function facilityCategory(
-  properties: Record<string, unknown>,
-  defaultCategory: PlaceCategory,
-): PlaceCategory {
-  const type = firstString(properties, categoryKeys)?.toLowerCase();
-  if (type) {
-    if (/\bhospital\b/.test(type)) return "hospital";
-    if (/\b(uphc|phc|chc|clinic|dispensary|health cent(re|er)|primary health)\b/.test(type)) {
-      return "clinic";
-    }
-    return "other";
-  }
-
-  const name = firstString(properties, nameKeys)?.toLowerCase() ?? "";
-  if (/\bhospital\b/.test(name)) return "hospital";
-  if (/\b(uphc|phc|chc|clinic|dispensary|health cent(re|er)|primary health)\b/.test(name)) {
-    return "clinic";
-  }
-  return defaultCategory;
+function isOpenCityRecord(value: unknown): value is OpenCityRecord {
+  if (!isRecord(value) || !isCoordinates(value.coordinates)) return false;
+  const allowedKeys = new Set([
+    "id",
+    "name",
+    "category",
+    "coordinates",
+    "address",
+    "adminWard",
+    "specialties",
+  ]);
+  return (
+    Object.keys(value).every((key) => allowedKeys.has(key)) &&
+    isNonEmptyString(value.id) &&
+    isNonEmptyString(value.name) &&
+    ["practice", "clinic", "hospital", "other"].includes(String(value.category)) &&
+    (value.address === undefined || isNonEmptyString(value.address)) &&
+    (value.adminWard === undefined || isNonEmptyString(value.adminWard)) &&
+    (value.specialties === undefined ||
+      (Array.isArray(value.specialties) && value.specialties.every(isNonEmptyString)))
+  );
 }
 
-function safeWebsite(value: string | undefined): string | undefined {
-  if (!value || !/^https?:\/\//i.test(value)) return undefined;
+async function loadManifest(): Promise<OpenCityManifest> {
+  const basePath = typeof import.meta.env === "undefined" ? "./" : import.meta.env.BASE_URL;
+  const manifestUrl = new URL(
+    `${basePath}data/opencity/index.json`,
+    window.location.href,
+  );
+  if (manifestUrl.origin !== window.location.origin) {
+    throw new Error("OpenCity manifest must be loaded from the application origin.");
+  }
+  const controller = new AbortController();
+  const timeout = window.setTimeout(
+    () => controller.abort(new DOMException("OpenCity manifest request timed out.", "TimeoutError")),
+    manifestFetchTimeoutMs,
+  );
   try {
-    const host = new URL(value).hostname.toLowerCase();
-    if (/(^|\.)((facebook|instagram|twitter|x|linkedin|youtube|whatsapp)\.com|t\.me)$/.test(host)) {
-      return undefined;
-    }
-    return value;
-  } catch {
-    return undefined;
-  }
-}
-
-function normalizeFeatures(
-  sourceId: SourceRequest["sourceId"],
-  features: StaticFeature[],
-  origin: Coordinates,
-  radiusKm: number,
-  defaultCategory: PlaceCategory,
-  specialtyLabel?: string,
-): HealthcarePlace[] {
-  const source = sourceDescriptor(sourceId);
-  const result: HealthcarePlace[] = [];
-  features.forEach((feature, index) => {
-    const distanceKm = distanceBetween(origin, feature.coordinates);
-    if (distanceKm > radiusKm) return;
-    const name = firstString(feature.properties, nameKeys);
-    if (!name) return;
-
-    const recordId = String(
-      firstString(feature.properties, ["kgistbuid", "objectid", "kgiscode", "id", "fid"]) ??
-        feature.id ??
-        `feature-${index + 1}`,
-    );
-    const sourceRecord: SourceRecord = {
-      sourceId,
-      recordId,
-      url: source.endpoint ?? source.evidenceUrl,
-    };
-    const category = facilityCategory(feature.properties, defaultCategory);
-    const specialties = specialtyLabel
-      ? [specialtyLabel]
-      : [];
-    const address = firstString(feature.properties, addressKeys);
-    const adminWard = firstString(feature.properties, wardKeys);
-    const phone = firstString(feature.properties, phoneKeys);
-    const website = safeWebsite(firstString(feature.properties, ["website", "facility_website"]));
-    const id = `${sourceId}/${recordId}`;
-
-    result.push({
-      id,
-      name,
-      category,
-      categoryLabel: category === "other" ? "Healthcare place" : category === "clinic" ? "Clinic" : "Hospital",
-      coordinates: feature.coordinates,
-      approximate: false,
-      distanceKm,
-      specialties,
-      ...(address ? { address } : {}),
-      ...(phone ? { phone } : {}),
-      ...(website ? { website } : {}),
-      ...(adminWard ? { adminWard } : {}),
-      sources: [sourceRecord],
-      fieldProvenance: {
-        name: sourceRecord,
-        category: sourceRecord,
-        coordinates: sourceRecord,
-        ...(specialties.length > 0 ? { specialties: sourceRecord } : {}),
-        ...(address ? { address: sourceRecord } : {}),
-        ...(phone ? { phone: sourceRecord } : {}),
-        ...(website ? { website: sourceRecord } : {}),
-        ...(adminWard ? { adminWard: sourceRecord } : {}),
-      },
+    const response = await fetch(manifestUrl, {
+      headers: { Accept: "application/json" },
+      signal: controller.signal,
     });
-  });
-  return result.sort((a, b) => a.distanceKm - b.distanceKm);
+    if (!response.ok) throw new Error(`OpenCity manifest failed to load (HTTP ${response.status}).`);
+    const value: unknown = await response.json();
+    if (
+      !isRecord(value) ||
+      typeof value.version !== "number" ||
+      !isNonEmptyString(value.retrievedAt) ||
+      !Array.isArray(value.layers)
+    ) {
+      throw new Error("OpenCity manifest has an invalid structure.");
+    }
+    const manifestLayers = value.layers.filter((layer): layer is OpenCityLayer => {
+      if (isOpenCityLayerEligible(layer)) return true;
+      const id = isRecord(layer) && isNonEmptyString(layer.id) ? layer.id : "unknown";
+      console.error(`OpenCity layer ${id} was not loaded because its rights or verification metadata is incomplete.`);
+      return false;
+    });
+    if (manifestLayers.length === 0) throw new Error("OpenCity manifest has no eligible layers.");
+    return {
+      version: value.version,
+      retrievedAt: value.retrievedAt,
+      layers: manifestLayers,
+    };
+  } finally {
+    window.clearTimeout(timeout);
+  }
 }
 
-function loadLayer(
-  sourceId: SourceRequest["sourceId"],
-  signal: AbortSignal,
-): Promise<StaticFeature[]> {
-  const cached = sessionCache.get(sourceId);
-  if (cached) return cached;
-
-  const descriptor = sourceDescriptor(sourceId);
-  const endpoint = descriptor.endpoint;
-  const staticLayer = descriptor.staticLayer;
-  if (!endpoint || !staticLayer) {
-    throw new Error(`${descriptor.name} has no configured static layer.`);
+function layerUrl(file: string): URL {
+  const basePath = typeof import.meta.env === "undefined" ? "./" : import.meta.env.BASE_URL;
+  const url = new URL(`${basePath}data/opencity/${file}`, window.location.href);
+  if (url.origin !== window.location.origin) {
+    throw new Error("OpenCity data files must be loaded from the application origin.");
   }
-  const pending = fetch(endpoint, {
-    headers: { Accept: "application/vnd.google-earth.kml+xml, application/geo+json, application/json" },
-    signal,
-  })
-    .then(async (response) => {
-      if (!response.ok) throw new Error(`${descriptor.name} layer failed (HTTP ${response.status}).`);
-      return parseStaticResponse(await response.text(), staticLayer.format);
-    })
-    .catch((error: unknown) => {
-      if (sessionCache.get(sourceId) === pending) sessionCache.delete(sourceId);
-      if (error instanceof TypeError) {
-        throw new Error(`${descriptor.name} layer is not browser-readable (network/CORS failure).`);
-      }
+  return url;
+}
+
+function getManifest(): Promise<OpenCityManifest> {
+  if (!manifestPromise) {
+    const pending = loadManifest();
+    manifestPromise = pending.catch((error: unknown) => {
+      manifestPromise = undefined;
       throw error;
     });
-  sessionCache.set(sourceId, pending);
+  }
+  return manifestPromise;
+}
+
+function loadLayer(layer: OpenCityLayer): Promise<OpenCityRecord[]> {
+  const cached = layerCache.get(layer.id);
+  if (cached) return cached;
+  const url = layerUrl(layer.file);
+  const controller = new AbortController();
+  const timeout = window.setTimeout(
+    () => controller.abort(new DOMException("OpenCity layer request timed out.", "TimeoutError")),
+    layerFetchTimeoutMs,
+  );
+  const pending = fetch(url, {
+    headers: { Accept: "application/json" },
+    signal: controller.signal,
+  })
+    .then(async (response) => {
+      if (!response.ok) throw new Error(`${layer.name} data failed to load (HTTP ${response.status}).`);
+      const value: unknown = await response.json();
+      if (!isRecord(value) || !Array.isArray(value.records) || !value.records.every(isOpenCityRecord)) {
+        throw new Error(`${layer.name} contains data outside the sanitized facility schema.`);
+      }
+      if (value.records.length !== layer.count) {
+        throw new Error(`${layer.name} manifest count does not match the data file.`);
+      }
+      return value.records;
+    })
+    .catch((error: unknown) => {
+      if (layerCache.get(layer.id) === pending) layerCache.delete(layer.id);
+      throw error;
+    })
+    .finally(() => {
+      window.clearTimeout(timeout);
+    });
+  layerCache.set(layer.id, pending);
   return pending;
 }
 
-export async function fetchOpenCityLayer(
-  request: SourceRequest,
-): Promise<HealthcarePlace[]> {
-  const sourceId = request.sourceId;
-  const descriptor = sourceDescriptor(sourceId);
-  if (!descriptor.staticLayer) throw new Error("This is not a configured static healthcare layer.");
-  if (!isWithinCoverageBbox(descriptor.coverageBbox, request.origin)) return [];
-  const features = await loadLayer(sourceId, request.signal);
-  return normalizeFeatures(
-    sourceId,
-    features,
-    request.origin,
-    request.radiusKm,
-    descriptor.staticLayer.defaultCategory,
-    descriptor.staticLayer.specialtyLabel,
+function withinBounds(bounds: GeographicBounds, point: Coordinates): boolean {
+  return (
+    point.lat >= bounds.minLat &&
+    point.lat <= bounds.maxLat &&
+    point.lon >= bounds.minLon &&
+    point.lon <= bounds.maxLon
   );
+}
+
+function toPlace(
+  layer: OpenCityLayer,
+  record: OpenCityRecord,
+  origin: Coordinates,
+  radiusKm: number,
+): HealthcarePlace | undefined {
+  const distanceKm = distanceBetween(origin, record.coordinates);
+  if (distanceKm > radiusKm) return undefined;
+  const source: SourceRecord = {
+    sourceId: "opencity",
+    recordId: `${layer.id}:${record.id}`,
+    layerId: layer.id,
+    layerName: layer.name,
+    retrievedAt: layer.retrievedAt,
+    governmentListed: layer.governmentListed,
+    url: layer.resourcePageUrl,
+  };
+  return {
+    id: `opencity/${layer.id}/${record.id}`,
+    name: record.name,
+    category: record.category,
+    categoryLabel: categoryLabels[record.category],
+    coordinates: record.coordinates,
+    approximate: false,
+    distanceKm,
+    specialties: record.specialties ?? [],
+    ...(record.address ? { address: record.address } : {}),
+    ...(record.adminWard ? { adminWard: record.adminWard } : {}),
+    sources: [source],
+    fieldProvenance: {
+      name: source,
+      category: source,
+      coordinates: source,
+      ...(record.address ? { address: source } : {}),
+      ...(record.adminWard ? { adminWard: source } : {}),
+      ...(record.specialties?.length ? { specialties: source } : {}),
+    },
+  };
+}
+
+export async function fetchOpenCityLayer(request: SourceRequest): Promise<HealthcarePlace[]> {
+  if (request.sourceId !== "opencity") throw new Error("OpenCity adapter received an unexpected source ID.");
+  const manifest = await getManifest();
+  const layers = manifest.layers.filter((layer) => withinBounds(layer.bbox, request.origin));
+  const records = await Promise.all(layers.map(loadLayer));
+  return layers
+    .flatMap((layer, index) =>
+      records[index]
+        .map((record) => toPlace(layer, record, request.origin, request.radiusKm))
+        .filter((place): place is HealthcarePlace => place !== undefined),
+    )
+    .sort((a, b) => a.distanceKm - b.distanceKm);
 }
