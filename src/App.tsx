@@ -1,10 +1,11 @@
-import { lazy, Suspense, useEffect, useId, useMemo, useRef, useState, type FormEvent } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { useQueries, type UseQueryResult } from "@tanstack/react-query";
 import {
   Activity,
   ArrowUpRight,
   ChevronDown,
   Crosshair,
+  Database,
   ExternalLink,
   LocateFixed,
   MapPin,
@@ -215,8 +216,6 @@ function ResultCard({
   selectedSpecialty: string;
   onSelect: (place: HealthcarePlace) => void;
 }) {
-  const [moreTagsOpen, setMoreTagsOpen] = useState(false);
-  const moreTagsId = useId();
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${place.coordinates.lat},${place.coordinates.lon}`;
   const googleSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(
     [place.name, place.address].filter(Boolean).join(" "),
@@ -231,13 +230,8 @@ function ResultCard({
         ...place.specialties.filter((item) => item !== matchingSpecialty),
       ]
     : place.specialties;
-  const extraSpecialties = selectedSpecialty ? visibleSpecialties.slice(1) : [];
   const openCitySources = place.sources.filter((source) => source.sourceId === "opencity");
   const isGovernmentListed = openCitySources.some((source) => source.governmentListed);
-
-  useEffect(() => {
-    setMoreTagsOpen(false);
-  }, [selectedSpecialty]);
 
   return (
     <article
@@ -262,45 +256,10 @@ function ResultCard({
           </span>
         </button>
         {visibleSpecialties.length > 0 && (
-          <div className={`specialty-tags${moreTagsOpen ? " expanded" : ""}`}>
-            {selectedSpecialty ? (
-              <>
-                <span className="specialty-tag">
-                  {formatSpecialtyLabel(visibleSpecialties[0])}
-                </span>
-                {extraSpecialties.length > 0 && (
-                  <>
-                    <button
-                      aria-controls={moreTagsId}
-                      aria-expanded={moreTagsOpen}
-                      className="more-specialty-tags"
-                      onClick={() => setMoreTagsOpen((open) => !open)}
-                      type="button"
-                    >
-                      {extraSpecialties.length} more {extraSpecialties.length === 1 ? "tag" : "tags"}
-                    </button>
-                    <div
-                      aria-label="Additional specialties"
-                      className="specialty-tags-popover"
-                      id={moreTagsId}
-                      role="region"
-                    >
-                      {extraSpecialties.map((item) => (
-                        <span className="specialty-tag" key={item}>
-                          {formatSpecialtyLabel(item)}
-                        </span>
-                      ))}
-                    </div>
-                  </>
-                )}
-              </>
-            ) : (
-              visibleSpecialties.map((item) => (
-                  <span className="specialty-tag" key={item}>
-                    {formatSpecialtyLabel(item)}
-                  </span>
-              ))
-            )}
+          <div className="specialty-tags">
+            <span className="specialty-tag">
+              {formatSpecialtyLabel(visibleSpecialties[0])}
+            </span>
           </div>
         )}
         <a
@@ -344,11 +303,11 @@ function ResultCard({
             <span className="source-summary-label">
               Sources <span className="source-count">{place.sources.length}</span>
             </span>
-            {place.approximate && (
-              <span className="approximate-label">approximate map centre</span>
-            )}
           </summary>
           <div className="source-details-body">
+            {place.approximate && (
+              <span className="approximate-label">Approximate map centre</span>
+            )}
             {place.sources.map((source) => {
               const descriptor = sourceDescriptor(source.sourceId);
               return (
@@ -389,6 +348,7 @@ function App() {
     () => document.documentElement.dataset.theme === "dark",
   );
   const [showFetchingLocation, setShowFetchingLocation] = useState(false);
+  const [mobileView, setMobileView] = useState<"list" | "map">("list");
   const [filtersOpen, setFiltersOpen] = useState(() => {
     if (typeof window === "undefined" || typeof window.matchMedia !== "function") return true;
     return !window.matchMedia("(max-width: 760px)").matches;
@@ -794,7 +754,32 @@ function App() {
         )}
       </section>
 
-      <section className="workspace" aria-label="Healthcare places and map" ref={workspaceRef} tabIndex={-1}>
+      <div aria-label="Results view" className="mobile-view-switch" role="group">
+        <button
+          aria-pressed={mobileView === "list"}
+          className={mobileView === "list" ? "selected" : ""}
+          onClick={() => setMobileView("list")}
+          type="button"
+        >
+          List
+        </button>
+        <button
+          aria-pressed={mobileView === "map"}
+          className={mobileView === "map" ? "selected" : ""}
+          onClick={() => setMobileView("map")}
+          type="button"
+        >
+          Map
+        </button>
+      </div>
+
+      <section
+        className="workspace"
+        aria-label="Healthcare places and map"
+        data-mobile-view={mobileView}
+        ref={workspaceRef}
+        tabIndex={-1}
+      >
         <div className="results-panel">
           <div className="results-heading">
             <div>
@@ -893,32 +878,18 @@ function App() {
             </div>
           </div>
 
-          <UnconfirmedLocations />
-
-          <div className="results-list" aria-live="polite" ref={resultsListRef}>
-            {!selectedLocation && (
-              <div className="empty-state">
-                <span className="empty-icon"><MapPin size={22} /></span>
-                <h3>Start with a location</h3>
-                <p>Search for a place or use your current location to see nearby options.</p>
-                <button className="text-button" onClick={useDelhiPilot} type="button">
-                  Explore Delhi without a location <ArrowUpRight size={15} />
-                </button>
-              </div>
-            )}
-            {selectedLocation && queriedSourceIds.length > 0 && (
-              <details className="source-status">
-                <summary>
-                  <span className="source-status-summary" role="status">
-                    {sourcesLoading
-                      ? `Checking ${queriedSourceIds.length} sources`
-                      : `${queriedSourceIds.length} sources checked`}
-                    {` · ${filteredPlaces.length} places`}
-                    {failedSourceNames.length > 0 &&
-                      ` · ${failedSourceNames.length} failed`}
-                  </span>
-                  <ChevronDown aria-hidden="true" className="source-status-chevron" size={15} />
-                </summary>
+          <details className="data-panel">
+            <summary>
+              <span className="data-panel-title"><Database size={15} /> Data</span>
+              <span className="data-panel-summary" role="status">
+                {selectedLocation && queriedSourceIds.length > 0
+                  ? `${sourcesLoading ? `Checking ${queriedSourceIds.length} sources` : `${queriedSourceIds.length} sources checked`} · ${filteredPlaces.length} places`
+                  : "Sources and unconfirmed locations"}
+              </span>
+              <ChevronDown aria-hidden="true" className="data-panel-chevron" size={16} />
+            </summary>
+            <div className="data-panel-body">
+              {selectedLocation && queriedSourceIds.length > 0 && (
                 <div className="source-status-row" aria-label="Healthcare source search progress">
                   {activeSourceQueries.map((query, index) => {
                     const sourceId = queriedSourceIds[index];
@@ -944,7 +915,21 @@ function App() {
                     );
                   })}
                 </div>
-              </details>
+              )}
+              <UnconfirmedLocations />
+            </div>
+          </details>
+
+          <div className="results-list" aria-live="polite" ref={resultsListRef}>
+            {!selectedLocation && (
+              <div className="empty-state">
+                <span className="empty-icon"><MapPin size={22} /></span>
+                <h3>Start with a location</h3>
+                <p>Search for a place or use your current location to see nearby options.</p>
+                <button className="text-button" onClick={useDelhiPilot} type="button">
+                  Explore Delhi without a location <ArrowUpRight size={15} />
+                </button>
+              </div>
             )}
             {sourceWarnings.length > 0 && !allSourcesFailed && (
               <div className="source-warning" role="status">
@@ -1009,7 +994,6 @@ function App() {
               <span className="section-kicker">MAP VIEW</span>
               <h2>{selectedLocation ? selectedLocation.label : "New Delhi, India"}</h2>
             </div>
-            <span className="map-live"><span /> Interactive map</span>
           </div>
           <DeferredMapCanvas
             draftMapLocation={draftMapLocation}
@@ -1023,12 +1007,6 @@ function App() {
             selectedLocation={selectedLocation?.coordinates ?? null}
             selectedPlaceKey={selectedPlaceKey}
           />
-          <div className="map-footer">
-            <span><MapPin size={15} /> Places shown are community mapped, not medically verified. Click the map to choose a location.</span>
-            {selectedLocation && (
-              <span className="last-search">Data sources: {formatSourceNames(queriedSourceIds.map((sourceId) => sourceDescriptor(sourceId).name))}</span>
-            )}
-          </div>
         </div>
       </section>
 
@@ -1036,7 +1014,7 @@ function App() {
         <div className="trust-icon"><ShieldCheck size={20} /></div>
         <div>
           <strong>Know what you’re looking at</strong>
-          <p>Nearby listings use {formatSourceNames(activeSourceNames)} data. Information may be incomplete or out of date; confirm directly with the provider.</p>
+          <p>Nearby listings use {formatSourceNames(activeSourceNames)} data. They are community mapped, not medically verified; information may be incomplete or out of date, so confirm details with the provider.</p>
         </div>
         <a href="https://www.openstreetmap.org/copyright" rel="noreferrer" target="_blank">
           About the data <ExternalLink size={14} />

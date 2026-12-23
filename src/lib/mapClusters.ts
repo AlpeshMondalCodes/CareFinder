@@ -123,3 +123,50 @@ export function placeMarkerAccessibleLabel(place: HealthcarePlace): string {
 export function clusterMarkerAccessibleLabel(count: number): string {
   return `${count} healthcare places in this area. Select to zoom in.`;
 }
+
+/**
+ * Decides what a cluster tap should do. If even the maximum zoom leaves the
+ * places in one group, zooming again would be a no-op, so the caller must open
+ * a list (or spiderfy) instead.
+ */
+export function clusterTapAction(
+  places: HealthcarePlace[],
+  currentZoom: number,
+  maxZoom = 16,
+): "zoom" | "list" {
+  if (places.length <= 1) return "list";
+  if (currentZoom >= maxZoom) return "list";
+  return clusterMapPlaces(places, maxZoom).length === 1 ? "list" : "zoom";
+}
+
+export type MapPinLayout = {
+  place: HealthcarePlace;
+  offset: [number, number];
+};
+
+/**
+ * Lays out every place as an individual pin. Places that share a coordinate
+ * get distinct pixel offsets on a small circle so each is selectable instead
+ * of being covered by the next marker.
+ */
+export function layoutMapPins(places: HealthcarePlace[]): MapPinLayout[] {
+  const groups = new Map<string, HealthcarePlace[]>();
+  for (const place of places) {
+    const key = `${place.coordinates.lat.toFixed(5)}:${place.coordinates.lon.toFixed(5)}`;
+    const group = groups.get(key) ?? [];
+    group.push(place);
+    groups.set(key, group);
+  }
+  return places.map((place) => {
+    const key = `${place.coordinates.lat.toFixed(5)}:${place.coordinates.lon.toFixed(5)}`;
+    const group = groups.get(key) ?? [place];
+    const index = group.findIndex((item) => item.id === place.id);
+    if (group.length === 1) return { place, offset: [0, 0] };
+    const radius = group.length <= 6 ? 18 : group.length <= 12 ? 26 : 34;
+    const angle = (2 * Math.PI * index) / group.length - Math.PI / 2;
+    return {
+      place,
+      offset: [Math.round(Math.cos(angle) * radius), Math.round(Math.sin(angle) * radius)],
+    };
+  });
+}

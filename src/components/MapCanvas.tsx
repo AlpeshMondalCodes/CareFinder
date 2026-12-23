@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import L from "leaflet";
 import { Crosshair } from "lucide-react";
 import {
@@ -14,6 +14,7 @@ import {
   useMapEvents,
 } from "react-leaflet";
 import {
+  distanceBetween,
   placeMatchesSelection,
   type Coordinates,
   type HealthcarePlace,
@@ -22,9 +23,17 @@ import {
 import {
   clusterMapPlaces,
   clusterMarkerAccessibleLabel,
+  clusterTapAction,
+  layoutMapPins,
   placeMarkerAccessibleLabel,
   type MapCluster,
 } from "../lib/mapClusters";
+import {
+  loadUnconfirmedDistrictIndex,
+  loadUnconfirmedDistrictRecords,
+  type UnconfirmedDistrict,
+  type UnconfirmedMapRecord,
+} from "../lib/unconfirmedMap";
 import { sourceDescriptor, sourceRegistry } from "../lib/sourceRegistry";
 
 const categoryStyles: Record<PlaceCategory, string> = {
@@ -34,6 +43,19 @@ const categoryStyles: Record<PlaceCategory, string> = {
   other: "other",
 };
 const pinIcons = new Map<string, L.DivIcon>();
+const clusterIcons = new Map<number, L.DivIcon>();
+const unconfirmedIcons = new Map<number, L.DivIcon>();
+
+function MapSizeWatcher() {
+  const map = useMap();
+  useEffect(() => {
+    const container = map.getContainer();
+    const observer = new ResizeObserver(() => map.invalidateSize());
+    observer.observe(container);
+    return () => observer.disconnect();
+  }, [map]);
+  return null;
+}
 
 function MapRecenter({ position }: { position: Coordinates }) {
   const map = useMap();
@@ -172,17 +194,25 @@ function TrackpadMapGestures() {
 
 function createClusterIcon(count: number) {
   if (count === 1) return undefined;
+  const cached = clusterIcons.get(count);
+  if (cached) return cached;
   const size = count >= 50 ? 50 : count >= 10 ? 44 : 38;
-  return L.divIcon({
+  const icon = L.divIcon({
     className: "map-cluster-wrap",
     html: `<span class="map-cluster" style="width:${size}px;height:${size}px"><span>${count}</span></span>`,
     iconSize: [size, size],
     iconAnchor: [size / 2, size / 2],
   });
+  clusterIcons.set(count, icon);
+  return icon;
 }
 
-function createPinIcon(category: PlaceCategory, selected: boolean) {
-  const key = `${category}:${selected}`;
+function createPinIcon(
+  category: PlaceCategory,
+  selected: boolean,
+  offset: [number, number] = [0, 0],
+) {
+  const key = `${category}:${selected}:${offset[0]}:${offset[1]}`;
   const cachedIcon = pinIcons.get(key);
   if (cachedIcon) return cachedIcon;
 
@@ -190,10 +220,23 @@ function createPinIcon(category: PlaceCategory, selected: boolean) {
     className: "map-pin-wrap",
     html: `<span class="map-pin ${categoryStyles[category]}${selected ? " selected" : ""}"><span></span></span>`,
     iconSize: [30, 38],
-    iconAnchor: [15, 34],
-    popupAnchor: [0, -32],
+    iconAnchor: [15 + offset[0], 34 + offset[1]],
+    popupAnchor: [offset[0], -32 + offset[1]],
   });
   pinIcons.set(key, icon);
+  return icon;
+}
+
+function createUnconfirmedIcon(count: number) {
+  const cached = unconfirmedIcons.get(count);
+  if (cached) return cached;
+  const icon = L.divIcon({
+    className: "map-unconfirmed-wrap",
+    html: `<span class="map-unconfirmed-bubble">${count} · location unconfirmed</span>`,
+    iconSize: [0, 0],
+    iconAnchor: [0, 0],
+  });
+  unconfirmedIcons.set(count, icon);
   return icon;
 }
 
@@ -230,7 +273,135 @@ function NamedMarker({
   );
 }
 
+function PlacePopupContent({ place }: { place: HealthcarePlace }) {
+  return (
+    <>
+      <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
+      <br />
+      {place.name}
+      <br />
+      <small>
+        Listed in {place.sources.length} {place.sources.length === 1 ? "source" : "sources"}
+      </small>
+      <br />
+      {place.sources.map((source) => (
+        <span key={`${source.sourceId}:${source.recordId}`}>
+          <a href={source.url} rel="noreferrer" target="_blank">
+            {sourceDescriptor(source.sourceId).name}
+          </a>{" "}
+        </span>
+      ))}
+    </>
+  );
+}
+
 function ClusterMarkers({
+  places,
+  selectedPlaceKey,
+  hoveredPlaceId,
+  onSelectPlace,
+  onHoverStart,
+  onHoverEnd,
+  onOpenClusterList,
+}: {
+  places: HealthcarePlace[];
+  selectedPlaceKey: string | null;
+  hoveredPlaceId: string | null;
+  onSelectPlace: (place: HealthcarePlace) => void;
+  onHoverStart: (place: HealthcarePlace) => void;
+  onHoverEnd: (place: HealthcarePlace) => void;
+  onOpenClusterList: (cluster: MapCluster) => void;
+}) {
+  const map = useMap();
+  const [zoom, setZoom] = useState(() => map.getZoom());
+  useMapEvents({
+    zoomend() {
+      setZoom(map.getZoom());
+    },
+  });
+  const separatedPlace = useMemo(
+    () => places.find((place) => placeMatchesSelection(place, selectedPlaceKey)) ?? null,
+    [places, selectedPlaceKey],
+  );
+  const clusters = useMemo(
+    () => clusterMapPlaces(places, zoom, { separatedPlace }),
+    [places, separatedPlace, zoom],
+  );
+
+  function zoomToCluster(cluster: MapCluster) {
+    if (clusterTapAction(cluster.places, map.getZoom()) === "list") {
+      onOpenClusterList(cluster);
+      return;
+    }
+    const bounds = L.latLngBounds(
+      cluster.places.map((place) => [place.coordinates.lat, place.coordinates.lon] as [number, number]),
+    );
+    if (!bounds.isValid()) {
+      onOpenClusterList(cluster);
+      return;
+    }
+    map.fitBounds(bounds, { maxZoom: 16, padding: L.point(48, 48) });
+    map.closePopup();
+  }
+
+  return (
+    <>
+      {clusters.map((cluster) =>
+        cluster.count > 1 ? (
+          <NamedMarker
+            eventHandlers={{
+              click: () => zoomToCluster(cluster),
+              keydown: (event: L.LeafletKeyboardEvent) => {
+                if (event.originalEvent.key === " " || event.originalEvent.key === "Enter") {
+                  event.originalEvent.preventDefault();
+                  zoomToCluster(cluster);
+                }
+              },
+            }}
+            icon={createClusterIcon(cluster.count) ?? L.divIcon({ className: "map-cluster-wrap" })}
+            key={cluster.id}
+            label={clusterMarkerAccessibleLabel(cluster.count)}
+            position={[cluster.coordinates.lat, cluster.coordinates.lon]}
+          />
+        ) : (
+          <NamedMarker
+            eventHandlers={{
+              click: () => onSelectPlace(cluster.places[0]),
+              mouseover: () => onHoverStart(cluster.places[0]),
+              mouseout: () => onHoverEnd(cluster.places[0]),
+              keydown: (event: L.LeafletKeyboardEvent) => {
+                if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
+                  event.originalEvent.preventDefault();
+                  onSelectPlace(cluster.places[0]);
+                }
+              },
+            }}
+            icon={createPinIcon(
+              cluster.places[0].category,
+              placeMatchesSelection(cluster.places[0], selectedPlaceKey),
+            )}
+            key={cluster.id}
+            label={placeMarkerAccessibleLabel(cluster.places[0])}
+            position={[cluster.places[0].coordinates.lat, cluster.places[0].coordinates.lon]}
+          >
+            <Popup>
+              <PlacePopupContent place={cluster.places[0]} />
+            </Popup>
+            {hoveredPlaceId === cluster.places[0].id && (
+              <Tooltip direction="top" offset={[0, -28]} permanent>
+                <strong>{cluster.places[0].categoryLabel} · {cluster.places[0].distanceKm.toFixed(1)} km</strong>
+                <br />
+                {cluster.places[0].name}
+              </Tooltip>
+            )}
+          </NamedMarker>
+        ),
+      )}
+    </>
+  );
+}
+
+function AllPins({
   places,
   selectedPlaceKey,
   hoveredPlaceId,
@@ -245,101 +416,39 @@ function ClusterMarkers({
   onHoverStart: (place: HealthcarePlace) => void;
   onHoverEnd: (place: HealthcarePlace) => void;
 }) {
-  const map = useMap();
-  const [zoom, setZoom] = useState(() => map.getZoom());
-  useMapEvents({
-    zoomend() {
-      setZoom(map.getZoom());
-    },
-  });
-  const separatedPlace =
-    places.find((place) => placeMatchesSelection(place, selectedPlaceKey)) ?? null;
-  const clusters = clusterMapPlaces(places, zoom, { separatedPlace });
-
-  function zoomToCluster(cluster: MapCluster) {
-    const bounds = L.latLngBounds(
-      cluster.places.map((place) => [place.coordinates.lat, place.coordinates.lon] as [number, number]),
-    );
-    if (bounds.isValid()) {
-      map.fitBounds(bounds, { maxZoom: 16, padding: L.point(48, 48) });
-    } else {
-      map.setView([cluster.coordinates.lat, cluster.coordinates.lon], Math.min(map.getZoom() + 2, 18));
-    }
-    map.closePopup();
-  }
-
+  const layout = useMemo(() => layoutMapPins(places), [places]);
   return (
     <>
-      {clusters.map((cluster) =>
-        cluster.count > 1 ? (
-          <NamedMarker
-            eventHandlers={{
-              click: () => zoomToCluster(cluster),
-              keydown: (event: L.LeafletKeyboardEvent) => {
-                if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
-                  event.originalEvent.preventDefault();
-                  zoomToCluster(cluster);
-                }
-              },
-            }}
-            icon={createClusterIcon(cluster.count) ?? L.divIcon({ className: "map-cluster-wrap" })}
-            key={cluster.id}
-            label={clusterMarkerAccessibleLabel(cluster.count)}
-            position={[cluster.coordinates.lat, cluster.coordinates.lon]}
-          />
-        ) : (
-          (() => {
-            const place = cluster.places[0];
-            return (
-              <NamedMarker
-                eventHandlers={{
-                  click: () => onSelectPlace(place),
-                  mouseover: () => onHoverStart(place),
-                  mouseout: () => onHoverEnd(place),
-                  keydown: (event: L.LeafletKeyboardEvent) => {
-                    if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
-                      event.originalEvent.preventDefault();
-                      onSelectPlace(place);
-                    }
-                  },
-                }}
-                icon={createPinIcon(
-                  place.category,
-                  placeMatchesSelection(place, selectedPlaceKey),
-                )}
-                key={cluster.id}
-                label={placeMarkerAccessibleLabel(place)}
-                position={[place.coordinates.lat, place.coordinates.lon]}
-              >
-                <Popup>
-                  <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
-                  <br />
-                  {place.name}
-                  <br />
-                  <small>
-                    Listed in {place.sources.length} {place.sources.length === 1 ? "source" : "sources"}
-                  </small>
-                  <br />
-                  {place.sources.map((source) => (
-                    <span key={`${source.sourceId}:${source.recordId}`}>
-                      <a href={source.url} rel="noreferrer" target="_blank">
-                        {sourceDescriptor(source.sourceId).name}
-                      </a>{" "}
-                    </span>
-                  ))}
-                </Popup>
-                {hoveredPlaceId === place.id && (
-                  <Tooltip direction="top" offset={[0, -28]} permanent>
-                    <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
-                    <br />
-                    {place.name}
-                  </Tooltip>
-                )}
-              </NamedMarker>
-            );
-          })()
-        ),
-      )}
+      {layout.map(({ place, offset }) => (
+        <NamedMarker
+          eventHandlers={{
+            click: () => onSelectPlace(place),
+            mouseover: () => onHoverStart(place),
+            mouseout: () => onHoverEnd(place),
+            keydown: (event: L.LeafletKeyboardEvent) => {
+              if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
+                event.originalEvent.preventDefault();
+                onSelectPlace(place);
+              }
+            },
+          }}
+          icon={createPinIcon(place.category, placeMatchesSelection(place, selectedPlaceKey), offset)}
+          key={place.id}
+          label={placeMarkerAccessibleLabel(place)}
+          position={[place.coordinates.lat, place.coordinates.lon]}
+        >
+          <Popup>
+            <PlacePopupContent place={place} />
+          </Popup>
+          {hoveredPlaceId === place.id && (
+            <Tooltip direction="top" offset={[offset[0], -28 + offset[1]]} permanent>
+              <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
+              <br />
+              {place.name}
+            </Tooltip>
+          )}
+        </NamedMarker>
+      ))}
     </>
   );
 }
@@ -373,6 +482,13 @@ export default function MapCanvas({
 }: MapCanvasProps) {
   const [hoveredPlaceId, setHoveredPlaceId] = useState<string | null>(null);
   const [hasInteractedWithMap, setHasInteractedWithMap] = useState(false);
+  const [mapMode, setMapMode] = useState<"grouped" | "pins">("grouped");
+  const [includeApproximate, setIncludeApproximate] = useState(false);
+  const [unconfirmedIndex, setUnconfirmedIndex] = useState<UnconfirmedDistrict[] | null>(null);
+  const [selectedUnconfirmed, setSelectedUnconfirmed] = useState<UnconfirmedDistrict | null>(null);
+  const [unconfirmedRecords, setUnconfirmedRecords] = useState<UnconfirmedMapRecord[] | null>(null);
+  const [unconfirmedLoading, setUnconfirmedLoading] = useState(false);
+  const [clusterList, setClusterList] = useState<MapCluster | null>(null);
   const hasShownHoverInfo = useRef(false);
   const hoverTimer = useRef<number | null>(null);
   const hoverIdleTimer = useRef<number | null>(null);
@@ -423,6 +539,44 @@ export default function MapCanvas({
       document.removeEventListener("scroll", resetHoverCycle, true);
     };
   }, []);
+
+  useEffect(() => {
+    if (!includeApproximate || unconfirmedIndex) return;
+    let cancelled = false;
+    loadUnconfirmedDistrictIndex()
+      .then((districts) => {
+        if (!cancelled) setUnconfirmedIndex(districts);
+      })
+      .catch(() => {
+        if (!cancelled) setUnconfirmedIndex([]);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [includeApproximate, unconfirmedIndex]);
+
+  const nearbyUnconfirmed = useMemo(
+    () =>
+      (unconfirmedIndex ?? []).filter(
+        (district) => distanceBetween(mapPosition, district.coordinates) <= radiusKm,
+      ),
+    [mapPosition.lat, mapPosition.lon, radiusKm, unconfirmedIndex],
+  );
+
+  async function openUnconfirmedDistrict(district: UnconfirmedDistrict) {
+    setSelectedUnconfirmed(district);
+    setUnconfirmedRecords(null);
+    setUnconfirmedLoading(true);
+    try {
+      setUnconfirmedRecords(
+        await loadUnconfirmedDistrictRecords(district.state, district.district),
+      );
+    } catch {
+      setUnconfirmedRecords([]);
+    } finally {
+      setUnconfirmedLoading(false);
+    }
+  }
 
   function beginMarkerHover(place: HealthcarePlace) {
     if (!canHover.current) return;
@@ -492,6 +646,7 @@ export default function MapCanvas({
         <TrackpadMapGestures />
         <MapReady onReady={() => onReady?.()} />
         <MapRecenter position={mapPosition} />
+        <MapSizeWatcher />
         {selectedLocation && (
           <>
             <Circle
@@ -517,15 +672,149 @@ export default function MapCanvas({
             <Popup>Confirm this point as your search location</Popup>
           </CircleMarker>
         )}
-        <ClusterMarkers
-          hoveredPlaceId={hoveredPlaceId}
-          onHoverEnd={endMarkerHover}
-          onHoverStart={beginMarkerHover}
-          onSelectPlace={selectMarker}
-          places={places}
-          selectedPlaceKey={selectedPlaceKey}
-        />
+        {mapMode === "grouped" ? (
+          <ClusterMarkers
+            hoveredPlaceId={hoveredPlaceId}
+            onHoverEnd={endMarkerHover}
+            onHoverStart={beginMarkerHover}
+            onOpenClusterList={setClusterList}
+            onSelectPlace={selectMarker}
+            places={places}
+            selectedPlaceKey={selectedPlaceKey}
+          />
+        ) : (
+          <AllPins
+            hoveredPlaceId={hoveredPlaceId}
+            onHoverEnd={endMarkerHover}
+            onHoverStart={beginMarkerHover}
+            onSelectPlace={selectMarker}
+            places={places}
+            selectedPlaceKey={selectedPlaceKey}
+          />
+        )}
+        {includeApproximate &&
+          nearbyUnconfirmed.map((district) => (
+            <NamedMarker
+              eventHandlers={{
+                click: () => void openUnconfirmedDistrict(district),
+                keydown: (event: L.LeafletKeyboardEvent) => {
+                  if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
+                    event.originalEvent.preventDefault();
+                    void openUnconfirmedDistrict(district);
+                  }
+                },
+              }}
+              icon={createUnconfirmedIcon(district.count)}
+              key={district.key}
+              label={`${district.count} unconfirmed healthcare places in ${district.district}, ${district.state}. Select to list them.`}
+              position={[district.coordinates.lat, district.coordinates.lon]}
+            />
+          ))}
       </MapContainer>
+      <div className="map-modes">
+        <div aria-label="Map pin display" className="map-mode-switch" role="group">
+          <button
+            aria-pressed={mapMode === "grouped"}
+            className={mapMode === "grouped" ? "selected" : ""}
+            onClick={() => setMapMode("grouped")}
+            type="button"
+          >
+            Grouped
+          </button>
+          <button
+            aria-pressed={mapMode === "pins"}
+            className={mapMode === "pins" ? "selected" : ""}
+            onClick={() => setMapMode("pins")}
+            type="button"
+          >
+            All pins
+          </button>
+        </div>
+        <label className="map-approximate-toggle">
+          <input
+            checked={includeApproximate}
+            onChange={(event) => {
+              setIncludeApproximate(event.target.checked);
+              if (!event.target.checked) {
+                setSelectedUnconfirmed(null);
+                setUnconfirmedRecords(null);
+              }
+            }}
+            type="checkbox"
+          />
+          Include approximate
+        </label>
+      </div>
+      {clusterList && (
+        <div
+          aria-label={`${clusterList.count} places in this map group`}
+          className="map-overlay-list"
+          role="dialog"
+        >
+          <div className="map-overlay-head">
+            <strong>{clusterList.count} places here</strong>
+            <button
+              aria-label="Close place list"
+              onClick={() => setClusterList(null)}
+              type="button"
+            >
+              ×
+            </button>
+          </div>
+          <ul>
+            {clusterList.places.map((place) => (
+              <li key={place.id}>
+                <button
+                  onClick={() => {
+                    selectMarker(place);
+                    setClusterList(null);
+                  }}
+                  type="button"
+                >
+                  <span>{place.name}</span>
+                  <small>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</small>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {selectedUnconfirmed && (
+        <div
+          aria-label={`Unconfirmed places in ${selectedUnconfirmed.district}`}
+          className="map-overlay-list map-unconfirmed-list"
+          role="dialog"
+        >
+          <div className="map-overlay-head">
+            <strong>{selectedUnconfirmed.district}, {selectedUnconfirmed.state}</strong>
+            <span>{selectedUnconfirmed.count} · location unconfirmed</span>
+            <button
+              aria-label="Close unconfirmed place list"
+              onClick={() => setSelectedUnconfirmed(null)}
+              type="button"
+            >
+              ×
+            </button>
+          </div>
+          {unconfirmedLoading && <p className="map-overlay-status">Loading places…</p>}
+          {!unconfirmedLoading && unconfirmedRecords && unconfirmedRecords.length === 0 && (
+            <p className="map-overlay-status">
+              No individual records could be matched to this district. The count comes from the
+              district report.
+            </p>
+          )}
+          {!unconfirmedLoading && unconfirmedRecords && unconfirmedRecords.length > 0 && (
+            <ul>
+              {unconfirmedRecords.map((record) => (
+                <li className="map-unconfirmed-record" key={record.id}>
+                  <strong>{record.name}</strong>
+                  <small>{record.source}{record.detail ? ` · ${record.detail}` : ""}</small>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
       {!selectedLocation && !hasInteractedWithMap && (
         <div className="map-start-hint">
           <span><Crosshair size={18} /></span>

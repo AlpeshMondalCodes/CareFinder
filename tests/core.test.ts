@@ -40,6 +40,7 @@ import {
   pmgsyLayerIntersectsRadius,
 } from "../src/lib/adapters/pmgsyRural.ts";
 import { isNonHealthFacilityName } from "../scripts/lib/facility-names.mjs";
+import { loadUnconfirmedDistrictIndex } from "../src/lib/unconfirmedMap.ts";
 import {
   buildDirectoryRecords,
   canonicalStates,
@@ -68,6 +69,8 @@ import {
 import {
   clusterMapPlaces,
   clusterMarkerAccessibleLabel,
+  clusterTapAction,
+  layoutMapPins,
   placeMarkerAccessibleLabel,
 } from "../src/lib/mapClusters.ts";
 import { fetchHealthcareSource, geocodePlace } from "../src/lib/sources.ts";
@@ -1547,6 +1550,102 @@ test("map marker clustering de-clutters overlapping places without losing any re
   assert.match(markerLabel, /Clinic/);
   assert.match(markerLabel, /km away/);
   assert.match(clusterMarkerAccessibleLabel(12), /12 healthcare places/);
+});
+
+test("cluster taps always make progress for identical or very close points", () => {
+  const identical = [0, 1, 2].map((index) =>
+    place({
+      id: `node/90${index}`,
+      sourceId: "osm",
+      recordId: `node/90${index}`,
+      name: "MD Bazar BPHC",
+      coordinates: { lat: 23.9821, lon: 87.5901 },
+    }),
+  );
+  assert.equal(clusterTapAction(identical, 12), "list");
+  assert.equal(clusterTapAction(identical, 16), "list");
+
+  const veryClose = [0, 1, 2].map((index) =>
+    place({
+      id: `node/91${index}`,
+      sourceId: "osm",
+      recordId: `node/91${index}`,
+      name: "MD Bazar BPHC",
+      coordinates: { lat: 23.9821 + index * 0.00005, lon: 87.5901 },
+    }),
+  );
+  assert.equal(clusterTapAction(veryClose, 16), "list");
+
+  const spreadApart = [0, 1, 2].map((index) =>
+    place({
+      id: `node/92${index}`,
+      sourceId: "osm",
+      recordId: `node/92${index}`,
+      name: "MD Bazar BPHC",
+      coordinates: { lat: 23.9821 + index * 0.01, lon: 87.5901 },
+    }),
+  );
+  assert.equal(clusterTapAction(spreadApart, 12), "zoom");
+});
+
+test("all-pins layout spreads coincident places without losing any", () => {
+  const first = place({
+    id: "node/930",
+    sourceId: "osm",
+    recordId: "node/930",
+    name: "First",
+    coordinates: { lat: 23.9821, lon: 87.5901 },
+  });
+  const second = place({
+    id: "node/931",
+    sourceId: "osm",
+    recordId: "node/931",
+    name: "Second",
+    coordinates: { lat: 23.9821, lon: 87.5901 },
+  });
+  const elsewhere = place({
+    id: "node/932",
+    sourceId: "osm",
+    recordId: "node/932",
+    name: "Elsewhere",
+    coordinates: { lat: 23.99, lon: 87.6 },
+  });
+  const layout = layoutMapPins([first, second, elsewhere]);
+  assert.equal(layout.length, 3);
+  assert.deepEqual(
+    layout.map((entry) => entry.place.id).sort(),
+    ["node/930", "node/931", "node/932"],
+  );
+  assert.notDeepEqual(layout[0].offset, layout[1].offset);
+  assert.deepEqual(layout[2].offset, [0, 0]);
+});
+
+test("unconfirmed map index is district-level and keeps both source counts", async () => {
+  const previousWindow = globalThis.window;
+  const previousFetch = globalThis.fetch;
+  globalThis.window = {
+    location: { href: "https://carefinder.test/", origin: "https://carefinder.test" },
+    setTimeout: globalThis.setTimeout.bind(globalThis),
+    clearTimeout: globalThis.clearTimeout.bind(globalThis),
+  };
+  globalThis.fetch = async (input) => {
+    const url = new URL(String(input));
+    const relative = url.pathname.replace(/^\//, "");
+    return new Response(readFileSync(`public/${relative}`, "utf8"), { status: 200 });
+  };
+  try {
+    const districts = await loadUnconfirmedDistrictIndex();
+    assert.ok(districts.length > 0);
+    const birbhum = districts.find((row) => row.district === "Birbhum");
+    assert.ok(birbhum, "expected a Birbhum unconfirmed bubble");
+    assert.equal(birbhum.state, "West Bengal");
+    assert.equal(birbhum.count, 31);
+    assert.ok(birbhum.coordinates.lat > 23 && birbhum.coordinates.lat < 25);
+    assert.ok(birbhum.coordinates.lon > 87 && birbhum.coordinates.lon < 88);
+  } finally {
+    globalThis.fetch = previousFetch;
+    globalThis.window = previousWindow;
+  }
 });
 
 test("approved user-facing source descriptions avoid developer diagnostics", () => {
