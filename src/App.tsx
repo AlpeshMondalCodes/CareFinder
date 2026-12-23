@@ -49,6 +49,12 @@ import {
 } from "./lib/sourceRegistry";
 import type { MapCanvasProps } from "./components/MapCanvas";
 import UnconfirmedLocations from "./components/UnconfirmedLocations";
+import {
+  addressConflictsWithCoordinates,
+  loadDistrictReference,
+  type DistrictReferenceRecord,
+} from "./lib/districtReference";
+import { loadPincodeManifest } from "./lib/pincodeZones";
 
 const DELHI_CENTER: Coordinates = { lat: 28.6139, lon: 77.209 };
 const QUERYABLE_SOURCE_IDS = queryableSourceIds();
@@ -349,6 +355,8 @@ function App() {
   );
   const [showFetchingLocation, setShowFetchingLocation] = useState(false);
   const [mobileView, setMobileView] = useState<"list" | "map">("list");
+  const [districtReference, setDistrictReference] = useState<DistrictReferenceRecord[] | null>(null);
+  const [pincodeDistricts, setPincodeDistricts] = useState<Map<string, string> | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(() => {
     if (typeof window === "undefined" || typeof window.matchMedia !== "function") return true;
     return !window.matchMedia("(max-width: 760px)").matches;
@@ -358,6 +366,29 @@ function App() {
   const searchAnimationTimerRef = useRef<number | null>(null);
   const resultsListRef = useRef<HTMLDivElement>(null);
   const workspaceRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    loadDistrictReference()
+      .then((records) => {
+        if (!cancelled) setDistrictReference(records);
+      })
+      .catch(() => {
+        if (!cancelled) setDistrictReference([]);
+      });
+    loadPincodeManifest()
+      .then((manifest) => {
+        if (!cancelled) {
+          setPincodeDistricts(new Map(Object.entries(manifest.pincodeDistricts ?? {})));
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setPincodeDistricts(new Map());
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const sourceQueries = useQueries({
     queries: QUERYABLE_SOURCE_IDS.map((sourceId: SourceId) => {
@@ -417,9 +448,28 @@ function App() {
   const allSourcesFailed = progress.allFailed;
   const hasSourceResults = activeSourceQueries.some((query) => query.data !== undefined);
   const searchOrigin = selectedLocation?.coordinates ?? DELHI_CENTER;
-  const places = useMemo(
+  const mergedPlaces = useMemo(
     () => mergeHealthcarePlaces(searchOrigin, ...sourceQueries.sourceResults),
     [searchOrigin.lat, searchOrigin.lon, sourceQueries.sourceResults],
+  );
+  const addressConflictCount = useMemo(
+    () =>
+      districtReference
+        ? mergedPlaces.filter((place) =>
+            addressConflictsWithCoordinates(place, districtReference, pincodeDistricts ?? undefined),
+          ).length
+        : 0,
+    [districtReference, mergedPlaces, pincodeDistricts],
+  );
+  const places = useMemo(
+    () =>
+      districtReference
+        ? mergedPlaces.filter(
+            (place) =>
+              !addressConflictsWithCoordinates(place, districtReference, pincodeDistricts ?? undefined),
+          )
+        : mergedPlaces,
+    [districtReference, mergedPlaces, pincodeDistricts],
   );
   const sourceWarnings = activeSourceQueries.flatMap((query, index) =>
     query.error ? [sourceDescriptor(queriedSourceIds[index]).name] : [],
@@ -916,7 +966,13 @@ function App() {
                   })}
                 </div>
               )}
-              <UnconfirmedLocations />
+              {addressConflictCount > 0 && (
+                <p className="source-warning">
+                  {addressConflictCount} record{addressConflictCount === 1 ? "" : "s"} hidden from
+                  exact results because the address names a different state from the coordinate.
+                </p>
+              )}
+              <UnconfirmedLocations origin={selectedLocation?.coordinates ?? null} radiusKm={radiusKm} />
             </div>
           </details>
 

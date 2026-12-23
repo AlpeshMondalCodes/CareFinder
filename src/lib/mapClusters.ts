@@ -126,17 +126,29 @@ export function clusterMarkerAccessibleLabel(count: number): string {
 
 /**
  * Decides what a cluster tap should do. If even the maximum zoom leaves the
- * places in one group, zooming again would be a no-op, so the caller must open
- * a list (or spiderfy) instead.
+ * places in one group, zooming again would be a no-op, so the caller switches
+ * to individual pins instead.
  */
 export function clusterTapAction(
   places: HealthcarePlace[],
   currentZoom: number,
   maxZoom = 16,
-): "zoom" | "list" {
-  if (places.length <= 1) return "list";
-  if (currentZoom >= maxZoom) return "list";
-  return clusterMapPlaces(places, maxZoom).length === 1 ? "list" : "zoom";
+): "zoom" | "all-pins" {
+  if (places.length <= 1) return "all-pins";
+  if (currentZoom >= maxZoom) return "all-pins";
+  return nextClusterZoom(places, currentZoom, maxZoom) === undefined ? "all-pins" : "zoom";
+}
+
+/** First zoom level above `currentZoom` that splits this group, if any. */
+export function nextClusterZoom(
+  places: HealthcarePlace[],
+  currentZoom: number,
+  maxZoom = 16,
+): number | undefined {
+  for (let zoom = currentZoom + 1; zoom <= maxZoom; zoom += 1) {
+    if (clusterMapPlaces(places, zoom).length > 1) return zoom;
+  }
+  return undefined;
 }
 
 export type MapPinLayout = {

@@ -42,6 +42,13 @@ import {
 import { isNonHealthFacilityName } from "../scripts/lib/facility-names.mjs";
 import { loadUnconfirmedDistrictIndex } from "../src/lib/unconfirmedMap.ts";
 import {
+  addressConflictsWithCoordinates,
+  districtsIntersectingRadius,
+  districtForPoint,
+  type DistrictReferenceRecord,
+} from "../src/lib/districtReference.ts";
+import { zoneIntersectsRadius, type PincodeZone } from "../src/lib/pincodeZones.ts";
+import {
   buildDirectoryRecords,
   canonicalStates,
   districtForCoordinates,
@@ -71,6 +78,7 @@ import {
   clusterMarkerAccessibleLabel,
   clusterTapAction,
   layoutMapPins,
+  nextClusterZoom,
   placeMarkerAccessibleLabel,
 } from "../src/lib/mapClusters.ts";
 import { fetchHealthcareSource, geocodePlace } from "../src/lib/sources.ts";
@@ -1562,8 +1570,9 @@ test("cluster taps always make progress for identical or very close points", () 
       coordinates: { lat: 23.9821, lon: 87.5901 },
     }),
   );
-  assert.equal(clusterTapAction(identical, 12), "list");
-  assert.equal(clusterTapAction(identical, 16), "list");
+  assert.equal(clusterTapAction(identical, 12), "all-pins");
+  assert.equal(clusterTapAction(identical, 16), "all-pins");
+  assert.equal(nextClusterZoom(identical, 12), undefined);
 
   const veryClose = [0, 1, 2].map((index) =>
     place({
@@ -1574,7 +1583,7 @@ test("cluster taps always make progress for identical or very close points", () 
       coordinates: { lat: 23.9821 + index * 0.00005, lon: 87.5901 },
     }),
   );
-  assert.equal(clusterTapAction(veryClose, 16), "list");
+  assert.equal(clusterTapAction(veryClose, 16), "all-pins");
 
   const spreadApart = [0, 1, 2].map((index) =>
     place({
@@ -1586,6 +1595,7 @@ test("cluster taps always make progress for identical or very close points", () 
     }),
   );
   assert.equal(clusterTapAction(spreadApart, 12), "zoom");
+  assert.ok((nextClusterZoom(spreadApart, 12) ?? 0) > 12);
 });
 
 test("all-pins layout spreads coincident places without losing any", () => {
@@ -1646,6 +1656,81 @@ test("unconfirmed map index is district-level and keeps both source counts", asy
     globalThis.fetch = previousFetch;
     globalThis.window = previousWindow;
   }
+});
+
+test("address conflicts with coordinates are flagged and nearby districts use polygons", () => {
+  const reference = JSON.parse(
+    readFileSync("public/data/reference/india-districts-2011.json", "utf8"),
+  ) as DistrictReferenceRecord[];
+  assert.equal(
+    addressConflictsWithCoordinates(
+      {
+        address: "B-202 sanjay Namr, ghaziabd, 201002",
+        coordinates: { lat: 28.6095, lon: 77.2117 },
+      },
+      reference,
+      new Map([["201002", "Uttar Pradesh|Ghaziabad"]]),
+    ),
+    true,
+  );
+  assert.equal(
+    addressConflictsWithCoordinates(
+      {
+        address: "B-202 sanjay Namr, ghaziabd, Ghaziabad, 201002",
+        coordinates: { lat: 28.6095, lon: 77.2117 },
+      },
+      reference,
+    ),
+    true,
+  );
+  assert.equal(
+    addressConflictsWithCoordinates(
+      {
+        address: "New Delhi, Delhi",
+        coordinates: { lat: 28.6095, lon: 77.2117 },
+      },
+      reference,
+    ),
+    false,
+  );
+  const delhi = districtForPoint(reference, { lat: 28.6139, lon: 77.209 });
+  assert.ok(delhi);
+  assert.match(delhi.state, /Delhi/);
+  const nearby = districtsIntersectingRadius(reference, { lat: 28.6139, lon: 77.209 }, 30);
+  assert.ok(nearby.some((row) => row.district === "Ghaziabad"));
+  assert.ok(!nearby.some((row) => row.state === "Kerala"));
+});
+
+test("approximate pincode zones intersect the radius and map pincodes to districts", () => {
+  const manifest = JSON.parse(readFileSync("public/data/pincode/index.json", "utf8")) as {
+    license: string;
+    pincodeDistricts: Record<string, string>;
+    layers: Array<{ pincodeCount: number }>;
+  };
+  assert.equal(manifest.license, "GODL-India");
+  assert.equal(manifest.pincodeDistricts["201002"], "Uttar Pradesh|Ghaziabad");
+  assert.ok(manifest.layers.reduce((total, layer) => total + layer.pincodeCount, 0) > 4000);
+  const zone: PincodeZone = {
+    pincode: "110001",
+    count: 3,
+    geometry: {
+      type: "MultiPolygon",
+      coordinates: [
+        [
+          [
+            [77.2, 28.6],
+            [77.22, 28.6],
+            [77.22, 28.62],
+            [77.2, 28.62],
+            [77.2, 28.6],
+          ],
+        ],
+      ],
+    },
+  };
+  assert.equal(zoneIntersectsRadius(zone, { lat: 28.61, lon: 77.21 }, 1), true);
+  assert.equal(zoneIntersectsRadius(zone, { lat: 28.61, lon: 77.23 }, 3), true);
+  assert.equal(zoneIntersectsRadius(zone, { lat: 28.9, lon: 77.9 }, 3), false);
 });
 
 test("approved user-facing source descriptions avoid developer diagnostics", () => {
@@ -2083,3 +2168,4 @@ test("fast source result is available while another source is artificially delay
   assert.ok(firstResultAt - startedAt < delayMs);
   await delayed;
 });
+

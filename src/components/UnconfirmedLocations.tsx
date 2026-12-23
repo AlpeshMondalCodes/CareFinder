@@ -4,6 +4,13 @@ import type {
   HospitalUnconfirmedState,
   UnconfirmedHospitalRecord,
 } from "../lib/adapters/dataGovStatic";
+import {
+  loadNearbyUnconfirmedDistricts,
+  loadUnconfirmedDistrictRecords,
+  type UnconfirmedDistrict,
+  type UnconfirmedMapRecord,
+} from "../lib/unconfirmedMap";
+import type { Coordinates } from "../lib/places";
 
 type DistrictGroup<T> = {
   key: string;
@@ -52,8 +59,19 @@ function groupHospital(records: UnconfirmedHospitalRecord[]): DistrictGroup<Unco
   );
 }
 
-export default function UnconfirmedLocations() {
+export default function UnconfirmedLocations({
+  origin,
+  radiusKm,
+}: {
+  origin: Coordinates | null;
+  radiusKm: number;
+}) {
   const [source, setSource] = useState<"pmgsy" | "hospital">("pmgsy");
+  const [browseAll, setBrowseAll] = useState(false);
+  const [nearby, setNearby] = useState<UnconfirmedDistrict[] | null>(null);
+  const [nearbyLoading, setNearbyLoading] = useState(false);
+  const [openScopedKey, setOpenScopedKey] = useState<string | null>(null);
+  const [scopedRecords, setScopedRecords] = useState<UnconfirmedMapRecord[] | null>(null);
   const [pmgsyRecords, setPmgsyRecords] = useState<PmgsyUnconfirmedRecord[] | null>(null);
   const [hospitalIndex, setHospitalIndex] = useState<HospitalUnconfirmedState[] | null>(null);
   const [hospitalStates, setHospitalStates] = useState<Record<string, UnconfirmedHospitalRecord[]>>({});
@@ -122,7 +140,7 @@ export default function UnconfirmedLocations() {
       )
     : hospitalIndex ?? [];
 
-  async function load() {
+  async function loadGlobal() {
     if (!pmgsyRecords && !loading) {
       setLoading(true);
       setError("");
@@ -143,6 +161,35 @@ export default function UnconfirmedLocations() {
       } catch {
         setError("The hospital directory index could not be loaded. Please try again.");
       }
+    }
+  }
+
+  async function load() {
+    if (origin && !browseAll && !nearby && !nearbyLoading) {
+      setNearbyLoading(true);
+      setError("");
+      try {
+        setNearby(await loadNearbyUnconfirmedDistricts(origin, radiusKm));
+      } catch {
+        setError("Nearby unconfirmed records could not be loaded. Please try again.");
+      } finally {
+        setNearbyLoading(false);
+      }
+    }
+    if (browseAll || !origin) await loadGlobal();
+  }
+
+  async function openScopedDistrict(district: UnconfirmedDistrict) {
+    if (openScopedKey === district.key) {
+      setOpenScopedKey(null);
+      return;
+    }
+    setOpenScopedKey(district.key);
+    setScopedRecords(null);
+    try {
+      setScopedRecords(await loadUnconfirmedDistrictRecords(district.state, district.district));
+    } catch {
+      setScopedRecords([]);
     }
   }
 
@@ -184,9 +231,73 @@ export default function UnconfirmedLocations() {
       </summary>
       <div className="unconfirmed-body">
         {error && <p className="unconfirmed-status" role="alert">{error}</p>}
+        {origin && !browseAll && (
+          <div className="unconfirmed-scoped">
+            <div className="unconfirmed-scope-head">
+              <span>Within {radiusKm} km of the search point</span>
+              <button
+                onClick={() => {
+                  setBrowseAll(true);
+                  void loadGlobal();
+                }}
+                type="button"
+              >
+                Browse all India
+              </button>
+            </div>
+            {nearbyLoading && <p className="unconfirmed-status">Loading nearby districts…</p>}
+            {nearby && nearby.length === 0 && (
+              <p className="unconfirmed-status">No unconfirmed records in nearby districts.</p>
+            )}
+            <ul className="unconfirmed-groups">
+              {(nearby ?? []).map((district) => {
+                const open = openScopedKey === district.key;
+                return (
+                  <li key={district.key}>
+                    <button
+                      aria-expanded={open}
+                      className="unconfirmed-group-button"
+                      onClick={() => void openScopedDistrict(district)}
+                      type="button"
+                    >
+                      <span className="unconfirmed-district">{district.district}</span>
+                      <span className="unconfirmed-state">{district.state}</span>
+                      <span className="unconfirmed-count">{district.count}</span>
+                    </button>
+                    {open && scopedRecords === null && (
+                      <p className="unconfirmed-status">Loading places…</p>
+                    )}
+                    {open && scopedRecords && (
+                      <ul className="unconfirmed-records">
+                        {scopedRecords.map((record) => (
+                          <li key={record.id}>
+                            <strong>{record.name}</strong>
+                            <span>Approximate location: {record.zone}</span>
+                            <span>
+                              {record.source}
+                              {record.detail ? ` · ${record.detail}` : ""}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        )}
         {loading && !pmgsyRecords && <p className="unconfirmed-status">Loading records…</p>}
-        {(pmgsyRecords || hospitalIndex) && (
+        {(browseAll || !origin) && (pmgsyRecords || hospitalIndex) && (
           <>
+            <div className="unconfirmed-scope-head">
+              <span>All India</span>
+              {origin && (
+                <button onClick={() => setBrowseAll(false)} type="button">
+                  Back to nearby
+                </button>
+              )}
+            </div>
             <div
               aria-label="Unconfirmed record source"
               className="unconfirmed-tabs"

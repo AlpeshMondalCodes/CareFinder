@@ -12,6 +12,7 @@
     "hospital-directory:build": "node scripts/build-hospital-directory.mjs",
     "osm-india:build": "node scripts/build-osm-india-directory.mjs",
     "pmgsy:build": "node scripts/build-pmgsy-directory.mjs",
+    "pincode:build": "node scripts/build-pincode-zones.mjs",
     "district-report:build": "node scripts/build-district-coverage-report.mjs",
     "osm-district:verify": "node scripts/verify-district-directory.mjs",
     "osm-delhi:refresh": "node scripts/build-delhi-osm-cache.mjs",

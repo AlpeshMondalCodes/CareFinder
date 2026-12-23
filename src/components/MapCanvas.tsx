@@ -6,6 +6,7 @@ import {
   CircleMarker,
   MapContainer,
   Marker,
+  Polygon,
   Popup,
   TileLayer,
   Tooltip,
@@ -14,7 +15,6 @@ import {
   useMapEvents,
 } from "react-leaflet";
 import {
-  distanceBetween,
   placeMatchesSelection,
   type Coordinates,
   type HealthcarePlace,
@@ -23,15 +23,16 @@ import {
 import {
   clusterMapPlaces,
   clusterMarkerAccessibleLabel,
-  clusterTapAction,
   layoutMapPins,
+  nextClusterZoom,
   placeMarkerAccessibleLabel,
   type MapCluster,
 } from "../lib/mapClusters";
 import {
-  loadUnconfirmedDistrictIndex,
+  loadApproximateZoneIndex,
   loadUnconfirmedDistrictRecords,
-  type UnconfirmedDistrict,
+  type ApproximateZone,
+  type ApproximateZoneIndex,
   type UnconfirmedMapRecord,
 } from "../lib/unconfirmedMap";
 import { sourceDescriptor, sourceRegistry } from "../lib/sourceRegistry";
@@ -53,6 +54,22 @@ function MapSizeWatcher() {
     const observer = new ResizeObserver(() => map.invalidateSize());
     observer.observe(container);
     return () => observer.disconnect();
+  }, [map]);
+  return null;
+}
+
+function MapZoomWatcher({ onZoomChange }: { onZoomChange: (zoom: number) => void }) {
+  const map = useMap();
+  function update() {
+    onZoomChange(map.getZoom());
+  }
+  useMapEvents({
+    zoomend() {
+      update();
+    },
+  });
+  useEffect(() => {
+    update();
   }, [map]);
   return null;
 }
@@ -302,7 +319,7 @@ function ClusterMarkers({
   onSelectPlace,
   onHoverStart,
   onHoverEnd,
-  onOpenClusterList,
+  onShowAllPins,
 }: {
   places: HealthcarePlace[];
   selectedPlaceKey: string | null;
@@ -310,7 +327,7 @@ function ClusterMarkers({
   onSelectPlace: (place: HealthcarePlace) => void;
   onHoverStart: (place: HealthcarePlace) => void;
   onHoverEnd: (place: HealthcarePlace) => void;
-  onOpenClusterList: (cluster: MapCluster) => void;
+  onShowAllPins: () => void;
 }) {
   const map = useMap();
   const [zoom, setZoom] = useState(() => map.getZoom());
@@ -329,18 +346,24 @@ function ClusterMarkers({
   );
 
   function zoomToCluster(cluster: MapCluster) {
-    if (clusterTapAction(cluster.places, map.getZoom()) === "list") {
-      onOpenClusterList(cluster);
+    const previousZoom = map.getZoom();
+    const nextZoom = nextClusterZoom(cluster.places, previousZoom);
+    if (nextZoom === undefined) {
+      onShowAllPins();
       return;
     }
     const bounds = L.latLngBounds(
       cluster.places.map((place) => [place.coordinates.lat, place.coordinates.lon] as [number, number]),
     );
     if (!bounds.isValid()) {
-      onOpenClusterList(cluster);
+      onShowAllPins();
       return;
     }
-    map.fitBounds(bounds, { maxZoom: 16, padding: L.point(48, 48) });
+    map.setView(bounds.getCenter(), nextZoom, { animate: false });
+    if (map.getZoom() === previousZoom) {
+      onShowAllPins();
+      return;
+    }
     map.closePopup();
   }
 
@@ -484,11 +507,17 @@ export default function MapCanvas({
   const [hasInteractedWithMap, setHasInteractedWithMap] = useState(false);
   const [mapMode, setMapMode] = useState<"grouped" | "pins">("grouped");
   const [includeApproximate, setIncludeApproximate] = useState(false);
-  const [unconfirmedIndex, setUnconfirmedIndex] = useState<UnconfirmedDistrict[] | null>(null);
-  const [selectedUnconfirmed, setSelectedUnconfirmed] = useState<UnconfirmedDistrict | null>(null);
+  const [approximateZones, setApproximateZones] = useState<ApproximateZoneIndex | null>(null);
+  const [selectedZone, setSelectedZone] = useState<ApproximateZone | null>(null);
+  const [selectedFallback, setSelectedFallback] = useState<{
+    state: string;
+    district: string;
+    count: number;
+  } | null>(null);
   const [unconfirmedRecords, setUnconfirmedRecords] = useState<UnconfirmedMapRecord[] | null>(null);
   const [unconfirmedLoading, setUnconfirmedLoading] = useState(false);
-  const [clusterList, setClusterList] = useState<MapCluster | null>(null);
+  const [mapZoom, setMapZoom] = useState(12);
+  const [autoPinsZoom, setAutoPinsZoom] = useState<number | null>(null);
   const hasShownHoverInfo = useRef(false);
   const hoverTimer = useRef<number | null>(null);
   const hoverIdleTimer = useRef<number | null>(null);
@@ -541,36 +570,55 @@ export default function MapCanvas({
   }, []);
 
   useEffect(() => {
-    if (!includeApproximate || unconfirmedIndex) return;
-    let cancelled = false;
-    loadUnconfirmedDistrictIndex()
-      .then((districts) => {
-        if (!cancelled) setUnconfirmedIndex(districts);
-      })
-      .catch(() => {
-        if (!cancelled) setUnconfirmedIndex([]);
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [includeApproximate, unconfirmedIndex]);
+    if (includeApproximate) {
+      let cancelled = false;
+      loadApproximateZoneIndex(mapPosition, radiusKm)
+        .then((result) => {
+          if (!cancelled) setApproximateZones(result.index);
+        })
+        .catch(() => {
+          if (!cancelled) setApproximateZones({ zones: [], fallback: [] });
+        });
+      return () => {
+        cancelled = true;
+      };
+    }
+    return undefined;
+  }, [includeApproximate, mapPosition.lat, mapPosition.lon, radiusKm]);
 
-  const nearbyUnconfirmed = useMemo(
-    () =>
-      (unconfirmedIndex ?? []).filter(
-        (district) => distanceBetween(mapPosition, district.coordinates) <= radiusKm,
-      ),
-    [mapPosition.lat, mapPosition.lon, radiusKm, unconfirmedIndex],
-  );
+  useEffect(() => {
+    if (mapZoom >= 16 && mapMode === "grouped") {
+      setAutoPinsZoom(16);
+      setMapMode("pins");
+    } else if (autoPinsZoom !== null && mapZoom < autoPinsZoom && mapMode === "pins") {
+      setAutoPinsZoom(null);
+      setMapMode("grouped");
+    }
+  }, [autoPinsZoom, mapMode, mapZoom]);
 
-  async function openUnconfirmedDistrict(district: UnconfirmedDistrict) {
-    setSelectedUnconfirmed(district);
+  async function openZone(zone: ApproximateZone) {
+    setSelectedZone(zone);
+    setSelectedFallback(null);
     setUnconfirmedRecords(null);
     setUnconfirmedLoading(true);
     try {
-      setUnconfirmedRecords(
-        await loadUnconfirmedDistrictRecords(district.state, district.district),
-      );
+      const records = await loadUnconfirmedDistrictRecords(zone.state, zone.district);
+      setUnconfirmedRecords(records.filter((record) => record.pincode === zone.pincode));
+    } catch {
+      setUnconfirmedRecords([]);
+    } finally {
+      setUnconfirmedLoading(false);
+    }
+  }
+
+  async function openFallback(fallback: { state: string; district: string; count: number }) {
+    setSelectedFallback(fallback);
+    setSelectedZone(null);
+    setUnconfirmedRecords(null);
+    setUnconfirmedLoading(true);
+    try {
+      const records = await loadUnconfirmedDistrictRecords(fallback.state, fallback.district);
+      setUnconfirmedRecords(records.filter((record) => !record.pincode));
     } catch {
       setUnconfirmedRecords([]);
     } finally {
@@ -647,6 +695,7 @@ export default function MapCanvas({
         <MapReady onReady={() => onReady?.()} />
         <MapRecenter position={mapPosition} />
         <MapSizeWatcher />
+        <MapZoomWatcher onZoomChange={setMapZoom} />
         {selectedLocation && (
           <>
             <Circle
@@ -677,8 +726,11 @@ export default function MapCanvas({
             hoveredPlaceId={hoveredPlaceId}
             onHoverEnd={endMarkerHover}
             onHoverStart={beginMarkerHover}
-            onOpenClusterList={setClusterList}
             onSelectPlace={selectMarker}
+            onShowAllPins={() => {
+              setAutoPinsZoom(mapZoom);
+              setMapMode("pins");
+            }}
             places={places}
             selectedPlaceKey={selectedPlaceKey}
           />
@@ -693,21 +745,45 @@ export default function MapCanvas({
           />
         )}
         {includeApproximate &&
-          nearbyUnconfirmed.map((district) => (
+          approximateZones?.zones.map((zone) =>
+            zone.geometry.coordinates.map((polygon, polygonIndex) => (
+              <Polygon
+                eventHandlers={{ click: () => void openZone(zone) }}
+                key={`${zone.pincode}:${polygonIndex}`}
+                pathOptions={{
+                  className: "map-approximate-zone",
+                  color: "#a97435",
+                  dashArray: "6 6",
+                  fillColor: "#f0c27a",
+                  fillOpacity: 0.14,
+                  weight: 2,
+                }}
+                positions={polygon.map((ring) =>
+                  ring.map(([lon, lat]) => [lat, lon] as [number, number]),
+                )}
+              >
+                <Tooltip sticky>
+                  {zone.count} · PIN {zone.pincode} (approximate)
+                </Tooltip>
+              </Polygon>
+            )),
+          )}
+        {includeApproximate &&
+          approximateZones?.fallback.map((fallback) => (
             <NamedMarker
               eventHandlers={{
-                click: () => void openUnconfirmedDistrict(district),
+                click: () => void openFallback(fallback),
                 keydown: (event: L.LeafletKeyboardEvent) => {
                   if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
                     event.originalEvent.preventDefault();
-                    void openUnconfirmedDistrict(district);
+                    void openFallback(fallback);
                   }
                 },
               }}
-              icon={createUnconfirmedIcon(district.count)}
-              key={district.key}
-              label={`${district.count} unconfirmed healthcare places in ${district.district}, ${district.state}. Select to list them.`}
-              position={[district.coordinates.lat, district.coordinates.lon]}
+              icon={createUnconfirmedIcon(fallback.count)}
+              key={`fallback:${fallback.state}:${fallback.district}`}
+              label={`${fallback.count} unconfirmed healthcare places in ${fallback.district}, ${fallback.state}. Select to list them.`}
+              position={[fallback.coordinates.lat, fallback.coordinates.lon]}
             />
           ))}
       </MapContainer>
@@ -716,7 +792,11 @@ export default function MapCanvas({
           <button
             aria-pressed={mapMode === "grouped"}
             className={mapMode === "grouped" ? "selected" : ""}
-            onClick={() => setMapMode("grouped")}
+            disabled={mapZoom >= 16}
+            onClick={() => {
+              setAutoPinsZoom(null);
+              setMapMode("grouped");
+            }}
             type="button"
           >
             Grouped
@@ -724,7 +804,10 @@ export default function MapCanvas({
           <button
             aria-pressed={mapMode === "pins"}
             className={mapMode === "pins" ? "selected" : ""}
-            onClick={() => setMapMode("pins")}
+            onClick={() => {
+              setAutoPinsZoom(null);
+              setMapMode("pins");
+            }}
             type="button"
           >
             All pins
@@ -736,7 +819,8 @@ export default function MapCanvas({
             onChange={(event) => {
               setIncludeApproximate(event.target.checked);
               if (!event.target.checked) {
-                setSelectedUnconfirmed(null);
+                setSelectedZone(null);
+                setSelectedFallback(null);
                 setUnconfirmedRecords(null);
               }
             }}
@@ -745,52 +829,31 @@ export default function MapCanvas({
           Include approximate
         </label>
       </div>
-      {clusterList && (
+      {(selectedZone || selectedFallback) && (
         <div
-          aria-label={`${clusterList.count} places in this map group`}
-          className="map-overlay-list"
-          role="dialog"
-        >
-          <div className="map-overlay-head">
-            <strong>{clusterList.count} places here</strong>
-            <button
-              aria-label="Close place list"
-              onClick={() => setClusterList(null)}
-              type="button"
-            >
-              ×
-            </button>
-          </div>
-          <ul>
-            {clusterList.places.map((place) => (
-              <li key={place.id}>
-                <button
-                  onClick={() => {
-                    selectMarker(place);
-                    setClusterList(null);
-                  }}
-                  type="button"
-                >
-                  <span>{place.name}</span>
-                  <small>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</small>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {selectedUnconfirmed && (
-        <div
-          aria-label={`Unconfirmed places in ${selectedUnconfirmed.district}`}
+          aria-label={
+            selectedZone
+              ? `Unconfirmed places near PIN ${selectedZone.pincode}`
+              : `Unconfirmed places in ${selectedFallback?.district}`
+          }
           className="map-overlay-list map-unconfirmed-list"
           role="dialog"
         >
           <div className="map-overlay-head">
-            <strong>{selectedUnconfirmed.district}, {selectedUnconfirmed.state}</strong>
-            <span>{selectedUnconfirmed.count} · location unconfirmed</span>
+            <strong>
+              {selectedZone ? `PIN ${selectedZone.pincode}` : selectedFallback?.district}
+            </strong>
+            <span>
+              {selectedZone
+                ? `${selectedZone.district}, ${selectedZone.state} · approximate zone`
+                : `${selectedFallback?.state} · approximate location`}
+            </span>
             <button
               aria-label="Close unconfirmed place list"
-              onClick={() => setSelectedUnconfirmed(null)}
+              onClick={() => {
+                setSelectedZone(null);
+                setSelectedFallback(null);
+              }}
               type="button"
             >
               ×
@@ -799,8 +862,7 @@ export default function MapCanvas({
           {unconfirmedLoading && <p className="map-overlay-status">Loading places…</p>}
           {!unconfirmedLoading && unconfirmedRecords && unconfirmedRecords.length === 0 && (
             <p className="map-overlay-status">
-              No individual records could be matched to this district. The count comes from the
-              district report.
+              No individual records could be matched to this approximate zone.
             </p>
           )}
           {!unconfirmedLoading && unconfirmedRecords && unconfirmedRecords.length > 0 && (
@@ -808,6 +870,7 @@ export default function MapCanvas({
               {unconfirmedRecords.map((record) => (
                 <li className="map-unconfirmed-record" key={record.id}>
                   <strong>{record.name}</strong>
+                  <small>Approximate location: {record.zone}</small>
                   <small>{record.source}{record.detail ? ` · ${record.detail}` : ""}</small>
                 </li>
               ))}
@@ -857,3 +920,4 @@ export default function MapCanvas({
     </>
   );
 }
+
