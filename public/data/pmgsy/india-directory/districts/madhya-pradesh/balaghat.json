@@ -1,0 +1,1226 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Balaghat",
+  "records": [
+    {
+      "id": "pmgsy/ec1a732db13432f0",
+      "name": "arogyam kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.97127196,
+        "lon": 80.78598587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Manegaon",
+      "address": "Malegaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d81406de3d94c75",
+      "name": "Arogyam kendra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.05271072,
+        "lon": 80.83141212
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Mandai",
+      "address": "Mandai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88b88397037c5c1c",
+      "name": "ayurvedik hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.247512493033,
+        "lon": 80.869013945723
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Jaitpuri F V",
+      "address": "near veterinary hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45dc0c127bc30726",
+      "name": "bedded hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.057750014722,
+        "lon": 80.603386186036
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Amgaon",
+      "address": "near panchayat building",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fb9bda7bc042a1e",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.632462544366,
+        "lon": 80.24770620279
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Kirnapur",
+      "habitation": "Rajegaon",
+      "address": "rajegaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1597248a7e59a2c",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.955714012677,
+        "lon": 80.398774885422
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Paraswara",
+      "habitation": "Chhaparwahi",
+      "address": "chhaparwahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/217e8cecd1676803",
+      "name": "beded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.39933759,
+        "lon": 80.52603421
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Lanji",
+      "habitation": "Bahela",
+      "address": "bahela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5447d11137ab814",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.624827493033,
+        "lon": 80.332318033603
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Kirnapur",
+      "habitation": "Kirnapur",
+      "address": "near panchayat bhawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbc68cd2b1e91c35",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.177117571391,
+        "lon": 80.297683718038
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Paraswara",
+      "habitation": "Paraswada",
+      "address": "paraswada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/beb1890b8e413dcb",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.60565475,
+        "lon": 79.97811768
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Khairlanji",
+      "habitation": "Khairlanji",
+      "address": "khairlanji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7a29b795aa7d7b2",
+      "name": "community health center Rampayli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.67595287,
+        "lon": 80.00852673
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Waraseoni",
+      "habitation": "Rampayali",
+      "address": "Rampayli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/012a85c12c7348fc",
+      "name": "govt aayush hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.004908414527,
+        "lon": 80.597489259302
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Jatta R",
+      "address": "near panchayat bhawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c84f06bd7857d6f",
+      "name": "Govt ayurvedic Aushdhalya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.99872496,
+        "lon": 80.84224986
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Beejatola",
+      "address": "Bijatola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58049cf117d56684",
+      "name": "govt Ayurvedik Oshdhalaya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.10680976,
+        "lon": 80.74006074
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Nikkum",
+      "address": "Nikkum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecfaaee355b78105",
+      "name": "M P Arogyam gramin Prathmik swasth kendr",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.89749061,
+        "lon": 80.79462128
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Damoh",
+      "address": "Damoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36c8596a0b243fb7",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.999597257953,
+        "lon": 80.57371126643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Bhanderi",
+      "address": "heti tola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43d484e026d4fcaf",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.955542147981,
+        "lon": 80.398352710101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Paraswara",
+      "habitation": "Chhaparwahi",
+      "address": "chhaparwahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/543fe2a56ae3682a",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.700196056186,
+        "lon": 80.378147226078
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Kirnapur",
+      "habitation": "Mate",
+      "address": "near tiraha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d50be27d6ef54c7",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.229343433237,
+        "lon": 80.790478215576
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Garhi",
+      "address": "near gramin bank",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09fa29cd27b9b966",
+      "name": "PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.8950771261,
+        "lon": 80.143913263455
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Lalbarra",
+      "habitation": "Mohgaon Dhapera",
+      "address": "mohgaon dhapera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19ee57d8c303a1a0",
+      "name": "PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.43605889,
+        "lon": 80.5162343
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Lanji",
+      "habitation": "Maneri",
+      "address": "maneri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4720ed7e980d2818",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.41499962,
+        "lon": 80.44158058
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Lanji",
+      "habitation": "Karanja",
+      "address": "karanja",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f940a1932ca8470",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.60854381,
+        "lon": 80.06294808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Khairlanji",
+      "habitation": "Arambha",
+      "address": "arambha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20fb11b0cb88d1c4",
+      "name": "Prathmik swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.79975657,
+        "lon": 80.81809772
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Kachnari",
+      "address": "Kachanari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c82f3c1ed905d52",
+      "name": "Prathmik Swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.7963588,
+        "lon": 80.57768251
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Songudda",
+      "address": "Songudda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efb4748d806b026a",
+      "name": "Prathmik up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.72769248,
+        "lon": 80.5491226
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Dabri",
+      "address": "Dabri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/166be3ff9a61fc29",
+      "name": "primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.83172842022,
+        "lon": 79.965572180226
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Lalbarra",
+      "habitation": "Katangjhari",
+      "address": "katangjhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84f97f3fa26d38e4",
+      "name": "primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.017407733947,
+        "lon": 80.043090702965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Lalbarra",
+      "habitation": "Jam",
+      "address": "jam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21953e2732373ac0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.708528022281,
+        "lon": 80.233891066163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Kirnapur",
+      "habitation": "Saleteka",
+      "address": "saleteka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26ff5ac3d75d09ad",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.63634564,
+        "lon": 79.83827933
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Khairlanji",
+      "habitation": "Miragpur",
+      "address": "miragpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93358948e77198f9",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.203110151106,
+        "lon": 80.46127007874
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Paraswara",
+      "habitation": "Majgaon M",
+      "address": "majgaon m",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb6b269d3fb6245e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.555810500867,
+        "lon": 80.406621890142
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Lanji",
+      "habitation": "Bhanegaon",
+      "address": "bhanegaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f42618882df71f3b",
+      "name": "primary health center dongarmali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.63536468,
+        "lon": 80.1072323
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Waraseoni",
+      "habitation": "Dongarmali",
+      "address": "dongarmali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/728c555e05ecdacc",
+      "name": "primary health center jhaliwara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.738243,
+        "lon": 80.01712409
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Waraseoni",
+      "habitation": "Jhaliwara",
+      "address": "jhaliwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b97276170033abfc",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.530954469926,
+        "lon": 79.901749687269
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Khairlanji",
+      "habitation": "Mowad",
+      "address": "mowad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb44b6ede152c888",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.569672408513,
+        "lon": 79.589422959834
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Katangi",
+      "habitation": "Goreghat",
+      "address": "goreghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb4ba2d0a9f6bc85",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.730827698484,
+        "lon": 79.728967901319
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Katangi",
+      "habitation": "Mahaduli",
+      "address": "mahaduli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b147553c8cad2cf",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.136031361296,
+        "lon": 80.124799674376
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Balaghat",
+      "habitation": "Lamta",
+      "address": "Lamta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bf094467e085741",
+      "name": "Primary Health Centre Chngotola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.228337028063,
+        "lon": 80.128175653517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Balaghat",
+      "habitation": "Changotola",
+      "address": "Primary Health Centre Chngotola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a02bc1f4929f9252",
+      "name": "Primary Health Centre Hatta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.727691666666,
+        "lon": 80.271954999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Balaghat",
+      "habitation": "Hatta",
+      "address": "Primary Health Centre Hatta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/902c32df6f2bca63",
+      "name": "Primary Health Centre Sirpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.796428333333,
+        "lon": 79.880831666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Katangi",
+      "habitation": "Sirpur",
+      "address": "Primary Health Centre Sirpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b7b9f1e6154bbc6",
+      "name": "primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.79546842,
+        "lon": 79.96057072
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Waraseoni",
+      "habitation": "Budbuda",
+      "address": "budbuda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/007991b7543c85d2",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.087041299788,
+        "lon": 80.592576247067
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Birwa",
+      "address": "near panchayat building",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ab9857852aa1992",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.869202576174,
+        "lon": 80.640138432053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Pathri",
+      "address": "near aganwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b7d894c99a7e9dd",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.008579250599,
+        "lon": 80.544070950031
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Parsatola",
+      "address": "near panchayat bhawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38b732e4b66f8a2e",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.101608633249,
+        "lon": 80.979759146366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Patwa F V",
+      "address": "near forest chouki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b29a48aead096ff",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.306449836774,
+        "lon": 80.799312252382
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Alna",
+      "address": "near veterinary hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51d407c8409827a6",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.265544417015,
+        "lon": 80.794205647907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Kukarra",
+      "address": "motinala road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63799415a5e9d5c8",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.867614607845,
+        "lon": 80.495695342024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Bithli",
+      "address": "near panchayat building",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71a9dc8c07526ef0",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.950116455662,
+        "lon": 80.459783204194
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Sonpuri",
+      "address": "near middle school",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72ce74c1d845786b",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.620108470501,
+        "lon": 80.434379303009
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Kirnapur",
+      "habitation": "Kinhi",
+      "address": "near panchayat bhawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e93aec5bcf68843",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.937826295887,
+        "lon": 80.646629871348
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Kandai",
+      "address": "near vetenary hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ed12a25b27c3720",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.066546105959,
+        "lon": 80.555786075892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Pipariya",
+      "address": "near high school",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/beac4ecbd3464dc1",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.889861809753,
+        "lon": 80.487567174586
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Lud",
+      "address": "nearprimaryschool",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cde3a4cbccfac0b8",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.159393479993,
+        "lon": 80.600127585917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Mowala",
+      "address": "supkhar kareli road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc2d7444d8a478e4",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.376114835274,
+        "lon": 80.838974761007
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Pandutola",
+      "address": "near panchayat bhawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0b8f3569eb5d4a6",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.261395130855,
+        "lon": 80.756171739363
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Kugaon",
+      "address": "near themraj choudhari house",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1f2fcea3c54deb3",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.234537672973,
+        "lon": 80.861264822428
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Samariya F V",
+      "address": "near panchayat building",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc3baa565fd11d40",
+      "name": "sub phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.130047014442,
+        "lon": 80.630784072358
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Bamhani",
+      "address": "near durpad singh house",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb01a313faaa3874",
+      "name": "sub phc latari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.871621116902,
+        "lon": 80.551532412122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Baihar",
+      "habitation": "Latri",
+      "address": "near panchayat building",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bfa566f380c4a87",
+      "name": "Sub PRIMARY Helth Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.68331582,
+        "lon": 80.59441753
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Balaghat",
+      "block": "Birsa",
+      "habitation": "Dadkasa",
+      "address": "Dadekasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

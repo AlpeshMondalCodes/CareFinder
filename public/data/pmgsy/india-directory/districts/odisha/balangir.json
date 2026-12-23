@@ -1,0 +1,1406 @@
+{
+  "state": "Odisha",
+  "district": "Balangir",
+  "records": [
+    {
+      "id": "pmgsy/376529b02460bac1",
+      "name": "Ayurbedic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.506352313038,
+        "lon": 83.56169061404
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Deogaon",
+      "habitation": "Goudgoth GP",
+      "address": "Goudgoth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5b0f4c4d65fe908",
+      "name": "Ayurbedic Dispensary Karuajhar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.545867064993,
+        "lon": 83.339334343406
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Deogaon",
+      "habitation": "Karuajhar",
+      "address": "Karuajhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d85375b575be38b2",
+      "name": "beaded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.232135508165,
+        "lon": 83.077822646736
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Titilagarh",
+      "habitation": "Kholan",
+      "address": "kholan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed28b0f9e2a6431f",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.7173327,
+        "lon": 83.29080917
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Chudapali",
+      "address": "Chudapali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/adc51e2a387c4a1c",
+      "name": "C H C Ghasian",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.810363302007,
+        "lon": 83.181346161291
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Patnagarh",
+      "habitation": "Ghasian",
+      "address": "Ghasian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1679f9f1caae579",
+      "name": "Central Health Mission",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.23223921,
+        "lon": 83.07792125
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Titilagarh",
+      "habitation": "Kholan",
+      "address": "Kholan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d037984edfeeacb",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.791916666667,
+        "lon": 83.583801666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Jamgaon",
+      "address": "Jamgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ddde5c9755546f2",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.853819907643,
+        "lon": 83.511790540069
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Loisinga",
+      "habitation": "Loisingha",
+      "address": "Loisingha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef687363c0d2dab5",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.503181954067,
+        "lon": 82.804622453974
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Tureikela",
+      "habitation": "Turekela",
+      "address": "Tureikela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76e0d04bc95433ae",
+      "name": "CHC Chudapali",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.71780643,
+        "lon": 83.29338692
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Chudapali",
+      "address": "Chudapali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f204f3657db0a61",
+      "name": "CHC Deogaon",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.546711778676,
+        "lon": 83.43276212654
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Deogaon",
+      "habitation": "Deogaon",
+      "address": "Deogaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d99ea619fdd4f62",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.71763494,
+        "lon": 83.29082682
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Chudapali",
+      "address": "Chudapali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1832524a0c2601bd",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.58897009,
+        "lon": 82.97050057
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Belpara",
+      "habitation": "Belpada",
+      "address": "Belpada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa3947b8c614fa1a",
+      "name": "Community Health Center Saintala",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.44532938,
+        "lon": 83.34453043
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Saintala",
+      "address": "Saintala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81934008b6e8915c",
+      "name": "coommunity health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.752875348553,
+        "lon": 82.862217435613
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Khaprakhol",
+      "habitation": "Khaparakhol",
+      "address": "Khaprakhol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f92817538a9bbcdc",
+      "name": "Govt Ayurvedic Dispendary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.653436666667,
+        "lon": 83.583341666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Daspur",
+      "address": "Daspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5da53dbeb3822a18",
+      "name": "Govt Ayurvedic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.717758333333,
+        "lon": 83.570125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Mehermunda",
+      "address": "Mehermunds",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/721e29f96b229b1d",
+      "name": "Govt Ayurvedic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.78263,
+        "lon": 83.492963333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Chhatamakhana",
+      "address": "Chhatamakhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bf8a8e662082cf7",
+      "name": "Govt Ayurvedic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.832891666667,
+        "lon": 83.556343333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Piparda",
+      "address": "Raximunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3716564a12ba674",
+      "name": "Govt Homoeopathic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.633341666667,
+        "lon": 83.52415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Atagaon",
+      "address": "Atgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3adba0796cdd863",
+      "name": "Govt Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.7179259,
+        "lon": 82.93976087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Belpara",
+      "habitation": "Gambhari",
+      "address": "Gambhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6852bfc17949eb6",
+      "name": "P H C Bhainsa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.707063260488,
+        "lon": 83.209581775591
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Patnagarh",
+      "habitation": "Bhainsa",
+      "address": "Bhainsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/775aa308c47757c8",
+      "name": "P H C Solbandh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.728820879012,
+        "lon": 83.066196413711
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Patnagarh",
+      "habitation": "Solbandh",
+      "address": "solbandh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b270974410b34a99",
+      "name": "P H C Tamia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.786016513593,
+        "lon": 83.226375589147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Patnagarh",
+      "habitation": "Tamia",
+      "address": "Tamia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0865e77eef3b8db3",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.457821795717,
+        "lon": 83.4135493543
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Budabahal",
+      "address": "budhabahal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24b25db0b6f4fc5a",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.369718354195,
+        "lon": 83.37072327733
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Ghunsar",
+      "address": "ghunsar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c45f2835b599bc79",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.509574396812,
+        "lon": 82.736138685025
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Tureikela",
+      "habitation": "Badadakla",
+      "address": "Badadakla phc",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43ab6553d2148415",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.27574647,
+        "lon": 83.13126613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Titilagarh",
+      "habitation": "Bhatipara",
+      "address": "Bhatipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4772a9092b45f92e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.452921666667,
+        "lon": 83.049951666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Muribahal",
+      "habitation": "Gudighat GP",
+      "address": "gudighat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c10fa08b9e14631",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.956365218423,
+        "lon": 83.531794066942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Agalpur",
+      "habitation": "Salebhata",
+      "address": "Salebhata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bef9d28a22c563e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.875508207828,
+        "lon": 83.368758391589
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Loisinga",
+      "habitation": "Badimunda",
+      "address": "Badimunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/752429fe1566cb6e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.995374647732,
+        "lon": 83.429554300285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Agalpur",
+      "habitation": "Roth",
+      "address": "Roth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90e994b7b7b24272",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.849249926396,
+        "lon": 83.416070714593
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Loisinga",
+      "habitation": "Kusanga",
+      "address": "Kusang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93cbd432513cea03",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.916720383154,
+        "lon": 83.541528926982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Agalpur",
+      "habitation": "Bendra",
+      "address": "Bendra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5ba35ef2a6e1a61",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.799968820065,
+        "lon": 83.406252404675
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Loisinga",
+      "habitation": "Kusmel",
+      "address": "Kusmel",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffe3cbe892821dba",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.19004399,
+        "lon": 82.95690237
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Titilagarh",
+      "habitation": "Kursud",
+      "address": "Kursud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ccf53a24079200c",
+      "name": "PHC Arjunpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.546400967747,
+        "lon": 83.566374186401
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Deogaon",
+      "habitation": "Arjunpur GP",
+      "address": "Arjunpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85c20eb4606c2a63",
+      "name": "Phc Ayurbedic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.319191529416,
+        "lon": 83.308332497254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Belgaon",
+      "address": "belgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc21f2f7729e41f1",
+      "name": "PHC Bandhapada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.597454757881,
+        "lon": 83.272285356684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Deogaon",
+      "habitation": "Bandhapara A",
+      "address": "Bandhapada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d9503e7fb429084",
+      "name": "phc chulifunka",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.29774371,
+        "lon": 82.88589982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bangomunda",
+      "habitation": "Chulifunka",
+      "address": "Chulifunka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8728df4dcc943a86",
+      "name": "PHC Ramachandrapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.63377016169,
+        "lon": 83.218158995102
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Deogaon",
+      "habitation": "Ramchandrapur",
+      "address": "Ramachandrapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fb87401f82ae7e5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.281223621333,
+        "lon": 83.261619556747
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Titilagarh",
+      "habitation": "Bijepur",
+      "address": "bijepur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95b69a62ac55bd48",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.35928606987,
+        "lon": 82.85888671875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bangomunda",
+      "habitation": "Belpada",
+      "address": "belpada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfc9dc3b5defe405",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.213291266933,
+        "lon": 83.205240035833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Titilagarh",
+      "habitation": "Luthurbandh",
+      "address": "Lutherbandha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02da1c4cfbaa418e",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.73936067,
+        "lon": 83.26107728
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Bhundimuhan",
+      "address": "Bhundimuhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1151ab8f2717a72a",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.77380849,
+        "lon": 83.44259449
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Chandanbhati",
+      "address": "Chandanbhati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cfb0c49c13be345",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.73187711,
+        "lon": 83.39030096
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Jhankarpali",
+      "address": "Jhankarpali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6bdeefef6c5ab664",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.61146405,
+        "lon": 83.07174066
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Belpara",
+      "habitation": "Khalipathar",
+      "address": "Khalipathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ae9be62388232b4",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.66741393,
+        "lon": 83.48922059
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Khujenpali",
+      "address": "Khujenpali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/974077be92195888",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.67912461,
+        "lon": 83.33630456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Sibtala",
+      "address": "Sibatala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6b25a7ab32e43c3",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.69055712,
+        "lon": 83.36773414
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Bargaon",
+      "address": "Bargaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c78f8e48bee0c896",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.62055559,
+        "lon": 83.36415665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Kudasingha",
+      "address": "Kudasingha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3ebd537be768bd9",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.83504592,
+        "lon": 83.46639979
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Manhira",
+      "address": "Manhira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e4fd7390a352671",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.59936939,
+        "lon": 83.32707638
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Bolangir",
+      "habitation": "Bhutiarbahal",
+      "address": "Bhutiarbahal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b682f0f258dc859",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.36952381,
+        "lon": 83.37042383
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Ghunsar",
+      "address": "Ghunsar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f4f709c9e4973c0",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.56737887,
+        "lon": 83.02189497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Belpara",
+      "habitation": "Mandal",
+      "address": "Mandal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f71a47f80096cc99",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.50215487,
+        "lon": 83.12887814
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Tikrapada",
+      "address": "Tikrapada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fde3b0759a4f8669",
+      "name": "PRIMARY HEALTH CENTER BELGAON",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.31313421,
+        "lon": 83.31396283
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Belgaon",
+      "address": "Belgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a2f7208a9b5f98e",
+      "name": "Primary Health center Lebda GP",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.264276666667,
+        "lon": 83.02783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Muribahal",
+      "habitation": "Lebda GP",
+      "address": "lebda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f699cdfeda18aaeb",
+      "name": "PRIMARY HEALTH CENTER NEW SULEKELA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.52577334,
+        "lon": 83.03568618
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Belpara",
+      "habitation": "Sulekela",
+      "address": "Sulekela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b5b5fff9e98caba",
+      "name": "primary Health center patrapali GP",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.365698333333,
+        "lon": 82.952431666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Muribahal",
+      "habitation": "Patrapali GP",
+      "address": "patrapali GP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54c05e3fedf82991",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.845803706907,
+        "lon": 82.865120843053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Khaprakhol",
+      "habitation": "Nandupalla",
+      "address": "Nandupala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/089fb7326dd430b5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.27571026,
+        "lon": 83.13122942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Titilagarh",
+      "habitation": "Bhatipara",
+      "address": "Bhatipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3213081902ee4e1e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.615031666667,
+        "lon": 83.554378333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Mahimunda",
+      "address": "Mahimunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3d5b424b2ade388",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.718151666667,
+        "lon": 83.54167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Malmunda",
+      "address": "Malamunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e4617f23eba282e",
+      "name": "Primary Health Cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.767285,
+        "lon": 83.64414
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Puintala",
+      "habitation": "Thelkomunda",
+      "address": "Thelkomunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a4619527ad9a702",
+      "name": "primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.623233416118,
+        "lon": 82.764627272263
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Khaprakhol",
+      "habitation": "Lathor",
+      "address": "Lathore",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28a4519ef0f45520",
+      "name": "primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.830222126096,
+        "lon": 83.047295054421
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Khaprakhol",
+      "habitation": "Luhaisngha",
+      "address": "luhaisngha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd72cd132ff67de3",
+      "name": "primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.802551158704,
+        "lon": 82.935251975432
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Khaprakhol",
+      "habitation": "Dhandamunda",
+      "address": "dhandamuda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6bb1c67f278b7a6c",
+      "name": "Warehouse",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.44521428179,
+        "lon": 83.345199208707
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Balangir",
+      "block": "Saintala",
+      "habitation": "Saintala",
+      "address": "Saintala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

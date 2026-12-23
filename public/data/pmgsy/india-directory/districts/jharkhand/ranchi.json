@@ -1,0 +1,2526 @@
+{
+  "state": "Jharkhand",
+  "district": "Ranchi",
+  "records": [
+    {
+      "id": "pmgsy/ea4466f1ed4ff593",
+      "name": "ADITIONAL HEALTH CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.41367824,
+        "lon": 84.91121298
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Bayasi",
+      "address": "BAYASI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7828c4c8bd3d24a",
+      "name": "BEDDED HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.53287929669,
+        "lon": 85.499450331553
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Dunde",
+      "address": "DUNDE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c72c4b45257970a6",
+      "name": "BHARAT MATA HOSPITAL SINGHPUR",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.377298333333,
+        "lon": 85.851244999999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Silli",
+      "habitation": "Singpur",
+      "address": "SINGHPUR MURI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e410be639e4ba1c",
+      "name": "CHC CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.49404040724,
+        "lon": 85.524125732481
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Pancha",
+      "address": "PANCHA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe03c6ecd0d7fa22",
+      "name": "CHC Chandaghasi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.286508400317,
+        "lon": 85.348387236811
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Chandaghashi",
+      "address": "Chandaghasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4aec98a38759cb1",
+      "name": "CHC KANKE NORTH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.43471692,
+        "lon": 85.31784932
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Kanke",
+      "address": "KANKE NORTH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c907b5dc22f77821",
+      "name": "CHC Maheshpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.43220104,
+        "lon": 85.51768957
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Maheshpur",
+      "address": "Maheshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/096a00a11a3dc9c0",
+      "name": "CHC PITHORIYA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.51891267,
+        "lon": 85.30001964
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Pithoriya",
+      "address": "PITHORIYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ead2f99695fcca2",
+      "name": "CIP KANKE NORTH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.43481486,
+        "lon": 85.32569311
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Kanke",
+      "address": "KANKE NORTH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0264f9d28dbf95a7",
+      "name": "community sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.603372778744,
+        "lon": 85.210559573025
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Burmu",
+      "habitation": "Chaingara",
+      "address": "chaingara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63feda550275705f",
+      "name": "health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.486819649115,
+        "lon": 85.113355144858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Karge",
+      "address": "karage",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73a85b181ebe43c7",
+      "name": "health sub center karkara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.437902736478,
+        "lon": 85.105050271377
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Karkara",
+      "address": "karakara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb745df9d8308ef9",
+      "name": "health sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.54390070308,
+        "lon": 85.215785522014
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Burmu",
+      "habitation": "Hesalpiri",
+      "address": "jesalpiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc751c643601c217",
+      "name": "HEALTH SUB CENTRE BARGARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.469126750715,
+        "lon": 85.146805141121
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Bargari",
+      "address": "BARGARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7f6f167bbaa4f85",
+      "name": "HEALTH SUB CENTRE BISHAHA KHATANGA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.391502280719,
+        "lon": 85.021764412522
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Bishakhatanga",
+      "address": "BISHAHA KHANTAGA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb0699166592ca7b",
+      "name": "HEALTH SUB CENTRE CHARKI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.41203618329,
+        "lon": 84.969163360074
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Charki",
+      "address": "CHARAKI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/344723f4e6f205bf",
+      "name": "HEALTH SUB CENTRE CHUND",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.471875973045,
+        "lon": 85.161734148859
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Chund",
+      "address": "CHUND",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f63089ae07a6c5df",
+      "name": "HEALTH SUB CENTRE JHINJHARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.371497904881,
+        "lon": 85.111190099269
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Jhinjhri",
+      "address": "JHINJHARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5caf02b8dd3f8691",
+      "name": "HEALTH SUB CENTRE KAIMBO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.439183952286,
+        "lon": 85.019739093258
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Kaimbo",
+      "address": "KAIMBO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d81baabecf3661f4",
+      "name": "HEALTH SUB CENTRE MAHUAJARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.415784067474,
+        "lon": 85.043826503679
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Mahuwajari",
+      "address": "MAHUAJARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/599111e846d3fe3d",
+      "name": "HEALTH SUB CENTRE MALATI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.472649832256,
+        "lon": 85.076849525794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Malti",
+      "address": "MALATI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dcd326b6d3237a2e",
+      "name": "HEALTH SUB CENTRE MANDRO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.424418182112,
+        "lon": 84.979554237797
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Mandro",
+      "address": "MANDRO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac69b518f3bccbaa",
+      "name": "HEALTH SUB CENTRE SURSA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.433484006673,
+        "lon": 85.126456394791
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Sursa",
+      "address": "SURSA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88d20e4bc5d4d579",
+      "name": "HEALTH SUB CENTRE UCHARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.395135039463,
+        "lon": 85.098824445158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Uchri",
+      "address": "UCHARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e0ae5f2fd76e0a3",
+      "name": "HIGH SCHOOL SAKARA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.372891396284,
+        "lon": 85.050476370379
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Sakra",
+      "address": "SAKARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1715219d14f00dc0",
+      "name": "HIGH SCHOOL TANGARBASLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.37745194789,
+        "lon": 85.064497366547
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Tangarbasli",
+      "address": "TANGARBASLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0801058a8b0d02e",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.30353276,
+        "lon": 85.01454818
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Bero",
+      "address": "bero",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04939c1f13bc6a4d",
+      "name": "KHIJRI NAYATOLI HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.331813197837,
+        "lon": 85.363701409194
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Khijri",
+      "address": "KHIJRI NAYATOLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b10c5a8f0ec378c",
+      "name": "MAA KALAWATI HOSPITAL SIDROLL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.30291396,
+        "lon": 85.39743505
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Sidroll",
+      "address": "MAA KALAWATI HOSPITAL SIDROLL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9792f2a761768aca",
+      "name": "MATRICHHAYA HOSPITAL SINGPUR",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.377051666666,
+        "lon": 85.857191666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Silli",
+      "habitation": "Singpur",
+      "address": "SINGPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67f118dfbc691301",
+      "name": "Narayan Soso Hospital Angara",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.40955251,
+        "lon": 85.50692026
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Angara",
+      "address": "Angara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e699ce17ff306e3b",
+      "name": "PANCHAYAT BHAWAN MANHA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.49313063,
+        "lon": 85.2625602
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Manha",
+      "address": "MANHA MALSIRING",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5261f2b5d7a4d0cc",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.36099633,
+        "lon": 85.03566515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Chachkopi",
+      "address": "chachkopi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4da101343966635f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.52549395,
+        "lon": 84.95993501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Khuntitola",
+      "address": "KHUNTITOLA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92db2b6e7da70b86",
+      "name": "PHC ANANDI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.480893517844,
+        "lon": 85.491607552394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Anandi",
+      "address": "ANANDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc4a1e0e2e26982d",
+      "name": "PHC Bandhua",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.198446170377,
+        "lon": 85.38922666117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Bandhua",
+      "address": "Bandhua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7358262168cd1eb",
+      "name": "PHC Baram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.342084572982,
+        "lon": 85.40466220787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Baram",
+      "address": "Baram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f59a96660d83139",
+      "name": "PHC BARHU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.47696511,
+        "lon": 85.31122613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Badhu",
+      "address": "BARHU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/516187e341d45d05",
+      "name": "PHC Barwadag",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.359036591806,
+        "lon": 85.696124886114
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Barwadag",
+      "address": "Barwadag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81a48efccb3670b3",
+      "name": "PHC Berwari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.403489995508,
+        "lon": 85.48854131914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Berwari",
+      "address": "Berwari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e912d4fef374e658",
+      "name": "PHC Bisa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.421832780107,
+        "lon": 85.578176890181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Bisa",
+      "address": "Bisa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32eafd0da7c0d470",
+      "name": "PHC BOREYA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.43183741,
+        "lon": 85.35435624
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Boreya",
+      "address": "BOREYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e51d1925a4fb6042",
+      "name": "PHC CHAKLA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.463253006339,
+        "lon": 85.472056092694
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Chakla",
+      "address": "CHAKLA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4b04f7485958dcd",
+      "name": "PHC CHAMA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.59346172,
+        "lon": 85.01485131
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Chama",
+      "address": "VILL CHAMA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb97199fa2326745",
+      "name": "PHC CHANDRA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.515079948119,
+        "lon": 85.368994306772
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Chandra",
+      "address": "CHANDRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39be4a95e7e2ef54",
+      "name": "PHC CHANGANI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.347729383967,
+        "lon": 85.28360643424
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Changani",
+      "address": "CHANGANI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a12a46af43812f94",
+      "name": "PHC CHAPADIH",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.48264263,
+        "lon": 84.95933635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Chapadih",
+      "address": "CHAPADIH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/392deeea3ad040e8",
+      "name": "PHC CHARU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.495170371606,
+        "lon": 85.56650346145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Charu",
+      "address": "CHARU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bde04fdfbe13d04",
+      "name": "PHC Childag",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.411265554347,
+        "lon": 85.489480291913
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Childag",
+      "address": "Childag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c5fad65bc7f1c02",
+      "name": "PHC CHORIA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.50145238,
+        "lon": 85.06378924
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Choriya",
+      "address": "CHORIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b33e678076f5f28f",
+      "name": "PHC CHUTTU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.43949112,
+        "lon": 85.41280426
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Chuttu",
+      "address": "CHUTTU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dd6ad5c4aead8e5",
+      "name": "PHC DUBALIYA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.46089293,
+        "lon": 85.38587558
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Dubaliya Alias Dubaliya",
+      "address": "DUBALIYA CHANDWE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/779aa606226d168b",
+      "name": "PHC Dumartoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35319183,
+        "lon": 85.48784374
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Dumertoli",
+      "address": "Dumartoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b11f38911a1802b0",
+      "name": "PHC GAGARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.496368522755,
+        "lon": 85.452506477013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "GAGARI",
+      "address": "GAGARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7017f9225aaaddd6",
+      "name": "PHC GAGI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.46981781,
+        "lon": 85.26449496
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Gagi",
+      "address": "GAGI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4798486236e3816b",
+      "name": "PHC Getalsud",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.44401671,
+        "lon": 85.54949391
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Getalsud",
+      "address": "Getalsud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64f635230410dcef",
+      "name": "PHC Ghorlata",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.355018070092,
+        "lon": 85.534531973274
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Tilaiya jara",
+      "address": "Ghorlata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e5e715ca09694be",
+      "name": "PHC GUNDU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.240834794741,
+        "lon": 85.299848490149
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Gundu",
+      "address": "GUNDU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47d401c883811792",
+      "name": "PHC Guridih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.36359384119,
+        "lon": 85.615094830636
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Guridih",
+      "address": "Guridih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc02a30e4c2bff96",
+      "name": "PHC GUTUWA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.49819226,
+        "lon": 85.0524277
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Gutuwa",
+      "address": "GUTUWA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/96fe26cc39c4a433",
+      "name": "PHC Hahap",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.240098451668,
+        "lon": 85.42532385221
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Hahap",
+      "address": "Hahap",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac73be20650bd3ae",
+      "name": "PHC HARDAG KADAM TOLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21103830791,
+        "lon": 85.305093964761
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Hardag",
+      "address": "HARDAG KADAM TOLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82fa5201b24b8abe",
+      "name": "PHC HARHAP",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.312344865154,
+        "lon": 85.487926919757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Harhap",
+      "address": "HARHAP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b43e70c4ce298653",
+      "name": "PHC Hesal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.402727746648,
+        "lon": 85.467642880962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Hesal",
+      "address": "Hesal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18eec343d762cd4a",
+      "name": "PHC HOCHAR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.45937656,
+        "lon": 85.32830627
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Hochar",
+      "address": "HOCHAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1162e671f987296",
+      "name": "PHC Hundru",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.44919586,
+        "lon": 85.66415333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Hundu",
+      "address": "Hundru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0be89d2eb214958a",
+      "name": "PHC HURHURI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.43586745,
+        "lon": 84.95234983
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Hurhuri",
+      "address": "HURHURI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05ed5a9748720972",
+      "name": "PHC ICHAPIRI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.499246239662,
+        "lon": 85.27593255043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Ichapiri",
+      "address": "ICHAPIRI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0eeb8f2b0ca891ed",
+      "name": "PHC ITKI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.339754673652,
+        "lon": 85.116158640012
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Itki",
+      "address": "ITKI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22c7c0fd3d8f5473",
+      "name": "PHC JAMCHUNWA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.255334822081,
+        "lon": 85.455791691725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Jamchunwa",
+      "address": "JAMCHUNWA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95a1dcff40930d5f",
+      "name": "PHC JIDDU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.521229792386,
+        "lon": 85.493142362684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Jiddu",
+      "address": "JIDDU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ad99e3252ecfcd6",
+      "name": "PHC KAKARIA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.162574316374,
+        "lon": 85.027398979291
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Lapung",
+      "habitation": "Kakaria",
+      "address": "KAKARIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e21ceff7314a33e",
+      "name": "PHC KARKARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.38855966,
+        "lon": 84.93274579
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Karkari",
+      "address": "KARKARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77d261b3fe67beb9",
+      "name": "PHC Kashidih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.361944283919,
+        "lon": 85.641500181027
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Kasidih",
+      "address": "Kashidih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a3450e3cbd34fd0",
+      "name": "PHC KATAMKULLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.486328721046,
+        "lon": 85.214944481849
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Katamkuli",
+      "address": "KATAMKULLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b72a63ab5d02420",
+      "name": "PHC KHARSIDAG",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.264141616042,
+        "lon": 85.364150533378
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Kharsidag",
+      "address": "KHARSIDAG",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f40f0418561886e1",
+      "name": "PHC KHUKHRA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3352023,
+        "lon": 84.91970826
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Khukhra",
+      "address": "KHUKHRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/747e3ec636f9e734",
+      "name": "PHC KOCHRO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.264015911506,
+        "lon": 85.36407904297
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Kochro",
+      "address": "KOCHRO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3faed4b020cb53a",
+      "name": "PHC KOKDORO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.49643518,
+        "lon": 85.31955938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Kokdoro",
+      "address": "KOKDORO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/251cfc2530bf4edd",
+      "name": "PHC KONGE JAIPUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.41166303,
+        "lon": 85.29569184
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Konge",
+      "address": "KONGE JAIPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa7af6e4d8c31395",
+      "name": "PHC KUCHU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.491630693897,
+        "lon": 85.408451864495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Kuchu",
+      "address": "KUCHU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d22208b187d3e217",
+      "name": "PHC KUKAI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.520305017009,
+        "lon": 85.438307784497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Kukai",
+      "address": "KUKAI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f0d320cf78d4aff",
+      "name": "PHC KULLU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.4364391,
+        "lon": 84.9209051
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Kullu",
+      "address": "KULLU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51877d695554228b",
+      "name": "PHC KURUM",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.505804827436,
+        "lon": 85.515878777951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Kurum",
+      "address": "KURUM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9788e79392cbba60",
+      "name": "PHC LUNDRI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.46648655,
+        "lon": 84.99257391
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Lundari",
+      "address": "LUNDRI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d7a5b3f6b5c6c8f",
+      "name": "PHC MACCKLUSKIEGANJ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.653515879996,
+        "lon": 84.953443268314
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Burmu",
+      "habitation": "Lapra",
+      "address": "MACCKLUSKIEGANJ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34afbc0b68011e6f",
+      "name": "PHC MADAI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.41434979,
+        "lon": 84.91625356
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Madai",
+      "address": "MADAI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c878f8c3b308d467",
+      "name": "PHC MANATU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.42611076,
+        "lon": 85.2641048
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Manatu",
+      "address": "MANATU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e40952adc1c603ab",
+      "name": "PHC MASMANO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.51001003,
+        "lon": 84.98630668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Massmano",
+      "address": "MASMANO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d0b8f18bc71012e",
+      "name": "PHC MURTO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.45201127,
+        "lon": 84.92843237
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Murto",
+      "address": "MURTO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5153bb7f42a5084",
+      "name": "PHC Nawagarh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.4460994,
+        "lon": 85.60663494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Nawagarh",
+      "address": "Nawagarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c8c9c7e39226b16",
+      "name": "PHC ORMANJHI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.48191963043,
+        "lon": 85.478361546993
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Ormanjhi",
+      "address": "ORMANJHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d8b8602a5943980",
+      "name": "PHC PATRAHATU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.289738333333,
+        "lon": 85.760865
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Silli",
+      "habitation": "Patrahutu",
+      "address": "PATRAHATU SILLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fd0259cb341e83d",
+      "name": "PHC PATRATOLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.32069471817,
+        "lon": 85.37907765732
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Patradih",
+      "address": "PATRATOLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bbf41301bc383a2",
+      "name": "PHC PATRATOLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.36902111,
+        "lon": 84.90164885
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "patra toli",
+      "address": "PATRATOLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a783f9315232a40e",
+      "name": "PHC Phtehpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.280447850144,
+        "lon": 85.512232367387
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Fatehpur",
+      "address": "Phatehpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c63d6228ec97a50a",
+      "name": "PHC PURIO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.32215916,
+        "lon": 85.02842301
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Purio",
+      "address": "PURIO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e32a5e63b6bcb814",
+      "name": "PHC Rajadera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.392190430533,
+        "lon": 85.551932859095
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Rajadera",
+      "address": "Rajadera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60d29663e390a7b3",
+      "name": "PHC RAJAULATU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.297551607166,
+        "lon": 85.420059298807
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Rajaulatu",
+      "address": "RAJAULATU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24aade135b4511de",
+      "name": "PHC RANGAMATI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.300473333333,
+        "lon": 85.709686666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Silli",
+      "habitation": "Rangamati",
+      "address": "RANGAMATI SILLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3349be61f971e3cb",
+      "name": "PHC RARHA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.54815086,
+        "lon": 85.29852816
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Rarha",
+      "address": "RARHA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5871ded44038589f",
+      "name": "PHC SADAMA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.514083423651,
+        "lon": 85.388951282948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Sadma",
+      "address": "SADAMA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20ac78962d307c4f",
+      "name": "PHC SALDIRI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.476632577367,
+        "lon": 85.456506656482
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Saldiri",
+      "address": "SALDIRI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e782af5d18044515",
+      "name": "PHC Sarbal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.256353234037,
+        "lon": 85.406367513755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Sarbal",
+      "address": "Sarbal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd03b07503ed4a1e",
+      "name": "PHC SATKANADU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.48546275,
+        "lon": 85.34155268
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Sat Kanadu",
+      "address": "SATKANADU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/828bd862312e4ca5",
+      "name": "PHC SITHIYO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.278023805083,
+        "lon": 85.268322306173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Sithiyo",
+      "address": "SITHIYO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/792cf56358a26672",
+      "name": "PHC SUKURHUTU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.44564686,
+        "lon": 85.29462163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Sukurhutu",
+      "address": "SUKURHUTU NORTH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4efbc08f4e067457",
+      "name": "PHC TALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.52851432,
+        "lon": 85.00021587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Tala",
+      "address": "TALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd8658cde33eaab4",
+      "name": "PHC TANGAR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.48079254,
+        "lon": 85.02829457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Chanho",
+      "habitation": "Tangar",
+      "address": "TANGAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3dda15131f8e9c63",
+      "name": "PHC TUTIHARA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.278602085407,
+        "lon": 85.480820043134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Tutihara",
+      "address": "TUTIHARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf33927943bcb00f",
+      "name": "PHC TUTLO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.38805016,
+        "lon": 84.98035515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Tutlo",
+      "address": "TUTLO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37a18b12309b85aa",
+      "name": "PHC UKRID",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.50469565019,
+        "lon": 85.490338951349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Ormanjhi",
+      "habitation": "Ukrid",
+      "address": "UKRID",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa672ae9f1cd05fe",
+      "name": "PHC UPPARDAHU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.239572423544,
+        "lon": 85.262738715291
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Uppardahu",
+      "address": "UPPARDHAU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe77674f4cd7f293",
+      "name": "PHC URUGUTTU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.51978593,
+        "lon": 85.22524699
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Uruguttu",
+      "address": "URUGUTTU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76701b21823a4a8c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.315298333764,
+        "lon": 84.949191799387
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Bero",
+      "habitation": "Tuko",
+      "address": "bero",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bb0ef9a455e7922",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.673664089292,
+        "lon": 85.058028884232
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Burmu",
+      "habitation": "Rai basti",
+      "address": "ray",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19648d51fb41ed70",
+      "name": "primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.602525158785,
+        "lon": 85.066219093278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Burmu",
+      "habitation": "Ojhasaram",
+      "address": "ojhasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f996b5fccdc294a",
+      "name": "primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.589618997648,
+        "lon": 85.085256658494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Burmu",
+      "habitation": "Murupiri",
+      "address": "murupiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae59cbfd11ed596a",
+      "name": "primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.621410299093,
+        "lon": 85.160089116544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Burmu",
+      "habitation": "Umedanda",
+      "address": "umedanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c1870da862c7714",
+      "name": "PRIMARY HELTH CENTER CHOTA KAWALI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.32388308,
+        "lon": 85.40078614
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Kawali",
+      "address": "PRIMARY HELTH CENTER CHOTA KAWALI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ee3fcd85f5a5c95",
+      "name": "PRIMARY HELTH CENTER HUWANGHATU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21330753,
+        "lon": 85.4646517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Huwanghatu",
+      "address": "PRIMARY HELTH CENTER HUWANGHATU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/baf0fb16ee5a9d7b",
+      "name": "PRIMARY HELTH CENTER TATI EAST",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3728393,
+        "lon": 85.43907353
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Tati",
+      "address": "PRIMARY HELTH CENTER TATI EAST",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6e28a5ed4d35b45",
+      "name": "REFRAL HOSPITAL MAVDAR",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.463076609186,
+        "lon": 85.090009029954
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Mandar",
+      "habitation": "Mandar",
+      "address": "MANDAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6edcae7e3ca9b4ef",
+      "name": "RINPAS KANKE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.43338768,
+        "lon": 85.31458976
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Kanke",
+      "habitation": "Kanke",
+      "address": "KANKE WEST",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce005861078df20c",
+      "name": "SWARNREKHA NARSING HOME EAST TATI",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.37332605,
+        "lon": 85.43885378
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Namkum",
+      "habitation": "Tati",
+      "address": "SWARNREKHA NARSING HOME EAST TATI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f49213b7fdac950",
+      "name": "TRIBLE WELFARE HOSPITAL JONHA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.37140893,
+        "lon": 85.62987101
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Ranchi",
+      "block": "Angara",
+      "habitation": "Jonha",
+      "address": "TRIBLE WELFARE HOSPITAL JONHA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

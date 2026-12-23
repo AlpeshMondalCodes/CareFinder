@@ -35,6 +35,11 @@ export function queryRadiusForSelection(radiusKm: number): number {
   return radiusKm + 1;
 }
 
+/** Smooth-scroll unless the user asked the OS/browser for reduced motion. */
+export function scrollBehaviorForMotion(prefersReducedMotion: boolean): ScrollBehavior {
+  return prefersReducedMotion ? "auto" : "smooth";
+}
+
 export function shouldRetrySourceSearch(failureCount: number, error: Error): boolean {
   if (error.name === "AbortError") return false;
   const retryAfterMs =

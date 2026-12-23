@@ -1,0 +1,546 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Jabalpur",
+  "records": [
+    {
+      "id": "pmgsy/5bc22dc0a2f45ad0",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.10570756,
+        "lon": 79.9870325
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Bargi Jabalpur",
+      "habitation": "Saliwaragour",
+      "address": "Saliwaragour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25d8f0f91cc18c3c",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.219722928479,
+        "lon": 80.349397128447
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Kundam",
+      "habitation": "Kundam",
+      "address": "kundam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aef714d8d322bc3d",
+      "name": "Eyes hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.10369171,
+        "lon": 79.86849202
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Bargi Jabalpur",
+      "habitation": "Ghunsour",
+      "address": "Ghunsour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36ba6a72cc74cd3b",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.11861697,
+        "lon": 79.82893803
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Bargi Jabalpur",
+      "habitation": "Gopalpur",
+      "address": "Gopalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc4df50de51e159e",
+      "name": "medical college",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.05746236,
+        "lon": 79.8406811
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Bargi Jabalpur",
+      "habitation": "Mukanwara",
+      "address": "Mukanwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32da9d5e8e71cbbe",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.080930674052,
+        "lon": 79.773470369761
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Shahpura Bhitoni",
+      "habitation": "Bhidki",
+      "address": "bhidki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0f955ee95f101d0",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.17185708,
+        "lon": 79.46112602
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Shahpura Bhitoni",
+      "habitation": "Belkheda",
+      "address": "belkheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a26e7456ad28012a",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.052280572091,
+        "lon": 79.639368583674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Shahpura Bhitoni",
+      "habitation": "Chargawr",
+      "address": "chargawar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebcd5c0df07b4e22",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.154380482485,
+        "lon": 79.641603573583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Shahpura Bhitoni",
+      "habitation": "Natwara",
+      "address": "natwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b1d9264bb488d64",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.9984511,
+        "lon": 79.88203794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Bargi Jabalpur",
+      "habitation": "Bargi",
+      "address": "Bargu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e11e42ed03489a9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.280533333333,
+        "lon": 79.862448333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Panagar",
+      "habitation": "Belkhadu",
+      "address": "belkhadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/809da6cc257dc537",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.2834,
+        "lon": 79.950958333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Panagar",
+      "habitation": "Umariya",
+      "address": "umariya choubey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d14b6086024bfac",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.23632885,
+        "lon": 80.0473539
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Panagar",
+      "habitation": "Rithori",
+      "address": "rihtori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4fd5670e62969bc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.288966666666,
+        "lon": 79.916171666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Panagar",
+      "habitation": "Baroda",
+      "address": "baroda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f525c3cad5ff649c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21818198,
+        "lon": 80.07552125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Panagar",
+      "habitation": "Sonpur",
+      "address": "sonpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2125731c46606dd3",
+      "name": "pHC A",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.33217,
+        "lon": 79.96199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Panagar",
+      "habitation": "Singud",
+      "address": "singud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c072b7ca40cf612",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.39259693,
+        "lon": 80.05242168
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Sihora",
+      "habitation": "Gosalpur",
+      "address": "gosalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81d25ad2284898b8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.462095968425,
+        "lon": 80.256791431456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Sihora",
+      "habitation": "Kumhi",
+      "address": "kumhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5aa527f06599706",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.396321372129,
+        "lon": 79.912463603541
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Majholi",
+      "habitation": "Indrana",
+      "address": "indrana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14cf9ea946596d11",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.317276211455,
+        "lon": 80.255678147077
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Kundam",
+      "habitation": "Baghraji",
+      "address": "Baghraji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/790504f46756f57e",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.20983550977,
+        "lon": 80.252003688365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Kundam",
+      "habitation": "Imalai",
+      "address": "imlai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d696a1312a8ba6f5",
+      "name": "primary health centers",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.402364137582,
+        "lon": 80.210899421945
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Sihora",
+      "habitation": "Majhgawan",
+      "address": "majhagawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b72d90369500610",
+      "name": "primary health Centers",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.34222845,
+        "lon": 79.84421106
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Patan",
+      "habitation": "Boriya",
+      "address": "Boriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e98bf3371a0ffe9a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.5392226791,
+        "lon": 79.974302519112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Majholi",
+      "habitation": "Padwar",
+      "address": "padwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fef491f06063d815",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.456407841295,
+        "lon": 79.99525392428
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Majholi",
+      "habitation": "Lamkana",
+      "address": "lamkana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecf5ee0bce16cc08",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.208262058906,
+        "lon": 80.153844980522
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Kundam",
+      "habitation": "Padariya Gan",
+      "address": "padariya Gan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d223aa6c6aeda80",
+      "name": "pvt hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.498055213131,
+        "lon": 80.051755160093
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jabalpur",
+      "block": "Majholi",
+      "habitation": "Darshini",
+      "address": "darshani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

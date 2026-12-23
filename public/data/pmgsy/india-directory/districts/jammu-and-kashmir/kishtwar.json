@@ -1,0 +1,906 @@
+{
+  "state": "Jammu and Kashmir",
+  "district": "Kishtwar",
+  "records": [
+    {
+      "id": "pmgsy/a36213f557172742",
+      "name": "CHC MARWAH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.649317668751,
+        "lon": 75.705351959914
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Marwah",
+      "habitation": "Nopachi",
+      "address": "nowapachi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee76899732807635",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.391501666667,
+        "lon": 75.725418333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Palmar",
+      "habitation": "Palmar Lower",
+      "address": "Suzana palmar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e5cec6db8e1075d",
+      "name": "dispansary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.422766666667,
+        "lon": 75.718338333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Palmar",
+      "habitation": "Patimhal",
+      "address": "patimhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8301651eb46ddf68",
+      "name": "Distt. Hospital kishtwar( Sher e kashmir Memorial)",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.315076455474,
+        "lon": 75.768576487899
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Kishtwar",
+      "habitation": "Kishtwar",
+      "address": "kishtwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc403d0254a63596",
+      "name": "Govt allopathic dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.654038356617,
+        "lon": 75.727084390819
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Marwah",
+      "habitation": "QADERNA",
+      "address": "Qadrana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/901ed14d3e604282",
+      "name": "Govt Primary Health Center Chingam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.48363962,
+        "lon": 75.59483914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Inderwal",
+      "habitation": "CHINGAM",
+      "address": "Chingam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29cf331515329227",
+      "name": "Govt. ISM dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.33613412,
+        "lon": 75.75518475
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Kishtwar",
+      "habitation": "Sangrambhata",
+      "address": "sangrambhatta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98217c344576ba18",
+      "name": "Govt. primary Health Center Chhatroo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.42750865,
+        "lon": 75.61558502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Inderwal",
+      "habitation": "Chhatroo",
+      "address": "Chhatroo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b74d01eab8dc0cb",
+      "name": "Health & wellness",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.23148852,
+        "lon": 75.81987336
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Trigam",
+      "habitation": "Agral",
+      "address": "Agral (sarthal)",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d659b148f6c24106",
+      "name": "Health and wellness center Filler khalwaji",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.34716835,
+        "lon": 75.71487157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Thakraie",
+      "habitation": "Khalwaji",
+      "address": "khalwaji Filler Thakraie",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fe1a6f9cbfea5c9",
+      "name": "HEALTH AND WELLNESS CENTER FILLER MANGTHALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.347001322545,
+        "lon": 75.714817978442
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Thakraie",
+      "habitation": "Mangthala",
+      "address": "MANGTHALA FILLER",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b76ec0740478614a",
+      "name": "Health and wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.26245382,
+        "lon": 75.80546674
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Trigam",
+      "habitation": "Trigam",
+      "address": "Trigam (Galligarh)",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63cf8bf0799ec3c2",
+      "name": "Health and Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.391825,
+        "lon": 75.725526666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Palmar",
+      "habitation": "Suzna",
+      "address": "Suzna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8cf2b40ca134ddf7",
+      "name": "Health and Wellness Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.396523333333,
+        "lon": 75.729736666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Palmar",
+      "habitation": "Razna",
+      "address": "Razna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b55d38eecc418cd6",
+      "name": "HEALTH CENTER DANDNA CHERJI",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.378023333333,
+        "lon": 75.840936666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Nagseni",
+      "habitation": "Dandna",
+      "address": "CHERJI NAGSENI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a692a5db2ce4e41",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.176975,
+        "lon": 75.876721666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Drabshalla",
+      "habitation": "Kukarwas",
+      "address": "kukarwas, chalaso",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4716a63414cec955",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.12702825,
+        "lon": 75.97295156
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Bunjwah",
+      "habitation": "Budher",
+      "address": "budher",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3fd80de98e39858",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.13931132,
+        "lon": 75.95221905
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Bunjwah",
+      "habitation": "Patnazi",
+      "address": "pstnazi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d31f4e81efeec1d8",
+      "name": "health family welfare sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.19465244,
+        "lon": 75.81997562
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Drabshalla",
+      "habitation": "Badhat",
+      "address": "badhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f2a281c9f540df6",
+      "name": "Health Sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.19398638,
+        "lon": 75.83322024
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Drabshalla",
+      "habitation": "Bhugrana",
+      "address": "Bhugrana, Drabshqlla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d3a3e3d99706403",
+      "name": "HEATLH AND WELLNESS CENTRE DOOL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.36736935,
+        "lon": 75.78449282
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Nagseni",
+      "habitation": "Dool",
+      "address": "DOOL KISHTWAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4196fae50f392376",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.477416666667,
+        "lon": 75.829803333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Dachhan",
+      "habitation": "Lopara",
+      "address": "Lopara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4de370cb4e4bee1d",
+      "name": "Hospital Atholi Paddar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.26517035,
+        "lon": 76.16447941
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Paddar",
+      "habitation": "Atholi",
+      "address": "Atholi Paddar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d08c1dfe5009bc7f",
+      "name": "New Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.586523509584,
+        "lon": 75.783960884437
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Marwah",
+      "habitation": "DEHARNA",
+      "address": "Deherna marwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45ee9b387a8f84c5",
+      "name": "paramedical hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.33303415,
+        "lon": 75.7690039
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Kishtwar",
+      "habitation": "Lach Khazana",
+      "address": "Indra nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6b605d17271d74b",
+      "name": "PHC KEROO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.336778333333,
+        "lon": 75.941313333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Nagseni",
+      "habitation": "Keroo",
+      "address": "KEEROO NAGSENI KISHTWAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f23ab36c2a6dd8fb",
+      "name": "PHC nali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.139814673923,
+        "lon": 75.93680229038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Bunjwah",
+      "habitation": "Nali",
+      "address": "nali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90737d87dc0ff686",
+      "name": "pramiaryhealthcenter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.105883333333,
+        "lon": 76.025921666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Bunjwah",
+      "habitation": "Kither",
+      "address": "kither",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06e361a5e06664b7",
+      "name": "Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.86154836,
+        "lon": 75.54142479
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Warwan",
+      "habitation": "AFTEE",
+      "address": "Aftee",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ef61bbd95b8e22f",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.22503658,
+        "lon": 75.8349532
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Drabshalla",
+      "habitation": "Ladsa",
+      "address": "Ladsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9eafee85466a6d5",
+      "name": "Primary Health Center Tagood",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.43471289,
+        "lon": 75.70686075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Mughalmaidan",
+      "habitation": "TAGOOD BALA",
+      "address": "Tagood",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56ca18bb9f998d78",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.94833942,
+        "lon": 75.51776858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Warwan",
+      "habitation": "SUKHNAI",
+      "address": "Sukhnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9417aaf673446d07",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.9301464,
+        "lon": 75.53116029
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Warwan",
+      "habitation": "Rakenwas",
+      "address": "Rikanwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aede581f1a7fe376",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.91523845,
+        "lon": 75.52484792
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Warwan",
+      "habitation": "Gumri",
+      "address": "Gumari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1eac2dd2d0727ba3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.139786666667,
+        "lon": 75.936798333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Bunjwah",
+      "habitation": "Nali",
+      "address": "Nali Bunjawah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48274a88f741d4e1",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.16924882,
+        "lon": 76.34796074
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Paddar",
+      "habitation": "Chug",
+      "address": "Chug Paddar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/861619a0339b7f80",
+      "name": "Primary Health Centre a",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.26195215,
+        "lon": 76.26336144
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Paddar",
+      "habitation": "Kaban",
+      "address": "Dupanni Kaban Paddar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e2ed9b5e534920f",
+      "name": "Primary Health Centre Cheto",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.17551677,
+        "lon": 76.22607481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Paddar",
+      "habitation": "Cheto",
+      "address": "Cheto Paddar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff8fbf725d0d76d9",
+      "name": "PRIMARY HEALTH CENTRE KEERU KISHTWAR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.33776311,
+        "lon": 75.94130749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Nagseni",
+      "habitation": "Piyas",
+      "address": "KEERU PIYAS KISHTWAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39ec321d95f97a8e",
+      "name": "Primer Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.489731666667,
+        "lon": 75.85375
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Dachhan",
+      "habitation": "Lohrna",
+      "address": "suid",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e4f394c82961279",
+      "name": "sub center hanzal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.56786577031,
+        "lon": 75.786184687167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Marwah",
+      "habitation": "HANZAL",
+      "address": "Hanzal marwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa59473d9dc66ed2",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.89891613,
+        "lon": 75.5140492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Warwan",
+      "habitation": "Margi",
+      "address": "Margi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b6b1afd4865a67c",
+      "name": "sub centre Ranie",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.658563955687,
+        "lon": 75.792253687978
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Marwah",
+      "habitation": "Rinaie",
+      "address": "Anger marwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f1fee85ba3d7f4a",
+      "name": "sub centre tiller",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.593213651329,
+        "lon": 75.734285116196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Marwah",
+      "habitation": "Tiller",
+      "address": "Tiller Marwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f453dc0fa5795fe",
+      "name": "sub centre yourdoo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.662803145126,
+        "lon": 75.717431455851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kishtwar",
+      "block": "Marwah",
+      "habitation": "Yeerdu",
+      "address": "yourdoo marwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Sehore",
+  "records": [
+    {
+      "id": "pmgsy/ef33d3f6046a12fd",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.806831666666,
+        "lon": 77.224228333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Nasrullaganj",
+      "habitation": "Ladkui",
+      "address": "ladkui",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8647d14d3466c5a",
+      "name": "Community Health Center Bilkisganj",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.11687328,
+        "lon": 77.24030734
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Sehore",
+      "habitation": "Bilkisganj",
+      "address": "bilkisgunj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3462d386d76791b2",
+      "name": "Community Health Center Doraha",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.39782588,
+        "lon": 77.16020581
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Sehore",
+      "habitation": "Doraha",
+      "address": "doraha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17d9b80cdddd69c1",
+      "name": "Community Health Center Shyampur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.41480174,
+        "lon": 77.08171626
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Sehore",
+      "habitation": "Shyampur",
+      "address": "shyampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de68da892b1f5d6e",
+      "name": "Hospital Private",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.98313712,
+        "lon": 76.51554288
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ashta",
+      "habitation": "Guradiya Manda",
+      "address": "Village Guradiya Manda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ae1eed4675fb32d",
+      "name": "primar health centre Bamulia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.096856666667,
+        "lon": 77.129373333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Sehore",
+      "habitation": "Bamuliya",
+      "address": "village Bamulia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67afbd9a17fca495",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.647521666666,
+        "lon": 77.137458333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Nasrullaganj",
+      "habitation": "Itarsi",
+      "address": "bus stand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c7f4838437b1629",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.89827809,
+        "lon": 78.00717429
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Budni",
+      "habitation": "Baktra",
+      "address": "Baktra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41e0cb36a4b586b0",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.84919558,
+        "lon": 77.79699937
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Budni",
+      "habitation": "SHAHGANJ",
+      "address": "Shahganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fac916aa39f89704",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.6507382,
+        "lon": 77.45844082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Budni",
+      "habitation": "MARDANPUR",
+      "address": "Mardanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c06ed6f89bb23666",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.1686271,
+        "lon": 76.66286803
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ashta",
+      "habitation": "Maina",
+      "address": "Village Maina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2237b0f2c7743508",
+      "name": "Primary health center Ahmadpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.51614414,
+        "lon": 77.21808972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Sehore",
+      "habitation": "Ahmadpur",
+      "address": "ahmadpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36b133f4d7e5e0a0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.961193333333,
+        "lon": 76.980544999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ichhawar",
+      "habitation": "Diwadiya",
+      "address": "Diwadia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e65d0cd9c4520a16",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.65579,
+        "lon": 77.092321666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Nasrullaganj",
+      "habitation": "Gopalpur",
+      "address": "Gopalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74cd244434c84f7c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.116235,
+        "lon": 76.904493333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ichhawar",
+      "habitation": "Amlaha",
+      "address": "Amlaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b52f25c9215038e5",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.8560612,
+        "lon": 76.61417147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ashta",
+      "habitation": "Siddiqueganj",
+      "address": "Village Siddiqueganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91a2b35e99e52908",
+      "name": "primary health centre Chakaldi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.790761666667,
+        "lon": 77.373671666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Nasrullaganj",
+      "habitation": "Rampura Chakaldi",
+      "address": "Chakaldi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e58823cdbbf57c58",
+      "name": "Primary health centre Lavakhedi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.976216666667,
+        "lon": 77.3491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ichhawar",
+      "habitation": "Lavakhedi",
+      "address": "village lavalhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e19faf0db31ebac",
+      "name": "primary health centre Ramnagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.014183333333,
+        "lon": 76.914728333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ichhawar",
+      "habitation": "Ramnagar",
+      "address": "Village Ramnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43a8b967c8b185e5",
+      "name": "primry health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.097951666666,
+        "lon": 76.997583333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Sehore",
+      "block": "Ichhawar",
+      "habitation": "Bhau Khedi",
+      "address": "Bhaukhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

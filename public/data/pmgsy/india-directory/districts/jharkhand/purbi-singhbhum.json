@@ -1,0 +1,1486 @@
+{
+  "state": "Jharkhand",
+  "district": "Purbi Singhbhum",
+  "records": [
+    {
+      "id": "pmgsy/c476a833839ee84b",
+      "name": "Ayushman Bharat Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.638337488793,
+        "lon": 86.367785789933
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "MATIGORA",
+      "address": "Matigora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb6bd525e645be25",
+      "name": "Ayushman Bharat Health sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.623942290928,
+        "lon": 86.368553697006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "KULAMARAH",
+      "address": "Kulamara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc596d3ae6e4974c",
+      "name": "ayusman Bharat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.814311666667,
+        "lon": 86.288615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Jamshedpur Sadar",
+      "habitation": "Simuldanga",
+      "address": "simoldanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe4cb40c8eba4226",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.63894331,
+        "lon": 86.58007725
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Ghatsila",
+      "habitation": "GANDHANIA KHAS",
+      "address": "gandhania khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3bfb2adb123dc06",
+      "name": "bedded hospital bahragora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.29409955442,
+        "lon": 86.708333585411
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "BAHROGORA",
+      "address": "bahragora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b93ccc70b20e02e8",
+      "name": "bedded hospital jagarnathpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.290655723773,
+        "lon": 86.814388213679
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "JAGARNATHPUR",
+      "address": "jagarnathpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bbd3b0599fb28d8",
+      "name": "Bedded hospital Juri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.616075770936,
+        "lon": 86.177986496405
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Potka",
+      "habitation": "Juri Pahari",
+      "address": "Juri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8ad7c63aaa568b8",
+      "name": "beded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.823615,
+        "lon": 86.284431666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Jamshedpur Sadar",
+      "habitation": "Bhilaipahari",
+      "address": "Bhilaipahari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c73d0dbb445d6cba",
+      "name": "CHC trama center kotshol matihana",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.281943405978,
+        "lon": 86.738330740482
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "MATIHANA",
+      "address": "kotshol matihana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f5a7ce90d7285e2",
+      "name": "community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.51300186,
+        "lon": 86.54466183
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Kokpara narsinghgarh",
+      "address": "Kokpara Narsinghgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fc2775139f45a39",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.500927162654,
+        "lon": 86.463813446271
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "BADIA",
+      "address": "Badia Musabani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b325d626dba1213",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.599424386961,
+        "lon": 86.420902695633
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "KENDADIH",
+      "address": "Kendadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ada642a6612219ce",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.90259972,
+        "lon": 86.38280243
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Patamda",
+      "address": "patamda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b736aff6c58acd76",
+      "name": "community health center bahragora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.27853431832,
+        "lon": 86.714123049751
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "BAHROGORA",
+      "address": "bahragora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82c24be7045e7fa9",
+      "name": "community health center jagranathpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.29102125857,
+        "lon": 86.8146807421
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "JAGARNATHPUR",
+      "address": "jagarnathpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95c26e56c10e8aab",
+      "name": "community health center khandamouda",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.288539209403,
+        "lon": 86.770807597786
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "KHANDAMOUDA",
+      "address": "khandamouda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9dd469b7a548df5",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.48659434,
+        "lon": 86.70570336
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Chakulia",
+      "habitation": "Chakulia",
+      "address": "Chakulia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef3e706bac6b33f5",
+      "name": "comunity hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.4594555,
+        "lon": 86.58804072
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Kakur Rama",
+      "address": "kokpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d00bb3f8eda86914",
+      "name": "health center kantashol",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.396704023704,
+        "lon": 86.428230917081
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dumaria",
+      "habitation": "katatole",
+      "address": "kantashol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32db9ebdfb6a935c",
+      "name": "health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.608829,
+        "lon": 86.532019
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Amadubi",
+      "address": "aambadubi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cc1ae25ac237760",
+      "name": "health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.36214087,
+        "lon": 86.58223128
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Singhpura 1",
+      "address": "sihpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b983fbbf0fcc6307",
+      "name": "health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.4167707,
+        "lon": 86.57419351
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Ekghariya",
+      "address": "mudatakura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef0580909c378ce7",
+      "name": "health sub center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.58647317,
+        "lon": 86.57713919
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Behra",
+      "address": "behra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d7d43e1559bb4a9",
+      "name": "Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.487605099557,
+        "lon": 86.45300506127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "raypahari",
+      "address": "Raypahari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf3fefdbd4557f00",
+      "name": "Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.49220527745,
+        "lon": 86.477892744732
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "NIMDIH",
+      "address": "Nimdih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aec4ed82dca74406",
+      "name": "helth sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.65065549,
+        "lon": 86.44631257
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Ghatsila",
+      "habitation": "HENDALJURI TOLA",
+      "address": "hendaljuri tola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e96e4ff258e60ea6",
+      "name": "m c h hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.92032299,
+        "lon": 86.40242796
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Macha",
+      "address": "macha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4541d64992cee938",
+      "name": "panchyat headquarters",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.45513213,
+        "lon": 86.58911277
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Kakur Rama",
+      "address": "kokpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fc4993da0ba84cf",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.93348316,
+        "lon": 86.34388181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Bhula More",
+      "address": "bhula more",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28f8ecd038a9a587",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.64019629918,
+        "lon": 86.200308781117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Potka",
+      "habitation": "Parabhuari",
+      "address": "parabhuari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fae87c4d07c7640",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.96427075,
+        "lon": 86.25242198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Baghra",
+      "address": "baghra mod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b61739e8a649dfd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.9612927,
+        "lon": 86.41046205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Bangurda",
+      "address": "banurda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a26b7dbb09bd0dd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.9393883,
+        "lon": 86.21732644
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "KOYRA",
+      "address": "koyra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c724771479ceb5dc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.97158377,
+        "lon": 86.39537994
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Sarangidih",
+      "address": "sarangidih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eca9e46080529a98",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.99655765,
+        "lon": 86.30812411
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Madhavpur",
+      "address": "madhavpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3ace17631208b1b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.741353333333,
+        "lon": 86.36334
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Jamshedpur Sadar",
+      "habitation": "Belajuri",
+      "address": "belajuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21dcad95ca98a5da",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.59332616,
+        "lon": 86.59291849
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Raotaratola 1",
+      "address": "Raotaratola 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fb0402fcc20409c",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.56117367,
+        "lon": 86.49898083
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Raghunathdih 2",
+      "address": "Raghunath din 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f8911fa153fadd2",
+      "name": "primary health center bakulchanda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.454968141392,
+        "lon": 86.376192960888
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dumaria",
+      "habitation": "Bakulchanda",
+      "address": "bakulchanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3ec8923c244e01e",
+      "name": "primary health center bansda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.376654008403,
+        "lon": 86.668534632772
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "BANSDA",
+      "address": "bansda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71eaca98221c5b35",
+      "name": "primary health center bara asti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.352430266328,
+        "lon": 86.470282757655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dumaria",
+      "habitation": "Bara Asti",
+      "address": "bara asti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8160b575f7676398",
+      "name": "primary health center barachirka",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.98223352,
+        "lon": 86.26350613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Barachirka",
+      "address": "barachirka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63bdbc59428ca45d",
+      "name": "primary health center baragariya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.23320578225,
+        "lon": 86.757425386459
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "BARAGARIYA",
+      "address": "baragariya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c831d3a507b724a",
+      "name": "primary health center birra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.94534554,
+        "lon": 86.40817272
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Birra",
+      "address": "birra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b6c628fcf655bb7",
+      "name": "primary health center boram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.95977069,
+        "lon": 86.27171923
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Boram",
+      "address": "boram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5d2ca73df765020",
+      "name": "primary health center chanari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.386754998006,
+        "lon": 86.450944533572
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dumaria",
+      "habitation": "chakari",
+      "address": "chakari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2ef073fef79110b",
+      "name": "primary health center kanku",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.9739634,
+        "lon": 86.53138604
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Kanku",
+      "address": "kanku",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21f0e3e95522aa1f",
+      "name": "primary health center kantashol",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.396367322654,
+        "lon": 86.428279113024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dumaria",
+      "habitation": "katatole",
+      "address": "kantashol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebcf18224cb3f706",
+      "name": "primary health center kharida",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.442640708759,
+        "lon": 86.388341775164
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dumaria",
+      "habitation": "KHARIDA",
+      "address": "kharida",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac3adcbb132925f5",
+      "name": "primary health center kumir",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.93974811,
+        "lon": 86.43464992
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Kumir",
+      "address": "kumir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d13f5b2ee9621b4",
+      "name": "primary health center lawjora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.95141645,
+        "lon": 86.33392394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Hathikhoda",
+      "address": "lawjora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/836d22e43290cbfb",
+      "name": "primary health center manushmuriya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.364601586014,
+        "lon": 86.789788166061
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "MAUSHMURIA",
+      "address": "manushmuriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/261e381fe255e448",
+      "name": "primary health center mouda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.260716697201,
+        "lon": 86.688687074929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "MOUDA",
+      "address": "mouda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a68a4f00f8ef4166",
+      "name": "primary health center palasbani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.432301086374,
+        "lon": 86.456217840314
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dumaria",
+      "habitation": "PALASBONI",
+      "address": "palasbani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf7da26548fbef08",
+      "name": "primary health center parabhuari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.64019629918,
+        "lon": 86.200308781117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Potka",
+      "habitation": "Parabhuari",
+      "address": "parabhuari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed254def0fbd9981",
+      "name": "primary health center ramchandrapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.280727275647,
+        "lon": 86.883853906766
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "RAMCHANDRAPUR",
+      "address": "ramchandrapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8c5aa0ccdc32320",
+      "name": "primary health center surmuhi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.274507107213,
+        "lon": 86.877783564851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "SURMUHI",
+      "address": "surmuhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fff7d0f47bff3ddb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.702347447462,
+        "lon": 86.333503326161
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Potka",
+      "habitation": "Asanboni",
+      "address": "Asanboni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e89beac1a4e5a6b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.43719023,
+        "lon": 86.66405795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Chakulia",
+      "habitation": "Jamua",
+      "address": "Jamua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db7a0d3585f7e495",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.503368854523,
+        "lon": 86.608105301857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Chakulia",
+      "habitation": "Sindurgauri",
+      "address": "Sindurgauri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c79f3486dbb1257",
+      "name": "Primary health centre Manpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.599383816054,
+        "lon": 86.265416403988
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Potka",
+      "habitation": "Manpur",
+      "address": "Manpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0e0448018a07281",
+      "name": "Primary health centre shankarda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.669543982963,
+        "lon": 86.246316720808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Potka",
+      "habitation": "SHANKARDA",
+      "address": "Shankarda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11cf5fd31b7b1bd2",
+      "name": "primary health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.36729697,
+        "lon": 86.57918497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Dhalbhumgarh",
+      "habitation": "Singhpura khas",
+      "address": "singhpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49c3bc85e4a165d9",
+      "name": "primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.87964796,
+        "lon": 86.28820204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "PAGDA",
+      "address": "pagda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c83147cab5b57b0",
+      "name": "primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.84854294,
+        "lon": 86.29734833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Nutandih",
+      "address": "nutandih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58c6168985125275",
+      "name": "primary helth center birkham",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.84966737,
+        "lon": 86.42668786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Patamda",
+      "habitation": "Birkham",
+      "address": "birkham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83769d46f38f47b8",
+      "name": "sub division hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.60094956,
+        "lon": 86.4710931
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Ghatsila",
+      "habitation": "UPPER POWDA",
+      "address": "ghatsila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4532dd5ab2737a94",
+      "name": "Swasthaya Upkendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.503357470708,
+        "lon": 86.414211078314
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "KAKDOHA",
+      "address": "Kakdoha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee2293e74f903465",
+      "name": "swasthya up kendra balijuri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.353519033641,
+        "lon": 86.615298902616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "BALIJURI",
+      "address": "balijuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b6012e17cd87558",
+      "name": "swasthya Upkendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.471040407089,
+        "lon": 86.42888458827
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "PARULIA",
+      "address": "Paruliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cd2086463071795",
+      "name": "Swasthya Upkendra Jamsol",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.531077097353,
+        "lon": 86.476911703632
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "JAMSOL",
+      "address": "Jamsol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81916d78d525c1b1",
+      "name": "Swasthya Upkendra Roam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.632159067006,
+        "lon": 86.378648724004
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Musabani",
+      "habitation": "UPPER ROAM",
+      "address": "Roam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19526a3f9aa5664c",
+      "name": "up swasthya kendra angarpara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.309618061408,
+        "lon": 86.63416354917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "ANGERPARA",
+      "address": "angarpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db391af4f0bf8114",
+      "name": "welfare hospital banmakri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.2901616944,
+        "lon": 86.613730313256
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Purbi Singhbhum",
+      "block": "Bahragora",
+      "habitation": "BANMAKRI",
+      "address": "banmakri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

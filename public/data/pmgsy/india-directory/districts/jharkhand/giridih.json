@@ -1,0 +1,526 @@
+{
+  "state": "Jharkhand",
+  "district": "Giridih",
+  "records": [
+    {
+      "id": "pmgsy/74e4e57150427925",
+      "name": "CHC Bagodar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.086358333333,
+        "lon": 85.830521666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Bagodar",
+      "habitation": "Bagodar",
+      "address": "Bagodar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1365b14bf054d7a",
+      "name": "CHC Jamua",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.36982513,
+        "lon": 86.14937443
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Jamua",
+      "habitation": "Jamua",
+      "address": "Jamua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8eb8239d75b97385",
+      "name": "Cmmunity Health Centre Deori",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.51256695,
+        "lon": 86.19493114
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Deori",
+      "habitation": "Deori",
+      "address": "Deori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20b671cff514c389",
+      "name": "Community Health Centre Birni",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.28375593,
+        "lon": 85.92959929
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Birni",
+      "habitation": "Birni",
+      "address": "Vill Birni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01bef4c283bfc6f3",
+      "name": "Community Health Centre Gandey",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.188375473022,
+        "lon": 86.425913572311
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Gandey",
+      "habitation": "Gande",
+      "address": "Vill Gandey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09b219d0f840973c",
+      "name": "Community Health Centre Gawan",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.62414071,
+        "lon": 85.92030027
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Gawan",
+      "habitation": "Gawan",
+      "address": "Vill Gawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/870c0e1b2d61ab8b",
+      "name": "Community Health Centre Raj Dhanwar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.403265862666,
+        "lon": 85.979190423341
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Raj Dhanwar",
+      "habitation": "Dhanwar",
+      "address": "Vill Raj Dhanwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b2bfecba04839d2",
+      "name": "Holy Cross Hospital Belatanr",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.535951666666,
+        "lon": 86.137206666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Tisri",
+      "habitation": "Nimadih",
+      "address": "Vill Belatanr",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8645a1169d52ec88",
+      "name": "Patlawati seva sadan tisri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.5746,
+        "lon": 86.066536666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Tisri",
+      "habitation": "Tisri",
+      "address": "Vill Tisri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f670a21e875128df",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.916528333333,
+        "lon": 86.041378333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Dumri",
+      "habitation": "Asurbandh",
+      "address": "asurbandh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d01bf41e3ff45652",
+      "name": "PHC Atkadih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.109946666666,
+        "lon": 85.736101666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Bagodar",
+      "habitation": "Antkadih",
+      "address": "Atkadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a788e4e60c19b64a",
+      "name": "PHC Bhandaro",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.15081,
+        "lon": 86.091779999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Dumri",
+      "habitation": "Bhandaro",
+      "address": "Bhandaro",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac0583e525edc45e",
+      "name": "PHC Nimiyaghat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.954569999999,
+        "lon": 86.07453
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Dumri",
+      "habitation": "Surhi",
+      "address": "Nimiyaghat Surhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/339c066b9343533d",
+      "name": "Primary Health Center Gumgi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.609525,
+        "lon": 85.988811666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Tisri",
+      "habitation": "Gumgi",
+      "address": "Vill Gumgi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da8dc498ec6e22cb",
+      "name": "Primary Health Center Narotanr",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.717585,
+        "lon": 85.992303333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Tisri",
+      "habitation": "Narotanr",
+      "address": "Vill Narotanr",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6f5c811b003d3b1",
+      "name": "Primary Health Centre Barmasia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.29335239,
+        "lon": 85.93464151
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Birni",
+      "habitation": "Baramasia",
+      "address": "Vill Barmasia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/093a44f1e8d4abd8",
+      "name": "Primary health centre Gadi srirampur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.12643934,
+        "lon": 86.32958106
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Giridih Sadar",
+      "habitation": "Gadisirampur",
+      "address": "Gadi srirampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3e83b2d437f27d8",
+      "name": "Primary Health Centre Ghanghrikura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.546291666666,
+        "lon": 85.944211666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Tisri",
+      "habitation": "Ghanghrikura",
+      "address": "Vill Ghanghrikura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b21ae42b6b0651b",
+      "name": "Primary Health Centre Mirzaganj",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.39814477,
+        "lon": 86.16912432
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Jamua",
+      "habitation": "Mirzaganj",
+      "address": "Mirzaganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/546756e7568c9134",
+      "name": "Primary Health Centre Naudiha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.37822445,
+        "lon": 86.26268155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Jamua",
+      "habitation": "Naudiha",
+      "address": "Naudiha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5be51b07428c7788",
+      "name": "Primary health centre pihra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.640703333333,
+        "lon": 85.799851666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Gawan",
+      "habitation": "Pihra",
+      "address": "Vill pihra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bf9d379b6567c53",
+      "name": "Primary health centre senadoni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.24512985,
+        "lon": 86.18205457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Giridih Sadar",
+      "habitation": "Senadoni",
+      "address": "Senadoni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66121b0b5e7a9732",
+      "name": "Primary health centre Udnabad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.15719948,
+        "lon": 86.35539453
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Giridih Sadar",
+      "habitation": "Udnabad",
+      "address": "Udnabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d68c5d0ceea0ed8b",
+      "name": "Primary Heath Centre Palganj",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.08212852,
+        "lon": 86.20821956
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Pirtand",
+      "habitation": "Palganj",
+      "address": "Palganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7590ea803669744",
+      "name": "Ref Hospital Dumri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.993371666666,
+        "lon": 86.012318333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Dumri",
+      "habitation": "Dumri",
+      "address": "Dumri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b49d47654a2fed9c",
+      "name": "Refral Hospital Tisri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.573675,
+        "lon": 86.068533333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Giridih",
+      "block": "Tisri",
+      "habitation": "Tisri",
+      "address": "Vill Tisri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

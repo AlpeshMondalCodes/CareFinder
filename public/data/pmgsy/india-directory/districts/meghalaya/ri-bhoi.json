@@ -1,0 +1,326 @@
+{
+  "state": "Meghalaya",
+  "district": "Ri Bhoi",
+  "records": [
+    {
+      "id": "pmgsy/6530c9d573d2be42",
+      "name": "Amphreng PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.05128,
+        "lon": 92.264093333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umsning",
+      "habitation": "Amphreng",
+      "address": "amphreng",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/861563f13d449ab9",
+      "name": "BETHANY hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.900188956199,
+        "lon": 91.877657700047
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Pahamsyiem",
+      "address": "Pahamsyiem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/116349109b778a03",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.707756666667,
+        "lon": 92.022675
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umsning",
+      "habitation": "Bhoilymbong (Lumsohpieng)",
+      "address": "Lumsohpieng",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3443e6711c89b120",
+      "name": "Civil hospital nongpoh",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.909538634447,
+        "lon": 91.877775985016
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Nongpoh Proper",
+      "address": "Nongpoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14e05a02883abe14",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.882235,
+        "lon": 91.61198
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Jirang",
+      "habitation": "Patharkhmah",
+      "address": "Patharkhmah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52ea385052fb6afb",
+      "name": "holy cross health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.671829229422,
+        "lon": 91.88440437614
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umsning",
+      "habitation": "Umsawlum",
+      "address": "umsawlum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee9ba98b27556c71",
+      "name": "Kyrdem Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.6936047,
+        "lon": 92.07193876
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umsning",
+      "habitation": "Kyrdem",
+      "address": "Kyrdem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/673aa8d346f4415a",
+      "name": "Mamma Dellamore Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.96467784,
+        "lon": 91.99096011
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Umden Nongtuh",
+      "address": "Umden",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8636de3082601bd",
+      "name": "nepa hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.682708635198,
+        "lon": 91.888769721688
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umsning",
+      "habitation": "Umsaw",
+      "address": "nepa barapani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/304bde0cbd172855",
+      "name": "Pahambir Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.92712701,
+        "lon": 91.90388441
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Pahambir",
+      "address": "Pahambir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d0c5bda736da0c4",
+      "name": "Primary Health Center Marmain",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.02837913,
+        "lon": 92.00739385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Marmain Nongbah",
+      "address": "Marmain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7768f55bcf7679b",
+      "name": "public health centre umtrai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.006596666667,
+        "lon": 92.131926666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umsning",
+      "habitation": "Umtrai",
+      "address": "untrai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1df9ebc8949c440a",
+      "name": "Secred Heart Health center Marmain",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.02947494,
+        "lon": 92.0119571
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Marmain Nongbah",
+      "address": "Marmain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7afd65d9ace4fdb",
+      "name": "Umsawnongkharai Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.83233074,
+        "lon": 91.87663858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Umsawnongkharai",
+      "address": "Umsawnongkharai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22b91f35b2ef38ad",
+      "name": "Umshaken sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97538354,
+        "lon": 92.0884003
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Umling",
+      "habitation": "Umshaken",
+      "address": "Umshaken",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4285aa960e0c537a",
+      "name": "Warmawsaw PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.828378333333,
+        "lon": 91.530478333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Ribhoi",
+      "block": "Jirang",
+      "habitation": "Warmawsaw",
+      "address": "Warmawsaw",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

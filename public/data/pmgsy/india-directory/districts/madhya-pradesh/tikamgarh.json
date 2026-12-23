@@ -1,0 +1,2446 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Tikamgarh",
+  "records": [
+    {
+      "id": "pmgsy/12f83c1da320aab3",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.630096666666,
+        "lon": 78.808313333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Aston Khas",
+      "address": "aston",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36b50dbcd4e8fe34",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.058742952533,
+        "lon": 78.752953112125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Nadanbara Khas",
+      "address": "nadanwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8d93039a8a18b74",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.773061666666,
+        "lon": 78.959103333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Ranipura",
+      "address": "ranipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/185e966d056a3e2c",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.561443333333,
+        "lon": 78.969611666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Duda",
+      "address": "duda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3347360cf928d54f",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.612798333333,
+        "lon": 78.984671666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Amrapur",
+      "address": "amarpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/385b4c7f05fa0e29",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.470245,
+        "lon": 78.971558333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Kakarwaha Khas",
+      "address": "kakarwaha khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cfd5465134710f8",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.53949,
+        "lon": 78.952993333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Haidarpur",
+      "address": "haidarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec002d9d6865c1c3",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.70471,
+        "lon": 78.862053333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Madumar khas",
+      "address": "madumar khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43b0e91051ff026d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.68310968019,
+        "lon": 79.072069684043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "NanhiTehri Khas",
+      "address": "Nanhitehri khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45f615f18bc751bd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.619234213605,
+        "lon": 79.024851825088
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Darguwan",
+      "address": "Darguwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64262c889a46f80e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.663794999999,
+        "lon": 79.124978333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Dikoli Chak-1",
+      "address": "Dikoli chak 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb966646f2418c62",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.693125,
+        "lon": 79.147893333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Nayagawon",
+      "address": "Nayagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d896bfa860b6eac4",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.672661260701,
+        "lon": 79.003512924537
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Lar Khas",
+      "address": "Lar khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db16baa9a44ca0d0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.661286666666,
+        "lon": 79.082228333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Budera",
+      "address": "budera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6745546fb63dca83",
+      "name": "php",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.956498333333,
+        "lon": 78.961586666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Kuwarpura",
+      "address": "kuwarpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7e1d7fa5ba97649",
+      "name": "php",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7891,
+        "lon": 78.786506666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Maughat",
+      "address": "maughat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/065b3760c83f03f2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.90830178,
+        "lon": 79.04538517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Jaruwa",
+      "address": "Jaruwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c2e1c07a834c9b8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.678274537436,
+        "lon": 78.819877495989
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Pahari Tilwaran Khas",
+      "address": "pahaditilwaran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2c7bab441de4883",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.82974194,
+        "lon": 78.99239032
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Majna khas",
+      "address": "majana khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0c535b424c39a9f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.97033739,
+        "lon": 78.83987945
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Digoda",
+      "address": "digoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ecb4001a4dbe7e2",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.09654745,
+        "lon": 78.97743396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Chandera Khas",
+      "address": "chandera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b6628a8046856a7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.76848,
+        "lon": 78.909561666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Dhajarai",
+      "address": "dajrai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4a8ad4a5be5af3b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.588691666667,
+        "lon": 79.045206666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Mokhra",
+      "address": "Mokhra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f70a246237aba377",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.694746666667,
+        "lon": 79.184138333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Hata",
+      "address": "Hata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d60d9b4c8e92af4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.787486666666,
+        "lon": 79.02001
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Baisa Khas",
+      "address": "Baisa khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d9c75de888587bb",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.08108928,
+        "lon": 79.19231013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Kachhaura Khas",
+      "address": "Kachhaura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60badd7438584727",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.85084075,
+        "lon": 79.05016484
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Sarkanpur Khas",
+      "address": "Sarkanpur Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2904d397e615009f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.28911547,
+        "lon": 78.90968026
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Teharka Khas",
+      "address": "Teharka Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a6933866e34d491",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.2705752,
+        "lon": 78.44943571
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Chandawani Khas",
+      "address": "Chandawani Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/096fbd691bd984a5",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.00125566,
+        "lon": 79.02053122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Bairwar Khas",
+      "address": "Bairwar khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bf4ae946004aa0f",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.08088013,
+        "lon": 78.92190464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Gotate Khas",
+      "address": "Gotate khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33b32d19c97bafa3",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0502057,
+        "lon": 78.92751199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Satguwan Khas",
+      "address": "satguwan khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9090e63dcd55d313",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.95893,
+        "lon": 78.722318333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Dargayn Kurd",
+      "address": "dargayn khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/996063c6f1fef53f",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.97022624,
+        "lon": 78.80196581
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Vijrawan",
+      "address": "Vijrawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a1057cfd109c806",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.01938278,
+        "lon": 78.67499216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Acharra Khas",
+      "address": "Acharra khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f38c9d7a91c5c98",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.03249515,
+        "lon": 79.00945499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Shah",
+      "address": "shah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca51157ad77c3569",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.22088217,
+        "lon": 79.03346997
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Harkanpura",
+      "address": "harkanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daff83fbecd40168",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.90638851,
+        "lon": 78.9846294
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Ramgarh",
+      "address": "Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/244928b1360a295a",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.96862,
+        "lon": 78.649046666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Ikbalpura",
+      "address": "ikbalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c360237ae45c4688",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.93152,
+        "lon": 78.68275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Mastapur Khas",
+      "address": "Mastapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6335ed8fe53a008",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0453709,
+        "lon": 79.18000485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Gowa",
+      "address": "Guwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3366fca775161c6",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.06624178,
+        "lon": 79.16220923
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Kapasi",
+      "address": "kapasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04fe113f2f21d9f3",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.01262138,
+        "lon": 79.12720565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Bamhori Abda",
+      "address": "Bamhori abda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3beca70aeaa24171",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.033879042603,
+        "lon": 78.806123798713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Bamhori Khas",
+      "address": "bamohari khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/413363cea89141f5",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.97521,
+        "lon": 78.896126666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Bachhoda Bhata",
+      "address": "bachhoda Bhata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67142dad837a1b93",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.894958333333,
+        "lon": 78.723835
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Malpitha",
+      "address": "malpita",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ce1a94d54cb8a49",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.99424024,
+        "lon": 78.67731869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Mohangarh Khas",
+      "address": "Mohangarh khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/941d4b8fbd84263a",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.2079812,
+        "lon": 78.87367355
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Banjaripura",
+      "address": "Banjaripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bdda0944a8f1b78c",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.22815774,
+        "lon": 78.79605208
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Khistoun",
+      "address": "khistoun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d82f9d5b899d7d97",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.925098333333,
+        "lon": 78.766415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Gor",
+      "address": "gor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de8462baffdc6f2c",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.22064723,
+        "lon": 78.82884806
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Gora Khas",
+      "address": "gora khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02ce16d134fcfa2f",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.80632822,
+        "lon": 79.26829257
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Chanderi",
+      "address": "Chanderi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0682fae841315d68",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.89774475,
+        "lon": 79.19012158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Matoul Khas",
+      "address": "Matoul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bbeec356783c5b4",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.13634991,
+        "lon": 79.08843782
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Bamhauri Kalan",
+      "address": "Bamhauri kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a60605b02f2752b",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.11133249,
+        "lon": 78.71487897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Kakawni Khas",
+      "address": "kakawani khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ca875a36294e5b7",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.8028933,
+        "lon": 78.9415511
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Mawai",
+      "address": "Mawai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/205e1d5d842baf02",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.095470993708,
+        "lon": 79.062358969446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Kanjana",
+      "address": "Kanjana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30106820d37b308d",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.41305975,
+        "lon": 78.92588951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Patharam",
+      "address": "Patharam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/468ea3edd1d8cc24",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.16020536,
+        "lon": 78.73423063
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Madiya Khas",
+      "address": "madiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a8674c4858a43a0",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.18286211,
+        "lon": 78.62079018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Simra Bhata",
+      "address": "simra bhata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59efaa140e58565c",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.75690329,
+        "lon": 79.21765723
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Malguwa",
+      "address": "Malguwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61df179e5597af26",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.723802,
+        "lon": 79.2028148
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Darguwa Khalsa",
+      "address": "Darguwa khalsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77e1dbf52efa2d73",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.76392751,
+        "lon": 79.26648981
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Heerapur Khas",
+      "address": "Heerapur khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/969618d9e44c1f7d",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.84061822,
+        "lon": 79.08534325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Sijoura",
+      "address": "Sijoura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a22374981b53aeb1",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.25465886,
+        "lon": 78.67361035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Neguwan Khas",
+      "address": "neguwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6351d4b94df65aa",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.10414888,
+        "lon": 78.63330228
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Mudauni",
+      "address": "Mudauni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dba552c404d56942",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.26458009,
+        "lon": 78.75392653
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Ladwari Kachhyau",
+      "address": "Ladwari kachhyau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfb91455d606a7e9",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.37811937,
+        "lon": 78.58457629
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Gujarra Khurd",
+      "address": "Gujarra khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e60669da66a86bd6",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.05810552,
+        "lon": 78.97553645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Jatara",
+      "habitation": "Petpura",
+      "address": "Petpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e704e07121079e79",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.85951529,
+        "lon": 79.17800014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Futer Chakra-2",
+      "address": "Futer chakra 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e71453eed16b8e23",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.80734253,
+        "lon": 79.22722682
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Kudila",
+      "address": "Kudila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5b5dd02896cb60b",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.11488597,
+        "lon": 79.03577186
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Pahadi Bujurg",
+      "address": "pahadi bujurg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa3735ea5ca3b9ee",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.31300516,
+        "lon": 78.88031308
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Bahera",
+      "address": "Bahera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ea3cdaa778f9700",
+      "name": "Sub health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.055166666667,
+        "lon": 79.281608333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Laraun",
+      "address": "laraun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b45e1fa1cc8e67db",
+      "name": "Sub health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.19591947,
+        "lon": 78.68949928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Beersagar",
+      "address": "Beersagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cc8166bb85cff18",
+      "name": "Sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.16549336,
+        "lon": 78.85159958
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Choumo Khas",
+      "address": "Choumo khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cf2d94562eca5da",
+      "name": "Sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.13276329,
+        "lon": 78.82295565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Sakera Bhadaran Khas",
+      "address": "Sakera Bhadaran Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f58a5b27b6887f4",
+      "name": "Sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.07873508,
+        "lon": 78.69216369
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Luharguwan",
+      "address": "Luhargua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6171c91c7e2e1b2f",
+      "name": "Sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.82471951,
+        "lon": 79.02757016
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Banyani",
+      "address": "Banyani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb751d4b69ec1de0",
+      "name": "Sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.77762135,
+        "lon": 79.16069202
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Kharown",
+      "address": "Kharon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/073fe7deab90e48d",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.09797994,
+        "lon": 78.80058799
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Jyoramora",
+      "address": "jyoramora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/093198191675fa27",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.2893499,
+        "lon": 78.70383112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Dhilla",
+      "address": "dhilla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0afd0dd8c7b0e356",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.73752,
+        "lon": 78.99409
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Ahar",
+      "address": "Ahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bf83cae873f20fa",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.642653333333,
+        "lon": 78.932761666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Samarra",
+      "address": "Samarra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f59ac099c302819",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.742563333333,
+        "lon": 79.014481666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Ganeshpura",
+      "address": "Ganeshpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1937a0e949f6f5bd",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.697246666667,
+        "lon": 78.976531666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Naranpur",
+      "address": "Naranpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24a15771a0b35d1d",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.29170491,
+        "lon": 78.57076462
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Mador East",
+      "address": "Mador East",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26a9dafc4d50a037",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.744616666667,
+        "lon": 79.152595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Devarda Khas",
+      "address": "Devarda khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29d75cd738135067",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.941936666666,
+        "lon": 79.25786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Ram Nagar Bujurg",
+      "address": "ramnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36700121e8f1e915",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.8341813,
+        "lon": 78.82655835
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Hiranagar",
+      "address": "Hiranagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c7afcdec9261c96",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.36097681,
+        "lon": 78.90741493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Thona",
+      "address": "Thona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3dea1e3a883178e9",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.959638333333,
+        "lon": 79.277975
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Pureniya",
+      "address": "pureniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ee59a8cb9b2ce95",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.45489283,
+        "lon": 78.82600619
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Puchhi Karguwan",
+      "address": "Puchhi Karguwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/402f5ed0704d6436",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.627171666667,
+        "lon": 78.755091666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Kumrau khiria",
+      "address": "Kumrau Khiria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4714d22861065a21",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.809826666666,
+        "lon": 79.055618333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Sujanpura Khas",
+      "address": "Sujanpura Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4aa96ce8ecc09f14",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.48412453,
+        "lon": 78.90916415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Kudar",
+      "address": "Kudar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5331ddc41316f3ba",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.864734320129,
+        "lon": 79.30366213767
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Bhanpura",
+      "address": "Bhanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/562eee9ee187fa2e",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.69098,
+        "lon": 79.190295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Hata",
+      "address": "Hata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/691ea1a4765b2b64",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.45909005,
+        "lon": 78.77000805
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Beejour",
+      "address": "Beejour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/760cdc92e8f450fd",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.32202675,
+        "lon": 78.95511457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Ghughsi Khas",
+      "address": "Ghughsi Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/815ba78c837d8582",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.3612416,
+        "lon": 78.82923035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Mudara",
+      "address": "Mudara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ac2fdad9df59d3c",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.01870136,
+        "lon": 79.17815004
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Budaur",
+      "address": "Budaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90d9f70cb06349ed",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.090184999999,
+        "lon": 79.250965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Touriya Khas",
+      "address": "touriya khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91cefbb07781171a",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.37761236,
+        "lon": 78.95927419
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Dhamna",
+      "address": "Dhamna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95b6da4f5b018cb1",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.68392,
+        "lon": 78.887808333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Tikamgarh",
+      "habitation": "Patha khas",
+      "address": "Patha khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1c0dbde178dffe3",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.920693507719,
+        "lon": 79.300327648297
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Chidari",
+      "address": "Chidari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a264cc4e63dbb784",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.898346666666,
+        "lon": 79.250423333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Deri",
+      "address": "Deri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7031d009c9b5f73",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.702318333333,
+        "lon": 79.10099
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Gukhrai Khas",
+      "address": "Gukhrai khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b05074520972d9e4",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.932645,
+        "lon": 79.207173333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Rampura urf Niwari",
+      "address": "rampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5fae03b30412967",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.064228333333,
+        "lon": 79.308843333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Alampura Khas",
+      "address": "Alampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c037393106be8323",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.659141666666,
+        "lon": 79.185653333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Khondera",
+      "address": "Khondera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0e8d076bd2d7272",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.04861021,
+        "lon": 79.22765227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Saipura",
+      "address": "saipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8ff072fe4579bb5",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0507,
+        "lon": 79.096615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Simrakhurd",
+      "address": "simra khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd4a6937e5a2ef85",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.16879907,
+        "lon": 78.63369112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Simra Khas",
+      "address": "Simra khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3363a2bbc39e1a9",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.738466666666,
+        "lon": 79.069101666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Banera",
+      "address": "Banera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d526a48846635c91",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.33784787,
+        "lon": 78.5748419
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Maharjpura",
+      "address": "Maharjpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6936260db2b3738",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.346124172211,
+        "lon": 78.70240688324
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Prithivipur",
+      "habitation": "Sunauniya West",
+      "address": "Sunauniya West",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f09b78a27bb17d64",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.745693333333,
+        "lon": 79.273238333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Banpura Bujurg",
+      "address": "Banpura Bujurg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0d1987a65660fe2",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.852213333333,
+        "lon": 79.248838333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Teela",
+      "address": "Teela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f66e460defe80c4f",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7845,
+        "lon": 79.12664
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Baldeogarh",
+      "habitation": "Bhelsi",
+      "address": "bhelsi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f71163026b8568e7",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.093996666666,
+        "lon": 79.286935
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Palera",
+      "habitation": "Para",
+      "address": "para",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffb600ffcc138e16",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.29170538,
+        "lon": 78.52054871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Tikamgarh",
+      "block": "Niwari",
+      "habitation": "Chakarpur",
+      "address": "Chakarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

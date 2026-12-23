@@ -1,0 +1,806 @@
+{
+  "state": "Jammu and Kashmir",
+  "district": "Udhampur",
+  "records": [
+    {
+      "id": "pmgsy/f0b9027192d48bf5",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.09155363,
+        "lon": 75.18546913
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Panchari",
+      "habitation": "Kutler Bala",
+      "address": "latyar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db0701778e33868e",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.04128695,
+        "lon": 75.28197949
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chenani",
+      "habitation": "Chenani",
+      "address": "chenani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a79c3426e3f705a3",
+      "name": "Govt new type OF DUDU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.87083280336,
+        "lon": 75.520650426512
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Latti",
+      "habitation": "Dudu",
+      "address": "kirchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ed05fd224b954d7",
+      "name": "Govt. PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.97512320942,
+        "lon": 75.124268362697
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Udhampur",
+      "habitation": "Mansar",
+      "address": "Mansar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d82216c30f7755b8",
+      "name": "govt. PHC moungri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.080266666667,
+        "lon": 75.074941666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Moungri",
+      "habitation": "Mongari Upper",
+      "address": "MOUNGRI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/018e91132869949b",
+      "name": "health and wellness center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.73751406,
+        "lon": 75.33516486
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Parli Dhar",
+      "habitation": "Dhanwalth",
+      "address": "dhanwalt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a3edea430e5bba1",
+      "name": "health and wellness center keya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.78781945,
+        "lon": 75.45089393
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Kulwanta",
+      "habitation": "Keya",
+      "address": "keya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a191c0fbc32d534d",
+      "name": "Health and Wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.929143207148,
+        "lon": 75.253651700914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Ghordi",
+      "habitation": "Barmeen Khas",
+      "address": "upper barmren",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0103a3f7d13e509",
+      "name": "health and wellness centre garhi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.90112191,
+        "lon": 75.072022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Udhampur",
+      "habitation": "Garhi",
+      "address": "garhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab0f9bd096fb46ac",
+      "name": "land identified for medical college",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.941618789919,
+        "lon": 75.103651173413
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Udhampur",
+      "habitation": "Beli",
+      "address": "Beli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebfaf41cba4c85f3",
+      "name": "New Type Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.10314914,
+        "lon": 75.20347178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Panchari",
+      "habitation": "Letyar",
+      "address": "Katti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6ac9a8bbd13fb04",
+      "name": "New Type Public Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.00611899,
+        "lon": 75.23074266
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Sewna",
+      "habitation": "Sewna",
+      "address": "Sewna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/734ecaa7092c143e",
+      "name": "P H C CHANUNTA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.850116151385,
+        "lon": 75.219775568694
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chanunta Dalsar",
+      "habitation": "Chanunta Khas",
+      "address": "CHANUNTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/365a2eb634d7e259",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.66501412,
+        "lon": 75.27999896
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Khoon",
+      "habitation": "Khoon",
+      "address": "Khoon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e69fbc21aae6c90",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.868463833333,
+        "lon": 75.255356766667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chanunta Dalsar",
+      "habitation": "Ser- Majala",
+      "address": "Ser Manjala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/686d85e225242e1a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.119856666667,
+        "lon": 75.042905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Moungri",
+      "habitation": "Damnot",
+      "address": "DAMNOT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb70273b2894fed6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.86073336,
+        "lon": 75.47372309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Latti",
+      "habitation": "Panchound",
+      "address": "Panchound",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e35de734445ff2b9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.7049478,
+        "lon": 75.2533418
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Khoon",
+      "habitation": "Thial",
+      "address": "Thial",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/544e5f49b8058e6c",
+      "name": "PHC Joffed",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.7398977,
+        "lon": 75.44389012
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Kulwanta",
+      "habitation": "Joffed-1",
+      "address": "Joffed",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c718bc5e48301f7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.674031979404,
+        "lon": 75.365082900971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Khoon",
+      "habitation": "Babbey",
+      "address": "babey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9ebc4bd8b006c33",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.080636048689,
+        "lon": 75.135984700173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Panchari",
+      "habitation": "Panchari",
+      "address": "Panchari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45768589f565ae1a",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.80953709,
+        "lon": 75.54531292
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Dudu",
+      "habitation": "Basantgrah",
+      "address": "Basantgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82894b5485de5e7e",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.11586064,
+        "lon": 75.18695447
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Panchari",
+      "habitation": "Lander",
+      "address": "Lander",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41708498bcb652c8",
+      "name": "Primary Health Center Hartyan (Sunari)",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.958145511514,
+        "lon": 75.054314464584
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Udhampur",
+      "habitation": "Sunari",
+      "address": "hartyan (Sunari)",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/362391bb11523793",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.069568919018,
+        "lon": 75.293292738497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chenani",
+      "habitation": "Kud",
+      "address": "kud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c99db533b50965c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.918376736343,
+        "lon": 75.43172288686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Latti",
+      "habitation": "Latti",
+      "address": "latti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a334f48d8e42bdf8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.804831666667,
+        "lon": 75.602435
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Dudu",
+      "habitation": "Lodhara-II",
+      "address": "Loudhra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4d19bee240afe19",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.905036057346,
+        "lon": 75.433155605569
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Latti",
+      "habitation": "Bandhole",
+      "address": "bandhole",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7d3d0c6bfd948c6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.068918692879,
+        "lon": 75.266884798184
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chenani",
+      "habitation": "Madha",
+      "address": "madha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fb0d26394b7682f",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.97312866,
+        "lon": 75.35235947
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chenani",
+      "habitation": "Gharian",
+      "address": "Gharrian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f742da2627175a4c",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.74628986,
+        "lon": 75.26837169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Parli Dhar",
+      "habitation": "Rang",
+      "address": "Rang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/034295ff6116f614",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.876555483333,
+        "lon": 75.30274345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Ghordi",
+      "habitation": "Ghordi Khas",
+      "address": "Ghordi Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a512ba1a29d53bc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.02344054,
+        "lon": 75.36697134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chenani",
+      "habitation": "Sudh Mahadev",
+      "address": "Sudhmahadev",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9291ebcf4063699",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.90078065,
+        "lon": 75.317006133333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Ghordi",
+      "habitation": "Sarla",
+      "address": "Sarla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb1e6952570fc27c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.007443505481,
+        "lon": 75.114967153531
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Udhampur",
+      "habitation": "Pangara khalsa",
+      "address": "Pangara Khalsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb17a2b9a4e99825",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.947948623822,
+        "lon": 74.980896334061
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Tikri",
+      "habitation": "Tikri",
+      "address": "Health Centre, Tikri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edbca393808f36b7",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.88361531,
+        "lon": 75.17858487
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Jaganoo",
+      "habitation": "Jaganoo",
+      "address": "Jaganoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/954d2e212bfa4e93",
+      "name": "PRIMARY HEALTH CENTRE BHUGTRAIN",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.830032608472,
+        "lon": 75.235389042646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Chanunta Dalsar",
+      "habitation": "Bhugtrian Khas",
+      "address": "Bhugtrain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7947d544cd15df72",
+      "name": "Rotary Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.9338178,
+        "lon": 75.14178835
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Udhampur",
+      "habitation": "Dalah",
+      "address": "Dalah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/27327dfa47fc8030",
+      "name": "Sub District Hospital Ramnagar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.80686732,
+        "lon": 75.31202578
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Udhampur",
+      "block": "Ramnagar",
+      "habitation": "Ramnagar",
+      "address": "Ramnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

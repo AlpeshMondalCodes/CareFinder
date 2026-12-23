@@ -1,0 +1,526 @@
+{
+  "state": "Assam",
+  "district": "Udalguri",
+  "records": [
+    {
+      "id": "pmgsy/2db4f864f877d3ba",
+      "name": "Bamunjuli MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.80800563,
+        "lon": 91.83297158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Bhergaon",
+      "habitation": "No.1 Bamunjuli",
+      "address": "Vill No 1 Bamunjuli PS Dimakuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc3e0bceab6d464c",
+      "name": "Bandarguri State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.80627352,
+        "lon": 92.1435794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Bandarguri No.1",
+      "address": "Bandarguri, PS Udalguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ab7ac784821b42a",
+      "name": "Dakua mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.67642237,
+        "lon": 91.95452779
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Purandia",
+      "address": "Purandia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f5f35f2d046c1e1",
+      "name": "Dhansrighat New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.69979377,
+        "lon": 92.26417348
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Mazbat",
+      "habitation": "Jamuguri",
+      "address": "Vill Jamuguri, PS Mazbat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7375e384762a103a",
+      "name": "Dimakuchi New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.7394465,
+        "lon": 91.81205755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Bhergaon",
+      "habitation": "No. 3 Uttar Dimakuchi",
+      "address": "Vill No 3 Uttar Dimakuchi PS Dimakuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce9029cac3d5fd32",
+      "name": "Harisinga Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.73515203,
+        "lon": 91.9907018
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "fasia No.1",
+      "address": "Deolguri, PO PS Harisinga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50dcf49e15a29731",
+      "name": "Harisinga State Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.72872363,
+        "lon": 91.98763139
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Harishinga (Station)",
+      "address": "Harisinga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4018b9f46ef1929a",
+      "name": "Kajiamati State Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.6868369,
+        "lon": 92.12279881
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Rowta Charali",
+      "habitation": "Kajiamati",
+      "address": "Kajiamati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/866d64d59f4702cf",
+      "name": "Khakhlari Clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.82110944804,
+        "lon": 92.103279069552
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Nalbari",
+      "address": "nalbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c975b63f2121f7a",
+      "name": "Khoirabari CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.591078333333,
+        "lon": 91.817386666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Khoirabari",
+      "habitation": "Dakhin Barbalisitha",
+      "address": "Vill Barbali sitha PS Khoirabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50196c72d78b57fd",
+      "name": "Mazbat Model Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.77898508,
+        "lon": 92.3005231
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Mazbat",
+      "habitation": "Mahaliapara",
+      "address": "Mahaliapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2490a146a2b2253",
+      "name": "MAZBAT MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.79384901,
+        "lon": 92.29056324
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Mazbat",
+      "habitation": "Mazbat Town",
+      "address": "Mazbat town, PS Mazbat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f514bc60071df6fa",
+      "name": "Mazbat T E Hospitol",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.79514458,
+        "lon": 92.2889609
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Mazbat",
+      "habitation": "Mazbat T.E. No.2",
+      "address": "Mazbat TE No 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccfa254944cae5a4",
+      "name": "New Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.77565345,
+        "lon": 91.9406908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Borbari Pathar",
+      "address": "Barmukali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e603b5559e592d9",
+      "name": "ORANG CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.70149432,
+        "lon": 92.33032726
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Mazbat",
+      "habitation": "Nichilamari",
+      "address": "Vill Nichilamari, PS Orang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7388cc5e301ab377",
+      "name": "Pachim Patla MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.71019301,
+        "lon": 91.81500455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Bhergaon",
+      "habitation": "Pachim-Potta",
+      "address": "Vill Pachim Patla PS Dimakuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d0a962d85fc6dc7",
+      "name": "Pakribari State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.78086946,
+        "lon": 92.04916565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Pakribari",
+      "address": "pakribari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0113db2e584000b0",
+      "name": "Panery SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.73040866,
+        "lon": 91.91497955
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Panery",
+      "address": "Panery, PO PS Panery",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4204923ca51b938",
+      "name": "Panisheli State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.662035,
+        "lon": 91.767685
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Bhergaon",
+      "habitation": "Khagrabari",
+      "address": "Vill Khagrabari OP khagrabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83adf91a3ae7c515",
+      "name": "Rajagarh New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.75828308,
+        "lon": 91.77045405
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Bhergaon",
+      "habitation": "Orangsuba",
+      "address": "Vill No 2 Barangajuli PS Dimakuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5eaa37561d63a21",
+      "name": "Rowta mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.71640014,
+        "lon": 92.19824676
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Rowta Charali",
+      "habitation": "Balisiha Habi",
+      "address": "Balisiha Habi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cada11daf446b17e",
+      "name": "Sareng New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.519151666666,
+        "lon": 91.813188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Khoirabari",
+      "habitation": "Sarreng",
+      "address": "Vill Sareng PS Khoirabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df9695baa05f00ec",
+      "name": "Sastrapara MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.70114383,
+        "lon": 92.01328789
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Sastrapara",
+      "address": "Sastrapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98fa45480f853b5a",
+      "name": "Udalguri BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.74744729,
+        "lon": 92.096969
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Sapkhaiti Bher",
+      "address": "Udalguri Town, PO PS Udalguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6831e056dd55189",
+      "name": "Udalguri Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.75405403,
+        "lon": 92.08653264
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Udalguri",
+      "habitation": "Sapkhaiti Bher",
+      "address": "Barnagaon, PO PS Udalguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f520c4d8fddf1761",
+      "name": "Udmari MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.63994197,
+        "lon": 91.85833787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Udalguri",
+      "block": "Bhergaon",
+      "habitation": "Udmari",
+      "address": "Vill Udmari PS Tangla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

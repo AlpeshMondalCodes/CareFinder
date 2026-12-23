@@ -1,0 +1,806 @@
+{
+  "state": "Jharkhand",
+  "district": "Chatra",
+  "records": [
+    {
+      "id": "pmgsy/1f096785fa6ecfb4",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.12223242,
+        "lon": 85.05459323
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Pathal Gadda",
+      "habitation": "BANWARA",
+      "address": "Banwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2354e961587c199",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.29538049,
+        "lon": 84.6374034
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Pratappur",
+      "habitation": "PRATAPPUR",
+      "address": "PRATAPPUR CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49aead7a59df81d3",
+      "name": "CHC ITKHORI",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.28962844,
+        "lon": 85.15453989
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Itkhori",
+      "habitation": "ITKHORI",
+      "address": "ITKHORI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/612ddf1efa812b44",
+      "name": "CHC MAYURHAND",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.28142687,
+        "lon": 85.2431397
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Itkhori",
+      "habitation": "MAYURHAND",
+      "address": "vill-mayurhand Mayurhand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3cbc074c77b8fa45",
+      "name": "CHC tandwa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.84957358,
+        "lon": 85.02942357
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Tandwa",
+      "habitation": "TANDWA",
+      "address": "tandwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7786d4d87cd0bce7",
+      "name": "community health center Kurkhetta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.31876987,
+        "lon": 84.91621586
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Hunter Ganj",
+      "habitation": "KURKHETTA",
+      "address": "hunterganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb0588fef2067cd6",
+      "name": "community health center painikala",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.35186142,
+        "lon": 84.83924748
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Hunter Ganj",
+      "habitation": "PAINIKALA",
+      "address": "hunterganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2964a2d165bbc647",
+      "name": "dari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.0407795,
+        "lon": 84.96663643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "DARI",
+      "address": "dari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a05e3a585d0ba9be",
+      "name": "health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.02966394,
+        "lon": 85.22178171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "CHOPE",
+      "address": "chope",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f273b4cc18e510d7",
+      "name": "health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.99256278,
+        "lon": 84.79618929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "SALGI",
+      "address": "salgi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ab343dea422164c",
+      "name": "Health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.90776777,
+        "lon": 85.01614036
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Tandwa",
+      "habitation": "SERANGDAG",
+      "address": "serandag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f45c9e38f77b76aa",
+      "name": "Health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.02350876,
+        "lon": 85.06247251
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "PAEHMOH",
+      "address": "pachmoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d00db4b4d0c640d",
+      "name": "Health sub centre bagra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.03844883,
+        "lon": 84.86145015
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "BAGRA",
+      "address": "bagra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5286f88abf866d4c",
+      "name": "health sub centre piri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.00006475,
+        "lon": 85.12059826
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "PIRI",
+      "address": "piri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/073ee786f9d8781b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.209298333333,
+        "lon": 84.654998333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Kunda",
+      "habitation": "KUNDA",
+      "address": "KUNDA CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fce0c32b4fe3e07",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.191443920135,
+        "lon": 84.954426884651
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "DARIATU",
+      "address": "DARIATU CHATRA SADAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10ed11d7e8a2d33f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.26880565,
+        "lon": 84.80181585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "SINDUARI",
+      "address": "SINDUARI SIKID CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59914baa16afc07a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.29310859,
+        "lon": 85.02517691
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "KANHAKALA",
+      "address": "KANHAKALA CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7eb551c5351f8c8c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.18646944,
+        "lon": 84.80958091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "NAWADA",
+      "address": "CHATRA SADAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/868a71438741f9cc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.17705651,
+        "lon": 85.01780119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Gidhor",
+      "habitation": "GIDHOUR",
+      "address": "Gifhour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8e2a8651bf37270",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.229815602303,
+        "lon": 84.92505133152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "MARDANPUR",
+      "address": "MARDANPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cce6e1d797230f66",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.2187036,
+        "lon": 84.96178706
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "UNTA",
+      "address": "UNTA CHATRA SADAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fde83ab61f1c449c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.27462517,
+        "lon": 84.94490044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "MAKTAMA",
+      "address": "MOKTAMA CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bfc7966ecfeeb18",
+      "name": "PRAIMARY H ELTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.12400005,
+        "lon": 84.89900059
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "SIWAN",
+      "address": "SIMA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51369566c4f56aea",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.235583333333,
+        "lon": 84.684026666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Kunda",
+      "habitation": "MEDWADIH",
+      "address": "medwadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a7d5613f5ba119d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.36040124,
+        "lon": 84.65424965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Pratappur",
+      "habitation": "GHORDAUR",
+      "address": "pratappur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e65ac58ee41bbdaf",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.31275793,
+        "lon": 84.79248125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Hunter Ganj",
+      "habitation": "JORIKHURD",
+      "address": "jorikhurd, hunterganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dd73949eaf78ef8",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.07518335,
+        "lon": 84.73488777
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Lawalong",
+      "habitation": "LAWALONG",
+      "address": "Lawalong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2d3e141672de9a9",
+      "name": "primary health center jogiyara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.3031777,
+        "lon": 84.67748877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Pratappur",
+      "habitation": "JOGIARA",
+      "address": "partappur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1e23c1c239ad807",
+      "name": "primary health center karma",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.35324511,
+        "lon": 84.7914586
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Hunter Ganj",
+      "habitation": "KARMA",
+      "address": "hunterganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/083b2f518f1d8b22",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.010223150253,
+        "lon": 84.847792983055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "JABRA",
+      "address": "jabra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d8c205695b223fa",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.98348501,
+        "lon": 85.16262519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "SILA",
+      "address": "Sila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec85f7b53b447d79",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.82613707,
+        "lon": 85.00931152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Tandwa",
+      "habitation": "BARGAON",
+      "address": "Bargaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4aa15725ce91ef1f",
+      "name": "primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.04962074,
+        "lon": 84.9715018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Simaria",
+      "habitation": "PUNDRA",
+      "address": "pundra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4c7ef6c6d9c02e5",
+      "name": "primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.873537778854,
+        "lon": 84.971566200256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Tandwa",
+      "habitation": "SARADHU",
+      "address": "saradhu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9eec5c23ad505f58",
+      "name": "primary health sub centre barkute",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.88368612,
+        "lon": 84.95883147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Tandwa",
+      "habitation": "BERKUTI",
+      "address": "barkute",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b188da6b1f9ec354",
+      "name": "primary health sub centre kumarangkala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.87737033,
+        "lon": 85.01279753
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Tandwa",
+      "habitation": "KUMARANGKALA",
+      "address": "kumarangkala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80a073cbf8fb207b",
+      "name": "SUB ANM CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23954236,
+        "lon": 84.87584556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "DARHA",
+      "address": "DARHA CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b4fc5bf8f7855f4",
+      "name": "SUB ANM CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.13794235,
+        "lon": 84.85909204
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "SENDUARI",
+      "address": "SINDUARI GORHAI CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c64b7b06cf3d94d8",
+      "name": "SUB ANM CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.15072891,
+        "lon": 84.95389307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Chatra",
+      "block": "Chatra Sadar",
+      "habitation": "DAHURI",
+      "address": "DAHURI CHATRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

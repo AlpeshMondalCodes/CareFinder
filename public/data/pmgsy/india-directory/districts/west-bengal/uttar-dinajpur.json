@@ -1,0 +1,406 @@
+{
+  "state": "West Bengal",
+  "district": "Uttar Dinajpur",
+  "records": [
+    {
+      "id": "pmgsy/d39ef3905b99ed40",
+      "name": "Baharail Prathomik Sasatha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.73367284,
+        "lon": 88.28640158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Hemtabad",
+      "habitation": "Baharail",
+      "address": "Baharail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/436262bafbfab7d6",
+      "name": "Bangalbari Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.63308795,
+        "lon": 88.22899924
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Hemtabad",
+      "habitation": "Bangalbari",
+      "address": "Bangalbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/695e0763036adec3",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.028091666667,
+        "lon": 87.943475
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Goalpokhar-II",
+      "habitation": "Belbari",
+      "address": "North Chakulia Goalpokhor II Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a09a5e47d9ff007",
+      "name": "Daspara Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.3974483,
+        "lon": 88.43207584
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Chopra",
+      "habitation": "Laxmidangi",
+      "address": "Daspara Chopra Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92c6346658cbd24a",
+      "name": "Doluwa Block Prathomik SwastKendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.35916479,
+        "lon": 88.30763121
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Chopra",
+      "habitation": "Purba Dalua",
+      "address": "Chopra Uttar Dinajpur West Bengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3190bcad5bb2f5e",
+      "name": "Hemtabad Block Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.67830681,
+        "lon": 88.21588371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Hemtabad",
+      "habitation": "Hemtabad",
+      "address": "Hemtabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76a975fad81682a1",
+      "name": "Islampur Block Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.320224702358,
+        "lon": 88.290228545666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Islampur",
+      "habitation": "Ramganj bajar",
+      "address": "Ramganj Islampur Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afa41153a95efc42",
+      "name": "Islampur BPHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.32001850754,
+        "lon": 88.290228797123
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Islampur",
+      "habitation": "Ramganj bajar",
+      "address": "Ramganj Islampur Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2018d5bbd4059f79",
+      "name": "Itahar Hramin Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.451454394497,
+        "lon": 88.17260093987
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Itahar",
+      "habitation": "Itahar",
+      "address": "Itahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a29a126b5928daf5",
+      "name": "Karandighi CHC Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.814566109329,
+        "lon": 87.919051218778
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Karandighi",
+      "habitation": "Karandighi",
+      "address": "Karandighi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d394aced167c736",
+      "name": "Lodhan Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.075646666667,
+        "lon": 88.108461666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Goalpokhar-I",
+      "habitation": "Lodhan Chawk",
+      "address": "Lodhan Goalpokher1 Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebd92d88204f8afa",
+      "name": "Marnai Primary Heath Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.354991666667,
+        "lon": 88.138408333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Itahar",
+      "habitation": "Marnai",
+      "address": "Marnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2e44926758404cb",
+      "name": "Primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93743,
+        "lon": 88.045986666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Goalpokhar-I",
+      "habitation": "Thuthi pakher",
+      "address": "Goangaon Goalpokher I Uttar, Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2edd798d71529157",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.32752882,
+        "lon": 88.3831051
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Chopra",
+      "habitation": "Laxmipur Bazar",
+      "address": "Laxmipur Chopra Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd3401ffc7509be3",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.847232146189,
+        "lon": 88.043680228293
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Karandighi",
+      "habitation": "Khanta",
+      "address": "Rosakhoa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f313d5389d0ef77f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97214189,
+        "lon": 87.97266467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Goalpokhar-II",
+      "habitation": "Toryal",
+      "address": "Toryal Goalpokhar II Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f88eddfa92ef52d6",
+      "name": "Raiganj Block Prathomik Seasta kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.715690706857,
+        "lon": 88.110668733716
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Raiganj",
+      "habitation": "Arthagram",
+      "address": "Artha gram, Raiganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9766168c8e0c54e1",
+      "name": "Rastryo Ayurvedic chikitsalaya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.518691716716,
+        "lon": 88.102581119165
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Itahar",
+      "habitation": "Surun",
+      "address": "Surun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55a89a4e66332a6f",
+      "name": "Sonapur Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.44048609,
+        "lon": 88.26314515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Chopra",
+      "habitation": "Dhamigachh",
+      "address": "Dhamigachh Sonapur Chopra Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aec831344f118011",
+      "name": "Sujali Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.307682357728,
+        "lon": 88.349991263822
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Uttardinajpur",
+      "block": "Islampur",
+      "habitation": "Sujali",
+      "address": "Sujali Islampur Uttar Dinajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

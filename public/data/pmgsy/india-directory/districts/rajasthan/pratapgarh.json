@@ -1,0 +1,606 @@
+{
+  "state": "Rajasthan",
+  "district": "Pratapgarh",
+  "records": [
+    {
+      "id": "pmgsy/9400902e4201e9f1",
+      "name": "ayurvedik aushadhalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.263056428171,
+        "lon": 74.889878444373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Neemuch",
+      "block": "Neemuch",
+      "habitation": "Harwar",
+      "address": "harwar, neemuch",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b97b3d9efe13d1f",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.210513333333,
+        "lon": 74.704416666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "TALAYA",
+      "address": "Talaya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c40441131b49ec7",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.96282098,
+        "lon": 74.45406418
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Dhariawad",
+      "habitation": "Mugana",
+      "address": "Mugana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/622756db9fccd6a3",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.05653440566,
+        "lon": 74.788318710148
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "Amlawada",
+      "address": "Amlawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c9d5006268c5876",
+      "name": "Govt Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.768954654595,
+        "lon": 74.655878396263
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Peepal Khoont",
+      "habitation": "GHANTALI",
+      "address": "GHANTALI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ce727488e63ebea",
+      "name": "Govt Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.185169251487,
+        "lon": 74.854730905522
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "THARA",
+      "address": "THARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df9ef2a59c04d64d",
+      "name": "Govt Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.89105577,
+        "lon": 74.80979965
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Arnod",
+      "habitation": "Arnod",
+      "address": "Arnod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e731d09bbe3aac65",
+      "name": "Govt Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.809525550789,
+        "lon": 74.561302616913
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Peepal Khoont",
+      "habitation": "PEEPAL KHOONT",
+      "address": "PEEPAL KHOONT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6415c873e89f9499",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.58044034,
+        "lon": 74.83697495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Arnod",
+      "habitation": "AMBEERAMA",
+      "address": "AMBEERAMA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69c34972ef28041e",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.712234247381,
+        "lon": 74.570912648258
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Peepal Khoont",
+      "habitation": "KELA MELA",
+      "address": "KELA MELA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1bdadd5f302c101",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.7037887,
+        "lon": 74.77369131
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Arnod",
+      "habitation": "Salamgarh",
+      "address": "Salamgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b590b235c06b251b",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.74597436,
+        "lon": 74.85414917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Arnod",
+      "habitation": "ACHNARA",
+      "address": "ACHNARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9e25dd8ed72df6e",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.81589402,
+        "lon": 74.86484918
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Arnod",
+      "habitation": "CHOOPNA",
+      "address": "CHOOPNA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f61fd214b4afea4b",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.03335521,
+        "lon": 74.95499319
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "KUNI",
+      "address": "Kuni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/feb7f421079ae96a",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.67261727,
+        "lon": 74.84761178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Arnod",
+      "habitation": "Dalot",
+      "address": "Dalot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/157a68dee95e8dad",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.04206245,
+        "lon": 74.40828133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Dhariawad",
+      "habitation": "Mandvi",
+      "address": "Mandvi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/783929607cb12aa0",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.9561419,
+        "lon": 74.37470866
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Dhariawad",
+      "habitation": "Parsola",
+      "address": "Parsola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9034bc60d927d3b7",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.89627624,
+        "lon": 74.52246361
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Dhariawad",
+      "habitation": "Naya Boriya",
+      "address": "Naya Boriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfa725c915b346dd",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48187489,
+        "lon": 74.58819541
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Chhoti Sadri",
+      "habitation": "Bambori",
+      "address": "bambori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b30300dc2db43ff",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.217461890938,
+        "lon": 74.872377862362
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "Bardeeya",
+      "address": "Bardeeya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c25c3daa2edba3b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.039891666666,
+        "lon": 74.65921
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "Devgarh",
+      "address": "Devgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/334e5692edfcf869",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.0232514,
+        "lon": 74.86445448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "Awleshwar",
+      "address": "Awleshwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/385416748d7a33ba",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44415521,
+        "lon": 74.79336831
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Chhoti Sadri",
+      "habitation": "Kesunda",
+      "address": "Kesunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64625d8c37f11bd8",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.26641305,
+        "lon": 74.67025292
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Chhoti Sadri",
+      "habitation": "Dhaula Pani",
+      "address": "Dhaula Pani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90c97774e85ffe2b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.128706666666,
+        "lon": 74.73881
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "Dhamotar",
+      "address": "Dhamotar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93e36eaddd0adb67",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44400283,
+        "lon": 74.72304824
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Chhoti Sadri",
+      "habitation": "Karunda",
+      "address": "Karunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc7bb1ca27f05177",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.093461666666,
+        "lon": 74.617389999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "GYASPUR",
+      "address": "Gyaspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d04113740f68e3fa",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.078486666666,
+        "lon": 74.757763333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "Ambamata",
+      "address": "Ambamata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e92613a49ce4202b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.939625,
+        "lon": 74.896431666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Pratapgarh",
+      "block": "Pratapgarh",
+      "habitation": "KULTHANA",
+      "address": "Kulthana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d3c3a0e86f053fa",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.262894950807,
+        "lon": 74.889972405508
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Neemuch",
+      "block": "Neemuch",
+      "habitation": "Harwar",
+      "address": "harwar neemuch",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

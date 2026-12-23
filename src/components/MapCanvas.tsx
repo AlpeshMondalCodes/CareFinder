@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import L from "leaflet";
 import { Crosshair } from "lucide-react";
 import {
@@ -9,6 +9,7 @@ import {
   Popup,
   TileLayer,
   Tooltip,
+  ZoomControl,
   useMap,
   useMapEvents,
 } from "react-leaflet";
@@ -18,6 +19,12 @@ import {
   type HealthcarePlace,
   type PlaceCategory,
 } from "../lib/places";
+import {
+  clusterMapPlaces,
+  clusterMarkerAccessibleLabel,
+  placeMarkerAccessibleLabel,
+  type MapCluster,
+} from "../lib/mapClusters";
 import { sourceDescriptor, sourceRegistry } from "../lib/sourceRegistry";
 
 const categoryStyles: Record<PlaceCategory, string> = {
@@ -163,6 +170,17 @@ function TrackpadMapGestures() {
   return null;
 }
 
+function createClusterIcon(count: number) {
+  if (count === 1) return undefined;
+  const size = count >= 50 ? 50 : count >= 10 ? 44 : 38;
+  return L.divIcon({
+    className: "map-cluster-wrap",
+    html: `<span class="map-cluster" style="width:${size}px;height:${size}px"><span>${count}</span></span>`,
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
+  });
+}
+
 function createPinIcon(category: PlaceCategory, selected: boolean) {
   const key = `${category}:${selected}`;
   const cachedIcon = pinIcons.get(key);
@@ -177,6 +195,153 @@ function createPinIcon(category: PlaceCategory, selected: boolean) {
   });
   pinIcons.set(key, icon);
   return icon;
+}
+
+function NamedMarker({
+  position,
+  icon,
+  label,
+  eventHandlers,
+  children,
+}: {
+  position: [number, number];
+  icon: L.DivIcon;
+  label: string;
+  eventHandlers: L.LeafletEventHandlerFnMap;
+  children?: ReactNode;
+}) {
+  const markerRef = useRef<L.Marker | null>(null);
+  useEffect(() => {
+    const element = markerRef.current?.getElement();
+    if (!element) return;
+    element.setAttribute("role", "button");
+    element.setAttribute("aria-label", label);
+    element.setAttribute("title", label);
+  }, [icon, label]);
+  return (
+    <Marker
+      eventHandlers={eventHandlers}
+      icon={icon}
+      position={position}
+      ref={markerRef}
+    >
+      {children}
+    </Marker>
+  );
+}
+
+function ClusterMarkers({
+  places,
+  selectedPlaceKey,
+  hoveredPlaceId,
+  onSelectPlace,
+  onHoverStart,
+  onHoverEnd,
+}: {
+  places: HealthcarePlace[];
+  selectedPlaceKey: string | null;
+  hoveredPlaceId: string | null;
+  onSelectPlace: (place: HealthcarePlace) => void;
+  onHoverStart: (place: HealthcarePlace) => void;
+  onHoverEnd: (place: HealthcarePlace) => void;
+}) {
+  const map = useMap();
+  const [zoom, setZoom] = useState(() => map.getZoom());
+  useMapEvents({
+    zoomend() {
+      setZoom(map.getZoom());
+    },
+  });
+  const separatedPlace =
+    places.find((place) => placeMatchesSelection(place, selectedPlaceKey)) ?? null;
+  const clusters = clusterMapPlaces(places, zoom, { separatedPlace });
+
+  function zoomToCluster(cluster: MapCluster) {
+    const bounds = L.latLngBounds(
+      cluster.places.map((place) => [place.coordinates.lat, place.coordinates.lon] as [number, number]),
+    );
+    if (bounds.isValid()) {
+      map.fitBounds(bounds, { maxZoom: 16, padding: L.point(48, 48) });
+    } else {
+      map.setView([cluster.coordinates.lat, cluster.coordinates.lon], Math.min(map.getZoom() + 2, 18));
+    }
+    map.closePopup();
+  }
+
+  return (
+    <>
+      {clusters.map((cluster) =>
+        cluster.count > 1 ? (
+          <NamedMarker
+            eventHandlers={{
+              click: () => zoomToCluster(cluster),
+              keydown: (event: L.LeafletKeyboardEvent) => {
+                if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
+                  event.originalEvent.preventDefault();
+                  zoomToCluster(cluster);
+                }
+              },
+            }}
+            icon={createClusterIcon(cluster.count) ?? L.divIcon({ className: "map-cluster-wrap" })}
+            key={cluster.id}
+            label={clusterMarkerAccessibleLabel(cluster.count)}
+            position={[cluster.coordinates.lat, cluster.coordinates.lon]}
+          />
+        ) : (
+          (() => {
+            const place = cluster.places[0];
+            return (
+              <NamedMarker
+                eventHandlers={{
+                  click: () => onSelectPlace(place),
+                  mouseover: () => onHoverStart(place),
+                  mouseout: () => onHoverEnd(place),
+                  keydown: (event: L.LeafletKeyboardEvent) => {
+                    if (event.originalEvent.key === "Enter" || event.originalEvent.key === " ") {
+                      event.originalEvent.preventDefault();
+                      onSelectPlace(place);
+                    }
+                  },
+                }}
+                icon={createPinIcon(
+                  place.category,
+                  placeMatchesSelection(place, selectedPlaceKey),
+                )}
+                key={cluster.id}
+                label={placeMarkerAccessibleLabel(place)}
+                position={[place.coordinates.lat, place.coordinates.lon]}
+              >
+                <Popup>
+                  <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
+                  <br />
+                  {place.name}
+                  <br />
+                  <small>
+                    Listed in {place.sources.length} {place.sources.length === 1 ? "source" : "sources"}
+                  </small>
+                  <br />
+                  {place.sources.map((source) => (
+                    <span key={`${source.sourceId}:${source.recordId}`}>
+                      <a href={source.url} rel="noreferrer" target="_blank">
+                        {sourceDescriptor(source.sourceId).name}
+                      </a>{" "}
+                    </span>
+                  ))}
+                </Popup>
+                {hoveredPlaceId === place.id && (
+                  <Tooltip direction="top" offset={[0, -28]} permanent>
+                    <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
+                    <br />
+                    {place.name}
+                  </Tooltip>
+                )}
+              </NamedMarker>
+            );
+          })()
+        ),
+      )}
+    </>
+  );
 }
 
 export type MapCanvasProps = {
@@ -309,13 +474,19 @@ export default function MapCanvas({
 
   return (
     <>
-      <MapContainer center={[mapPosition.lat, mapPosition.lon]} zoom={12} scrollWheelZoom={false}>
+      <MapContainer
+        center={[mapPosition.lat, mapPosition.lon]}
+        scrollWheelZoom={false}
+        zoom={12}
+        zoomControl={false}
+      >
         {sourceRegistry.osmTiles.status === "approved" && (
           <TileLayer
             attribution={sourceRegistry.osmTiles.mapAttribution}
             url={sourceRegistry.osmTiles.endpoint}
           />
         )}
+        <ZoomControl position="bottomright" />
         <MapLocationPicker onPick={onPickLocation} />
         <MapInteractionWatcher onInteract={() => setHasInteractedWithMap(true)} />
         <TrackpadMapGestures />
@@ -346,46 +517,14 @@ export default function MapCanvas({
             <Popup>Confirm this point as your search location</Popup>
           </CircleMarker>
         )}
-        {places.map((place) => (
-          <Marker
-            icon={createPinIcon(
-              place.category,
-              placeMatchesSelection(place, selectedPlaceKey),
-            )}
-            key={place.id}
-            position={[place.coordinates.lat, place.coordinates.lon]}
-            eventHandlers={{
-              click: () => selectMarker(place),
-              mouseover: () => beginMarkerHover(place),
-              mouseout: () => endMarkerHover(place),
-            }}
-          >
-            <Popup>
-              <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
-              <br />
-              {place.name}
-              <br />
-              <small>
-                Listed in {place.sources.length} {place.sources.length === 1 ? "source" : "sources"}
-              </small>
-              <br />
-              {place.sources.map((source) => (
-                <span key={`${source.sourceId}:${source.recordId}`}>
-                  <a href={source.url} rel="noreferrer" target="_blank">
-                    {sourceDescriptor(source.sourceId).name}
-                  </a>{" "}
-                </span>
-              ))}
-            </Popup>
-            {hoveredPlaceId === place.id && (
-              <Tooltip direction="top" offset={[0, -28]} permanent>
-                <strong>{place.categoryLabel} · {place.distanceKm.toFixed(1)} km</strong>
-                <br />
-                {place.name}
-              </Tooltip>
-            )}
-          </Marker>
-        ))}
+        <ClusterMarkers
+          hoveredPlaceId={hoveredPlaceId}
+          onHoverEnd={endMarkerHover}
+          onHoverStart={beginMarkerHover}
+          onSelectPlace={selectMarker}
+          places={places}
+          selectedPlaceKey={selectedPlaceKey}
+        />
       </MapContainer>
       {!selectedLocation && !hasInteractedWithMap && (
         <div className="map-start-hint">

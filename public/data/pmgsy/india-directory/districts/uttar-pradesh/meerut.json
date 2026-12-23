@@ -1,0 +1,826 @@
+{
+  "state": "Uttar Pradesh",
+  "district": "Meerut",
+  "records": [
+    {
+      "id": "pmgsy/bd3131246f542bec",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.88398107,
+        "lon": 77.96408591
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Machhra",
+      "habitation": "Chand Lawadh Urf Mahalwala",
+      "address": "Mahalwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/480a98a65001165a",
+      "name": "C H C",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.90896672,
+        "lon": 77.6190811
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Meerut",
+      "habitation": "Aminagar Bhoorbaral",
+      "address": "Aminagar Bhoorbral",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d217ee59958f297",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.134023729711,
+        "lon": 77.542224666103
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Saroorpur",
+      "habitation": "Saroorpur Khurd",
+      "address": "Saroorpur Khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf447c7f25281f64",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.979815,
+        "lon": 77.811011666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rajpura",
+      "habitation": "Bhawanpur",
+      "address": "Bhawanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3571935acaf3357",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.12750769,
+        "lon": 77.71286022
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Daurala",
+      "habitation": "Daurala Dehat",
+      "address": "daurala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/523313a5e8c8063a",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.167665,
+        "lon": 77.794276666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Mawana",
+      "habitation": "Batnaur",
+      "address": "batnaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9eeb1b5ad919a89",
+      "name": "Community health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.75775919,
+        "lon": 77.77619668
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Hapur",
+      "block": "Hapur",
+      "habitation": "Asorha",
+      "address": "Asorha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56f6d2ac27cc562a",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.8929131,
+        "lon": 77.89094834
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Machhra",
+      "habitation": "Machhra",
+      "address": "Machhra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa582216be19cab1",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.9713807,
+        "lon": 77.6131037
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Jani Khurd",
+      "habitation": "Panchli Khurd",
+      "address": "Panchli Khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b25d597b758d99d6",
+      "name": "Laxmi todi dharmarth chikitsalya nagori",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.213329999999,
+        "lon": 77.883115
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Mawana",
+      "habitation": "Nagori",
+      "address": "Nagori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e325f37bc4af45b1",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.89104644,
+        "lon": 77.74677238
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Meerut",
+      "habitation": "Pukmuddinpur Urf Phaphunda",
+      "address": "Pukmuddinpur Urf Phaphunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09815d464a5011d8",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.012168333333,
+        "lon": 77.769001666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rajpura",
+      "habitation": "Rajpura",
+      "address": "Rajpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccc8a728459d0b96",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.032786666667,
+        "lon": 77.782895
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rajpura",
+      "habitation": "Muzaffarpur Saini",
+      "address": "Muzaffarpursain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e03759ec60f1c05",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.999454999999,
+        "lon": 77.994973333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Parikshatgarh",
+      "habitation": "Agwanpur",
+      "address": "Agwanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c92b2dcbfca529b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.182370253838,
+        "lon": 77.539151106029
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Saroorpur",
+      "habitation": "Chhur",
+      "address": "Chhur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/302ca2dee5cadb74",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.226698535494,
+        "lon": 77.585451314225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Sardhana",
+      "habitation": "Kheda",
+      "address": "Kheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/480642f9d3318794",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.072192232124,
+        "lon": 77.6232544519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Saroorpur",
+      "habitation": "Dabathua",
+      "address": "Dabathua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d7291ecc78ae711",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.03738799,
+        "lon": 77.54287113
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rasoolpur Rhota",
+      "habitation": "Rasoolpur Rohta",
+      "address": "Rasoolpur Rohta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66d75e697757f7e2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.011761666666,
+        "lon": 77.8346
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rajpura",
+      "habitation": "Kastala Shamshar Ngr",
+      "address": "Kastla Samsher Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/896d43ed9db353b3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.91955766,
+        "lon": 77.8021991
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rajpura",
+      "habitation": "Sisoli",
+      "address": "Sisoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/898604ebba56fad7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.07306,
+        "lon": 77.963708333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Hastinapur",
+      "habitation": "Miva",
+      "address": "Miva",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca414cbda87ab2ac",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.229867816902,
+        "lon": 77.659414317458
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Sardhana",
+      "habitation": "Salawa",
+      "address": "Salawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0e825e5ef60f1cf",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.02875925,
+        "lon": 77.58217222
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rasoolpur Rhota",
+      "habitation": "Pothkhas",
+      "address": "Pooth Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d24bff06bb05dbcf",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.02003363,
+        "lon": 77.63327115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Rasoolpur Rhota",
+      "habitation": "Gov.pur Urf Ghasauli",
+      "address": "Govindpur Ghasoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3734b18ec30d160",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.90373046,
+        "lon": 77.96860673
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Parikshatgarh",
+      "habitation": "Nawal Surajpur",
+      "address": "nawal surajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd1f4e141ead6cf2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.095221666666,
+        "lon": 77.85626
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Mawana",
+      "habitation": "Mawana Khurd",
+      "address": "mawana khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe1def527146a576",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.231222500093,
+        "lon": 77.609988665208
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Sardhana",
+      "habitation": "Aurnagnagar Radhna",
+      "address": "Aurangnagar Rardhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8f838865b9352bb",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.775801666667,
+        "lon": 77.704811666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Hapur",
+      "block": "Hapur",
+      "habitation": "Sarnawa",
+      "address": "Saranwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d08e461712350881",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.180349999999,
+        "lon": 78.045143333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Hastinapur",
+      "habitation": "Latifpur",
+      "address": "latifpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6cfec7841a0d1c7",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.092628333333,
+        "lon": 77.989195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Hastinapur",
+      "habitation": "Alipur Morna",
+      "address": "Alipur Morna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f25502ee5cc835a2",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.866005,
+        "lon": 77.755276666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Kharkhoda",
+      "habitation": "Bijoli",
+      "address": "Bijoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcc441ff5af2418e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.860598546452,
+        "lon": 78.057512305676
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Hapur",
+      "block": "Garhmukteshwar",
+      "habitation": "Jhadina",
+      "address": "jhadina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c832ebbf2459fbae",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.133288333333,
+        "lon": 77.858423333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Mawana",
+      "habitation": "Niloha",
+      "address": "niloha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cec0cb6dee3888f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.93840022,
+        "lon": 77.84589911
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Machhra",
+      "habitation": "Kayasth Badda",
+      "address": "Kayasth Badda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63d9c2ea16c25368",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.92575659,
+        "lon": 77.47523464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Jani Khurd",
+      "habitation": "Rasulpur Dholri",
+      "address": "Rasulpur Dholri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c59647dd2c7d83d",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.96295548,
+        "lon": 77.56309443
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Jani Khurd",
+      "habitation": "Jani Khurd",
+      "address": "Jani khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbae628a4f518a82",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.93493497,
+        "lon": 77.59266182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Jani Khurd",
+      "habitation": "Kalanjari",
+      "address": "Kalanjari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bda563fe6b8a968e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.90999583,
+        "lon": 77.87858383
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Machhra",
+      "habitation": "Amarpur",
+      "address": "Amarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff8c9fdaad19d88e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.018792510032,
+        "lon": 77.8640127182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Machhra",
+      "habitation": "Shajadpur",
+      "address": "Shajadpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5296ca90c66f80ae",
+      "name": "Primery health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.03220016,
+        "lon": 77.87474915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Parikshatgarh",
+      "habitation": "Tofa Pur",
+      "address": "tofapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1f1258c09fe9598",
+      "name": "Rajkiya Aruvedik Chikitsalya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.19702,
+        "lon": 77.875946666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Meerut",
+      "block": "Mawana",
+      "habitation": "Ahmedpur Or Dandupur",
+      "address": "Dandupur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

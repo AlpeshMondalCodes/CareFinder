@@ -1,0 +1,1426 @@
+{
+  "state": "Tamil Nadu",
+  "district": "Karur",
+  "records": [
+    {
+      "id": "pmgsy/f1c4173f6a67b9e0",
+      "name": "A Udaiyapatty PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.770195,
+        "lon": 78.342228333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Melakambeswaram",
+      "address": "A Udaiyapatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61798290f4a4eca9",
+      "name": "apj hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.724745,
+        "lon": 78.410221666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Thogaimalai",
+      "address": "thogaimalai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4782d3b13dce7c25",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.73176757,
+        "lon": 78.24543194
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kadavur",
+      "habitation": "Mylampatti",
+      "address": "Mylampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d21f93527467615",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.85942488,
+        "lon": 77.8484194
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Chinnadharapuram",
+      "address": "chinnadharapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a6f9a6409f34336",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.028106666667,
+        "lon": 78.065141666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Karur",
+      "habitation": "Manmangalam",
+      "address": "Manmangalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2b724b7188fb559",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.95052379,
+        "lon": 78.26032861
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Krishnarayapuram",
+      "habitation": "Thirukkampuliyur",
+      "address": "thirukampuliyur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a290a374e96c1369",
+      "name": "Government primacy health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.016931666667,
+        "lon": 77.809478333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Karvazhi",
+      "address": "Primary health centre karvazhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21857a18a1b6cd36",
+      "name": "Government subprimary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.925383333333,
+        "lon": 77.795686666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Kodanthur",
+      "address": "Kodanthur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54e6a38ee034d00f",
+      "name": "Govt hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.929041630589,
+        "lon": 78.399371579289
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Elunuthimangalam",
+      "address": "Manathatai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4debcfa56dce0b7",
+      "name": "Govt hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.943071385845,
+        "lon": 78.414386669174
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Keelakorapalayam",
+      "address": "Kulithalai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2469a69640e5c73",
+      "name": "Govt hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.828391779214,
+        "lon": 78.495185617358
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Inungur",
+      "address": "Nachalur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc4a1d741996dc2b",
+      "name": "Govt hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.923962490633,
+        "lon": 78.406533496454
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Kottaimedu",
+      "address": "Kottamedu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c77065f7620b832",
+      "name": "govt phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.741731666667,
+        "lon": 78.382245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Naganur",
+      "address": "naguner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87792e4f45c1ebc1",
+      "name": "govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.768066666667,
+        "lon": 78.390293333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "A Udayapatty West",
+      "address": "kalugur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e414e86a77ce0373",
+      "name": "Govt phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.02909778,
+        "lon": 77.96838506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Karur",
+      "habitation": "Olapalayam",
+      "address": "Olapalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef8a7e08efecc39d",
+      "name": "Govt phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.04349941,
+        "lon": 78.12368386
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Karur",
+      "habitation": "Vangal Agraharam",
+      "address": "Vangal agaraharam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39788f7500b72448",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.903199845925,
+        "lon": 78.398254774511
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "V . Pudur",
+      "address": "Vpufur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c22848247efea61",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.910489754751,
+        "lon": 78.428338011727
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Parali",
+      "address": "Parali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab829d9d00d4a2b1",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.868568504229,
+        "lon": 78.448734870181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Panickampatty",
+      "address": "Panickampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc48da1e2ea8f680",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.817484534346,
+        "lon": 78.457061117515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Nallur",
+      "address": "Nallur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f22356cf62f2c9ad",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.86765860673,
+        "lon": 78.540693903342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Poyyamani",
+      "address": "Poyyamani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3ed3955afe52253",
+      "name": "govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.93932557,
+        "lon": 78.12498832
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thanthoni",
+      "habitation": "Vadakkupalayam East",
+      "address": "near amma park",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01cbd087f596a195",
+      "name": "Govt Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.965181882493,
+        "lon": 78.031085925177
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thanthoni",
+      "habitation": "Govindampalayam",
+      "address": "NH 67 main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d82a96ca071158f",
+      "name": "gvt phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.752578333333,
+        "lon": 78.5405
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Alagapuri",
+      "address": "r t malai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c3c582163f9b40d",
+      "name": "GVT PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.765986666667,
+        "lon": 78.470301666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Puthur",
+      "address": "vengdathanpatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3ab8b370d42f5e7",
+      "name": "GVT PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.746235,
+        "lon": 78.507718333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Kavalkaranpatty",
+      "address": "KAVALARANPATTI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5cea324258c37ed",
+      "name": "Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.80072966,
+        "lon": 78.20000216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kadavur",
+      "habitation": "Kaniyalampatti",
+      "address": "Kaniyalampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f95dd48c77c0167d",
+      "name": "Jambu clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.952775,
+        "lon": 78.236618333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Krishnarayapuram",
+      "habitation": "Mayanur",
+      "address": "Mayanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6329b2aaa8ebae9",
+      "name": "kallai PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.79708,
+        "lon": 78.47552
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Kallai",
+      "address": "kallai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b6146c9235275b0",
+      "name": "Kuppam phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.01211878,
+        "lon": 77.92535119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Kuppam",
+      "address": "Kuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aeadad39c3c5105e",
+      "name": "Kurunikulathupatti PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.72471948,
+        "lon": 78.17441977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kadavur",
+      "habitation": "Kurinikulathupatti",
+      "address": "kurunikulathupatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ce83a011292e244",
+      "name": "Nalam neuro foundation",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.96831575036,
+        "lon": 78.048248710111
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thanthoni",
+      "habitation": "Reddipalayam",
+      "address": "erode main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dae87332e2ea482",
+      "name": "Navaladiyar hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.94791016,
+        "lon": 77.83233113
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Thennilai south",
+      "address": "Thennilai po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/604117ec1c88d404",
+      "name": "Paapanayakanpatty PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.721297292039,
+        "lon": 77.877413621172
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Pappanaickenpatty",
+      "address": "Government",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0821fa99ef0456b8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.838256943971,
+        "lon": 78.120613284409
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thanthoni",
+      "habitation": "Velliyanai",
+      "address": "dindugal main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26323f41b2d3e6d2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.952158793807,
+        "lon": 78.373341495171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Thimmachipuram",
+      "address": "Kpettai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26c084dfe42f456a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.712250033394,
+        "lon": 77.900738529861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Chokalapuram",
+      "address": "Chokkalapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c4d3a45dc6a9225",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.727041666667,
+        "lon": 78.410033333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Thogaimalai",
+      "address": "thogaimalai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37a0107a304a0866",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.904787750812,
+        "lon": 78.05214404775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thanthoni",
+      "habitation": "Uthukaraipatti",
+      "address": "near panchayat elementary school",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4548193d07998cd6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.830536247231,
+        "lon": 78.310039686039
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Krishnarayapuram",
+      "habitation": "Panchapatti",
+      "address": "Panjapatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4569037f912e7bfa",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.95713877,
+        "lon": 77.98723157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Pavithram",
+      "address": "Pavithiram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e3ea308f5627b78",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.902805645019,
+        "lon": 78.446402354166
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Kumaramangalam",
+      "address": "Metumarudur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76951f16743627f3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.854242490605,
+        "lon": 78.488308181986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Inungur",
+      "address": "Inungur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80dfada6e938339a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.670005660504,
+        "lon": 77.849294431508
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Kottapatti",
+      "address": "Kottapatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a45f2a1c980b4330",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.85943521,
+        "lon": 77.89357181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Soodamani",
+      "address": "Valayanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b99cd852500695c0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.84176263,
+        "lon": 77.90283185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Elavanur",
+      "address": "elavanoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c26204e1d0a38363",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.719730756246,
+        "lon": 77.900276686996
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Zamianagar new",
+      "address": "Zamia nagar New",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db33e9cc296cc91e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.90600798,
+        "lon": 77.88054506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Aandichettipalayam",
+      "address": "Andichettipalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dde1114155cb8cc7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.664661820047,
+        "lon": 77.861262196675
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Kurumbapatty",
+      "address": "Kurumbapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e407e9c52a844f9b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.82828218,
+        "lon": 78.30858021
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Krishnarayapuram",
+      "habitation": "Panchapatti",
+      "address": "Keelapanjapatti Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5ab4d1b91558afa",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.96294846,
+        "lon": 77.89943746
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "K.Paramathi",
+      "address": "K PARAMATHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e984d22e287e3682",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.87850716,
+        "lon": 77.93597203
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Kasipalayam",
+      "address": "Kasipalaym",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1cdcb0df6bbdb1e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.93740265,
+        "lon": 78.04035495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thanthoni",
+      "habitation": "A.K.Bharathi Nagar",
+      "address": "ak bharathi nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d75e636bcd55a89d",
+      "name": "PHC pannapatty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.712701666667,
+        "lon": 77.9598
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Anjagoundanpatti",
+      "address": "pannapatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71ac1640738205a1",
+      "name": "PHC Rengapalayam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.84622162,
+        "lon": 77.82981201
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "rengapalayam",
+      "address": "Rengapalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db1eea582a579502",
+      "name": "PHC, K Sevapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.59494043,
+        "lon": 78.17601945
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kadavur",
+      "habitation": "Keelasevappur",
+      "address": "Keela Sevapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8dc1bfa3744b1295",
+      "name": "PHC, Karudaiyampalayam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.96298616,
+        "lon": 77.94932632
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "K Paramathi",
+      "habitation": "Karudaiyampalayam",
+      "address": "Karudaiyampalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74f2d0c5bebfbd9a",
+      "name": "PHC, kelachinthalavadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.94402412,
+        "lon": 78.33066948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Krishnarayapuram",
+      "habitation": "Chinthalavadi",
+      "address": "chinthalavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18bc5f8dc42fbe2b",
+      "name": "PHC, Nanthanur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.818758333333,
+        "lon": 78.030928333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Nandanur",
+      "address": "Nandhanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d164d98b3b67a2e4",
+      "name": "PHC, onthampatty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.83958,
+        "lon": 77.959701666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Onthampatti",
+      "address": "onthampatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b92cff432e7c61d4",
+      "name": "PHC, periavalayapatty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.776696666667,
+        "lon": 77.935948333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Periyavalayapatti",
+      "address": "phc periavalayapatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed648bd8d7bc616b",
+      "name": "PHC, RPuthupatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.665217749775,
+        "lon": 77.869134563953
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "R.Pudupatty",
+      "address": "Government",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d7328d37b05ab08",
+      "name": "PHC, seethapatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.857333333333,
+        "lon": 77.979556666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Seethapatty",
+      "address": "phc seethapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5ee2a9878663daa",
+      "name": "PHC, venjamangudalure",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.81574,
+        "lon": 77.996376666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Aravakurichi",
+      "habitation": "Venjamangudalur",
+      "address": "venjamangudalur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8dee7bd0cf228eb",
+      "name": "PK Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.873868297785,
+        "lon": 78.245996078476
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Krishnarayapuram",
+      "habitation": "Chinna Sengal",
+      "address": "Chinna sengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a09eea900ba7714",
+      "name": "Sathiyamangalam Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.8914119,
+        "lon": 78.390201
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kulithalai",
+      "habitation": "Sathiyamangalam",
+      "address": "Sathiyamangalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8360d8ffc519552e",
+      "name": "sathyam hopsital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.96838414669,
+        "lon": 78.048126082867
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thanthoni",
+      "habitation": "Reddipalayam",
+      "address": "erode main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a52c532c0bc9005",
+      "name": "seppalapatty phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.814586666667,
+        "lon": 78.552055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Thogamalai",
+      "habitation": "Seplapatty",
+      "address": "Seplapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f31aa36ad8fdf1bc",
+      "name": "Somur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.966501666667,
+        "lon": 78.162848333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Karur",
+      "habitation": "Somur",
+      "address": "somur main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e65917394274a3e9",
+      "name": "Tharagampatti PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.70737136,
+        "lon": 78.23766711
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Kadavur",
+      "habitation": "Tharagampatti",
+      "address": "Tharagampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e37cebb5c168308",
+      "name": "vappagudi phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.84279037,
+        "lon": 78.41107793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Karur",
+      "block": "Krishnarayapuram",
+      "habitation": "Kuppachipatty",
+      "address": "vappagudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

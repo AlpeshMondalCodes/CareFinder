@@ -1,0 +1,46 @@
+{
+  "state": "Mizoram",
+  "district": "Serchhip",
+  "records": [
+    {
+      "id": "pmgsy/eed439e4ccdb67e7",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.13032,
+        "lon": 93.067718333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Serchhip",
+      "block": "E.Lungdar",
+      "habitation": "N Vanlaiphai",
+      "address": "Damdawi veng",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5fc5442fd0d4f1e1",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.369765,
+        "lon": 93.020275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Serchhip",
+      "block": "Serchhip",
+      "habitation": "Lungpho",
+      "address": "Ngentiang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

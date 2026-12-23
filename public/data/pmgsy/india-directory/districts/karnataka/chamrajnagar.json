@@ -1,0 +1,2126 @@
+{
+  "state": "Karnataka",
+  "district": "Chamrajnagar",
+  "records": [
+    {
+      "id": "pmgsy/fdbf5f03fc27338d",
+      "name": "Ayurvadic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.971759228036,
+        "lon": 76.798043092713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Mukaddahalli",
+      "address": "Mukaddahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fe794250bca5517",
+      "name": "Ayurveda Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.132707610726,
+        "lon": 76.859039794654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Ganaganur",
+      "address": "Ganaganur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fa09c4c567d5c48",
+      "name": "ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.12295384,
+        "lon": 77.13281042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Thimarajapura",
+      "address": "Thimmarajapura village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4aad2df592eece7c",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.001475505531,
+        "lon": 76.958812437952
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Mangala",
+      "address": "Mangala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e9ff3f9b5e517d8",
+      "name": "Beded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.047102227807,
+        "lon": 76.981452293694
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Santhemaralli",
+      "address": "Santhemaralli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cd37ef2c42ac60b",
+      "name": "Beded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.970412046649,
+        "lon": 76.992499809712
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Alur",
+      "address": "Alur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13d206bbcecf1d53",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.168618333333,
+        "lon": 77.212156666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Ikkadahalli",
+      "address": "ikkadahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b1c3ad7de580532",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.858063333333,
+        "lon": 77.256536666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Odeyarapalya",
+      "address": "odeyarpalya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9259032e06a270d3",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.89426,
+        "lon": 77.284758333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "PG Palya",
+      "address": "Pg palya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe6c3f51a4c51ef6",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.144791666667,
+        "lon": 77.216801666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Singanallur",
+      "address": "singanallur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0858058297d78b6a",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.027521666667,
+        "lon": 77.354963333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Basappanadoddi",
+      "address": "Basappanadoddi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6aa513263bcdc8a",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.120451666667,
+        "lon": 77.351978333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Byranatha",
+      "address": "Byranatha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cd027f86277dfc7",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.072453333333,
+        "lon": 77.419493333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Satharamedu",
+      "address": "Satharamedu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55cb4fbb5769c822",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.043475,
+        "lon": 77.695083333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Pudur",
+      "address": "pudur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07839e6fa8e32e88",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.98170076,
+        "lon": 76.71350635
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Ranganathapura",
+      "address": "Ranganathapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e6e9eeb0860994f",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.84201787,
+        "lon": 76.70743746
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Ingalavadi",
+      "address": "Ingalavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18e21cdeb6f44bb4",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.72977957,
+        "lon": 76.81231815
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Bommanahalli",
+      "address": "Bommanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/609666b4f37f25e4",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.87297166,
+        "lon": 76.59971654
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Alathur",
+      "address": "Alathur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e019cd24458ef01",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.98432479,
+        "lon": 77.14115472
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Yelandur",
+      "habitation": "B R Hills",
+      "address": "B R Hills",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca40aed1bc5b55b4",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.089044999999,
+        "lon": 77.300551666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Hanur",
+      "address": "Hanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff432c8320e55241",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.218215,
+        "lon": 77.307351666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Tellanur",
+      "address": "Tellanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef0fc4f40123bd4f",
+      "name": "Dispendary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.962219784036,
+        "lon": 76.902230987325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Mariyala",
+      "address": "Mariyala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7766e2b43d63957d",
+      "name": "Dispendsry",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.859687399119,
+        "lon": 76.965295085683
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Basapura",
+      "address": "Basavapura v chatra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f26b20b866df90be",
+      "name": "Dispensady",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.993254702538,
+        "lon": 76.805396033451
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Kerehalli",
+      "address": "Ketehalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1baaeef360bd3a63",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.828999281861,
+        "lon": 77.170753637329
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Bedaguli",
+      "address": "Bedaguli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e79faa878ba1c3f",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.909363460727,
+        "lon": 77.001637676731
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Hebbasur",
+      "address": "Hebbasur village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e82dd1c38db9aa6",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.892044018023,
+        "lon": 76.776465056464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Kengaki",
+      "address": "Kengakl",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fb4f6256e4ad9a9",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.990763391368,
+        "lon": 76.982589298859
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Kannegala",
+      "address": "Kannegala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acd2adebf0bf802d",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.105517261662,
+        "lon": 76.925226068124
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Bagali",
+      "address": "Bagali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca11723ba3d3bde4",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.853277548216,
+        "lon": 77.003532741218
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Siddaiahnapura",
+      "address": "Sddhainapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d12a1c38ac05a6d4",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.990288430824,
+        "lon": 76.75694511272
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Aralikatte",
+      "address": "Aralikatte",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbde69190ef3a80a",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.76492436789,
+        "lon": 76.859707999974
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Yanagally",
+      "address": "Yanagalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5ebf4bd066cd6c4",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.740568024106,
+        "lon": 76.847767392173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Yaraganahally",
+      "address": "Yaraganahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e60648cd6fa0712e",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.895005260594,
+        "lon": 76.816349420697
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Thammadahalli",
+      "address": "Tammadahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea62e492e877d0c3",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.013960056938,
+        "lon": 76.98908326216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Kempanapura",
+      "address": "Kempanapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f567a061524ce595",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.950872950255,
+        "lon": 77.045577205717
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "jyothigowdanapura",
+      "address": "Jyothigowdanapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ef50c134ec49fcd",
+      "name": "DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.978536667302,
+        "lon": 76.748204296455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Hiribegur",
+      "address": "Hirebegur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07477cb8f67a565a",
+      "name": "Dispensory",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.997659434564,
+        "lon": 77.018862739205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Gulipura",
+      "address": "Gulipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd3a6dddaf743b45",
+      "name": "Dispenssry",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.936669480056,
+        "lon": 77.048301072791
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Nallur",
+      "address": "Nallur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73b3165eaaa54ab7",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.24097,
+        "lon": 77.141783333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Sathegala",
+      "address": "sathegala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/035451301efa7cbe",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.8962783,
+        "lon": 76.66508344
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Raghavapura",
+      "address": "Raghavapura village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/045d5dc90799707f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.70474121,
+        "lon": 76.73433727
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Bachalli",
+      "address": "Bachalli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d4088598c5ca3f8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.81417515,
+        "lon": 76.79017836
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Terakanambi",
+      "address": "Terakanambi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ddc72377f725d2a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.167675,
+        "lon": 77.358561666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Bandalli",
+      "address": "bandalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/396358c91e18f01f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.95233296,
+        "lon": 76.69658961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Halahalli",
+      "address": "Halahalli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47ac002274658d1e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.00322,
+        "lon": 77.400043333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Ramapura",
+      "address": "ramapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a19e24d85c49f07",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.8799354,
+        "lon": 76.67516611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Agathagowdanahally",
+      "address": "ahathagowdanahally village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d4626b07c79d4e4",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.853745,
+        "lon": 77.459018333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Kudlur",
+      "address": "kudlur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b0327a4b2a3963f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.92879464,
+        "lon": 76.71490979
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Somahally",
+      "address": "somahally village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/606ee062bcac5ae5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.87123082,
+        "lon": 76.72385823
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Kallahalli",
+      "address": "Kallahalli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cf205f35f1573c6",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.73871952,
+        "lon": 76.76146117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Kodasoge",
+      "address": "Kodasoge village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/742a0c182b16182e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.88596562,
+        "lon": 76.64511465
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Hasaguli",
+      "address": "Hasaguli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e805114769590ab",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.73003926,
+        "lon": 76.68409909
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Shivapura",
+      "address": "Shivapura village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a886869d97e7321",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.151803333333,
+        "lon": 77.207968333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Doddinduvadi",
+      "address": "doddinduvadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/959273301fa3f2b2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.77117339,
+        "lon": 76.60533953
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Kannegala",
+      "address": "Kannegala village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/962711d313ff722d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.11131,
+        "lon": 77.604336666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Ponnachi",
+      "address": "Ponachi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3ffd089c4317fba",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.74713864,
+        "lon": 76.62536731
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Devarahalli",
+      "address": "Devarahalli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7cb77c98a2e3851",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.845201666667,
+        "lon": 77.224958333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Gundimala",
+      "address": "gundimala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc4103027c5231b2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.84668098,
+        "lon": 76.77629925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Belachavadi",
+      "address": "Belachavadi village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be4313745912c546",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.85520223,
+        "lon": 76.7391274
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Padagur",
+      "address": "Padagur village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c769db5fd6ef97b5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.91697046,
+        "lon": 76.70028482
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Madapatna",
+      "address": "Madapatna village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5db96dc91fc8887",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.70918895,
+        "lon": 76.69625809
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Hundipura",
+      "address": "Hundipura village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/462efc73143f2d89",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.65058369,
+        "lon": 76.66902871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Mangala",
+      "address": "Mangala village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9870e6f37ca065ce",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.69208038,
+        "lon": 76.78860391
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Kundakere",
+      "address": "Kundakere village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/befcb817ff31bc72",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.125326548703,
+        "lon": 76.864383928478
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Hallikerehundi",
+      "address": "Hallikerehundi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d31c5c645a7e485",
+      "name": "primary health centet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.065448333333,
+        "lon": 77.446631666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Cowdahally",
+      "address": "cowdahally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0adfc76d991bc344",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.031871666667,
+        "lon": 77.59064
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Malemahadeswara Betta",
+      "address": "Malemahadeswarabetta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/491599b212cde728",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.822951666667,
+        "lon": 77.370733333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Meenyam",
+      "address": "Meenyam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/528366a2c8d28a88",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.18039429,
+        "lon": 77.1607755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Palya",
+      "address": "palya hobli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62e4798eaff8b8a1",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.15353975,
+        "lon": 77.14798546
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Maduvinahally",
+      "address": "Madhuvinahalli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c41e2114bee9482",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.11367032,
+        "lon": 76.9900024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Chilakavadi",
+      "address": "Chilakavadi village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c6e08da2828d395",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.981978333333,
+        "lon": 77.478153333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Soolavadi",
+      "address": "Soolavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9574907fd9efd941",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.12292912,
+        "lon": 77.13281828
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Thimarajapura",
+      "address": "Thimmarajapura village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0b32e54cfaea63e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.11922374,
+        "lon": 77.07426171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Yelandur",
+      "habitation": "Maddur",
+      "address": "Maddur village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/436f0ebeea2c9319",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.163189742714,
+        "lon": 76.858532940969
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Aldur",
+      "address": "Aldur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3b9219c084d0f28",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.062536287121,
+        "lon": 76.905333716422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Ummathur",
+      "address": "Ummathur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02c258877e01c51c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.984330574051,
+        "lon": 77.041649445891
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Honganur",
+      "address": "Honganur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afd7e49991875cf4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.857520132326,
+        "lon": 76.936107538641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Amachavadi",
+      "address": "Amachavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/156adf323869e46e",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.921906308271,
+        "lon": 76.847930755466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Nanjadevanapura",
+      "address": "Nanjadevanapurs",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ff48d437ae7c773",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.933722025715,
+        "lon": 77.011740552261
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Chandakavadi",
+      "address": "Chandakavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6727845b2e29a3e4",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.84962567,
+        "lon": 76.6453405
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Nenekatte",
+      "address": "Nenekatte",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e984737c198e71f",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.960221705958,
+        "lon": 77.019081255421
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Kagalavadi",
+      "address": "Kagalavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79f4d8c569d97cb8",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.938268328086,
+        "lon": 76.807071911171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Harave",
+      "address": "Harave",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfae9fab7ca9bd5a",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.80646319408,
+        "lon": 76.944872913882
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Bisalavadi",
+      "address": "Bisalavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f40cc45e86492169",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.773768239655,
+        "lon": 76.869128672406
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Arakalavadi",
+      "address": "Arakalavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e2c0160a9d2f5be",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.873161727563,
+        "lon": 76.835176600143
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Udigala",
+      "address": "Udigala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ad2dd0a0f4a35db",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.05706605,
+        "lon": 77.00202216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Yelandur",
+      "habitation": "Honnur",
+      "address": "Honnur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/257b864385511793",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.82520321,
+        "lon": 76.59761175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Baragi",
+      "address": "Bargi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34ce4ddca943caf4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.088956666666,
+        "lon": 77.300523333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Hanur",
+      "address": "Hanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/496fe23ca239c8a6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.817080383189,
+        "lon": 76.825611591339
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Kothalavadi",
+      "address": "Kothalavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e6ed58806cecfa3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.874679857865,
+        "lon": 76.948791369796
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Haradanahalli",
+      "address": "Haradanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/621e057abed8e0c1",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.95445548,
+        "lon": 76.64404087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Horeyala",
+      "address": "Horeyala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/626df6152582d9b3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.936575560831,
+        "lon": 77.024461263791
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Nagavalli",
+      "address": "Nagavalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b610b5d7cdce998",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.05601039,
+        "lon": 77.08094216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Yelandur",
+      "habitation": "Gowdahally",
+      "address": "Gowdahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6f242d5dd1dc6b3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.84202809,
+        "lon": 76.70645211
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Bannithalapura",
+      "address": "Bannithalapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb36b8ba95d57294",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.88028938,
+        "lon": 76.6852901
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Heggadahalli",
+      "address": "Heggadahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d690d0bf2b1d4a95",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.894355,
+        "lon": 77.284318333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "PG Palya",
+      "address": "P G Palya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6e235a7dd5cc52f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.135326666666,
+        "lon": 77.223901666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Kamagere",
+      "address": "Kamagere",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de0b6c0f2c29b662",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.74235878,
+        "lon": 76.6484518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Hangala",
+      "address": "Hangala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df0e5a06c2e773c3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.99032616,
+        "lon": 77.13966909
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Yelandur",
+      "habitation": "B R Hills",
+      "address": "B R Hills",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83d6efaf2dac1d58",
+      "name": "Primary Helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.859618793242,
+        "lon": 76.956905806437
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Venkataiahnachatra",
+      "address": "Venkatainachtra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9dca54445848903",
+      "name": "Primary Helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.997039341368,
+        "lon": 76.849976610392
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "CR Nagar",
+      "habitation": "Panyadahundi",
+      "address": "Panyadahundi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16b918346259c160",
+      "name": "primary women health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.99741758,
+        "lon": 76.66009057
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Hirikati",
+      "address": "hirikati village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7faae71d426fe98c",
+      "name": "public health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.02696,
+        "lon": 77.247458333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Kollegala",
+      "habitation": "Lokkanahalli",
+      "address": "lokkanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5863cf818dde76a2",
+      "name": "veterinary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.84430205,
+        "lon": 76.77771877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Belachavadi",
+      "address": "Belachavadi village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61df1da0655a7b55",
+      "name": "veterinary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.75673012,
+        "lon": 76.62010897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Chamarajanagar",
+      "block": "Gundlupet",
+      "habitation": "Honnegowdanahalli",
+      "address": "Hoonegoudanahalli village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,3225 @@
+{
+  "state": "Rajasthan",
+  "district": "Sikar",
+  "records": [
+    {
+      "id": "pmgsy/70e4a7f75c9dbe7a",
+      "name": "ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.331252293661,
+        "lon": 75.163077777252
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "Sulyawas",
+      "address": "sulyawas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eae0b1fc83a34cc6",
+      "name": "ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.367713698185,
+        "lon": 74.997453885152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "SANGALIYA",
+      "address": "sangaliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7444eb59806c7c7d",
+      "name": "ayurvedaic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.400594605133,
+        "lon": 75.352092711255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "ALODA",
+      "address": "aloda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c53474fbe0549ba0",
+      "name": "ayurvedaic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.300888765603,
+        "lon": 75.330585921183
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "LIKHMA KA BAS",
+      "address": "likhma ka bas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f1710888c8f87f9",
+      "name": "Ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.55901344,
+        "lon": 75.4201654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Nangal",
+      "address": "Nangal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/549ce037ab198f44",
+      "name": "Ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.54608202,
+        "lon": 75.35606423
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Ajabpura",
+      "address": "Ajabpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c23016d97101a55d",
+      "name": "Ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.52862532,
+        "lon": 75.33877255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Kishanpura",
+      "address": "Kishanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a402f61a6f1f0255",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.84642126,
+        "lon": 75.91252575
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Jeelo",
+      "address": "Jeelo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d9a78143d3ce18a",
+      "name": "c health centar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.29303922,
+        "lon": 75.18460058
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "DANTA",
+      "address": "danta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a5da0e14d63270d",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.590033333333,
+        "lon": 75.32915
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Palasara",
+      "address": "palasara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cdf847cc2bb74c9d",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.2239793,
+        "lon": 75.2904399
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "KHACHARIYA WAS",
+      "address": "khachriya was",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a6d44cb5f2b01a6",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.6858853,
+        "lon": 75.2912771
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Gungara",
+      "address": "Gungara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7ebd4940013a69b",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.366981455124,
+        "lon": 75.405384181067
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "KHATOO",
+      "address": "khatoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdf965fe38c39c23",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.79500191,
+        "lon": 75.20368951
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Koleera",
+      "address": "Koleera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e73fef09347e43a7",
+      "name": "CHC JAJOD",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.78708452,
+        "lon": 74.86062897
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Jajod",
+      "address": "JAJOD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0396431c35909ccc",
+      "name": "CHC Nechhwa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.61458523,
+        "lon": 74.76428925
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Nechhwa",
+      "address": "Nechhwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ed3ddc994a048e2",
+      "name": "chq",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.36377925,
+        "lon": 75.32512971
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "Akhepura",
+      "address": "akhepura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13323e391d533ed1",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.55498087,
+        "lon": 75.06487142
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Kasli",
+      "address": "Kasli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5972f80a8ed0770",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.74961497,
+        "lon": 75.1575256
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Koodan",
+      "address": "Koodan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78c9a1a5e4137b25",
+      "name": "Community Health Centre at Guhala",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.62777132,
+        "lon": 75.65605251
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Guhala",
+      "address": "GUHALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ea5e5bd74a1f27e",
+      "name": "Community Health Centre at jeelo",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.84560399,
+        "lon": 75.91625964
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Jeelo",
+      "address": "Jeelo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05474167c4e43e37",
+      "name": "Community Health Centre at sirohi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.70702847,
+        "lon": 75.72829807
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Sirohi",
+      "address": "SIROHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5fdfd6fd88df66b1",
+      "name": "Community Health Centtre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.49561115,
+        "lon": 74.98958249
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Dhod",
+      "address": "Dhod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/858765948865b117",
+      "name": "govt CHC Beswa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.964973698355,
+        "lon": 75.141856472203
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Fatehpur",
+      "habitation": "Beswa",
+      "address": "beswa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa22a951e9820e33",
+      "name": "govt CHC Fatehpur Rural",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.986533468303,
+        "lon": 74.963047727417
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Fatehpur",
+      "habitation": "Fatehpur Rural",
+      "address": "Fatehpur Rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75ef57d5427251ac",
+      "name": "govt CHC Ramgarh Rural",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.168913846376,
+        "lon": 74.973413030886
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Fatehpur",
+      "habitation": "Ramgarh Rural",
+      "address": "Ramgarh Rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf78d85706d1e1eb",
+      "name": "Govt CHC rol sabsar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.043819116335,
+        "lon": 74.857673710686
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Fatehpur",
+      "habitation": "Sahabsar",
+      "address": "Sahabsar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d82059cc09630fff",
+      "name": "govt community health centre ajeetgarh",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.422263543121,
+        "lon": 75.823216438293
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Ajeetgarh",
+      "address": "ajeetgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec53fc101dad08b4",
+      "name": "Govt community health centre Khandela rural",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.5983758,
+        "lon": 75.4997721
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Khandela Rural",
+      "address": "khandela rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d6710a1022ea097",
+      "name": "govt hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.464774795807,
+        "lon": 75.599819272756
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Srimadhopur (Rural)",
+      "address": "srimadhopur rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8768785f74324b6",
+      "name": "Govt PHC Balaran",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.909624664545,
+        "lon": 75.130472547975
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Fatehpur",
+      "habitation": "Balaran",
+      "address": "Balaran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c41a8cfdf0899e7",
+      "name": "govt PHC disnau",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.894462051627,
+        "lon": 75.072833655877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Fatehpur",
+      "habitation": "Dishnau",
+      "address": "dishnau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c02a2e53627acae6",
+      "name": "govt PHC Jaleu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.05874262792,
+        "lon": 74.911388091732
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Fatehpur",
+      "habitation": "Jaleu",
+      "address": "jaleu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a5a40e10de6ba26",
+      "name": "Govt PHC Suthoth",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.626826236955,
+        "lon": 74.906775606796
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Suthoth",
+      "address": "Suthoth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53d43989f28a3e69",
+      "name": "govt primary health ccentre PHOOTALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.40704213,
+        "lon": 75.69383431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Phootala",
+      "address": "PHOOTALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbdb0c024328f9b4",
+      "name": "govt primary health center hod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.5722933,
+        "lon": 75.55550563
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Hod",
+      "address": "hod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8bd15d9a3e064314",
+      "name": "govt primary health centre anatapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.41716395,
+        "lon": 75.74575111
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Anatapura",
+      "address": "anatapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a4f0e6197558268",
+      "name": "govt primary health centre aspura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.437502010725,
+        "lon": 75.756329689174
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Aspura",
+      "address": "aspura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c35928ab08acad56",
+      "name": "govt primary health centre bagariyawas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.425897810608,
+        "lon": 75.479159178212
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Bagariyavas",
+      "address": "bagariyawas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e50078e19744c05",
+      "name": "govt primary health centre bharni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.414569081738,
+        "lon": 75.606017103418
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Bharni",
+      "address": "bharni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f823c937c15bb78",
+      "name": "govt primary health centre CHAK JASWANTPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.52841034,
+        "lon": 75.61783793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Chak Jaswantpura",
+      "address": "CHAK JASWANTPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/caf6bbdda16066b4",
+      "name": "govt primary health centre chaukri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.64231979,
+        "lon": 75.61526471
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Chaukri",
+      "address": "chaukri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0955d6c0d6701f05",
+      "name": "govt primary health centre DADIYARAMPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.306706666666,
+        "lon": 75.472843333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Dadiyarampura",
+      "address": "DADIYARAMPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d939b9762982c16",
+      "name": "govt primary health centre dayra rural",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.6164743,
+        "lon": 75.5171751
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Dayra Rural",
+      "address": "dayra rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd9cc32a5e9ac8f4",
+      "name": "govt primary health centre DERAWALI DHANI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.507373304106,
+        "lon": 75.637748306617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "DeraWali Dhani",
+      "address": "DERAWALI DHANI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6c86e813de07d41",
+      "name": "govt primary health centre DHABANWALI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.50361515209,
+        "lon": 75.693844696506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Dhabanwali",
+      "address": "DHABANWALI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55f682a5d21d5ee1",
+      "name": "govt primary health centre dine gomansing",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.67701146,
+        "lon": 75.58221469
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Dhani Gumansingh",
+      "address": "dine gomansing",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3cf6ac7377781d5c",
+      "name": "govt primary health centre garh taknet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.460112320259,
+        "lon": 75.790963964536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Garh Taknet",
+      "address": "GARH TAKNET",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f327960103d90961",
+      "name": "govt primary health centre GEEDAWALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.509187189862,
+        "lon": 75.713262129575
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Geedawala",
+      "address": "GEEDAWALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e283baf1ee2bb1d",
+      "name": "govt primary health centre GHATAMDAS WALI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.479155040346,
+        "lon": 75.697869183495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Ghatamdaswali",
+      "address": "GHATAMDAS WALI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81c48835826abc9b",
+      "name": "govt primary health centre goriyan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.513208333333,
+        "lon": 75.484513333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Goriyan",
+      "address": "goriyan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98b7606e76548e3a",
+      "name": "govt primary health centre GOVINPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.488233333333,
+        "lon": 75.437348333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Govindpura",
+      "address": "GOVINPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32d18d48c09a5bc0",
+      "name": "govt primary health centre haspur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.48285267502,
+        "lon": 75.611489983275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Hanspur",
+      "address": "HANSPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/237f052be4d5fcf1",
+      "name": "govt primary health centre hathora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.42681209,
+        "lon": 75.85845427
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Hathora",
+      "address": "HATHORA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e8a0f771d651506",
+      "name": "govt primary health centre HOLIYA KA VAS",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.485236069187,
+        "lon": 75.676687611266
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Holiya Ka Vas",
+      "address": "HOLIYA KA VAS",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acd5d07bab9ec82b",
+      "name": "govt primary health centre jaitusar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.381795211695,
+        "lon": 75.571422725915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Jaitusar",
+      "address": "JAITUSAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/536b89fe05b04d83",
+      "name": "govt primary health centre JALALPUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.36807031,
+        "lon": 75.64593904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Jalalpur",
+      "address": "JALALPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7f711df69af92dc",
+      "name": "govt primary health centre jugalpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.595888333333,
+        "lon": 75.668155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Gopalpura",
+      "address": "jugalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de4995e4421d09b7",
+      "name": "govt primary health centre KALYANPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.505112327635,
+        "lon": 75.614918014034
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Kalyanpura",
+      "address": "KALYANPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19f18baaf3fd96e0",
+      "name": "govt primary health centre KANCHANPUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.533793020993,
+        "lon": 75.630190847441
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "address": "KANCHANPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f6a054c070d3507",
+      "name": "govt primary health centre khatundra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.542026666666,
+        "lon": 75.489141666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Khatundra",
+      "address": "khatundra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a84a86f009416e38",
+      "name": "govt primary health centre KOLWA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.37855702,
+        "lon": 75.67346962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Kolwa",
+      "address": "KOLWA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba36a92776fbc9e1",
+      "name": "govt primary health centre KOTRI DHAYLAN",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.3461493,
+        "lon": 75.51317328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Kotri Dhaylan",
+      "address": "KOTRI DHAYLAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48e5bdaaf56e512d",
+      "name": "govt primary health centre kotri luharwas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.686941666666,
+        "lon": 75.56305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Kotri Luharwas",
+      "address": "kotri luharwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a35e38feef51cd0c",
+      "name": "govt primary health centre KOTRI SHIMARLA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.507834937423,
+        "lon": 75.662962077185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Kotri-Shimarla",
+      "address": "KOTRI SHIMARLA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a49bbadd389cb76f",
+      "name": "govt primary health centre LAPUWA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.37209968,
+        "lon": 75.48210472
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Lapuwa",
+      "address": "LAPUWA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86ac87cb7046d4a2",
+      "name": "govt primary health centre LISARIYA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.40075847,
+        "lon": 75.73006806
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Lisariya",
+      "address": "LISARIYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f351bc1e4a765d9",
+      "name": "govt primary health centre loharwara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.554286666666,
+        "lon": 75.705833333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Loharwara",
+      "address": "loharwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00fb4be5de74aa74",
+      "name": "govt primary health centre MALAKALI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.394604100845,
+        "lon": 75.567854885011
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Malakali",
+      "address": "MALAKALI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0690336fd382d1e9",
+      "name": "govt primary health centre mandoosya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.43838724,
+        "lon": 75.83912691
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Mandoosya",
+      "address": "MANDOOSYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/252be6340abe760c",
+      "name": "govt primary health centre mangarh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.40167869,
+        "lon": 75.82080256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Mangarh",
+      "address": "MANGARH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/376147ae456a4a34",
+      "name": "govt primary health centre modiyadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.4408588,
+        "lon": 75.8517926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Modyadi",
+      "address": "MODYADI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd225fb041474583",
+      "name": "govt primary health centre nalot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.535111662,
+        "lon": 75.667643537744
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Nalot",
+      "address": "NALOT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/666d891ea27071a3",
+      "name": "govt primary health centre NANGAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.444633208215,
+        "lon": 75.729811778292
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Nangal",
+      "address": "NANGAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5aa3fb70cad264d0",
+      "name": "govt primary health centre nangal bhim",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.462372877635,
+        "lon": 75.618364904075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Nangal Bhim",
+      "address": "NANGAL BHIM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6ed27556aa84cf5",
+      "name": "govt primary health centre NATHOOSAR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.422156925313,
+        "lon": 75.676241945475
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Nathoosar",
+      "address": "NATHOOSAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfc06cfbc59a1084",
+      "name": "govt primary health centre navlai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.440602979622,
+        "lon": 75.66894667223
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Navlai",
+      "address": "navlai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dae04a9fbfb2247",
+      "name": "govt primary health centre popld LA bas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.58123595,
+        "lon": 75.598583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Pipalwala",
+      "address": "popld LA bas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23e67cb1a412c179",
+      "name": "govt primary health centre pujari ka bass",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.482491666666,
+        "lon": 75.478628333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Pujari Ka Bas",
+      "address": "pujari ka bass",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bd938f6e03c3eef",
+      "name": "govt primary health centre PUROHIT KA BAS",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.332716666666,
+        "lon": 75.479466666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Purohit Ka Bas",
+      "address": "PUROHIT KA BAS",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/757ee0d54f3ebd3c",
+      "name": "govt primary health centre RATANPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.439118083566,
+        "lon": 75.695383278653
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Ratanpura",
+      "address": "RATANPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2495af81e8961232",
+      "name": "govt primary health centre salwari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.660806179047,
+        "lon": 75.601365566254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Salwari",
+      "address": "salwari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/702b1501b4db7c85",
+      "name": "govt primary health centre samrathpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.56486032,
+        "lon": 75.60028801
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Samrathpura",
+      "address": "samrathpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f06a7c85cf31d223",
+      "name": "govt primary health centre SHIMARLA JAGEER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.34551644884,
+        "lon": 75.64344137907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Shimarla Jageer",
+      "address": "SHIMARLA JAGEER",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2206b308cd0ef761",
+      "name": "govt primary health centre TAPILYA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.34168527,
+        "lon": 75.48100563
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Sri Madhopur",
+      "habitation": "Tapilya",
+      "address": "TAPILYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1e779b69de5f552",
+      "name": "hospital khuri badi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.74448115,
+        "lon": 75.06828034
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Khuri Bari",
+      "address": "shri Dhanvantri Hospital khuri badi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f44fe82730469945",
+      "name": "Major Ramsingh Primary Health Centre Mirajwas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.884805626235,
+        "lon": 75.177489873021
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Mirjwas",
+      "address": "Mirajwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd617e14657a3988",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.556872675195,
+        "lon": 75.236052721738
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Bajor",
+      "address": "bajore",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31cccda37ecd5a15",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.445752611383,
+        "lon": 75.202425280585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "JEENMATA",
+      "address": "jeenmata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50a74a1c8dc7ad9d",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.6061998,
+        "lon": 75.41971929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Shyamgarh",
+      "address": "shyamgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83eaa933b9a56697",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.25767661,
+        "lon": 75.18287308
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "RAMGARH",
+      "address": "ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85737ce38b20b9fa",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.520446666667,
+        "lon": 75.269336666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Sherpura",
+      "address": "sherpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a116722a7854a733",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.434286084026,
+        "lon": 75.022092154249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "SAMI",
+      "address": "sami",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aca244a1b8196551",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.536755395122,
+        "lon": 75.363210886717
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Jurathra",
+      "address": "jhurathra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b06e4a1d405a73ad",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.443785462528,
+        "lon": 75.248847948387
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "KOCHHOR",
+      "address": "kochor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be632bf2f0bb9604",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.388690961524,
+        "lon": 75.212993184104
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "DOODWA",
+      "address": "doodwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dedb99bc4637d684",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.37122851,
+        "lon": 75.18057778
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "ROOPGARH",
+      "address": "roopgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb6db8307df1a9bc",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.49027,
+        "lon": 75.269868333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Raipura",
+      "address": "raypura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa73fbef09728e0b",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.414195584133,
+        "lon": 75.058897929266
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "KHOOD",
+      "address": "sikar khood road khood",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80fcf7065423179e",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.431260133162,
+        "lon": 75.339238392189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "GOWATI",
+      "address": "khatu govati road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2577e50b43c7d9cb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.73291382,
+        "lon": 75.2520377
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Tarpura",
+      "address": "Tarpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81c03f64f80bc16c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.413418372161,
+        "lon": 75.109355896711
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "BANOORA",
+      "address": "Banoora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/868aaa52d6837390",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.31119847,
+        "lon": 75.3019292
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "BAY",
+      "address": "Bay",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8afdf271bf96feb0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.525680847465,
+        "lon": 75.314734149724
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Sheeshyoo",
+      "address": "Sheeshyoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acde8234d0b3bafe",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.52854,
+        "lon": 75.302881666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Ranoli",
+      "address": "ranoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0d244af93935a91",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.299109622836,
+        "lon": 75.414319876581
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "LAMIYAN",
+      "address": "PHC Lamiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8eff5edd2b7e335",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77334553,
+        "lon": 75.25333814
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Chena ram ka bas",
+      "address": "chainaram ka bas, tarpura road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cadb7d62b25d18eb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.748219370841,
+        "lon": 75.021387571468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Jasrasar",
+      "address": "JASRASAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9b65c4026fea81f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.580446666666,
+        "lon": 75.183723333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Gokulpura",
+      "address": "Gokulpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df0195f09cd901fb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.575890584848,
+        "lon": 74.83397450298
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Bodlasi",
+      "address": "Bodlasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e48604add2fbb478",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.64044998,
+        "lon": 75.16630493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Shivsinghpura",
+      "address": "shivsingpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc3afaf18718494b",
+      "name": "PHC Kumas jatan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.853108621202,
+        "lon": 74.98397251591
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Kumas Jatan",
+      "address": "Kumas jatan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef5ec3ce11bb56e9",
+      "name": "PHC Palari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.79258756,
+        "lon": 75.15181138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Palri",
+      "address": "Palari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5fd19e135f1146c6",
+      "name": "PHC Rajpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.57423899,
+        "lon": 75.40820216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Rajpura",
+      "address": "Rajpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9b1189ad2a96b68",
+      "name": "PHC sewadra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.534958147443,
+        "lon": 74.803275782614
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Sewdara",
+      "address": "sewadra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a854f0fa69bc325",
+      "name": "PHC Sutod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.67314616,
+        "lon": 74.75395143
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Sutod",
+      "address": "Sutod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00951233baf68677",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.636711666666,
+        "lon": 75.305906666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Purohit Ka Bas",
+      "address": "Purohit ka bas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e5abf80c0803090",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.660369999999,
+        "lon": 75.342378333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Raghunathgarh",
+      "address": "RaghunathGarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f3336f4ee04e81b",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.6821677,
+        "lon": 75.3091141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Kushalpura",
+      "address": "Kushalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b488679b50baad5",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.481755735352,
+        "lon": 75.381778478622
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Palsana",
+      "address": "PHQ Palsana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66d4e7e6661d7dd8",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.479212121106,
+        "lon": 75.336382677778
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Ladhana",
+      "address": "ladhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c5ad6a758dacd59",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.649458333333,
+        "lon": 75.251588333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Piprali",
+      "address": "PHQ Piprali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82f46d3ed61518aa",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.64932217,
+        "lon": 75.18475814
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Kudli",
+      "address": "Kudli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f19017e9400c864",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.616081666666,
+        "lon": 75.199951666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Radha Kishanpura Rural",
+      "address": "Radha kishanpura rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa00b131a772aa0c",
+      "name": "PHQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.628585598431,
+        "lon": 75.101302480325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Nani",
+      "address": "Nani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7649669367e3ed4c",
+      "name": "PHQ Palasara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.590098333333,
+        "lon": 75.329208333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Piprali",
+      "habitation": "Palasara",
+      "address": "Palasara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/670b3536fc4f672d",
+      "name": "primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.1683849,
+        "lon": 75.20824454
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "DANSROLI",
+      "address": "dansroli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f215a73a57dbe68",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.74057252,
+        "lon": 75.95704609
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Raipur Patan",
+      "address": "RaipurPatan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/424e9945cc1ba256",
+      "name": "primary health center suthoth",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.628134274855,
+        "lon": 74.904792364687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Suthoth",
+      "address": "suthoth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/435c2100bce5b4fd",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.2198199,
+        "lon": 75.26332255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "UMARA",
+      "address": "umara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdad278e67b85fda",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.398574999999,
+        "lon": 75.279105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Danta Ramgarh",
+      "habitation": "Ganora",
+      "address": "ganora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8d222b75906aa13",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.71014756,
+        "lon": 75.08549894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Raseedpura",
+      "address": "Raseedpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0399ea89be899a89",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.66593752,
+        "lon": 75.06511938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Kirdoli",
+      "address": "Kirdoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1dcac2e2dc124685",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.49732602,
+        "lon": 75.12024565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Kashi Ka Bas",
+      "address": "Kashi Ka Bas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e7b27191c9ff15f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.74278378,
+        "lon": 75.09617531
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Palthana",
+      "address": "Palthana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3de4013337bf21b6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.51852893,
+        "lon": 74.85928048
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Fatehpura",
+      "address": "Fatehpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44d222fe062d201f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.50068999,
+        "lon": 74.94172694
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Anokhoo",
+      "address": "Anokhoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bd91c64332d1712",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.47420962,
+        "lon": 75.16625271
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Kundalpur",
+      "address": "Kundalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a23b3d0af0b161ac",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.43229333,
+        "lon": 75.11134012
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Mandota",
+      "address": "Mandota",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7c54e11721e3827",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.46294664,
+        "lon": 74.91569784
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Sarwari",
+      "address": "Sarwari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bad1bf3edcb5681c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.63017559,
+        "lon": 74.98040115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Phagalwa",
+      "address": "Phagalwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3b2cab3ed810d4b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.54044707,
+        "lon": 75.14000563
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Doojod",
+      "address": "Doojod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5dea4817b83e2ef",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.68675737,
+        "lon": 75.13178128
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Jheegar Chhoti",
+      "address": "Jheeger Chhoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7420722ba3b6629",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.50895211,
+        "lon": 75.04965162
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Dhod",
+      "habitation": "Nagwa",
+      "address": "Nagwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d199fe4e3950a742",
+      "name": "Primary Health Centre at bhudoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.69321,
+        "lon": 75.77262
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Bhoodoli",
+      "address": "Bhudoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccb4d6226a1c68fb",
+      "name": "Primary Health Centre at challa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.6531112,
+        "lon": 75.6649926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Chala",
+      "address": "chala to basri khurd roaf",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cea604dd9f6fb04b",
+      "name": "Primary Health Centre at challa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.657835,
+        "lon": 75.659313333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Chala",
+      "address": "Challa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/318945c727871cf9",
+      "name": "Primary Health Centre at cheeplata",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.569635,
+        "lon": 75.831665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Cheeplata",
+      "address": "chiplata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0d4489765a3a42e",
+      "name": "Primary Health Centre at Dokan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77409214,
+        "lon": 75.92740034
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Dokan",
+      "address": "Kotputali Sikar Losal Road SH 37B",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cfb88f7a170ee9b",
+      "name": "Primary Health Centre at ganeshwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.660393333333,
+        "lon": 75.821861666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Ganeshwar",
+      "address": "GANESHWAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c72215350e7ee200",
+      "name": "Primary Health Centre at hasampur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.7673627,
+        "lon": 76.02508028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Hasampur",
+      "address": "Hasampur to Ajeetgarh via Ladi ka Bas Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d872afd3471a56d8",
+      "name": "Primary Health Centre at Raipur jageer",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.476611666666,
+        "lon": 75.910401666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Raipur Jageer",
+      "address": "RAIPUR JAGEER",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53e2d8d4bdddfe3b",
+      "name": "Primary Health Centre at ramsinghpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.78953484,
+        "lon": 76.05212298
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Ramsinghpura",
+      "address": "Chhajj ki nangle to ramsingh pura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dc513ecf4b2b461",
+      "name": "Primary Health Centre at toda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.642333333333,
+        "lon": 75.912973333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Toda",
+      "address": "Bharala Mod to Toda road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3faedea10a7b9821",
+      "name": "primary health centre balwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.58839416,
+        "lon": 75.62716293
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Balwar",
+      "address": "balwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb2d9bcfe832b5ab",
+      "name": "primary health centre bhadwari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.5725711,
+        "lon": 75.656624
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Bhadwari",
+      "address": "bhadwari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8cc6834049c3cb8e",
+      "name": "Primary Health Centre Chajja ki Nangal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.78233271,
+        "lon": 76.02734656
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Neem Ka Thana",
+      "habitation": "Chhaja Ki Nangal",
+      "address": "Chhaja ki Nangal Ramsinghpura Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9c2349a41e2990b",
+      "name": "primary health centre Doodh walo ka bass",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.537698333333,
+        "lon": 75.442195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Doodhwalon Ka Bas",
+      "address": "Doodh walo ka bass",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ba27954878a175b",
+      "name": "primary health centre hathideh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.62147122,
+        "lon": 75.57719793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Hathideh",
+      "address": "hathideh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8747cf6f3cc681f8",
+      "name": "primary health centre karpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.65742037,
+        "lon": 75.57047566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Khandela",
+      "habitation": "Kerpura",
+      "address": "karpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e82502571a81d31",
+      "name": "Primary Health Centre Kheerwa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.827786849811,
+        "lon": 75.096025317907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Sikar",
+      "block": "Lachhmangarh",
+      "habitation": "Kheerwa",
+      "address": "Kheerwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

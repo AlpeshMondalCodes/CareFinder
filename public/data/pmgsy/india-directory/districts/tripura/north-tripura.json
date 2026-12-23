@@ -1,0 +1,366 @@
+{
+  "state": "Tripura",
+  "district": "North Tripura",
+  "records": [
+    {
+      "id": "pmgsy/eab8fe583fc1b0d7",
+      "name": "Brajendranagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.4824124,
+        "lon": 92.15872049
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Kadamtala",
+      "habitation": "Bajendranagar Bajar",
+      "address": "Brajendranagar Kadamtala Dharmanagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc44183b0f42c3bb",
+      "name": "Chandipur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.00922559,
+        "lon": 92.15228972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Laljuri",
+      "habitation": "Kolorampara",
+      "address": "Laljuri RD BLOCK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ab19a70958cd463",
+      "name": "Damcherra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23829088,
+        "lon": 92.29247797
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Damcherra",
+      "habitation": "Thana Road",
+      "address": "Aizawl Mamit Vanhmun Kumarghat Rd Kanhmun Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b0c10535779cc54",
+      "name": "Gachirampara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.89921972,
+        "lon": 92.19863368
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Dasda",
+      "habitation": "Chatur Moni Para",
+      "address": "Burighat Gachirampara Rd, Gachirampara Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f36a203b080eb7c",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.36855943,
+        "lon": 92.11495079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Jubarajnagar",
+      "habitation": "Paschim Dewanpasa",
+      "address": "Shreepur bongnam PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36824fefede8d430",
+      "name": "Integrated AYUSH Hospital Kailasahar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.318266850896,
+        "lon": 92.002972103655
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Gournagar",
+      "habitation": "Kalipur",
+      "address": "Near RGM Hospital Kailashahar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51afbe66a608d3d3",
+      "name": "Kanchanbari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.11277567,
+        "lon": 91.97917555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Kumarghat",
+      "habitation": "Hospital Para",
+      "address": "Kanchanbari Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f10760314dab3086",
+      "name": "Kumarghat CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.16298637,
+        "lon": 92.04007703
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Kumarghat",
+      "habitation": "Harijon Colony",
+      "address": "Uttar Kumarghat Rd, Kumarghat Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8136663ce9c78bf",
+      "name": "Laljuri PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.109616666666,
+        "lon": 92.199188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Laljuri",
+      "habitation": "Kamar Ghat",
+      "address": "Santipur Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcfc56454f7699a6",
+      "name": "Muraibari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.35096942,
+        "lon": 92.05905752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Gournagar",
+      "habitation": "Muraibari",
+      "address": "Muraibari Deorachara Adc Village Kailasahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa00bc0b2ec6d4e7",
+      "name": "Nishi Ranjan Nandita Memorial PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.26933708,
+        "lon": 91.97241478
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Chandipur",
+      "habitation": "Halaicherra North Part Upar Tilla",
+      "address": "Jamtailbari Kailashahar Unakoti Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56402ac8e71c8763",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.142033333333,
+        "lon": 92.211335
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Laljuri",
+      "habitation": "Paschim Halam Para",
+      "address": "Joyshree",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd159ab701530a1e",
+      "name": "PRIMARY Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.084428333333,
+        "lon": 92.198875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Laljuri",
+      "habitation": "Betcherra",
+      "address": "Santipur LALJURI Block",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/488cda7ffc840188",
+      "name": "Rajnagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.321031705476,
+        "lon": 92.119870316237
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Jubarajnagar",
+      "habitation": "North Rajnagar W 1",
+      "address": "Rajnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3231eb9086aa82ca",
+      "name": "Samrurpar P.H.C.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.31922678,
+        "lon": 91.96829781
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Chandipur",
+      "habitation": "Samrurpar",
+      "address": "Samrurpar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b3dc6fc146a5dd4",
+      "name": "SHANTIPUR PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.21347,
+        "lon": 92.0399113
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Kumarghat",
+      "habitation": "Notting Cherra",
+      "address": "SHANTIPUR SONAIMURI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6cca5bac38d1b7b",
+      "name": "Srinathpur sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.34910676,
+        "lon": 92.02453966
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Unakoti",
+      "block": "Gournagar",
+      "habitation": "Senapatipara",
+      "address": "Srinathpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9292f7411796c73",
+      "name": "Tilthai PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.30099631,
+        "lon": 92.15004169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "North Tripura",
+      "block": "Panisagar",
+      "habitation": "Madhya West Deo Cherra",
+      "address": "TilThai Hospital Rd Purba Tilthai Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

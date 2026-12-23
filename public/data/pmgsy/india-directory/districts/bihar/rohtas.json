@@ -1,0 +1,1626 @@
+{
+  "state": "Bihar",
+  "district": "Rohtas",
+  "records": [
+    {
+      "id": "pmgsy/ed086063bf24b506",
+      "name": "Additional primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.340336677618,
+        "lon": 84.088077563792
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dinara",
+      "habitation": "Koeria",
+      "address": "koeria b c kala block dinara rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b2e3c73407d4e42",
+      "name": "Additional primary health centre arila raghunathpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.18693653401,
+        "lon": 84.131867727265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dinara",
+      "habitation": "Anila Raghunathpur",
+      "address": "Arila raghunathpur balia block dinara rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f41bc6af91c2eea0",
+      "name": "Additional primary health centre bhanas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.225108349696,
+        "lon": 84.089934322983
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dinara",
+      "habitation": "Bhanas",
+      "address": "bhanas block dinara rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2277b39a95ecf5f9",
+      "name": "Additional primary health centre natwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.235888860188,
+        "lon": 84.161635553464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dinara",
+      "habitation": "Natwar KHURD",
+      "address": "tenauj block dinara rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf7feb36eb4c7e89",
+      "name": "community health center dawth",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.30377,
+        "lon": 84.2220304
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dawath",
+      "habitation": "DAWATH",
+      "address": "at dawath panchayat dawath block dawat pin 802211",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ce91e3e50091866",
+      "name": "community health center gorari",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.1206127,
+        "lon": 84.3119671
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "Gorari",
+      "address": "vill gorari block karakat dist rohtas pin 802214",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41fff74833a4793e",
+      "name": "Community health centre nauhatta",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.554665856995,
+        "lon": 83.817504700273
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Nauhatta",
+      "habitation": "NAUHATTA",
+      "address": "Block nauhatta dist rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f13dad9b9f73760f",
+      "name": "Divisional Hospital Bikramganj",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.2208527,
+        "lon": 84.2398986
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Bikramganj",
+      "habitation": "Rediya",
+      "address": "Dhangai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7b71a41cf36e00f",
+      "name": "health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.998625,
+        "lon": 83.810543333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Kaimur (Bhabhua)",
+      "block": "Kudra",
+      "habitation": "Mokram",
+      "address": "mokram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a616a765c17f3a6e",
+      "name": "narayan college and hospital jamuhar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.9436221,
+        "lon": 84.1032031
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dehri",
+      "habitation": "JAMUHAR",
+      "address": "at jamuhar panchayat jamuhar block dehri pin 821307",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d25ffa3b3709231",
+      "name": "peathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.94479157,
+        "lon": 83.90401541
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Sonhar",
+      "address": "siv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ca7931dd738e083",
+      "name": "prathmik hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.135286450386,
+        "lon": 83.925493955612
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "Karagahar",
+      "address": "karghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1954243eeb1de1cc",
+      "name": "prathmik kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.00268375,
+        "lon": 84.03127976
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Mokar",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80b1341ff0b2453e",
+      "name": "prathmik sawaathye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.10206885,
+        "lon": 83.97929392
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "SAMDIHA",
+      "address": "karaghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ead700b813ba99d1",
+      "name": "prathmik sawaathye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.12810973,
+        "lon": 83.88131021
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "ARARUA",
+      "address": "karghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2627f35f3ecb75e9",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.96616236,
+        "lon": 84.10294975
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Rampur",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26f18f7c60c3086b",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.87151194,
+        "lon": 83.88574289
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Alampur",
+      "address": "aalampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/295f562bd5b40050",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0345111,
+        "lon": 83.96246508
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "DUMRA",
+      "address": "karghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29be18ff0764ae10",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.08000476,
+        "lon": 83.88820084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "THORASAN",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32434311b8f4901f",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.95278164,
+        "lon": 83.98731773
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Beda",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/383472406eac25c2",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.11427249,
+        "lon": 83.83588433
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "BHOKHARI",
+      "address": "karghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3be63a8c2ba2f7ce",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0097122,
+        "lon": 84.11032477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Karup",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/415f2f2878a20854",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.90333666,
+        "lon": 83.85493491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Chenari",
+      "habitation": "Kenarkala",
+      "address": "chenari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5786d724bdd3fb66",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.27876502,
+        "lon": 83.91817518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kchas",
+      "habitation": "NARWAR",
+      "address": "kochas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/662ed943b6ef91c2",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.90113928,
+        "lon": 83.90986109
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Chor",
+      "address": "siv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/683e3e202a9c1ce9",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.006331205368,
+        "lon": 83.991449475288
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "SAMARDIHAN",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6db7ef23ea096fc5",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.06788746,
+        "lon": 83.8834664
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "Rivan",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7814832b52a99f7e",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.97010072,
+        "lon": 83.99975216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Muradabad Kaln",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8767aa17641e6083",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.86643339,
+        "lon": 83.81812267
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Chenari",
+      "habitation": "SADOKHAR",
+      "address": "Chenari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ee94d2032902aed",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.19033438,
+        "lon": 83.8733111
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kchas",
+      "habitation": "KAPASIYA",
+      "address": "kochas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93657f5713a93807",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.05491559,
+        "lon": 84.05604354
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Nokha",
+      "habitation": "barawn",
+      "address": "nokha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e7c19e46b8668aa",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.98541239,
+        "lon": 84.08729647
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Nahauha",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a15075dafadabb78",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.12641601,
+        "lon": 83.95255577
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "Kusahi",
+      "address": "karaghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1ec36cd3bd9c06c",
+      "name": "prathmik sawasthye kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.23212293,
+        "lon": 83.92031035
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kchas",
+      "habitation": "KOCHAS",
+      "address": "kochas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3fce0f651ea5083",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.92595691,
+        "lon": 83.87868397
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Sikraur",
+      "address": "shiv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4e67bfb363dc1eb",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.15905824,
+        "lon": 84.00516509
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "barahari",
+      "address": "karaghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5fe18ae5652fb54",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.24989064,
+        "lon": 84.01040002
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kchas",
+      "habitation": "Indore",
+      "address": "kochas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b620218cfdfca287",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.142721533775,
+        "lon": 83.851282596588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "bakasara",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/baeaa56d3e72119b",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0376698,
+        "lon": 83.92720374
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "Kalyanpur",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1652f5c150e9f2d",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.86371764,
+        "lon": 83.77021869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Chenari",
+      "habitation": "Malhipur",
+      "address": "chenari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c532c14b6262b200",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.07743179,
+        "lon": 83.95270847
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "kharahari",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb99604568a4edd0",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.10570929,
+        "lon": 83.89233223
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "ARARUA",
+      "address": "karghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd31e308c9ce2277",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.97689527,
+        "lon": 84.00998663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Uchitpur",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0903a3ed2ba6ba8",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.035025477409,
+        "lon": 84.016399383545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "Panjar",
+      "address": "karghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3a882a763da1b7e",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.17297897,
+        "lon": 83.94125091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "Khaira deo",
+      "address": "karaghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edfc0d36f155d5e2",
+      "name": "prathmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.00417899,
+        "lon": 84.0587013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Akashi",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fe3488eb1198733",
+      "name": "prathmik sawasthye kendra 1",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.850097894669,
+        "lon": 83.894396424294
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "ULHO",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d66ec19fc7aa52d",
+      "name": "prathmik sawasthye kendra1",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.881254434586,
+        "lon": 83.946350812912
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Darigawan",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/396541c85271337a",
+      "name": "prathmik sawasthye kendra1",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.058333873749,
+        "lon": 83.943502306938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kargahar",
+      "habitation": "kharahari",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86bb1d2ff931db04",
+      "name": "prathmik sawasthye kendra1",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.00605689,
+        "lon": 84.05423544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Akashi",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f414af6ca2c6bbb",
+      "name": "prathmik sawasthye kendra1",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.8886402,
+        "lon": 83.97679045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sasaram",
+      "habitation": "Karserua",
+      "address": "sasaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fceed9a168b6e7be",
+      "name": "prathmk sawasthe kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.86451322,
+        "lon": 83.92050098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Mohamadpur",
+      "address": "mohamdpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/758281f9a34d78b1",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.2201784,
+        "lon": 84.2415448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Bikramganj",
+      "habitation": "Rediya",
+      "address": "Dhangai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/092206beeac30ae0",
+      "name": "primary health center baligaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.05242,
+        "lon": 84.2370198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Akhorhi Gola",
+      "habitation": "BALIGAON",
+      "address": "at baligaon panchayat baligaon block akhorigola pin 821306",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee8193dffa3bff21",
+      "name": "primary health center barana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.1149915,
+        "lon": 84.2337527
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Rajpur",
+      "habitation": "Barana",
+      "address": "vill barana panchyat barana bock nasriganj pin 802219",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66dbf78a9bd040d1",
+      "name": "primary health center ben sagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.147949,
+        "lon": 84.2383853
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "Ben Sagar",
+      "address": "vill bensagar block karakat dist rohtas pin 802205",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a85a8f5f047682d7",
+      "name": "primary health center bhimkarup",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0341239,
+        "lon": 84.2222666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Akhorhi Gola",
+      "habitation": "BHIMKARUP",
+      "address": "at bhimkarup panchayat bhimkarup block akhorigola pin 821301",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acc5fa80e7a64d17",
+      "name": "primary health center chamar dehari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.17677,
+        "lon": 84.3573204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "Chamar Dehari",
+      "address": "vill chamar dehari bock karakat dist rohtas pin 802205",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a8ebcaf716c9bb8",
+      "name": "primary health center danwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.1717486,
+        "lon": 84.4328601
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "Danwar",
+      "address": "vill dahwar block karakat dist rohtas pin 821309",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1dc5f53fc31db49",
+      "name": "primary health center darihat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.9759377,
+        "lon": 84.2364658
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dehri",
+      "habitation": "Darihat",
+      "address": "at darihat panchayat darihat block dehri pin 821307",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e7a9db8ba9eb0ab",
+      "name": "primary health center gharwasdih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.1038642,
+        "lon": 84.3626189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "Gharwasdih",
+      "address": "vill gharwasdih panchyat dev block karakat dist rohtas pin 821310",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b30e231e1caf3b7b",
+      "name": "primary health center gorari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.1194178,
+        "lon": 84.30688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "Gorari",
+      "address": "vill gorari block karakat dist rohtas pin 802214",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/876b20d659f975cd",
+      "name": "primary health center itwa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.3423937,
+        "lon": 84.2478768
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dawath",
+      "habitation": "khairahi",
+      "address": "vill khairahi panchayat ditwa block dawat pin 802216",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0a0a6cb6a474272",
+      "name": "primary health center karakat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.1793154,
+        "lon": 84.2840554
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "KARAKAT",
+      "address": "vill karakat block karakat dist rohtas pin 802205",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b149ef09ffddd73",
+      "name": "primary health center karkatpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.980775,
+        "lon": 84.1906816
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Akhorhi Gola",
+      "habitation": "KARKATPUR",
+      "address": "at karkatpur panchayat baruna block akhorigola pin 821301",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca62a5f150449900",
+      "name": "primary health center nasriganj",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0483648,
+        "lon": 84.3296893
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Nasri Ganj",
+      "habitation": "Nasriganj",
+      "address": "at nasriganj panchayat nasriganj block nasriganj pin 821310",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fd55877ed881874",
+      "name": "primary health center rajpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0727018,
+        "lon": 84.2035951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Rajpur",
+      "habitation": "RAJPUR",
+      "address": "vill rajpur panchyat rajpur block nasriganj pin 802219",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95ab1aba5b67cdbf",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.140459844843,
+        "lon": 84.180364413187
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sanjhauli",
+      "habitation": "SANJHAULI",
+      "address": "sanjhauli rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/503052d83dc2ef66",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.246780808084,
+        "lon": 84.065652620047
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Dinara",
+      "habitation": "Dinara",
+      "address": "Dinara rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2047839b7c79cf9",
+      "name": "Primary health centre Rohtas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.630812262185,
+        "lon": 83.962398888543
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Rohtas",
+      "habitation": "UCHAILA",
+      "address": "Uchaila block rohtas dist rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0341e543af4af9e9",
+      "name": "primary health centre surajpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.25523500517,
+        "lon": 84.226957987994
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Suryapura",
+      "habitation": "SURAJPURA",
+      "address": "Block surajpura rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/056f06a2c9f35de8",
+      "name": "Primary health centre tilouthu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.809184190817,
+        "lon": 84.083919050172
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Tilauthu",
+      "habitation": "Tilauthu",
+      "address": "Tilouthu rohtas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b88b13e1db9246e4",
+      "name": "primary health hospital chiksil",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.1921034,
+        "lon": 84.3440437
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Karakat",
+      "habitation": "Chiksil",
+      "address": "vill chiksil block karakat dist rohtas pin 802205",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6eb0f894218530c",
+      "name": "prtahmik sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.205628,
+        "lon": 83.99295613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Kchas",
+      "habitation": "Kanjar",
+      "address": "kochas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de10a455d9d39f3a",
+      "name": "samudaik sawasthye kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.91705839,
+        "lon": 83.7904962
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Chenari",
+      "habitation": "CHENARI",
+      "address": "chenari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ecf967972d0b2e2",
+      "name": "sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.89319223,
+        "lon": 83.93457484
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Nad",
+      "address": "siv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e671990bdc60d65",
+      "name": "sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.00053273,
+        "lon": 83.85859414
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Parari",
+      "address": "siv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cf27773394722d2",
+      "name": "sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.14870403,
+        "lon": 84.06091831
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Nokha",
+      "habitation": "DHARAMPURA",
+      "address": "nokha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8003c955007440a",
+      "name": "sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.01948258,
+        "lon": 83.92342861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "Dumari",
+      "address": "suv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daac6cf20b7f5be3",
+      "name": "sawasthye kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.045244693756,
+        "lon": 83.895308375359
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "SILARI",
+      "address": "siv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78768aa34020cf56",
+      "name": "ssmudaik sawasthye kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.976639151573,
+        "lon": 83.906498551369
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Rohtas",
+      "block": "Sheo Sagar",
+      "habitation": "SHEOSAGAR",
+      "address": "siv sagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

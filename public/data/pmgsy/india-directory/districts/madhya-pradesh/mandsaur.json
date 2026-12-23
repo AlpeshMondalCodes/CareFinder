@@ -1,0 +1,1866 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Mandsaur",
+  "records": [
+    {
+      "id": "pmgsy/798242dc7f8ceb53",
+      "name": "ayurveda hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.3207905,
+        "lon": 75.4786553
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Chachawada Pathari",
+      "address": "chachawada pathari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02bc1c275cd7d4a7",
+      "name": "ayurvedic hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.34245127,
+        "lon": 75.08756406
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Harmala",
+      "address": "harmala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be7988644cefc5e2",
+      "name": "ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.430226666666,
+        "lon": 75.543573333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Baramma",
+      "address": "ramnagar barrama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1b5df4cedd5805f",
+      "name": "Babulda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.47196672,
+        "lon": 75.68641285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Babulda",
+      "address": "Babulda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a86575316de4026f",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.56737073,
+        "lon": 75.86795641
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Sandhara",
+      "address": "Sandhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0ff8b4b77384455",
+      "name": "Govt Ayurvedic Hospital Behpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.818675959482,
+        "lon": 74.982939697802
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Behpur",
+      "address": "Behpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e650a9dba1eff80",
+      "name": "Govt Ayush Hospital Gurjar Bardiya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.038758291862,
+        "lon": 75.17580980435
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Bardiyagujar",
+      "address": "Gurjar Badiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bae86f3f44dd2feb",
+      "name": "Govt Ayush Hospital Kuchrod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.895639893599,
+        "lon": 75.263059549034
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Kuchrod",
+      "address": "Kuchrod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13fa9883bc9729c4",
+      "name": "Govt Ayush Hospital Semliyahira",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.919384232722,
+        "lon": 75.029432019219
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Semliyahira",
+      "address": "Semliyahira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b6737eb8c0c571b",
+      "name": "Govt Homyopethic community Health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.41551595,
+        "lon": 75.64338214
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Arniyabhau",
+      "address": "Arniyabhau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e66a33f8b88ae549",
+      "name": "Govt Primary Health centre Amlawad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.983849701471,
+        "lon": 75.041704382747
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Amlawad",
+      "address": "Amlawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4238313699f3c370",
+      "name": "Govt Primary Health Centre Dalouda Choupati",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.949600742198,
+        "lon": 75.098583390936
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Dalouda Choupati",
+      "address": "Dalouda Choupati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1929e8ea61ab6b77",
+      "name": "Govt Primary Health Centre Digonmali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.045408535748,
+        "lon": 75.152820926159
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Digonmali",
+      "address": "Digonmali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bd767b4977e9d26",
+      "name": "Govt Sub Health Centre Dethli Bujurg",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.346401169896,
+        "lon": 75.52740080282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Dethli Bujurg",
+      "address": "Dethli Bujurg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5b4878668171d4f",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.15033071,
+        "lon": 75.02625012
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Botalganj",
+      "address": "botalganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0825219e02a6511b",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.51166626,
+        "lon": 75.74280198
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Bhanpura",
+      "address": "bhanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3912c48d405f1985",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.32675096,
+        "lon": 75.64912984
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Garoth Kasba",
+      "address": "Garoth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20f28cb09c8fad34",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.173646666667,
+        "lon": 75.743258333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Surjna Jjuna",
+      "address": "surjnajuna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b93c9f87910e3c7",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.372948333333,
+        "lon": 75.531113333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Khadawada",
+      "address": "khadawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a5efb167e378ae4",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.217968333333,
+        "lon": 75.723018333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Khajuri Panth",
+      "address": "khajuripanth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b16ce041bc93fb6",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.304393333333,
+        "lon": 75.386081666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Baloda",
+      "address": "baloda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82f15d10f2d8dec1",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.346471666667,
+        "lon": 75.577866666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Berkhedagangasa",
+      "address": "barkhedagangasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9341ad5e567e276e",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.244078333333,
+        "lon": 75.806055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Boliya",
+      "address": "boliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be20cae2d6a9eb6f",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.288946666667,
+        "lon": 75.702623333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Pawati",
+      "address": "pawati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec6eb62023583599",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.366345,
+        "lon": 75.636096666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Barkheda loya",
+      "address": "barkhedaloya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f8aea6090b117e3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.56742173,
+        "lon": 75.8678847
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Sandhara",
+      "address": "Sandhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/126b0dca5dc26f11",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.52855058,
+        "lon": 75.83874619
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Osarana",
+      "address": "Osarna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32f022d2acfba96e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43348369,
+        "lon": 75.65639081
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Antraliya",
+      "address": "Antraliya Bhanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3aa8c7343d300794",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.28680125,
+        "lon": 75.28890299
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Sanjit",
+      "address": "Sanjit",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40c45aca360962e3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44082166,
+        "lon": 75.83904867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Bhaisoda",
+      "address": "Bhesoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42fdac6725a20125",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.53634078,
+        "lon": 75.90096917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Osara",
+      "address": "Osara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43102bedf2e78aa3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.57605052,
+        "lon": 75.6560345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Pipalda",
+      "address": "Pipalda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5638cdcb5587c420",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.4849089,
+        "lon": 75.80028243
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Panga",
+      "address": "Panga Bhanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/579788bafbb6476d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.54201705,
+        "lon": 75.70789041
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Hamirgarh",
+      "address": "Hamirgarth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61391783bfc38a3d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.20082228,
+        "lon": 75.24470943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Billaud",
+      "address": "billod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69619943c4ce0da8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.21046821,
+        "lon": 75.30255297
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Khatyakhedi",
+      "address": "Khatyakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c6f816197472841",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.110731976106,
+        "lon": 75.608618427068
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Dhablamehesh",
+      "address": "DHABLA MAHESH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/717a021bb429bdde",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.24484322,
+        "lon": 75.30927665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Barkhedadangi",
+      "address": "Barkhedadangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/728df6fbc6c5e5e9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.24850544,
+        "lon": 75.19972225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Takrawad",
+      "address": "Takrawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78792f355d5030c0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.6236773,
+        "lon": 75.72629069
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Nawali",
+      "address": "Navali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84735e0e98a15c84",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.49163044,
+        "lon": 75.89303604
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Dhuwad Khedi",
+      "address": "Dhuwad Khedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a5d8ceef7b8428d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23188007,
+        "lon": 75.22704172
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Piplyajodha",
+      "address": "Pipliajodha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99005aa2f7cbba0e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.29756082,
+        "lon": 75.26494476
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Chhayan",
+      "address": "chayyan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/990661fc3c88caca",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.25705178,
+        "lon": 75.14424528
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Budha",
+      "address": "Budha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d715f914ae9fd48",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43562641,
+        "lon": 75.69765039
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Dudhakhedi",
+      "address": "Dudhakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c281b2be94c947f6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.63263857,
+        "lon": 75.68103024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Prempuriya",
+      "address": "Prempuriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c283956f3bc6c2a7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.20182716,
+        "lon": 75.46646325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Chandwasa",
+      "address": "Chandwasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c83b7d767507c7f5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.264235,
+        "lon": 75.463983333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Hatuniya",
+      "address": "Hatuniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6424f4784e44b96",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.59868497,
+        "lon": 75.81120548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Dhablamadhosingh",
+      "address": "Dhabla Madho Singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec9f4957c1656c8b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.21176334,
+        "lon": 74.93353402
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Kanghatti",
+      "address": "Kanghatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f48ac528e996b22a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.57039051,
+        "lon": 75.8235032
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Sanda",
+      "address": "Sanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcd24f8bc9a1d9f5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44650553,
+        "lon": 75.62653136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Bhanpura",
+      "habitation": "Geneshpura",
+      "address": "Ganeshpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12561f2a7d437737",
+      "name": "PHC LADOONA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.98962973617,
+        "lon": 75.351891545578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Ladoona",
+      "address": "LADOONA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fc5ebbc1edcda45",
+      "name": "Primary Health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23684257,
+        "lon": 75.04360556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Mundri",
+      "address": "Mundri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/559e05b33623a2b1",
+      "name": "Primary Health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.29059531,
+        "lon": 75.03112897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Paheda",
+      "address": "Paheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f78e92556a18bf05",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.33649332,
+        "lon": 75.10691613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Jharda",
+      "address": "jharda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b070433c08fe0f2f",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.32638513,
+        "lon": 75.14594584
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Gopalpura",
+      "address": "Gopalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00336ca47d08c331",
+      "name": "Primary Health Centre Sakhatli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.98747596424,
+        "lon": 75.273430813103
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Sakhtali",
+      "address": "Sakhatli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/284b25434867398f",
+      "name": "Private Bhagwan Mahaveer Swastha Kendra Dalouda Choupati",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.955146460794,
+        "lon": 75.100301010534
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Mandsour",
+      "habitation": "Dalouda Choupati",
+      "address": "Dalouda Choupati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7cdc8751b812c70",
+      "name": "public helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.148121666667,
+        "lon": 75.723356666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Garoth",
+      "habitation": "Parasali",
+      "address": "paraslideewan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dee422b51728e8ff",
+      "name": "SHASKIY AYURVED AOUSHDHALAY BHAGOR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.876757770776,
+        "lon": 75.37579011172
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Bhagor",
+      "address": "BHAGOR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3223cf58597d10d9",
+      "name": "SHASKIY AYUSH AOSHDHALAY BAJKHEDI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.180835238657,
+        "lon": 75.394938401877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Bajkhedi",
+      "address": "BAJKHEDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/058ad1071572ab79",
+      "name": "SHASKIY AYUSH AOUSHADHALAY BASAI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.075378030538,
+        "lon": 75.535268308594
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Basai",
+      "address": "BASAI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/353b40e81d13bee8",
+      "name": "SHASKIY OUSHADHALAY BORKHEDI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.997764792293,
+        "lon": 75.748671814799
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Borkhedi",
+      "address": "BORKHEDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3191101c72857353",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23816937,
+        "lon": 75.25375351
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Magrana",
+      "address": "Magrana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4152f608a4d15945",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.17171006,
+        "lon": 74.98979024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Bahi",
+      "address": "bahi Parshwanath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0ee67e66612954f",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.32498302,
+        "lon": 75.01046126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Barkhedadev dungri",
+      "address": "barkheda dev",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b5506868a848c1d",
+      "name": "swasthya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.27740579,
+        "lon": 75.18933706
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Khadpalya",
+      "address": "Khadpalya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60ea2b18e1d8cbb7",
+      "name": "swasthya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23705422,
+        "lon": 75.17278962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Garrawad",
+      "address": "Garrawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c009f30cf1911447",
+      "name": "Swasthya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.21694188,
+        "lon": 75.13217011
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Dorwada",
+      "address": "Dorwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca46f36e13be6af3",
+      "name": "Swasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.214733,
+        "lon": 75.19019905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Ranayra",
+      "address": "Ranayra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bc557b5397414cc",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.15165452,
+        "lon": 74.96959057
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Dunglawada",
+      "address": "dunglawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/505f5b1faf76581a",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.16515847,
+        "lon": 74.95228742
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Balaguda",
+      "address": "balaguda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71c31c9716d9855c",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23235208,
+        "lon": 74.95649568
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Amarpura",
+      "address": "amarpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b83dad2dfb4dd4b",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.18400973,
+        "lon": 74.91772676
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Semli",
+      "address": "semli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a863db55e66f4847",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.18030383,
+        "lon": 75.05252976
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Babookheda",
+      "address": "babukheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd949ec61beba75b",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.19739312,
+        "lon": 74.96800738
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Ninora",
+      "address": "ninora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f752df68a90891e7",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.1979858,
+        "lon": 75.07850314
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Lasudiyarathor",
+      "address": "lasudiyarathore",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/500c50f55052e30f",
+      "name": "up swasth kendra limbawas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.24541645,
+        "lon": 75.11602979
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Limbawas",
+      "address": "limbawas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ca6b81674acf867",
+      "name": "up swasth kendra rinchha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23040605,
+        "lon": 75.08484739
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Malhargarh",
+      "habitation": "Rinchha",
+      "address": "rinchha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f97831ed9c894d9",
+      "name": "UP SWASTHAYA KENDRA ANGARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.023822159506,
+        "lon": 75.772077692672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Angari",
+      "address": "ANGARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/612bd54ac9420190",
+      "name": "UP SWASTHAYA KENDRA DEOPURABAMNI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.989310972392,
+        "lon": 75.725906565785
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Deapurabamni",
+      "address": "DEOPURABAMNI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52aaa839cf22228b",
+      "name": "UP SWASTHAYA KENDRA GHASOI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.067755234427,
+        "lon": 75.725873624905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Ghasoi",
+      "address": "GHASOI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bb0212daa26daaa",
+      "name": "UP SWASTHAYA KENDRA RUNIJA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.083557804115,
+        "lon": 75.74813763611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Runija",
+      "address": "RUNIJA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8337a6f5d146b1b4",
+      "name": "UP SWASTHYA KENDRA ERA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.10891637206,
+        "lon": 75.357412537559
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Era",
+      "address": "ERA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3e66a0fda55679c",
+      "name": "UP SWASTHYA KENDRA GURADIYAVIJAY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.026211295276,
+        "lon": 75.561634339392
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Guradiyavijay",
+      "address": "GURADIYAVIJAY",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/763ee28a808ef647",
+      "name": "UP SWASTHYA KENDRA KHAJURINAG",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.838839884847,
+        "lon": 75.342827355489
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Khajurinag",
+      "address": "KHAJURINAG",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc1156dbea4a0b5f",
+      "name": "UP SWASTHYA KENDRA KHETAKHEDA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.090356240049,
+        "lon": 75.467847632244
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Khetakheda",
+      "address": "KHETAKHEDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63a3b79817e4b9f3",
+      "name": "UP SWASTHYA KENDRA MAHUWA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.049475016072,
+        "lon": 75.442043859511
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Mahuwa",
+      "address": "MAHUWA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cf1d78ee1ad427c",
+      "name": "UP SWASTHYA KENDRA MOTIPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.19206849765,
+        "lon": 75.380412898957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Motipura",
+      "address": "MOTIPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b5f199bcad23145",
+      "name": "UP SWASTHYA KENDRA RAHIMGARH",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.074370441958,
+        "lon": 75.499065862968
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Rahimgarh",
+      "address": "RAHIMGARH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51dd042aa3029260",
+      "name": "UP SWASTHYA KENDRA VISHNIYA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.123072526417,
+        "lon": 75.387994665652
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Vishanya",
+      "address": "VISHNIYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb04e6f33e004a4f",
+      "name": "UP SWASTYA KENDRA TARNOD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.031138010323,
+        "lon": 75.691594742238
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Mandsour",
+      "block": "Sitamau",
+      "habitation": "Tarnod",
+      "address": "TARNOD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

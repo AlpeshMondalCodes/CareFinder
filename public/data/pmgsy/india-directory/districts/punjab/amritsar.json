@@ -1,0 +1,3386 @@
+{
+  "state": "Punjab",
+  "district": "Amritsar",
+  "records": [
+    {
+      "id": "pmgsy/a4240e316ecbe491",
+      "name": "aurvedhospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.710399332469,
+        "lon": 75.125510405098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Sidhwan",
+      "address": "sidwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4129318237f3fe3d",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.691585420631,
+        "lon": 74.885565033183
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Nangli",
+      "address": "nangli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d6ab3d650a46f1a",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.675459477119,
+        "lon": 74.835361707956
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Sunder Nagar",
+      "address": "sunder nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac5e990ac4934e85",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.674598865211,
+        "lon": 74.837210504338
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Gumtala",
+      "address": "gumtala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b35c089254ef015a",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.517823333333,
+        "lon": 75.290976666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Budhatheh",
+      "address": "beas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df4f5432abf1e3b1",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.61034335,
+        "lon": 74.62599357
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Ranike",
+      "address": "ranieke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4bd759df76f0e93",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.606105766259,
+        "lon": 74.786793356761
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Basarke",
+      "address": "baserke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49ef1b7dfa5a5158",
+      "name": "butter savian",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.636115,
+        "lon": 75.279175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Butter Savian",
+      "address": "butter savian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d61081ba8ee7547",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.64436937,
+        "lon": 75.11942161
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Tarsika",
+      "address": "tersikka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e761f38799a8ddd",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.58268533,
+        "lon": 74.98523105
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Manawala Kalan",
+      "address": "manawala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b07f6c7f6eb0e2f3",
+      "name": "chung",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.677275,
+        "lon": 75.264018333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Chung",
+      "address": "chung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70782107bb790ecb",
+      "name": "civil hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.557100466453,
+        "lon": 75.267168525606
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Baba Bakala",
+      "address": "Baba Bakala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee6a0c9fe51311ca",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.757262200117,
+        "lon": 74.960991181433
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Majitha",
+      "address": "Majitha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86d9444590581e6c",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.651259665377,
+        "lon": 74.991722004488
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Nizampura",
+      "address": "nizampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9338c9a6aebf80f7",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.670465120114,
+        "lon": 75.002326704562
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Makhanwindi",
+      "address": "Makhanwindi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3cb8a1a3e9b23817",
+      "name": "communityhealthcentre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.855786646413,
+        "lon": 74.823098338943
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Chamiari",
+      "address": "chamiari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9122e54fbd66fce1",
+      "name": "comunity health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.60429145,
+        "lon": 74.6081992
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Attari",
+      "address": "attari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c34447cdedca79d",
+      "name": "comunity health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.878877862122,
+        "lon": 74.881578399118
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Gaurenangal",
+      "address": "gaurenangal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e03b66aa372dc3c5",
+      "name": "dhardeo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.631388333333,
+        "lon": 75.255028333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Dhardeo",
+      "address": "dhardeo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b5e8524c0952e09",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.590822623111,
+        "lon": 74.817298538982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Thande",
+      "address": "thande",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d8aa980c58f348f",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.61832213,
+        "lon": 74.69580548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Chidden",
+      "address": "chhidan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd7138feb057f4de",
+      "name": "formesy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.6664943,
+        "lon": 74.65128061
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Chawinda Kalan",
+      "address": "chawinda kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b12b3bfd47cceb5a",
+      "name": "govt dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.575015024282,
+        "lon": 74.880700679496
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Gilwali",
+      "address": "gilwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2b03c0129ae9c40",
+      "name": "govt rural hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.719219717197,
+        "lon": 75.055233696476
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Chawinda Devi",
+      "address": "chawinda devi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a719ee10b35d2f0",
+      "name": "health cebtre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.70823985,
+        "lon": 74.5695088
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Sarangra",
+      "address": "sarangra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/781d6b8e93e40b62",
+      "name": "health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.76431649,
+        "lon": 74.66508856
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Sorian",
+      "address": "Sorian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7714abf98a0dbb8a",
+      "name": "Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.77619043,
+        "lon": 74.61083213
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Mohleke",
+      "address": "Mohleke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/597fe7bab6660e79",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.70796089,
+        "lon": 74.51783541
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Ranian",
+      "address": "rania",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9c3bb3e4201a7c9",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.71337418,
+        "lon": 74.54182168
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Kakar",
+      "address": "kakar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0557ca42ca2cf923",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.640238403001,
+        "lon": 75.180062330238
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Sadhpur",
+      "address": "sadhpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f03202296632f93c",
+      "name": "ivy hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.697456524707,
+        "lon": 74.823427973315
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Heir",
+      "address": "heir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f13ec1d737f40b2",
+      "name": "jalal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.65809,
+        "lon": 75.204438333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Jalal",
+      "address": "jalal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48e8579e641684aa",
+      "name": "K H memorial hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.731811221689,
+        "lon": 74.940351080149
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Nag Kalan",
+      "address": "naag kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65f0f4f5a5df92b5",
+      "name": "khabbe rajputan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.671188333333,
+        "lon": 75.281013333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Khabbe Rajputan",
+      "address": "khabbe rajputan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cac94536990ddf4e",
+      "name": "M jodhe",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.577698333333,
+        "lon": 75.328515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Jodhe",
+      "address": "jodhe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8d9bb9a250d1233",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.71748785,
+        "lon": 74.62705632
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Lopoke",
+      "address": "lopoke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccf025c622e29c1c",
+      "name": "Mehta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.667798333333,
+        "lon": 75.251368333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Mehta",
+      "address": "Mehta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd95b4be038e6570",
+      "name": "Mehta",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.666408333333,
+        "lon": 75.258311666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Mehta",
+      "address": "Mehta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38ef08f9a196c197",
+      "name": "mini Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.81232113,
+        "lon": 74.92695961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Kotla Gujran",
+      "address": "kotla gujran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9248aa2872810be",
+      "name": "Mini ph c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.82197608,
+        "lon": 74.98449749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Wadala Viram",
+      "address": "wadala vlram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37f9044b76587c22",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.604128333333,
+        "lon": 75.348356666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Khanpur",
+      "address": "khanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4140b7c37fa04744",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.519445,
+        "lon": 75.298775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Budhatheh",
+      "address": "bush thet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b2aece52c53c844",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.564336666667,
+        "lon": 75.321853333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Bal Sarai",
+      "address": "balsarai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d1f353784fb6aa7",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.613656666667,
+        "lon": 75.322018333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Butala",
+      "address": "butala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/972d2fa364432cf1",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.634783333333,
+        "lon": 75.309111666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Shahpur",
+      "address": "shahpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7a417b8bb2362af",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.577718333333,
+        "lon": 75.328311666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Jodhe",
+      "address": "jodhe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72f8de87cc2539f0",
+      "name": "P h C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.80072046,
+        "lon": 74.91630308
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Sangatpura",
+      "address": "Sangatpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef546ee7d324f29d",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.9216467,
+        "lon": 74.80526441
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Sufian",
+      "address": "Sufian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26a9d1dccdad75ad",
+      "name": "P H C s",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.78967258,
+        "lon": 74.87065517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Lashkari Nangl",
+      "address": "Lashkari Nangal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a8a3f99b7d6c97a",
+      "name": "P H C s",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.78029211,
+        "lon": 74.80081075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Mehalawala",
+      "address": "Mehalawala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cece22eea3321a8d",
+      "name": "P H C s",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.01091973,
+        "lon": 74.92866984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Ghonewala",
+      "address": "Ghonewala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec988c79a5548ae0",
+      "name": "pallah",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.611856666667,
+        "lon": 75.268988333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Pallah",
+      "address": "pallah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9eaef232cab5b9b2",
+      "name": "parrmery health ventre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.82251616,
+        "lon": 74.60956783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Bhindi Aulakh Kalan",
+      "address": "bhindi aulakh kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/014e9ace6e7accdc",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.575466976889,
+        "lon": 74.770228553948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Basarke Gillan",
+      "address": "basarke gillan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/024307a1fce61805",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.687829635229,
+        "lon": 75.200427524311
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Chananke",
+      "address": "chananke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/089769d2f3aac890",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.72165139427,
+        "lon": 75.160610458275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Bagga",
+      "address": "bugga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bb3d895bf45ffc0",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.65106653,
+        "lon": 74.9917463
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Nizampura",
+      "address": "nizampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1815d36a9c88b9b1",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.685722812951,
+        "lon": 75.146192966192
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Mattewal",
+      "address": "mattewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a7d9e670aee0333",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.55315488,
+        "lon": 74.9911251
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Thathian",
+      "address": "thathian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a9c9df7d11650bb",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.61474222783,
+        "lon": 75.277722850442
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Gaggarbhana",
+      "address": "gaggarbhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d86f537d25ce55e",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.549171437509,
+        "lon": 75.173828573897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Khalchian",
+      "address": "khalchian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e66a61550de4781",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.583748422563,
+        "lon": 75.178699716926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Dhulka",
+      "address": "dhulka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32001cf2d98ea6d3",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.64241814,
+        "lon": 75.01553536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Nawa Pind",
+      "address": "nawa pind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39412245795b8ebc",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.54607487,
+        "lon": 75.1224506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Chhajjal wadi",
+      "address": "chhajalwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b5eb972182e2498",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.539399437606,
+        "lon": 75.230525778607
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Rayya Rural",
+      "address": "rayya rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/443a8321d25fb678",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.515916655771,
+        "lon": 75.255059106275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Bulenangal",
+      "address": "bullenangal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e3761f047197b4c",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.67044443,
+        "lon": 75.00241582
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Makhanwindi",
+      "address": "makhanwindi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a2da16e6b555a8a",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.682090903632,
+        "lon": 74.899153439328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Naushehra",
+      "address": "naushera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d64bff11ccb3c62",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.604828988593,
+        "lon": 74.725249795013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Chak Mukand",
+      "address": "chak mukand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61789a390eff5888",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.547031328082,
+        "lon": 75.149833783507
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Thothian",
+      "address": "thotian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/688febc2ce24994e",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.599973817356,
+        "lon": 75.20134460181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Kaleke",
+      "address": "kalake",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c45834d6ef82719",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.56777738,
+        "lon": 75.1405075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Muchal",
+      "address": "muchal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/748b434666b7b514",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.579272318631,
+        "lon": 75.244798064232
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Wadala Kalan",
+      "address": "wadala kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76161971e5fedabe",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.61074216,
+        "lon": 75.02603339
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Wadalajohar",
+      "address": "wadala johal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/767ffbdca5685144",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.52880495,
+        "lon": 74.98201014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Bundala",
+      "address": "bandala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/773cde92e202356d",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.61786506,
+        "lon": 74.62989432
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Ranike",
+      "address": "ranieke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79dd0b16de85188c",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.57502646558,
+        "lon": 74.953613094985
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Cheta Kalan",
+      "address": "jhita kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9422d2a9cbbd032b",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.66876836,
+        "lon": 74.71142961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Khiala Kalan",
+      "address": "khiala kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/948f8aae2eb66d53",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.593891,
+        "lon": 75.1303069
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Jabbowal",
+      "address": "jabbowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/957e978171ba0496",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.55437177,
+        "lon": 75.02615934
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Jandiala Rural",
+      "address": "jandila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9da10daf917202f7",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.64965783,
+        "lon": 75.05353468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Gill",
+      "address": "gill",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f632eae2c484bfc",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.691155764274,
+        "lon": 74.885123306885
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Nangli",
+      "address": "nangli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a154ca6664a63ee4",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.56163491,
+        "lon": 75.07664836
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Malian",
+      "address": "Malian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4cf934976624cfd",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.61520742,
+        "lon": 75.16244896
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Dehriwal",
+      "address": "dahriwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b98ebee221573ac9",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.58412347,
+        "lon": 75.05056198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Gehri",
+      "address": "gehri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c06bc36d76c932e2",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.63800813,
+        "lon": 74.98271493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Chapa Ram Singh",
+      "address": "chaparral singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4931a1a91d8eaa7",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.60676171,
+        "lon": 74.66101506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Gharinda",
+      "address": "gharinda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e26b1511b91f7156",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.66644479,
+        "lon": 74.57264555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Bachiwind",
+      "address": "bachiwind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eadbcccc74388be6",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.58818842,
+        "lon": 75.03060344
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Devidaspura",
+      "address": "Devidass pura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed2bfd605b069a30",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.516137393191,
+        "lon": 75.222154101357
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Pheruman",
+      "address": "pheruman",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef818dd9a507dc80",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.55196725,
+        "lon": 75.06037667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Tara Garh",
+      "address": "taragarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2f7b4e659b32549",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.62719952,
+        "lon": 75.07742306
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Lola Deshmesh Nagar",
+      "address": "lola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f93f50ef52c706ca",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.536918100901,
+        "lon": 75.192200448364
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Bhinder",
+      "address": "bhinder",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa861f5136e179ca",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.714461101219,
+        "lon": 74.906463297084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Bal Kalan",
+      "address": "bal kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbb818c2455d2a7c",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.63909486,
+        "lon": 75.04658864
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Rasulpur Kalan",
+      "address": "Rasulpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16c7377b720b98dc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.64147504,
+        "lon": 74.60830957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Shahura",
+      "address": "shahura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/710b9e85484f1cf3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.762200188823,
+        "lon": 74.777613580227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Dalam",
+      "address": "dalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77e26ae3ba5e89b5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.773394471966,
+        "lon": 74.719096245244
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Othian",
+      "address": "othian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79f5cb916b90a2ec",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.682272296328,
+        "lon": 75.096652554617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Bhilowal",
+      "address": "Bhillowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fe6331781d7cc0b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.7699897,
+        "lon": 74.90574646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Chetanpura",
+      "address": "Vhetsnpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e57b7107407039a0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.793194371276,
+        "lon": 74.661277122796
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Kot Siddu",
+      "address": "kot siddu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9961f3ab4e10f4a7",
+      "name": "phc rattangarh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.533437473699,
+        "lon": 75.167122548446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Rayya",
+      "habitation": "Rattangarh",
+      "address": "rattangarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07ee830bbaa1cc93",
+      "name": "PHC s",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.76661458,
+        "lon": 74.86364223
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Jagdev Kalan",
+      "address": "Garden Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49abeedbe7ac0711",
+      "name": "PHC s",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.77078783,
+        "lon": 74.82210784
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Sansran",
+      "address": "Sansrsn",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fb03de435754752",
+      "name": "PHCs",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.80832561,
+        "lon": 74.73611148
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Isapur",
+      "address": "Isapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11454609da0e9003",
+      "name": "PHCs",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.81803823,
+        "lon": 74.8664342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Khatrai Kalan",
+      "address": "Khatria kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/333368e7177b79e3",
+      "name": "PHCs",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.83603153,
+        "lon": 74.85104798
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Kamalpur",
+      "address": "Kamalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df663a92a0f60210",
+      "name": "PHCs",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.82027697,
+        "lon": 74.73630035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Bohlian",
+      "address": "Bohlian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/085486737966d965",
+      "name": "premery health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.56648166,
+        "lon": 74.634662
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Mahawa",
+      "address": "mahawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65482f8862700ac4",
+      "name": "premery health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.51840867,
+        "lon": 74.60174571
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Dauke",
+      "address": "dauke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec3ee816fcca41c2",
+      "name": "premery health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.53655221,
+        "lon": 74.62438886
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Rajatal",
+      "address": "rajatal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a55ea66c85bfbfb",
+      "name": "priamary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.59736000467,
+        "lon": 74.795250864699
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Khaparkheri",
+      "address": "khaperkheri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/714a54e1f9f342df",
+      "name": "priamary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.61222225055,
+        "lon": 74.765301654115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Gumanpur",
+      "address": "gumanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91028801aa169ae9",
+      "name": "priemary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.58334428,
+        "lon": 74.71840083
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Bhakna Khurd",
+      "address": "bhakna khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3701fa3f9097a2be",
+      "name": "primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.65007312,
+        "lon": 75.07143793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Akalgarh Dhapian",
+      "address": "akalgarh dhapian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08ba42571fa57426",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.743548987433,
+        "lon": 74.917229348794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Sohian Kalan",
+      "address": "sohian kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2472d2d54cc89f3d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.822058795951,
+        "lon": 74.984889831394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Wadala Viram",
+      "address": "wadala viram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/305a8f802ac36412",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.790407095104,
+        "lon": 75.015670442954
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Jijeani",
+      "address": "jijeani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ac54fc8e6850ced",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.774607878178,
+        "lon": 75.060331905261
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Thariewal",
+      "address": "Thariewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/829732b32d22258d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.700474135578,
+        "lon": 75.076940730214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Dhade",
+      "address": "dhade",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5744086c5cb5a0d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.735440460034,
+        "lon": 74.735090592876
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Bagga Kalan",
+      "address": "baggage kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4ef566b12c63382",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.741015138105,
+        "lon": 75.09439939633
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Laherka",
+      "address": "leharka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d419b895e1e052ea",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.581768333333,
+        "lon": 74.845073333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Iban Kalan",
+      "address": "iban kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5805790f550c8be",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.724879848771,
+        "lon": 74.710561959073
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Bhittewadh",
+      "address": "bhittewadh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b45a431d07fe892",
+      "name": "primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.90910313,
+        "lon": 74.80757101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Gaggomehal",
+      "address": "Gaggomehal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c573b93f1989237",
+      "name": "primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.81026384,
+        "lon": 74.82740145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Qiampur",
+      "address": "QIAMPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ea8197c7ac63cf1",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.723604751751,
+        "lon": 75.028853332624
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Kathu Nangal",
+      "address": "kathu nangal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9087b4f02262ee24",
+      "name": "Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.84229261,
+        "lon": 74.6534309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Jasrur",
+      "address": "Jasraur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0c8d984d24f89b3",
+      "name": "Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.82235114,
+        "lon": 74.6096892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Bhindi Aulakh Kalan",
+      "address": "Bhindi aualkh kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0eb143fd19d25da",
+      "name": "Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.64135061,
+        "lon": 74.60826908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Shahura",
+      "address": "Shahura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0c5a49c766e406f",
+      "name": "Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.80878987,
+        "lon": 74.63705639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Bhindi Saida",
+      "address": "Bhindi saida",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdc24f3c61e7d320",
+      "name": "Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.66232977,
+        "lon": 74.63552121
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Vanieke",
+      "address": "Vanieke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec734b3d95a7a5f9",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.90481774,
+        "lon": 74.75638731
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Jagdev Khurd",
+      "address": "Jagdev Khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4eee0b4522b118d1",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.70946735,
+        "lon": 74.99757335
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Gopalpura",
+      "address": "Gopalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5109dccae1cc8274",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.66883887,
+        "lon": 74.67934488
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Brar",
+      "address": "brar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d173b721c333c47",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.688640983775,
+        "lon": 74.991300478578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Jethuwal",
+      "address": "jethuwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/807468825c9240cb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.669357032515,
+        "lon": 75.002776645124
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Makhanwindi",
+      "address": "Makhanwindi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/949561bf5e346041",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.664511328563,
+        "lon": 74.977271687239
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Fatehgarh Shukarchak",
+      "address": "fatehgarh shukarchak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b7299a395a0a9d5",
+      "name": "primary health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.649698996916,
+        "lon": 75.053615150973
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Tarsika",
+      "habitation": "Gill",
+      "address": "gill",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fce8821cba10dcb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.60357345,
+        "lon": 74.60644861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Atari",
+      "habitation": "Attari",
+      "address": "attari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac809245bbedc4eb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.682956209406,
+        "lon": 74.956243336201
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Mudhal",
+      "address": "Mudhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da13033b5e82376c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.683539506048,
+        "lon": 75.038158418611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Talwandi Dasunda Singh",
+      "address": "Talwandi dasunda singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0504668af07fcdc",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.565065747127,
+        "lon": 74.927096106112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Mehma",
+      "address": "mehma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecf12647b6924c62",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.547836116515,
+        "lon": 74.916084883735
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Varpal",
+      "address": "Varpal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22dfdc9cb065f2ed",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.904656260573,
+        "lon": 74.7561453088
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Jagdev Khurd",
+      "address": "jagdevkhurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ca4a0705344cea3",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.867269934562,
+        "lon": 74.767395705578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Gujjarpura",
+      "address": "ramdasroad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da42a1728b4aa560",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.884420569319,
+        "lon": 74.717558161046
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Chak Dogran",
+      "address": "chakdogran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1c5aeaf5bd32495",
+      "name": "Primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.893550406197,
+        "lon": 74.70112040228
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Sarangdev",
+      "address": "sarangdev",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02f0123b0cdbe4c0",
+      "name": "Primers health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.8361525,
+        "lon": 74.85088253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Kmalpur Kalan",
+      "address": "Kmalpur Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e1d9a85ec455f24",
+      "name": "Primers Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.96292821,
+        "lon": 74.90575183
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Ramdasspind",
+      "address": "Ramdasspind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14404ce9572315c4",
+      "name": "primery health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.89685691843,
+        "lon": 74.876020986851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Sudhar",
+      "address": "sudhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c869a8b7484d7be1",
+      "name": "primery health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.805399903087,
+        "lon": 74.766921915864
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Rokhe",
+      "address": "Rokhe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/476a2db0b59d18ab",
+      "name": "primeryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.981768622584,
+        "lon": 74.868503158285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Nangal Sohal",
+      "address": "nangalsohal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/646ae808a43d0141",
+      "name": "primeryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.899430631943,
+        "lon": 74.713687466256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Balarwal",
+      "address": "balarwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5afa3d8c6e18b5d",
+      "name": "primeryhealthcentre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.935640458775,
+        "lon": 74.850176836565
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Ajnala",
+      "habitation": "Thoba",
+      "address": "thoba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53d1b08481df6492",
+      "name": "S H C Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.72644635,
+        "lon": 74.82861098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Adliwal",
+      "address": "Adliwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81b31c158f417a67",
+      "name": "secondary health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.554625,
+        "lon": 74.824295
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Bohru",
+      "address": "bohru village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea603bb53ee45579",
+      "name": "shc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.63986564,
+        "lon": 74.72499602
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Boparai Kalan",
+      "address": "boparai kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3b45e2270c7f6b4",
+      "name": "SHC jalalpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.770449113101,
+        "lon": 75.011466499418
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Jalalpura",
+      "address": "jalalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d080741814020d2f",
+      "name": "sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.59301743,
+        "lon": 75.06102753
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Jandiala",
+      "habitation": "Bhagwa",
+      "address": "bhagwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bda64d9bee47aa2",
+      "name": "Sub centre dadupura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.773064156251,
+        "lon": 74.94067112065
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Dadupura",
+      "address": "Dadupura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4738bc432aee378d",
+      "name": "sub centre sham nagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.767163616605,
+        "lon": 75.031191464514
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Majitha",
+      "habitation": "Sham Nagar",
+      "address": "Sham nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a74659051db5a30",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.695721722208,
+        "lon": 74.851688481867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Mirankot Kalan",
+      "address": "mirankot kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cceb69edf07d4768",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.664578970522,
+        "lon": 74.773856559768
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Wadala Bhittewadh",
+      "address": "wadala bhittewad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce9d19b507b79eda",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.741260434501,
+        "lon": 74.76820807904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Harsha Chhina",
+      "habitation": "Harsha Chhina",
+      "address": "harshachina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d81716c2c0b58378",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.562004676089,
+        "lon": 74.808970782906
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Sangna",
+      "address": "sangna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc0088e0a6dc38d4",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.562190880068,
+        "lon": 74.888954507187
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Chabba",
+      "address": "chabba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f64d7c8e3bab3f7d",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.697838655673,
+        "lon": 74.823189340532
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Verka",
+      "habitation": "Heir",
+      "address": "heir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db425fba7a6c1bb1",
+      "name": "subsidary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.63335607,
+        "lon": 74.66800463
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Amritsar",
+      "block": "Chogawan",
+      "habitation": "Padri",
+      "address": "padhri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "state": "Bihar",
+  "district": "Jehanabad",
+  "records": [
+    {
+      "id": "pmgsy/c31b0b1f35cf6768",
+      "name": "add.health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.272168084048,
+        "lon": 85.050356425345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Golakpur Barawan",
+      "address": "barawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/186b754c3d4d5043",
+      "name": "add.health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.20591835957,
+        "lon": 84.939868189394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ratni Faridpur",
+      "habitation": "Kasawa",
+      "address": "kasawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32c3b3feb993b5e6",
+      "name": "add.pmc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.12219668366,
+        "lon": 84.872335782275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ratni Faridpur",
+      "habitation": "PANDAUL",
+      "address": "pandaul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0322ced0a550eff5",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.088685206138,
+        "lon": 84.890983756632
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ratni Faridpur",
+      "habitation": "Saraiya",
+      "address": "saraiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ebf5b68e4fc0087",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.014952537604,
+        "lon": 84.937747819349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Makhdumpur",
+      "habitation": "chhatiyana",
+      "address": "chhatiyana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ceaf5ebd6e39e2f",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.090685714968,
+        "lon": 84.910215698183
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Makhdumpur",
+      "habitation": "Sagarpur",
+      "address": "sagarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4eff6a739cf20223",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.214569824748,
+        "lon": 85.049052452669
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Nonahi",
+      "address": "NoNhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f8aade503204c4b",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.176591756754,
+        "lon": 84.891478456557
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ratni Faridpur",
+      "habitation": "Noawa",
+      "address": "noawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5741835f34991656",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.135013787076,
+        "lon": 85.089566633105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ghosi",
+      "habitation": "Lakhawar",
+      "address": "lakhawar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ca9c7dbaf32400e",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.112423133105,
+        "lon": 84.985341439024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Makhdumpur",
+      "habitation": "Tehta",
+      "address": "tehta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/833df65221240a88",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.077275130898,
+        "lon": 85.076870229095
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ghosi",
+      "habitation": "Sonwa",
+      "address": "sonwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8aa48a7dfd1199ee",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.179372117855,
+        "lon": 85.083733666688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ghosi",
+      "habitation": "Dehuni",
+      "address": "dehuni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/984043e491c9971e",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.009467545897,
+        "lon": 84.970888271928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Makhdumpur",
+      "habitation": "Dharnai",
+      "address": "dharnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a099d309d4862efc",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.221487996168,
+        "lon": 84.881788892671
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ratni Faridpur",
+      "habitation": "BARHETA",
+      "address": "barheta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b40fb44695895334",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.107725453563,
+        "lon": 85.082535138354
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ghosi",
+      "habitation": "korra",
+      "address": "korra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b79240cc33994cb7",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.239463448524,
+        "lon": 84.884867817163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ratni Faridpur",
+      "habitation": "Lakhapur",
+      "address": "lakhapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d89a05d205ece43f",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.18111940939,
+        "lon": 85.135900955647
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ghosi",
+      "habitation": "Bharthu",
+      "address": "bharthu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de5b1fd46430f82d",
+      "name": "add.primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.258076679893,
+        "lon": 84.913969030604
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Jahanabad",
+      "habitation": "Bhawanichak",
+      "address": "bhawani chawk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8679d2b237c8122",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.153319612145,
+        "lon": 84.903849726543
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ratni Faridpur",
+      "habitation": "Shakurthabad",
+      "address": "shakurabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4fcad0890393e48",
+      "name": "beded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.18912664149,
+        "lon": 85.108776697889
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ghosi",
+      "habitation": "Ghosi",
+      "address": "ghosi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ec9cd90e8ebd0aa",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.275344196707,
+        "lon": 85.093425912783
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Kako",
+      "address": "kako",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b766d1905c598eaf",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.079234316945,
+        "lon": 85.143565535545
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Hulashganj",
+      "habitation": "HULASGANJ",
+      "address": "hulasganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d81869b8ae51f018",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.221902229823,
+        "lon": 85.136630265042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Modanganj",
+      "habitation": "Bandhuganj",
+      "address": "bandhuganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/071ccf2c3a59d854",
+      "name": "primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.11456345208,
+        "lon": 85.120455203578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Hulashganj",
+      "habitation": "Sukiyawan",
+      "address": "sukiyawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6550b247c078a336",
+      "name": "primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.272474484518,
+        "lon": 84.979279981926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Jahanabad",
+      "habitation": "Sikariya",
+      "address": "sikariya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a55643509f28161",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.06253132131,
+        "lon": 85.043934881687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Makhdumpur",
+      "habitation": "Dhraut",
+      "address": "dhraut",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/355dc65c40836222",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.166043215431,
+        "lon": 85.071685519069
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Amthua",
+      "address": "kajisarai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c73951abcc5bc24",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.108872936107,
+        "lon": 84.976378334686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Makhdumpur",
+      "habitation": "Saren",
+      "address": "w.saren",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51a0bfba934ea800",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.155271883123,
+        "lon": 84.99906051904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Nerthua",
+      "address": "nerthua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66fa1c93818067e4",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.144684365951,
+        "lon": 84.961527194828
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Jahanabad",
+      "habitation": "MANDIL",
+      "address": "mandil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dbbadceb3de9397",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.231440416537,
+        "lon": 84.964005220681
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Jahanabad",
+      "habitation": "Kalpa",
+      "address": "kalpa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/818add0ca01f8eee",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.247529647313,
+        "lon": 85.087757818401
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Pali",
+      "address": "pali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83431dbda436199a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.15384117607,
+        "lon": 84.937083218247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Jahanabad",
+      "habitation": "GONWAN",
+      "address": "gonwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8485ca847683897c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.260261297226,
+        "lon": 85.14492072165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Modanganj",
+      "habitation": "Bisunpur Okri",
+      "address": "okhri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a6423e6f2a49d47",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.167954624631,
+        "lon": 85.098054902628
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Ghosi",
+      "habitation": "Ghosi",
+      "address": "ghosi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92919eaec39e52e0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.160650801845,
+        "lon": 84.970402037725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Jahanabad",
+      "habitation": "Parasbigha",
+      "address": "parasbigha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e786c3f9f9f71721",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.156679414213,
+        "lon": 85.036447076127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Bhelawar",
+      "address": "bhelawar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f815de5648bed922",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.276495828293,
+        "lon": 85.091627240181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Uttar Sarthu",
+      "address": "uttar serthu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9223bebdf42b513",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.108916605823,
+        "lon": 85.047837076709
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Makhdumpur",
+      "habitation": "Sumera",
+      "address": "sumera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e151d174780b19dc",
+      "name": "primary health center 1",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.188797777519,
+        "lon": 85.035947430879
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Jahanabad",
+      "block": "Kako",
+      "habitation": "Derhsaiya",
+      "address": "Derhsaiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

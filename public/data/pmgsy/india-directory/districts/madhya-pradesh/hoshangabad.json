@@ -1,0 +1,1686 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Hoshangabad",
+  "records": [
+    {
+      "id": "pmgsy/a2bb36de02b1b6c2",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.769792675971,
+        "lon": 78.259842395782
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Sohagpur",
+      "habitation": "Shobhapur",
+      "address": "Shobhapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e58f151318d6ca5",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.7705369,
+        "lon": 78.53710049
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Bankhedi",
+      "address": "Bankhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1736872f033ba15e",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.40553538,
+        "lon": 77.83565639
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Kesla",
+      "habitation": "Chaukipura",
+      "address": "Chokipura Sukhtawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76f1eb1ba2860031",
+      "name": "Govt Ayurvedik Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.5947877,
+        "lon": 78.45731538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Matkuli",
+      "address": "Matkuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c42c7cde8252ec66",
+      "name": "Govt primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.63153262,
+        "lon": 77.99112298
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Mohgaon",
+      "address": "mohgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a72813895a7b77a",
+      "name": "PH",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.49539551,
+        "lon": 77.68578154
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Kesla",
+      "habitation": "Tangna",
+      "address": "Village Tangna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a948aee5df1598b6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.53795662,
+        "lon": 77.70877355
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Kesla",
+      "habitation": "Jamani",
+      "address": "Village Jamani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb06315f1cbdf17e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.63013,
+        "lon": 77.879836666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Gurra",
+      "address": "Village gurra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cdc8b9682bbd8f2b",
+      "name": "Primarily health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.59459207,
+        "lon": 78.45719533
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Matkuli",
+      "address": "Matculi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20d3142a887e8838",
+      "name": "primary Health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.44754288,
+        "lon": 77.82457763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Kesla",
+      "habitation": "Saheli",
+      "address": "Kesla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0740b2e353940152",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.66925292,
+        "lon": 77.96641615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Gujarwada",
+      "address": "gujarwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fc97c4d49163650",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.81071678,
+        "lon": 77.90462473
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Bikor",
+      "address": "bikore",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/166dd872e5496636",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.85691899,
+        "lon": 78.36309127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Gadaghat",
+      "address": "gadaghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2074df1b2086e6c6",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.81760303,
+        "lon": 78.36248441
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Khaparkheda",
+      "address": "khaparkheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2df2b3c0e83d5cb0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.68761247,
+        "lon": 78.03669553
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Guradiakalan",
+      "address": "guradiya kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32111a6e3258903a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.79585707,
+        "lon": 78.04014006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Sangakhedakhurd",
+      "address": "sangakheda khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3886bcd598118af3",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.71851309,
+        "lon": 77.98343167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Sirwad",
+      "address": "sirwad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52810021e769da9d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.84955536,
+        "lon": 77.83230752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Shukkarwadakalan",
+      "address": "shukkarwada kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71d7e4d93e437174",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.829095325084,
+        "lon": 78.320511606249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Jamara",
+      "address": "jamara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78ebb7f8f6edb1c8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.59434177,
+        "lon": 78.45351838
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Matkuli",
+      "address": "matkuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79f58c16202fa532",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.90994247,
+        "lon": 78.35186491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Sandia",
+      "address": "sandiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dc0b85e119ecc22",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.69188394,
+        "lon": 77.95043625
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Ankhmau",
+      "address": "ankhmau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/907c307cb769fe31",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.43141033,
+        "lon": 77.31249394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Seoni Malwa",
+      "habitation": "Kothra",
+      "address": "kothra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e6b026f290b502d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.74476722,
+        "lon": 77.93641246
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Dangiwada",
+      "address": "dangiwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a498381c99373917",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.861971611243,
+        "lon": 78.409589930105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Dhanasari",
+      "address": "danashri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac36b2f89476220d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.85505665,
+        "lon": 78.46917173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Bheropur",
+      "address": "bheropur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af15ea078e3f87ed",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.90025727,
+        "lon": 78.31185304
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Sahalwada",
+      "address": "sahalwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6484eb68c721b07",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.814233246019,
+        "lon": 78.41255275437
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Posera",
+      "address": "posera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b717fd1dd9e2772c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.80859714,
+        "lon": 77.84792582
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Mangrol",
+      "address": "mangrol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bad7ca239a9b5d33",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.90003518,
+        "lon": 78.39593569
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Semritala",
+      "address": "semritala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb29413c46d2f203",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.80855388,
+        "lon": 78.01160648
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Kondarwada",
+      "address": "kondarwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc49526000c5391c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.702004336166,
+        "lon": 78.383421016755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Richheda",
+      "address": "richeda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e57b6abbb62180bd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.90558693,
+        "lon": 78.43694924
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Purenakalan",
+      "address": "purenakala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef6f3919c872038d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.86490609,
+        "lon": 78.47427532
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Chandon",
+      "address": "chandon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f58b1a167a9ec1f8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.79691137,
+        "lon": 77.96375561
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Bhatwadi",
+      "address": "bhatwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fefe6735127f6fac",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.79384279,
+        "lon": 77.81753435
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Sangakhedakalan",
+      "address": "sangakheda kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/060293544e886b42",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.44082451,
+        "lon": 77.89801925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Kesla",
+      "habitation": "Jhunkar",
+      "address": "jhunkar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82b41f0bb0502c94",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.73168712,
+        "lon": 77.85431848
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Manwada",
+      "address": "manwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d09b9fbf9f9c5be2",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.75847014,
+        "lon": 77.88087447
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Ari",
+      "address": "ari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daba1591d2048eed",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.70497572,
+        "lon": 77.90207467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Shukkarwadafarm",
+      "address": "shukkarwada farm",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec63cca913497db0",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.74070172,
+        "lon": 78.01984258
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Talkesari",
+      "address": "Talkesari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7bc728dfca49cbc",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.69185613,
+        "lon": 77.89298641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Jaoli",
+      "address": "jaoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/546c10bf7ff9c842",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.73618685,
+        "lon": 78.41741062
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Thuta Dhalwada",
+      "address": "Thutha dhahal walda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6958cb46950cbc09",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.65866308,
+        "lon": 78.37686594
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Dokrikheda",
+      "address": "Dhokarikheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/707bd5831e81c050",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.81494209,
+        "lon": 78.50914435
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Isharpur Randhir",
+      "address": "lsharpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2820c66e0c89bba",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.77235556,
+        "lon": 78.34498835
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Hathwas",
+      "address": "Hatwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b307406c188fc67d",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.770173549652,
+        "lon": 78.259665369987
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Sohagpur",
+      "habitation": "Shobhapur",
+      "address": "Shobhapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb5c377c98403560",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.688333988189,
+        "lon": 78.090358972549
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Sohagpur",
+      "habitation": "Semriharchand",
+      "address": "Semriharchand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc9f3ace3b6aea07",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.76406316,
+        "lon": 78.34638303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Rampur",
+      "address": "Rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d58dbc2899a78b07",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.7368841,
+        "lon": 78.3591557
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Bijanwada",
+      "address": "Bijanwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd37347cacb6c2f3",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.71297932,
+        "lon": 77.86569717
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Babai",
+      "habitation": "Anchalkheda",
+      "address": "Achalkheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2613aca04d80e90",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.590938333333,
+        "lon": 77.636551666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Dolariya",
+      "address": "Village Dolriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f380e3159bde36ed",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.617028333333,
+        "lon": 77.568768333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Misrod",
+      "address": "Village Misrod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73fc4f0eae2c3be6",
+      "name": "primary health center new building",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.910767,
+        "lon": 78.4662863
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Tinsri",
+      "address": "tinsari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56e67a9296f8055a",
+      "name": "primary health center umardha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.95034729,
+        "lon": 78.45128641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Umardha",
+      "address": "umardha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1579c42bde47840d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.60862046,
+        "lon": 78.15600519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Sohagpur",
+      "habitation": "Kamthi",
+      "address": "kamthi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4682921d2e8c4783",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.52203201,
+        "lon": 77.31124992
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Seoni Malwa",
+      "habitation": "Shivpur",
+      "address": "shivpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a218d36947636eae",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.41629597,
+        "lon": 77.3628294
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Seoni Malwa",
+      "habitation": "Babadiyabhau",
+      "address": "babadiyabhau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85ed8220a852def5",
+      "name": "private hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.88020752,
+        "lon": 78.40779077
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Pachhua",
+      "address": "pachhua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c76d70169744f79",
+      "name": "private medical hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.82625843,
+        "lon": 78.59206437
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Malhanwada",
+      "address": "malhanwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6642532f6c0d18df",
+      "name": "Public health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.74858908,
+        "lon": 78.59463126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Piparpani",
+      "address": "Piparpani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06451e7fb8e6db75",
+      "name": "samudayak upswasth kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.85371007,
+        "lon": 78.58029437
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Nandna",
+      "address": "nandna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17e6f65d9f2df537",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.44291269,
+        "lon": 77.51279147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Seoni Malwa",
+      "habitation": "Naharkolakala",
+      "address": "naharkola kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47b603619df6d88c",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.49292126,
+        "lon": 77.52516547
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Seoni Malwa",
+      "habitation": "Bhamedi Dev",
+      "address": "bhamhedi dev",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eca3812381ef164e",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.37635876,
+        "lon": 77.34229576
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Seoni Malwa",
+      "habitation": "Amladakalan",
+      "address": "amladakalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83a7bbef58581284",
+      "name": "subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.58495372,
+        "lon": 78.08170016
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Sohagpur",
+      "habitation": "Kharpabad",
+      "address": "kharpawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d4c5e7ecf2bf16c",
+      "name": "up swasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.682636666666,
+        "lon": 77.623846666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Gunora",
+      "address": "Village Gunora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5609527e9a5350fb",
+      "name": "Up swasthya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.707836666666,
+        "lon": 77.799126666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Nimsadiya",
+      "address": "Village Nomsadiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02bb2464b934bae3",
+      "name": "Up swasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.664255,
+        "lon": 77.76811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Raisalpur",
+      "address": "Village Raisalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/030bb3f9cde82b9b",
+      "name": "Up swasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.648813333333,
+        "lon": 77.672675
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Sawalkheda",
+      "address": "Sawalkheda village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5880d4b1ec75b66e",
+      "name": "Up swasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.677909999999,
+        "lon": 77.59212
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Khokhasar",
+      "address": "Village Khoksar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a232eccf651d252e",
+      "name": "Up swasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.645391666666,
+        "lon": 77.63552
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Kandrakhedi",
+      "address": "Village kandrakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a5720d7194a4efe",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.79195682,
+        "lon": 78.61105453
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Junheta",
+      "address": "junheta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2910cfcca475c4be",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.85589734,
+        "lon": 78.57808935
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Paraswada",
+      "address": "paraswada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3170fa1194c4529d",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.71134444,
+        "lon": 78.40177032
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Lanjhi",
+      "address": "lanjhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32f87b1c1a976e29",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.71212627,
+        "lon": 78.52016477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Mahuakheda",
+      "address": "mahuakheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34ca9a43d517af37",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.71784539,
+        "lon": 78.43944783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Nayagaon",
+      "address": "nayagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40383654d8e3c997",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.94527361,
+        "lon": 78.54385895
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Doomar",
+      "address": "dumar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/745ee2f912960e43",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.76727801,
+        "lon": 78.62807537
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Kamthi Randhir",
+      "address": "kamthi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c4371e18e8a5cc3",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.82458947,
+        "lon": 78.55229157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Bankhedi",
+      "habitation": "Machherakala",
+      "address": "machherakala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98dfbeaf9c8f8e91",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.67513132,
+        "lon": 78.31485606
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Kherikalan",
+      "address": "kherikalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f282cfd86e924d1a",
+      "name": "upswasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.70986714,
+        "lon": 78.32987631
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Taronkalan",
+      "address": "taronkalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec282b5b015c29af",
+      "name": "upswasth kendra new",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.70965066,
+        "lon": 78.33353901
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Pipariya",
+      "habitation": "Taronkalan",
+      "address": "taronkalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c29ab9b984dc9087",
+      "name": "upswasthya Kendra Rohna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.684346666666,
+        "lon": 77.699485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Hoshangabad",
+      "block": "Hoshangabad",
+      "habitation": "Rohna",
+      "address": "village Rohna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

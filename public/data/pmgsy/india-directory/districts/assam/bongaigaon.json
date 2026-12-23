@@ -1,0 +1,846 @@
+{
+  "state": "Assam",
+  "district": "Bongaigaon",
+  "records": [
+    {
+      "id": "pmgsy/eb11baf486061a40",
+      "name": "Amguri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.28926475,
+        "lon": 90.67110207
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Tapattari",
+      "habitation": "Amguri I",
+      "address": "Amguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3da1485915524d23",
+      "name": "Bashbari No IV CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.398485065437,
+        "lon": 90.757757741957
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Bashbari IV",
+      "address": "Bashbari IV",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d69adf7e7658499a",
+      "name": "Bhandara Char PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.441675587557,
+        "lon": 90.738340727984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Bhandara I",
+      "address": "Bhandara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9f87e3fa5840d12",
+      "name": "Bilashpur Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.41021,
+        "lon": 90.411876666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Baglamari",
+      "address": "Bilashpur Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31c565f5a53c0f6f",
+      "name": "Bishnupur SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.30310606,
+        "lon": 90.58441321
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Bishnupur",
+      "address": "Bishnupur Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ab0ac8d603d0a00",
+      "name": "Boitamari CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.34451506,
+        "lon": 90.51524587
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Maligaon",
+      "address": "Boitamari Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ca608d170494371",
+      "name": "Bongaigaon CH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.430696666666,
+        "lon": 90.576538333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Majgaon Pt I",
+      "address": "Hatimutra Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e62c37ed9b47e63c",
+      "name": "Borghola CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.2698307,
+        "lon": 90.5774638
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Barghola Pt I",
+      "address": "Borghola bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d7b51f67c2b2f3f",
+      "name": "Bridhyabashi II CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.424356563948,
+        "lon": 90.676619326695
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Bridhyabashi Part II",
+      "address": "Bridhyabashi I",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fe993fa55e79f9f",
+      "name": "Chakla Kokila SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.386180906905,
+        "lon": 90.844891668216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Srijangram",
+      "habitation": "Kokila II",
+      "address": "Kokila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/195895eab319e5a1",
+      "name": "Chalantapara MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.26174409,
+        "lon": 90.58989741
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Chalantapara Pt IV",
+      "address": "NH 31 B Chalantapara Jogighopa Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e6eee4fa8773e16",
+      "name": "Dhantola MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.36271382,
+        "lon": 90.47326122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Sudamvita",
+      "address": "Dhantola Mini PHC Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0007341869a06b6",
+      "name": "Dholmara Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.378363333333,
+        "lon": 90.413943333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Durgamari",
+      "address": "Dholmara Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09fd11c35b504bdd",
+      "name": "Dompara MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.45106436,
+        "lon": 90.76948497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Dompara",
+      "address": "Dompara Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9780ec695c33fe3",
+      "name": "Dumerguri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.3292958,
+        "lon": 90.73306184
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Tapattari",
+      "habitation": "Dumerguri II",
+      "address": "Dumerguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9c2fb091a3233d5",
+      "name": "Goraimari CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.4821855,
+        "lon": 90.66817711
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Goraimari",
+      "address": "Goraimari Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/658734bb4e50468e",
+      "name": "Hapachara CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.47500239,
+        "lon": 90.63811921
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Hapachara",
+      "address": "Hapachara Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/adc3a45e0a2aa53c",
+      "name": "Jhaobari SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.432127049192,
+        "lon": 90.833980925381
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Jhaobari",
+      "address": "Jhaobari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e76492950708a05",
+      "name": "Kachudola MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.26041045,
+        "lon": 90.49325442
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Kuchudola Pt I",
+      "address": "Kachusola Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f225ccd738fdee40",
+      "name": "Kheluapara CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.26472,
+        "lon": 90.469101666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Kheluapara Pt VI",
+      "address": "Kheluapara Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7513a1f00df7b09",
+      "name": "Kumarkata CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.28838339,
+        "lon": 90.55557184
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Kumurakata Pt I",
+      "address": "Kumarkata Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ff4a3ba45881ac5",
+      "name": "Lalmati CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.29899181,
+        "lon": 90.65244873
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Tapattari",
+      "habitation": "Lalmati",
+      "address": "Lalmati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b572cc2401796409",
+      "name": "Lengtisinga MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.31378793,
+        "lon": 90.71911899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Tapattari",
+      "habitation": "Jharpara II",
+      "address": "Lengtisinga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b1fea1ae371ccf8",
+      "name": "M G MODEL HOSPITAL MANIKPUR",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.470500826835,
+        "lon": 90.802007317543
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Manikpur",
+      "address": "Manikpur Bongaigan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ec07961c0d5c360",
+      "name": "Majgaon SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.406378333333,
+        "lon": 90.590655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Majgaon Pt I",
+      "address": "Majgaon Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d8011c293efbc45",
+      "name": "Mini Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.42895,
+        "lon": 90.528205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Mulagaon Ravapara",
+      "address": "Mulagaon Ravapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b90ce32dc22bb016",
+      "name": "Moutara CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.48213761,
+        "lon": 90.70087174
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Moutara",
+      "address": "Moutara Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5badf966cc344fa5",
+      "name": "Mulagaon MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.429109999999,
+        "lon": 90.528335
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Mulagaon",
+      "address": "Mulagaon Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2a6c7374382a175",
+      "name": "North Salmara SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.36804606,
+        "lon": 90.63143963
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Srijangram",
+      "habitation": "North Salmara I",
+      "address": "North Salmara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fefd15305f36c84",
+      "name": "Pachagaon CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.34665377,
+        "lon": 90.47880883
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Panchagaon Pt II",
+      "address": "Pachagaon Bongaogaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a6342b837e9e97b",
+      "name": "Pachania MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.2364206,
+        "lon": 90.62875939
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Tapattari",
+      "habitation": "Pachania I",
+      "address": "Pachania Pt1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c439ee35b9966734",
+      "name": "Pahartoli CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.3358528,
+        "lon": 90.70295563
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Tapattari",
+      "habitation": "Borigaon",
+      "address": "Pahartali Abhyapuri South",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9241521dc76eba0",
+      "name": "Panchapur MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.417166666666,
+        "lon": 90.496535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Noagaon",
+      "address": "Panchapur Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7ed91701a5b7e7f",
+      "name": "Patiladaha PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.50994337,
+        "lon": 90.81234312
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Patiladoha",
+      "address": "Patiladaha Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d183523b91a4396",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.421433333333,
+        "lon": 90.614181666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Shiponsila I",
+      "address": "shiponsila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3652ca750ae9c257",
+      "name": "Rangapani SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.30867496,
+        "lon": 90.77968096
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Tapattari",
+      "habitation": "Rangapani",
+      "address": "Rangapani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b965fb89e3121792",
+      "name": "Salabila CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.43712461,
+        "lon": 90.76575078
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Manikpur",
+      "habitation": "Salabila II",
+      "address": "Salabila Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/834f889616eb415c",
+      "name": "Sankarghola CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.30542308,
+        "lon": 90.53735413
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Boitamari",
+      "habitation": "Sankarghola Pt II",
+      "address": "Sankarghola Bongaigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5be4c60dc6f2acf",
+      "name": "Sidalsati MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.43822761,
+        "lon": 90.66473679
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Srijangram",
+      "habitation": "Balajani Chechapani",
+      "address": "Sidalsuti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d06810b477386fb",
+      "name": "South Bongaigaon PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.47632869,
+        "lon": 90.56253896
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Dangtol",
+      "habitation": "Bhakarapara II",
+      "address": "South Bongaigaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a2ad1bedefbedcf",
+      "name": "Srijangram BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.38164491,
+        "lon": 90.70389361
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Srijangram",
+      "habitation": "Chakrabhum",
+      "address": "Srijangram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c09ea91a93e75fb4",
+      "name": "Tilpukhuri CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.401269526477,
+        "lon": 90.751322362348
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Bongaigaon",
+      "block": "Srijangram",
+      "habitation": "Tilpukhuri",
+      "address": "Tilpukhuri Abhyapuri North",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

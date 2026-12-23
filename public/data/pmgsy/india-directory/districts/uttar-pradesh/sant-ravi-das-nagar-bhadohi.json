@@ -1,0 +1,586 @@
+{
+  "state": "Uttar Pradesh",
+  "district": "Sant Ravi Das Nagar(bhadohi)",
+  "records": [
+    {
+      "id": "pmgsy/8cc4083497e10410",
+      "name": "Additional P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.47977014,
+        "lon": 82.33787879
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Suriyawan",
+      "habitation": "Mishranpur",
+      "address": "Durga ganj Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/385dbf5753bf3120",
+      "name": "Additional Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.28399424,
+        "lon": 82.64739031
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Aurai",
+      "habitation": "Gird Badgaon",
+      "address": "Gird Badgaon Aurai Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a52d048160ec2ce",
+      "name": "Additional Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.23833726,
+        "lon": 82.33118306
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Deagh",
+      "habitation": "Semradh",
+      "address": "Semradh Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34a4a38d8e880753",
+      "name": "CHC health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.48635685,
+        "lon": 82.31778766
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Suriyawan",
+      "habitation": "Dhanupur",
+      "address": "Dhanaupur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b55a9cf4d2829e6",
+      "name": "Community Health Centre Durgaganj",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.48351608,
+        "lon": 82.31351381
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Suriyawan",
+      "habitation": "Bhanipur",
+      "address": "Bhabi our Durgaganj Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa959f7b132bc7d9",
+      "name": "Govt Ayurvadic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.372216666667,
+        "lon": 82.642046666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Madhorampur",
+      "address": "Madhorampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94544675379bc076",
+      "name": "Health sub centre Uchetha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.343705,
+        "lon": 82.58397
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Uchetha",
+      "address": "Uchetha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/332c952d6811944f",
+      "name": "Maharaja Chet Singh zila hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.33038253,
+        "lon": 82.46518648
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Gyanpur",
+      "habitation": "Gyanpur",
+      "address": "gyanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2eaa25924788350",
+      "name": "Navjivan Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.380631666667,
+        "lon": 82.580488333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Ramraipur",
+      "address": "Ramraipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3bf588d266995dfe",
+      "name": "New Primary health centre jangiganj",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.302931666667,
+        "lon": 82.375765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Deagh",
+      "habitation": "Dhanipur",
+      "address": "Dhanipur Jangiganj Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f98fd0adb70bb12b",
+      "name": "PHC amilori bhadohi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.418533333333,
+        "lon": 82.537533333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Raya",
+      "address": "Raya Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9317d742799acc8",
+      "name": "PHC Lalangar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.265655,
+        "lon": 82.487043333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Aurai",
+      "habitation": "Lalanagar",
+      "address": "Lalanagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7cdaec5987dea09",
+      "name": "Prakash hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.375708333333,
+        "lon": 82.641298333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Parasipur",
+      "address": "Parasipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/398bf00638e30738",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.288675,
+        "lon": 82.50623
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Aurai",
+      "habitation": "Jathi",
+      "address": "jathi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51ff85f1a395fdff",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.46317,
+        "lon": 82.484365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Suriyawan",
+      "habitation": "Kariyao",
+      "address": "kariyao",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c696fe22bf6bafa",
+      "name": "primary health center mahjuda suriyawan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.421823333333,
+        "lon": 82.427456666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Suriyawan",
+      "habitation": "Mahjuda",
+      "address": "mahjuda suriyawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/346f375bda56929d",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.255023333333,
+        "lon": 82.236168333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Deagh",
+      "habitation": "Deegh",
+      "address": "Katara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abd5c143638f0f1f",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.257143333333,
+        "lon": 82.467725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Aurai",
+      "habitation": "Jagannathpur",
+      "address": "Jagatnaathpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30ba840b9a0ebeb5",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.31825762,
+        "lon": 82.47251378
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Gyanpur",
+      "habitation": "Puregosai Das",
+      "address": "Pure gosaidas Gopiganj Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72006e27b94a2515",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.30655485,
+        "lon": 82.64868441
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Mamahar",
+      "address": "Mamahar Bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfac51eb533f85ff",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.3479729,
+        "lon": 82.47180958
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Gyanpur",
+      "habitation": "Chak Todar",
+      "address": "Chak Todar Gyanpur Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72d6d1fdac9e2509",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.36521,
+        "lon": 82.566755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Jayrampur Sheer",
+      "address": "Hai rampur Seer, Bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f41466bb1de1e04",
+      "name": "primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.383093333333,
+        "lon": 82.690376666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Mai Hardopatti",
+      "address": "mai hardopatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8653115cc2cbbbf",
+      "name": "primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.303383333333,
+        "lon": 82.635213333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Sarbatkhani",
+      "address": "Sarbatkhani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19c505c5a5aa0360",
+      "name": "primary Helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.306733333333,
+        "lon": 82.64886
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Mamahar",
+      "address": "Mamahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39f732d3fbe702bf",
+      "name": "Primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.23324,
+        "lon": 82.456301666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Aurai",
+      "habitation": "Derawa",
+      "address": "Derawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ede64cf2006d424",
+      "name": "Primary Helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.493645,
+        "lon": 82.435993333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Suriyawan",
+      "habitation": "Hariharpur",
+      "address": "Hariharpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3ee1cc7b7f6a3b2",
+      "name": "Rajkiya Ayurvedic centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.342091666667,
+        "lon": 82.645138333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Bhadoi",
+      "habitation": "Darunaha",
+      "address": "Darunaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3022edd17ebbf028",
+      "name": "Surya Trauma Center Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.263841666667,
+        "lon": 82.563095
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "S.R. Nagar(Bhadohi)",
+      "block": "Aurai",
+      "habitation": "Aurai",
+      "address": "Aurai bhadohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

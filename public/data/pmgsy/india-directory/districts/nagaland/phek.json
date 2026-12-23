@@ -1,0 +1,686 @@
+{
+  "state": "Nagaland",
+  "district": "Phek",
+  "records": [
+    {
+      "id": "pmgsy/0a76e2c83869a387",
+      "name": "CHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.685753333333,
+        "lon": 94.627135
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Meluri Hq",
+      "address": "Meluri Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10625643dc461f4d",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.5757392,
+        "lon": 94.2969735
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Pfutseromi",
+      "address": "Pfutsero",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f95346a130663060",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.72274956,
+        "lon": 94.32349397
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Sekruzu",
+      "habitation": "Chozuba hq",
+      "address": "Chozuba town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85525cd1bc78ea03",
+      "name": "District Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.709687517121,
+        "lon": 94.46288225911
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Phek",
+      "habitation": "Phek Town",
+      "address": "Phek Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09609652c991033d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.73938877,
+        "lon": 94.338464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Sekruzu",
+      "habitation": "Yoruba",
+      "address": "Yoroba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09f2cbca0a8b3bab",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.57643554,
+        "lon": 94.21593431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Kikruma",
+      "habitation": "Kikruma",
+      "address": "Kikruma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a8daa5033c71c63",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.538271301623,
+        "lon": 94.229235108425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Zuketsa",
+      "address": "Zuketsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/135b29af50aae55b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.628484697761,
+        "lon": 94.265663880022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Kikruma",
+      "habitation": "Thipuzu",
+      "address": "Thipuzu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13f2e239029e73ae",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.71339134,
+        "lon": 94.55103859
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Phek",
+      "habitation": "kotisu",
+      "address": "Kotisu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d249f41216fa64a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.717053333333,
+        "lon": 94.685425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Akhegow",
+      "address": "Akhegow",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d7e936418b59f5c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.7010822,
+        "lon": 94.34665583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Sekruzu",
+      "habitation": "Thevopisu",
+      "address": "Thevopisu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fdbcd6b932df0c5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.553473393835,
+        "lon": 94.391446265035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Thetsumi",
+      "address": "Thetsumi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/236a3ccb02556ca2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.601987403106,
+        "lon": 94.263902664667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Kikruma",
+      "habitation": "Phusachodu",
+      "address": "Phusachodu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/248304b6575f6843",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.510631280404,
+        "lon": 94.204382699096
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Khezhakeno Village K.Keno",
+      "address": "Khezhakeno Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4905dd4f346eb248",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.76169833,
+        "lon": 94.36786668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Sekruzu",
+      "habitation": "Satazu Nawe",
+      "address": "Satazu Nawe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d5177fb237b6d88",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.67304237,
+        "lon": 94.26689475
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Kikruma",
+      "habitation": "Chetheba Hq",
+      "address": "Chetheba hQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51f25199fac8e3c9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.66680191,
+        "lon": 94.46841975
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Phek",
+      "habitation": "Phek Village",
+      "address": "Phek vill",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61d028a92ec6397c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.75867479,
+        "lon": 94.37692494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Sekruzu",
+      "habitation": "Ruzazho",
+      "address": "Ruzazho",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/720321072f68ef7a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.595737075006,
+        "lon": 94.388977948591
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Chizami Hq",
+      "address": "Chizami HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7985e1f11d2f604e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.71725854,
+        "lon": 94.49674157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Phek",
+      "habitation": "Sohomi",
+      "address": "Sohomi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7aa685a1b8ecdf28",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.65772391,
+        "lon": 94.39945472
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Phek",
+      "habitation": "M Khomi",
+      "address": "Middle Khomi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0b77016f4fa9f1b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.76497401,
+        "lon": 94.47422999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Phek",
+      "habitation": "khuzami",
+      "address": "Khuzami",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a93b9470c3721aed",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.604858333333,
+        "lon": 94.833086666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Phongkhuri",
+      "address": "Phokhungri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae7ce810a871cd0c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.624445721148,
+        "lon": 94.368265099014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Sakraba Hq",
+      "address": "Sakraba HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b62a1a1537352a9e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.700398333333,
+        "lon": 94.839488333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Sutsu",
+      "address": "Sutsu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9200e447397bec1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.706176666667,
+        "lon": 94.748513333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Hutsu",
+      "address": "hutsu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6076eb0e12456e7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.64184172,
+        "lon": 94.4878996
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Phek",
+      "habitation": "Lozaphuhu",
+      "address": "Lozaphuhu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9175fd1ca446aa7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.82567145,
+        "lon": 94.390042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Sekruzu",
+      "habitation": "Dzulhami",
+      "address": "Dzulhami",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed62530f95d2d60d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.546493440636,
+        "lon": 94.270282447978
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Lekromi",
+      "address": "Lekromi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efec3982db94349b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.5148051,
+        "lon": 94.3371477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Razieba Hq",
+      "address": "Razieba HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3a336c9537b3ea6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.671539999999,
+        "lon": 94.715348333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Waziho",
+      "address": "Weziho",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb5bc52f3895e158",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.616516278074,
+        "lon": 94.332302452863
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Pfutsero",
+      "habitation": "Porba",
+      "address": "Porba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcf1a8e813e4580e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.605,
+        "lon": 94.623929999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Lephori",
+      "address": "Lephori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9a611dcc9f189f0",
+      "name": "Thuda PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.739378333333,
+        "lon": 94.7752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Phek",
+      "block": "Meluri",
+      "habitation": "Phor",
+      "address": "phor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

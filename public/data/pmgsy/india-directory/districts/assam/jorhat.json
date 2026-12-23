@@ -1,0 +1,1626 @@
+{
+  "state": "Assam",
+  "district": "Jorhat",
+  "records": [
+    {
+      "id": "pmgsy/0c5250db6949dcc5",
+      "name": "Attapam MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.65805031,
+        "lon": 94.15008227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Kukurachowa",
+      "address": "Attapam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51f0d0a07cf70781",
+      "name": "Bekajan MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.393215,
+        "lon": 94.16877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Nahatia",
+      "address": "Bekajan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8cb72a2b31ddce5a",
+      "name": "Bhagamukh PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.91095047,
+        "lon": 94.47565405
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Kaliapani",
+      "habitation": "Tamuligaon",
+      "address": "Bhagamukh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9482c393f8c30042",
+      "name": "BHELAGURI DISPENSARY",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.70476934,
+        "lon": 94.3842296
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Bhelaguri",
+      "address": "NAKACHARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ab05bd5fbff55ec",
+      "name": "Bhogamukh Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.91148619,
+        "lon": 94.4758781
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Kaliapani",
+      "habitation": "Tamuligaon",
+      "address": "Bhagamukh Tiniali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46af9e05c9cb36f8",
+      "name": "Bongaon SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.958911666666,
+        "lon": 94.279626666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Majuli",
+      "habitation": "Bon Gaon",
+      "address": "Bongaon Pukhuriporia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a6c6ae5311a31eb",
+      "name": "Borbam Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.783180390484,
+        "lon": 94.523591604083
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Borbam",
+      "address": "Borbam T E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b9c4838ec4e31cb",
+      "name": "Borbamchungi MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.622565984725,
+        "lon": 94.105737805366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Borbam chungi",
+      "address": "Borbamchungi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d692224fc9f17fc6",
+      "name": "BorhullaTea Estate Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.45197039,
+        "lon": 94.13609691
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Borholla TE",
+      "address": "Borhulla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e53793574e3fb6c1",
+      "name": "Bukaholla Tea Estate Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.62088357,
+        "lon": 94.20786715
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Bukaholla Grant",
+      "address": "Bukaholla Grant",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90e84f099d43246b",
+      "name": "Central Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.73365779,
+        "lon": 94.39168349
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Nagadara",
+      "address": "Kakojan, Nakachari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3bbec4e8831d109",
+      "name": "Charaipani Tea Estate Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.53823304,
+        "lon": 94.22925387
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "No.4 Charaipani Grant",
+      "address": "Chraipani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44d6c5815c7fe841",
+      "name": "Chenijan Primary Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.773165,
+        "lon": 94.276928333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Meteli chuk",
+      "address": "Medhi Chuk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49913b9e7139e246",
+      "name": "Chenijan Tea Estate Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.774406666666,
+        "lon": 94.277795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Meteli chuk",
+      "address": "Medhichuk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/431efde3987adbef",
+      "name": "Chungi Kahar Gaon Adarsha Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.66945175,
+        "lon": 94.16716918
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Kohar dulia",
+      "address": "Chungi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0271a5df3254fb18",
+      "name": "Cinamora Central Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.72012719,
+        "lon": 94.23900413
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Cinamara Grant",
+      "address": "Cinamora TE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de3f710c8a60a42a",
+      "name": "DAHINGEAPAR T E HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.66779253,
+        "lon": 94.37118572
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Dihingiapar Grant",
+      "address": "MARIANI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5a5215564907129",
+      "name": "Dakhinpat SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.91515,
+        "lon": 94.270618333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Majuli",
+      "habitation": "Dakhinpat satra",
+      "address": "Dakhinpat Kalitagaon Near Satra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46821a2fba630fcd",
+      "name": "Dallim Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.77813334,
+        "lon": 94.46791826
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Khanikar",
+      "address": "Dallim Khanikar Tea State",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be77f3b9d259b56d",
+      "name": "Debrapara Dispensary Bhelaguri T E",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.672693333333,
+        "lon": 94.414315
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Balijan Grant",
+      "address": "Deberapara Nakachari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb41e41fdcf44692",
+      "name": "DESOI T E HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.64210444,
+        "lon": 94.35961286
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Asgar Line",
+      "address": "MARIANI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e58f2b92cc13c0a9",
+      "name": "DHAKIAJULI TE HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.677968333333,
+        "lon": 94.270081666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Dhekiajuli Te",
+      "address": "Dhakiajuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89a1d0f4d2a8f1de",
+      "name": "Dhekorgora MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.77259908,
+        "lon": 94.17515506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Senswa gaon",
+      "address": "Dhekorgorah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43e3c632695e554b",
+      "name": "Dohotia SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.71319338,
+        "lon": 94.12621925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "dahutia gaon",
+      "address": "Dohotia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bb3973c0583ef71",
+      "name": "Donikona Health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.69676949,
+        "lon": 94.46270607
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Chema chuk",
+      "address": "Mogroi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d6fc21fb1ae25e8",
+      "name": "Ducklingia T.E. Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.690746666667,
+        "lon": 94.28769
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Daklongia Gaon",
+      "address": "Ducklingia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/204dac5478212e56",
+      "name": "GABROO PURBAT T E HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.73707381,
+        "lon": 94.47766259
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Kuli Line",
+      "address": "SELENGHAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03990456e691a3fd",
+      "name": "Garamur Sri Sri Pitambar Dev Goswami SDCH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.97543184,
+        "lon": 94.14407794
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Majuli",
+      "habitation": "Garamur Borsatra",
+      "address": "Garamur Bor Satra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98d95eb81d4cfc44",
+      "name": "Gatoonga tea estate hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.66082582,
+        "lon": 94.11646399
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Tamulbari Gaon",
+      "address": "Gatanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/231d0e6bcdbd2218",
+      "name": "Gharphalia Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.78921,
+        "lon": 94.295284999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "cheni amguri",
+      "address": "No 2 Gharphalia Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad8069601a896b17",
+      "name": "Govindapore T E hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.57520955,
+        "lon": 94.21761794
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Kachukhat Lekharaj",
+      "address": "Govindpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2ea0bb445c0f63c",
+      "name": "Heeleakah TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.617938333333,
+        "lon": 94.268496666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Dhapat Bari",
+      "address": "NHBK Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20d2b87136080f7c",
+      "name": "Heeleakha T E hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.61639739,
+        "lon": 94.26690965
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Khorikatia Grant",
+      "address": "Heelekha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2418a0bee1a0ed82",
+      "name": "Holoungguri T. E Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.661233333333,
+        "lon": 94.384991666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Holoungguri Grant",
+      "address": "Holoungguri T E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34c8a408a31bfe8a",
+      "name": "HOSPITAL MOABUND DIVISION",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.69579784,
+        "lon": 94.09053205
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Mohbondha No 1",
+      "address": "Mohbondha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5ece7a08c8f3620",
+      "name": "Hospital Sycotta TE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.641883333333,
+        "lon": 94.258004999999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Soykota Te",
+      "address": "Sycotta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19999ac904e6a0a4",
+      "name": "Hunwal T.E. Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.647925,
+        "lon": 94.326756666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Sonowal TE",
+      "address": "Sonowal TE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64a077862d8bb6eb",
+      "name": "Jalukonibari SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.64556591,
+        "lon": 94.18765476
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Gajpuria Gaon",
+      "address": "Jalukonibari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a73eaca503357718",
+      "name": "Jhanjimukh State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.890315,
+        "lon": 94.356608333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Kaliapani",
+      "habitation": "Bormothauri",
+      "address": "Jhanjimukh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2df405d4325bdf6d",
+      "name": "Kachogoral MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.74882427,
+        "lon": 94.26798022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Naosolia",
+      "address": "Kachogoral",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95d189d36d78f04e",
+      "name": "Kakojan PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.805746666666,
+        "lon": 94.351348333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Besa pati",
+      "address": "Kakojan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d386c9157360d840",
+      "name": "Kalbari SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.80683137,
+        "lon": 94.07457998
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Kolbari 1",
+      "address": "Kolbari Tiniali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69edee6b415c0fdc",
+      "name": "Kamalabari BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.954785,
+        "lon": 94.169223333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Majuli",
+      "habitation": "College Road",
+      "address": "Kamalabari Doria Tiniali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46e12d497b33ac6f",
+      "name": "KathoniBari TE Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.671928333333,
+        "lon": 94.307446666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Dewaguri Chapori",
+      "address": "Kathonibari JM Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/253874bc5c273fe2",
+      "name": "Khanamukh BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.93781688,
+        "lon": 94.46972869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Khutura Habi",
+      "address": "Kholagazing",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd415adb1a37d656",
+      "name": "Kharikatia TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.632695,
+        "lon": 94.250501666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Kharikotia Te",
+      "address": "Kharikatia TE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce773e24ba2091ba",
+      "name": "KOTALGOORIE T E HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.65785747,
+        "lon": 94.33721123
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Kathalguri Grant",
+      "address": "MARIANI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/286e1af81c8bf16d",
+      "name": "Mahatma Gandhi Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.712338333333,
+        "lon": 94.44052
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Tengabari Goan",
+      "address": "Chungi Lahing",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21452a8bdef45af7",
+      "name": "Mariani CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.630643333333,
+        "lon": 94.342
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Bosabari",
+      "address": "Mariani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a18b5e3256502a9e",
+      "name": "Melamati PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.56911177,
+        "lon": 94.13596003
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Dafalating TE",
+      "address": "Melamati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d58463c8a8b722e9",
+      "name": "Meleng TE Central Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.74977002,
+        "lon": 94.3254512
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Meleng TE labour line",
+      "address": "Balijan Line",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a088014a4403a994",
+      "name": "Moabund Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.69585953,
+        "lon": 94.0905248
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Mohbondha Grant No 179",
+      "address": "Mohbondha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a61754729bb1218f",
+      "name": "Nagadholi TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.62699,
+        "lon": 94.289639999999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Hatijuli",
+      "address": "Nagadholi TE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a4543c0e14c6d70",
+      "name": "Nagajanka TE Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.629241666667,
+        "lon": 94.362805
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "Nagajanka",
+      "address": "Nagajanka TE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63fa80e90e856fec",
+      "name": "Naginijan T E Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.67377673,
+        "lon": 94.44916153
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Naginijan Grant",
+      "address": "Nakachari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/765a9850c4bcc292",
+      "name": "NAKACHARI PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.69421931,
+        "lon": 94.41350065
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Chariali",
+      "address": "NAKACHARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c993519c43feb54",
+      "name": "New Sonwal T.E. Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.608556666667,
+        "lon": 94.336328333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat",
+      "habitation": "New Sonowal",
+      "address": "New Sonwal T.E.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6aa9a84c29e9da2",
+      "name": "Noborachuk PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.7933534,
+        "lon": 94.25378278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Kotohaboria",
+      "address": "kutohaboria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f6a2d172d6976fd",
+      "name": "Ouguri BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.901808333333,
+        "lon": 94.422591666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Kaliapani",
+      "habitation": "Borbill",
+      "address": "Borbill",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fa756742c4e13d7",
+      "name": "Ownamukh SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.82031866,
+        "lon": 94.16390728
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Nahatia gaon",
+      "address": "Kakilamukh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1abd2087ca240bff",
+      "name": "Pulinahoroni Mini Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.776395,
+        "lon": 94.393425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Namotia Gohain Bongali Gaon",
+      "address": "Morn Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29a23a7b125ee226",
+      "name": "Puronimati SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.7214648,
+        "lon": 94.10447932
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Puronimati Satra",
+      "address": "Puranimati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dab43285f21d87df",
+      "name": "Raidangjuri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.379716666666,
+        "lon": 94.139266666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Nagabat1",
+      "address": "Raidangjuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93ca701bad6ba9d3",
+      "name": "Rangachahi SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.01429509,
+        "lon": 94.23476844
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Ujani Majuli",
+      "habitation": "Boroguri",
+      "address": "Boroguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56622746fc424d05",
+      "name": "Ratanpur Lahan MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.008726666666,
+        "lon": 94.33788
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Ujani Majuli",
+      "habitation": "Ratanpur Lahon",
+      "address": "Ratanpur Lahon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18c0d67b76b704c1",
+      "name": "Samoguri PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.589298333333,
+        "lon": 94.247999999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "samuguri",
+      "address": "Samoguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f29da6d42d58124",
+      "name": "Sanjivani Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.77788893,
+        "lon": 94.19784614
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Rajatia Gaon",
+      "address": "By pass",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4749ef45c2f3db20",
+      "name": "SELENG T E HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.76257496,
+        "lon": 94.51463352
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Lawjan",
+      "address": "SELENGHAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f253d48c53b2b34",
+      "name": "SELENGHAT MINI PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.79481534,
+        "lon": 94.47832687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Konwar chuck",
+      "address": "SELENGHAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c62a7896fde5101",
+      "name": "Singorijan T E Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.584855,
+        "lon": 94.240835
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Gohainjan Grant",
+      "address": "Kochukhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/368ee095805bbda5",
+      "name": "SOLMORA BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.77848458,
+        "lon": 94.09983362
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat North West",
+      "habitation": "Sarucharai ghorpholia",
+      "address": "SOLMORA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5bba4c69956c601",
+      "name": "Sotai Tea Garden Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.761643333333,
+        "lon": 94.297553333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Bhakat chuk",
+      "address": "Bhakat Kachari Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/252fce8f82e3a569",
+      "name": "Sundarpur H W Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.75929,
+        "lon": 94.387701666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat Central",
+      "habitation": "Sundar Pur",
+      "address": "Sundorpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc3e33b99fc9412e",
+      "name": "Teok FRU",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.835173333333,
+        "lon": 94.409576666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Kaliapani",
+      "habitation": "Chawdung Gaon",
+      "address": "FRU Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3f417ea7556b933",
+      "name": "TEOK T E HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.83481138,
+        "lon": 94.43215212
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Bongali gaon",
+      "address": "BENGALI GAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6c3e2b4e718edbc",
+      "name": "Tipomia SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.511641666666,
+        "lon": 94.171313333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Tipomia Habi Gaon",
+      "address": "Tipomia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3650375612851d1",
+      "name": "Tiruwal T E Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.701506666667,
+        "lon": 94.39448
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Jorhat East",
+      "habitation": "Tiruwalgoan 1",
+      "address": "Tiruwal T E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0eb330d77bfe4b80",
+      "name": "Titabor BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.595093333333,
+        "lon": 94.191875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Bibijan",
+      "address": "Titabor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c024973aa87d5315",
+      "name": "Titabor SDCH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.594875,
+        "lon": 94.19164
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Bibijan",
+      "address": "Titabor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/945680247ec5a1b6",
+      "name": "Tyroon T E",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.55860508,
+        "lon": 94.26079349
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Bandar Chalia",
+      "address": "Bandar chaliha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a4ff58591dab875",
+      "name": "Urangial MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.4252,
+        "lon": 94.129579999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Jorhat",
+      "block": "Titabar",
+      "habitation": "Orangial Gaon",
+      "address": "Urangial",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

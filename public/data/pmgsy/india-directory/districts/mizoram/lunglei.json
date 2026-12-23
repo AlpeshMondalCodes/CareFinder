@@ -1,0 +1,106 @@
+{
+  "state": "Mizoram",
+  "district": "Lunglei",
+  "records": [
+    {
+      "id": "pmgsy/703102445a17231a",
+      "name": "Chhipphir Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.1715308,
+        "lon": 92.79734913
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Lunglei",
+      "block": "Lunglei",
+      "habitation": "Chhipphir",
+      "address": "Chhipphir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe1741b3a6a0d348",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.07468308,
+        "lon": 92.90105324
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Lunglei",
+      "block": "Hnahthial",
+      "habitation": "Pangzawl",
+      "address": "Panhzawl",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/577ce849c066371e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.80126222,
+        "lon": 92.99456032
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Lunglei",
+      "block": "Hnahthial",
+      "habitation": "S Vanlaiphai",
+      "address": "S.vanlaiphai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46e0270c9579db02",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.66888407,
+        "lon": 92.85064867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Lunglei",
+      "block": "Lunglei",
+      "habitation": "Tawipui S",
+      "address": "Tawipui South",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6271ff44363537d",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.869038333333,
+        "lon": 92.590215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Lunglei",
+      "block": "Lungsen",
+      "habitation": "Lungsen",
+      "address": "Lungsen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

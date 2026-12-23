@@ -1,0 +1,626 @@
+{
+  "state": "Puducherry",
+  "district": "Puducherry",
+  "records": [
+    {
+      "id": "pmgsy/18a2b5afe2cc5678",
+      "name": "Aravindar eye hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.863913333333,
+        "lon": 79.7928
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Thavalakuppam",
+      "address": "Thavalakuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c77daa32973e03a",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.92175269,
+        "lon": 79.62938338
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Kalitheerthalkuppam",
+      "address": "Hospital road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02f73df90a31daa2",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.95388464,
+        "lon": 79.71801749
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Ramanathapuram",
+      "address": "Ramanathapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b6f53077796efff",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.864898333333,
+        "lon": 79.748778333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Karickalampakkam",
+      "address": "karickalampakkam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8c08e98feb8c505",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.85388897,
+        "lon": 79.79012658
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Cuddalore",
+      "block": "Cuddalore",
+      "habitation": "Mathalapattu",
+      "address": "Madalapattu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0620340f736a3fcc",
+      "name": "health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.820558333333,
+        "lon": 79.784051666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Kirumampakkam",
+      "address": "kirumampakkam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c03eace19edc235",
+      "name": "health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.795731666667,
+        "lon": 79.784023333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Manapet",
+      "address": "manapet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba28219a33bfdc66",
+      "name": "health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.790851666667,
+        "lon": 79.788026666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Moorthikuppam",
+      "address": "moorthikuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f002a1fff65ceaef",
+      "name": "health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.856483333333,
+        "lon": 79.812956666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Nallavadu",
+      "address": "nallavadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34c4cd779ceaa935",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.880503333333,
+        "lon": 79.746071666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Korkadu",
+      "address": "korkadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5888e0659574a544",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.815655,
+        "lon": 79.792871666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Pillayarkuppam",
+      "address": "Pillayarkuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6acb22b3fd32c8bc",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.857368333333,
+        "lon": 79.801693333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Andiyarpalayam",
+      "address": "Andiyarpalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d8459321ef80e13",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.859475,
+        "lon": 79.644565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Pandasollanallur",
+      "address": "pandasollanallur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f4405e5479675e9",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.791535,
+        "lon": 79.775521666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Koravallimedu",
+      "address": "koravallimedu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c323123e38332dcd",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.79297,
+        "lon": 79.731368333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Kuruvinatham",
+      "address": "kuruvinatham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d11d4000eb262a2c",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.866616666667,
+        "lon": 79.63282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Nettapakkam",
+      "address": "Nettapakkam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5707e2abf95dca5f",
+      "name": "Health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.814381666667,
+        "lon": 79.761658333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Pinnatchikuppam",
+      "address": "pinnatchikuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7add215b3e335989",
+      "name": "Health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.894211666667,
+        "lon": 79.822478333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Veerampatinam",
+      "address": "veerampattinam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb31ffba17756adc",
+      "name": "Health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.823058333333,
+        "lon": 79.751876666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Seliamedu",
+      "address": "seliamedu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef5af9b5592fe663",
+      "name": "Health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.88521,
+        "lon": 79.798841666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Ariankuppam West",
+      "address": "Nonankuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15dddcfda1c787da",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.90679578,
+        "lon": 79.70336457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Ariyur",
+      "address": "villupuram main road, Ariyur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9926b2f1273b9d0",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.99049287,
+        "lon": 79.75148057
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Sedarapet",
+      "address": "sedarpet main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f82382e226aa80e4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.93486007,
+        "lon": 79.73354066
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Koodapakkam",
+      "address": "koodapakkam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4333fba5af65f15d",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.99202908,
+        "lon": 79.63723974
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Thirukkanur",
+      "address": "Thirukkanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ef440c6c349ef12",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.00091919,
+        "lon": 79.70433001
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Katterikuppam",
+      "address": "katerikuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85f4859af6464ec8",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.860171,
+        "lon": 79.7809448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Abishegapakkam",
+      "address": "Abishegapakkam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0dd369e6c5c093c6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.91065524,
+        "lon": 79.75639138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Villianur Central",
+      "address": "villianur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15b8f90ec7949bd8",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.895630969666,
+        "lon": 79.805304491892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Ariankuppam East",
+      "address": "Ariyankuppam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/353ea32e880f3923",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.91839561,
+        "lon": 79.77216153
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Manavely",
+      "address": "Manavely",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70e64a48bf2bcaf9",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.870693333333,
+        "lon": 79.605426666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Ariankuppam",
+      "habitation": "Maducarai West",
+      "address": "Madukarai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc8bf9c517c561f4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.92530563,
+        "lon": 79.64523584
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Pondicherry",
+      "reportedDistrict": "Puducherry",
+      "block": "Villianur",
+      "habitation": "Thirubuvanai",
+      "address": "Thirubuvanai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_pondicherry.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

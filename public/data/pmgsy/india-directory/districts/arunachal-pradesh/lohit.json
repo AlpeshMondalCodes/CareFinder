@@ -1,0 +1,326 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "Lohit",
+  "records": [
+    {
+      "id": "pmgsy/d0f4a4876ff677a4",
+      "name": "Bedded Hospital Tezu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.927603333333,
+        "lon": 96.15794
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lohit",
+      "block": "Tezu",
+      "habitation": "Tezu NT",
+      "address": "Tezu NT, Lohit Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83b535cf3d62a99f",
+      "name": "Bhekhuliang PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.014438333333,
+        "lon": 96.094651666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lohit",
+      "block": "Tezu",
+      "habitation": "Bhekuliang",
+      "address": "BHEKULIANG PO SUNPURA LOHIT DIST, Arunachal Pr",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9595955a9abd7cb",
+      "name": "CHC Chongkham",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.8091208,
+        "lon": 96.0407299
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Namsai-Chowkham",
+      "habitation": "Chowkham H.Q.",
+      "address": "Chongkham Namsai Chowkham Block Namsai Dist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fbfc1c34452e2912",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.63810217,
+        "lon": 95.81018806
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Lekang",
+      "habitation": "Lekang H.Q.",
+      "address": "Mahadevpur, Namsai Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/adcef521d1f09e1e",
+      "name": "Community Health Centre Wakro",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.779705,
+        "lon": 96.349871666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lohit",
+      "block": "Wakro",
+      "habitation": "Wakro HQ",
+      "address": "Wakro Town, Lohit District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7dc7b1549496d86",
+      "name": "Community Health centre Yealiang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.851016666667,
+        "lon": 95.90084
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lohit",
+      "block": "Tezu",
+      "habitation": "Yealing",
+      "address": "Yealiang Po Sunpura Lohit Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c66c7f9c70b5633",
+      "name": "D H Namsai",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.664423333333,
+        "lon": 95.868156666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Namsai-Chowkham",
+      "habitation": "Namsai CT",
+      "address": "Namsai Chowkham Block Namsai Dist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/843c404fc3876da1",
+      "name": "P H C Nongtaw Khamti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.60062,
+        "lon": 95.998086666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Namsai-Chowkham",
+      "habitation": "Nongtaw Khamti",
+      "address": "Nongtaw Khamti Namsai Chowkham Block NamsaiDist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d75e79a0d3bc2c0",
+      "name": "PHC Loiliang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.982078333333,
+        "lon": 96.174783333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lohit",
+      "block": "Tezu",
+      "habitation": "Loiliang",
+      "address": "Loiliang Po Tezu Lohit Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55876e9cd6c7866a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.56625645,
+        "lon": 95.86911793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Lekang",
+      "habitation": "New Mohong",
+      "address": "New Mohong, Namsai District",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3fd0e74a70e659e",
+      "name": "Primary Health Centre Emphum",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77508,
+        "lon": 96.1402114
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Namsai-Chowkham",
+      "habitation": "Emphum",
+      "address": "Chongkham Namsai Chowkham Block Namsai Dist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33e6a51b8d6e7ac0",
+      "name": "Primary Health Centre Lathao",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.739731666667,
+        "lon": 95.91132
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Namsai-Chowkham",
+      "habitation": "Lathao",
+      "address": "Lathao Namsai Chowkham Block Namsai Dist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92185b542af86946",
+      "name": "Primary Health Centre Medo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.788816666667,
+        "lon": 96.181206666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lohit",
+      "block": "Wakro",
+      "habitation": "Medo Camp",
+      "address": "Medo Camp, Lohit District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da932a1ee2ce4720",
+      "name": "Pry Health Centre Wengko",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.627976666667,
+        "lon": 95.950781666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Namsai-Chowkham",
+      "habitation": "Wengko",
+      "address": "Wengko Namsai Chowkham Block Namsai Dist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a0cdb9e189c519c",
+      "name": "Public Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.600538333333,
+        "lon": 95.92741
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Namsai",
+      "block": "Namsai-Chowkham",
+      "habitation": "Piyong Village",
+      "address": "Piyong Namsai Chowkham Block Namsai Dist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eaa93cc86fd85ceb",
+      "name": "Tafragam PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.953326666667,
+        "lon": 96.217148333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lohit",
+      "block": "Tezu",
+      "habitation": "Tafragam",
+      "address": "Tafragam Po Tezu Lohit Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

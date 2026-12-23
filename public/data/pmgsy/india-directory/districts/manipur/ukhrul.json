@@ -1,0 +1,786 @@
+{
+  "state": "Manipur",
+  "district": "Ukhrul",
+  "records": [
+    {
+      "id": "pmgsy/f246a3775a191bc1",
+      "name": "CommunityHealth Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.14087,
+        "lon": 94.325073333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Somdal",
+      "address": "Somdal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c12060b9d982beda",
+      "name": "District Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.080115,
+        "lon": 94.339418333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Ukhrul",
+      "address": "Ukhrul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14068009163f97d6",
+      "name": "Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.090885,
+        "lon": 94.302195
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Seikhor",
+      "address": "Seikhor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4264510a032e15d6",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.128766666667,
+        "lon": 94.37172
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Ukhrul",
+      "address": "Ukhrul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/873b0497a3d988f2",
+      "name": "Maku Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.9807072,
+        "lon": 94.4927159
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Maku T",
+      "address": "Maku village, Kamjong, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e99c4d82f05f064c",
+      "name": "Marou First Aid Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.8950454,
+        "lon": 94.2554866
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Phungyar T.D.Block",
+      "habitation": "Marou",
+      "address": "Marou village, Phungyar block, Kamjong district, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bce46730fb55d7b",
+      "name": "P.H.C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.011125,
+        "lon": 94.336206666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Sangshak Khunou",
+      "address": "Shangshak Khunou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10d2389a6d4a5055",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.400808333333,
+        "lon": 94.4193
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Chingai T.D.Block",
+      "habitation": "Chingjaroi Khullen",
+      "address": "Chingjaroi khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3de62a3824ca1da8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.41624,
+        "lon": 94.579051666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Chingai T.D.Block",
+      "habitation": "New Tusom",
+      "address": "New Tusom",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/411bfb72496f1c07",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.233985,
+        "lon": 94.281388333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Kachai",
+      "address": "Kachai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48e42ea34c59738b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.27631,
+        "lon": 94.551483333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Chingai T.D.Block",
+      "habitation": "Poi",
+      "address": "Poi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4aaba7cf0c59831a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.95256,
+        "lon": 94.19869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Mongkotchepu",
+      "address": "Mongkotchepu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a94604393f584cc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.416381666667,
+        "lon": 94.57868
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Chingai T.D.Block",
+      "habitation": "Kharasom",
+      "address": "Kharasom",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63ac9dafc3afbb64",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.062691666667,
+        "lon": 94.41705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Khangkhui Khl",
+      "address": "Khangkhui Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/869ecbf49788ba92",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.311516666667,
+        "lon": 94.502928333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Chingai T.D.Block",
+      "habitation": "Chingai",
+      "address": "Chingai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aef671beb9ddcc5c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.408331666667,
+        "lon": 94.596383333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Chingai T.D.Block",
+      "habitation": "Tusom C_village",
+      "address": "Tusom CV",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67a874dd433cf6df",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.118026666667,
+        "lon": 94.252375
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Tuinem",
+      "address": "Tuinem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff43d5791548416c",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.030783333333,
+        "lon": 94.149091666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Sanakeithel",
+      "address": "Sanakeithel",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86bcf90936d1f4aa",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.9334463,
+        "lon": 94.3430264
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Phungyar T.D.Block",
+      "habitation": "Leiting",
+      "address": "Leiting, phungyar block, kamjong, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e6d2363db40dace",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7140926,
+        "lon": 94.4993731
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Nampisha",
+      "address": "Nampisha village, Kamjong district, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5999102e60275860",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.190018333333,
+        "lon": 94.326968333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Tolloi",
+      "address": "Tolloi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76499d2af920544d",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.145491666667,
+        "lon": 94.283673333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Phalee",
+      "address": "Phadang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c2fbe4b33540160",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.674637126736,
+        "lon": 94.272993402556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kasom Khullen T.D.Block",
+      "habitation": "KasomKhullen",
+      "address": "Kasom Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94a15178a31ba1e0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.8220685,
+        "lon": 94.3576605
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Phungyar T.D.Block",
+      "habitation": "Phungyar",
+      "address": "Phungyar block, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb5d5dd092e23333",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.595287200063,
+        "lon": 94.359047720209
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kasom Khullen T.D.Block",
+      "habitation": "NambashiKhullen",
+      "address": "Nambashi Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cca5b2f81f2f4ee3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.9807072,
+        "lon": 94.4927159
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Maku T",
+      "address": "Maku village, Kamjong, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d927d8980ba2baaa",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.8604201,
+        "lon": 94.4327279
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Ningthi",
+      "address": "Ningthi village, Kamjong district, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f67f32860d8553fd",
+      "name": "Primary Health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.047773333333,
+        "lon": 94.55365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Sahamphung",
+      "address": "Sahamphung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0023c71c26e1654c",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.22421,
+        "lon": 94.389846666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Chingai T.D.Block",
+      "habitation": "Phungcham",
+      "address": "Pungcham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/413a0add4d632dbf",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.190081666667,
+        "lon": 94.312075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Tongou",
+      "address": "Tongou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cfa6b0a3fc0d3c2",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7471849,
+        "lon": 94.4138583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Phungyar T.D.Block",
+      "habitation": "Patbung",
+      "address": "Patbung, Phungyar block, Kamjong District, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0bd9e9c206f41f8",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.060545,
+        "lon": 94.646031666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Chamu",
+      "address": "Chamu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9b974a7a6ce8e7c",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.127691666667,
+        "lon": 94.416448333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Siroy Chingkha",
+      "address": "Shirui",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1ef85d4002ef7c7",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.111416666667,
+        "lon": 94.242143333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Sirarkhong",
+      "address": "Sirarakhong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3e1717effdaf1b6",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7877567,
+        "lon": 94.4815159
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Grihang",
+      "address": "Grihang village, Kamjong district, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01fd5bbf8727ebe7",
+      "name": "Primary Health subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.076833333333,
+        "lon": 94.508375
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Mapum",
+      "address": "Mapum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c1cf9d54b75629b",
+      "name": "Public Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.033105,
+        "lon": 94.190761666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Ukhrul T.D.Block",
+      "habitation": "Mullam",
+      "address": "Mullam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/791f0e0bcb785548",
+      "name": "Singcha Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0213132,
+        "lon": 94.449126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Kamjong T.D.Block",
+      "habitation": "Singcha",
+      "address": "Singchaa village, Kamjong district, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7386dc1dd6c3b61",
+      "name": "Sorbung Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.6680363,
+        "lon": 94.3976332
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Ukhrul",
+      "block": "Phungyar T.D.Block",
+      "habitation": "Sorbung",
+      "address": "Sorbung village, Phungyar block, Kamjong district, Manipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "state": "Tripura",
+  "district": "South Tripura",
+  "records": [
+    {
+      "id": "pmgsy/856ad6c10caa71b8",
+      "name": "Baishnabpur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.046341666666,
+        "lon": 91.771433333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Rupaichari",
+      "habitation": "Jarkunda Para",
+      "address": "Near Baishnabpur Bazar Baishnabpur Satchand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/570858d0622d2269",
+      "name": "Barpathari Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.29736552,
+        "lon": 91.40514855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Rajnagar",
+      "habitation": "Barapathari",
+      "address": "Belonia Bhabanipur Rd, Barapathari Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b806eafb72db5236",
+      "name": "Birchandra Manu PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3754516,
+        "lon": 91.5052018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Bagafa",
+      "habitation": "B.C. Sardar Para",
+      "address": "Near BC Manu Bazar Birchandranagar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bec9c54d5b58b827",
+      "name": "Chandrapur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.485003298058,
+        "lon": 91.498617713243
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Matarbari",
+      "habitation": "Colony No.4",
+      "address": "Unnamed Road Dakshin Chandrapur Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/126a74aed7e0c51b",
+      "name": "Chellagang Hospital and PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.425268333333,
+        "lon": 91.680065
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Karbook",
+      "habitation": "Lelin Colony",
+      "address": "Near Chelagang Market Dulumabari Gomati Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c0bfda4ff848c41",
+      "name": "Garjee PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.42786562,
+        "lon": 91.50900732
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Matarbari",
+      "habitation": "Bazar Para",
+      "address": "Near Garji Bazar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98b5156c508caa88",
+      "name": "Kalachara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.13085036,
+        "lon": 91.62312125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Satchand",
+      "habitation": "Chowkidar para",
+      "address": "Bhuratali Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa4764cbc9983716",
+      "name": "Karbook Ramkumar Naraiha CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.33888262,
+        "lon": 91.75481938
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Karbook",
+      "habitation": "Naraiha para",
+      "address": "Dakshin Karbook Gomati Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ed3fd4dbe949cd9",
+      "name": "Matai Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.185905,
+        "lon": 91.513425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Hrishyamukh",
+      "habitation": "Matai",
+      "address": "Matai Bazar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87e695335758213e",
+      "name": "Niharnagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.20022387,
+        "lon": 91.37406276
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Rajnagar",
+      "habitation": "Niharnagar North",
+      "address": "Purba Anandapur Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c8ad75872a05fa3",
+      "name": "Nitya Bazar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.56781739,
+        "lon": 91.56931072
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Killa",
+      "habitation": "Nitya Para",
+      "address": "Nitya para",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54415b8b5dd34376",
+      "name": "ongoing CHC building",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.48112236,
+        "lon": 91.40985667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Kakraban",
+      "habitation": "Bipinnagar colony",
+      "address": "Kakraban Hospital Chowmuhani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31d6e09b7934e4fa",
+      "name": "Police Line Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.55611535,
+        "lon": 91.46612024
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Tepania",
+      "habitation": "Sukanta Das Para",
+      "address": "Dhwajnagar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37a244622e1a3879",
+      "name": "Primary Health Centre Gorakappa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.16274418,
+        "lon": 91.80199495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Shilachari",
+      "habitation": "Karuna Kanti Para",
+      "address": "Karuna kanti para silachari Gomati Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9f3dac10da1adee",
+      "name": "Proposed CHC Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.23115669,
+        "lon": 91.77107758
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Shilachari",
+      "habitation": "Gajendra Para",
+      "address": "Gajendra para silachari Gomati Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec6f29795eef3211",
+      "name": "Radhanagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.22452725,
+        "lon": 91.32909341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Rajnagar",
+      "habitation": "Bazar Tilla",
+      "address": "Dakshin Krishnapur Radhanagar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc4ba221d30f88ce",
+      "name": "Raimohan Master Para PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.324795365334,
+        "lon": 91.584745645523
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Bagafa",
+      "habitation": "Raimohan Master Para-1",
+      "address": "Eeast Bagafa South Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/139662baafe327d2",
+      "name": "Ramraibari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.18281622,
+        "lon": 91.5812253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Jolaibari",
+      "habitation": "Surjya Bari Para",
+      "address": "Tekka Tulshi RF Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24eeeb05ef323e30",
+      "name": "Rupaichari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.07618,
+        "lon": 91.693123333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Rupaichari",
+      "habitation": "Post master para",
+      "address": "Near Rupaichari Rd Block South Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3716d1c46ad7d14",
+      "name": "Santirbazar District Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.3161293,
+        "lon": 91.5553125
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Bagafa",
+      "habitation": "Naraifung School Para",
+      "address": "Santirbazar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/017ced57ad3f6e77",
+      "name": "Srinagar Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.00244019,
+        "lon": 91.55506806
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Poyangbari",
+      "habitation": "Dakshin Paschim Srinagar",
+      "address": "Srinagar Sabroom South Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f91b156bae05522f",
+      "name": "Taidu PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.735959986224,
+        "lon": 91.6507425718
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Ompi",
+      "habitation": "Khamar Para",
+      "address": "Teliamura Ampinagar Rd, Nr Taidu Bazar JambukChhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dba44766e58fe61",
+      "name": "Tirthamukh PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.41887664,
+        "lon": 91.76039335
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Karbook",
+      "habitation": "South Jatan bari",
+      "address": "Dakshin Karbuk Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b72b458ce7ab9f71",
+      "name": "Tripura Sundari Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.53716744,
+        "lon": 91.49697782
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Gomati",
+      "block": "Matarbari",
+      "habitation": "Dropgate Das Para",
+      "address": "Dak Bunglow Rd Udaipur Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12d2516544777356",
+      "name": "Twikarmo Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.362325211056,
+        "lon": 91.536978520453
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "South Tripura",
+      "block": "Bagafa",
+      "habitation": "Tuikarmaw Para",
+      "address": "Kathaliachara, Manu Bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

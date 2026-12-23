@@ -1,0 +1,846 @@
+{
+  "state": "Maharashtra",
+  "district": "Sindhudurg",
+  "records": [
+    {
+      "id": "pmgsy/330ad70d5d8adbd4",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.778747312724,
+        "lon": 73.677000291645
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vengurla",
+      "habitation": "Gaovdhadwadi",
+      "address": "gaovdhadwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9979bf2ff3a338d",
+      "name": "bedded hospital bomadojichiwadi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.746002234518,
+        "lon": 73.672920735552
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vengurla",
+      "habitation": "Bomadojichiwadi",
+      "address": "redi bombadojichiwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc6d678f09bace04",
+      "name": "Bedded Hospital Chafardewadi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.448859935626,
+        "lon": 73.665211731568
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kankavli",
+      "habitation": "Chafardewadi",
+      "address": "Talere",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d905fed36d374753",
+      "name": "Cummunity Helalth Center Baparde",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.44109977,
+        "lon": 73.48206448
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Gaikwadwadi",
+      "address": "Baparde",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f166a889ce5ec493",
+      "name": "Dispensary Katta",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.076174662448,
+        "lon": 73.619657261297
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Malvan",
+      "habitation": "Ludabewadi",
+      "address": "Ludabewadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce1ee1e1ef66b890",
+      "name": "Dispensary Kubharmath",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.06039839,
+        "lon": 73.49244383
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Malvan",
+      "habitation": "Jarimariwadi",
+      "address": "Jarimariwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/902d910e85605565",
+      "name": "Dr Manachekar Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.894442219287,
+        "lon": 73.669390194118
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vengurla",
+      "habitation": "Nawabag",
+      "address": "Ubhadanda Nawabag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2211269785cad36",
+      "name": "Gov Zp hospital oros",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.11654868,
+        "lon": 73.69061952
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kudal",
+      "habitation": "Parabwadi",
+      "address": "Ranbabmbuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/117b3eaf5db3bb55",
+      "name": "Govt PHC Bengaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.99008952,
+        "lon": 73.79894756
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kudal",
+      "habitation": "Varchi Benwadi",
+      "address": "Bengaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a4a50d075ff2fb6",
+      "name": "gramin rugnalay dodamarg",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.687313675131,
+        "lon": 73.96569181079
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Dodamarg",
+      "habitation": "sawantwada",
+      "address": "sawantwada dodamarg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50caf692dc263c0c",
+      "name": "Health Service Dholkarwadi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.96438056,
+        "lon": 73.77233652
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kudal",
+      "habitation": "Dholkarwadi",
+      "address": "Dholkargaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e961b06ecc6f879",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.769130629487,
+        "lon": 73.681673118844
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vengurla",
+      "habitation": "Mojarkarwadi",
+      "address": "shiroda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fbd225a95dc6217",
+      "name": "nisargadatta hospital bagayat",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.149894464761,
+        "lon": 73.548401948065
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Malvan",
+      "habitation": "Bagayatwadi",
+      "address": "bagayat malgoan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9cd7178e98c084c",
+      "name": "phc ajarwadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.973515,
+        "lon": 73.554005
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vengurla",
+      "habitation": "ajarwadi",
+      "address": "kushewada ajarwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40c4558574f0e8ad",
+      "name": "PHC Chouke",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.05219862,
+        "lon": 73.54750071
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Malvan",
+      "habitation": "Thalkarwadi",
+      "address": "Sthalkarwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/27caefdd781fd2c7",
+      "name": "PHC Elaye",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.36045483,
+        "lon": 73.42129827
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Boudhwadi",
+      "address": "Elaye",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec17f5f66efd723c",
+      "name": "PHC Gavsewadi Lingeshvar nagar Kalsuli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.206957922968,
+        "lon": 73.770094896508
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kankavli",
+      "habitation": "Gavasewadi",
+      "address": "Kalsuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca01c5530fe565dd",
+      "name": "PHC Golwan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.135663543827,
+        "lon": 73.585541239008
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Malvan",
+      "habitation": "Gavthanwadi",
+      "address": "Gavthanwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/245dbb8485d15238",
+      "name": "PHC Kasal Balamwadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.14986688,
+        "lon": 73.6945127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kudal",
+      "habitation": "Balamwadi",
+      "address": "kasal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4da8f276f7c7ae32",
+      "name": "PHC Math bk",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.274187443777,
+        "lon": 73.56482620351
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Malvan",
+      "habitation": "Ghadiwadi",
+      "address": "Ghadiwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/637b55763a60f22f",
+      "name": "PHC Mithbaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.30154899,
+        "lon": 73.42543568
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Sawantwadi",
+      "address": "Mithbaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44a0763481ec2d8d",
+      "name": "phc morgon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.793530940701,
+        "lon": 73.919081179988
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Dodamarg",
+      "habitation": "vaynganwadi",
+      "address": "vaynganwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b55fa3f8545c52e7",
+      "name": "PHC niravde",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.856255,
+        "lon": 73.781268333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Savantwadi",
+      "habitation": "Dewoolwadi",
+      "address": "dewoolwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41df6b7229236d25",
+      "name": "PHC Parabwadi Hiwale",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.1863152,
+        "lon": 73.6108747
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Malvan",
+      "habitation": "Parabwadi",
+      "address": "Parabwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd4adedc6fd7b213",
+      "name": "phc redi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.750375953502,
+        "lon": 73.686965452507
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vengurla",
+      "habitation": "Hudawadi",
+      "address": "huda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6798d64d8ee7dfe9",
+      "name": "PHC Sadure",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.464927329187,
+        "lon": 73.813044104734
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vaibhavwadi",
+      "habitation": "Ravwadi",
+      "address": "Sadure",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa297781d6d2ff55",
+      "name": "PHC Sangave",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.278431201353,
+        "lon": 73.811460351571
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kankavli",
+      "habitation": "Kanedi",
+      "address": "Kanedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0172ecb17c1d975",
+      "name": "PHC Umbarde",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.559367903398,
+        "lon": 73.722908372964
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vaibhavwadi",
+      "habitation": "Gavthanwadi",
+      "address": "Umbarde",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04773a202a4887ab",
+      "name": "PHC Uttar Bajarpeth phonda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.374811566252,
+        "lon": 73.792299908837
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kankavli",
+      "habitation": "Bazarpeth",
+      "address": "Uttar Bajarpeth phonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/455e4c46102eaead",
+      "name": "PHC Uttar Dakshin gaonthan Kasarde",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.433428809978,
+        "lon": 73.674629386514
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kankavli",
+      "habitation": "Dakshin gaothan",
+      "address": "Uttar Dakshin gaonthan Kasarde",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c4b119af6033e1e",
+      "name": "phcs",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.91359,
+        "lon": 73.692331666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Vengurla",
+      "habitation": "Khutvalwadi",
+      "address": "khutwalwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f6b4d7483d20837",
+      "name": "Praimary Health Center Padel",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.48022523,
+        "lon": 73.38681808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Warikwadi",
+      "address": "Padel",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44e26d30ce7835c2",
+      "name": "Primary Health Center Devgad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.37890264,
+        "lon": 73.38400369
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Sada Bhag",
+      "address": "Devgad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fdf257d22bb68b2",
+      "name": "Primary Health Center Mond",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.42465976,
+        "lon": 73.46202385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Ranewadi",
+      "address": "Mond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5b0d0a470defd8f",
+      "name": "Primary Health Center Shirgaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.37515959,
+        "lon": 73.570737
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Gavthan",
+      "address": "Shirgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2cf9083a9d52818",
+      "name": "Primary Health Center Vitthaladevi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.46618067,
+        "lon": 73.5841573
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Narkarwadi",
+      "address": "Vitthaladevi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/918f0b734b71e883",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.49248807,
+        "lon": 73.60656961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Devgad",
+      "habitation": "Narwadi",
+      "address": "Undil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c95351e66b897c12",
+      "name": "Primary Helth Centre Kharepathan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.550703663378,
+        "lon": 73.628204790875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kankavli",
+      "habitation": "Rameshwarnagar",
+      "address": "Kharepathan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cf6d63ec9c19826",
+      "name": "Sai leela Hospital Natal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.249101581051,
+        "lon": 73.831811109557
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kankavli",
+      "habitation": "Bhaipwadi",
+      "address": "Natal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/048e12501d3f8115",
+      "name": "Sangeli PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.96564514,
+        "lon": 73.91127422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Savantwadi",
+      "habitation": "Jayapewadi",
+      "address": "Jaypiwadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d36bf2ca10660c3",
+      "name": "SSPM medical college and hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.13870167,
+        "lon": 73.68430331
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kudal",
+      "habitation": "Ambyache galu",
+      "address": "padave",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8efa238a527cc05",
+      "name": "ZP Ayurvedic hospital Ambrad",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.18675288,
+        "lon": 73.74703708
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Sindhudurg",
+      "block": "Kudal",
+      "habitation": "Rawoolwadi",
+      "address": "Ambrad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

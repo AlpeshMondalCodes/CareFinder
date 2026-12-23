@@ -1,0 +1,226 @@
+{
+  "state": "Tripura",
+  "district": "Dhalai",
+  "records": [
+    {
+      "id": "pmgsy/94f522fc0b758d36",
+      "name": "23 KILO PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.73185654,
+        "lon": 92.03642062
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Chawmanu",
+      "habitation": "Bidya Kr. Roaja Para",
+      "address": "Chawmanu Dhalai Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1dd0d7eb751beca",
+      "name": "Bimal Sinha Memorial Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.197245,
+        "lon": 91.828505
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Durga Chowmuhani",
+      "habitation": "Madhya Noagon",
+      "address": "Noagaon Kamalpur Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8d351f57ae21fbc",
+      "name": "Chawmanu CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.86181691,
+        "lon": 91.99869836
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Chawmanu",
+      "habitation": "Nanda Karbari Para",
+      "address": "Chawmanu PS CHC Road old PHC Road Chawmanu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bab24aa84a97e1e",
+      "name": "Gandacherra Sub Divisional Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.60397266,
+        "lon": 91.82042313
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Dumburnagar",
+      "habitation": "Chowkidar Para",
+      "address": "Gandacherra Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e307ef5ecdfe44ac",
+      "name": "Ganganagar P.H.C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.77690371,
+        "lon": 91.84512746
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Ganganagar",
+      "habitation": "Ganganagar Bazar",
+      "address": "Ganganagar Bazar, Ambassa, Dhalai Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49a4eb4fc7842f92",
+      "name": "Hatimatha Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.58938483,
+        "lon": 91.8957354
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Dumburnagar",
+      "habitation": "Purna Kishore Para",
+      "address": "Hatimatha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6861ffe6f143e0c1",
+      "name": "Makunda Christian Leprosy and General Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.91524769,
+        "lon": 91.83319285
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Ambassa",
+      "habitation": "Kakmacherra",
+      "address": "Raipasa Ambassa Dhalai Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f837ea7d58aa6273",
+      "name": "Masli PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.02143066,
+        "lon": 92.00681684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Manu",
+      "habitation": "Deb Para",
+      "address": "NH 108 Purba Masli Manu Dhalai Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a448e25d93223851",
+      "name": "Nakashipara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.09391316,
+        "lon": 91.8141587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Salema",
+      "habitation": "Bikram Para",
+      "address": "Baralutma Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58ede32122a4ae86",
+      "name": "Raishyabari Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.4553664,
+        "lon": 91.9141574
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Raisyabari",
+      "habitation": "Paradish Kami",
+      "address": "Near Raishyabari Bazar Purba Potachhara Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/712a50a1fece564c",
+      "name": "Sikaribari TTAADC Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.90588715,
+        "lon": 91.89958652
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Dhalai",
+      "block": "Ambassa",
+      "habitation": "Ranga Chara",
+      "address": "Shillong Agartala Sabrum Rd Sikaribari Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

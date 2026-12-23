@@ -1,0 +1,686 @@
+{
+  "state": "Tripura",
+  "district": "West Tripura",
+  "records": [
+    {
+      "id": "pmgsy/5f6545eb2a914685",
+      "name": "ANANDANAGAR PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.787019490409,
+        "lon": 91.320949435084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Dukli",
+      "habitation": "6 N PARA",
+      "address": "Near Bhavan's College AnandaNagar Srinagar Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60cf746c8cec19cd",
+      "name": "Bamutia PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.95534505,
+        "lon": 91.30157369
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Bamutia",
+      "habitation": "GANDHI PARA",
+      "address": "Taltala Bamutia Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f22833fc6e2ca445",
+      "name": "BD Memorial Lefunga PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.910695,
+        "lon": 91.377256666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Lefunga",
+      "habitation": "WAKHIRAI PARA",
+      "address": "Nripendra nagar Agartala Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad5600b979a70c3b",
+      "name": "Bishalgarh Sub Divisional Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.6825322,
+        "lon": 91.2795367
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Bishalghar",
+      "habitation": "KALAGAJI PARA",
+      "address": "West Nama Para Office Tila, Bishalgarh Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/945be72f4e52e672",
+      "name": "BSF Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.89233155,
+        "lon": 91.29576605
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Bamutia",
+      "habitation": "KALABAGAN",
+      "address": "CH FTR HQ BSF Salbagan Agartala Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec4ea71e61e543cb",
+      "name": "champahour primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.071318507195,
+        "lon": 91.605532765388
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Tulasikhar",
+      "habitation": "LENGTI BARI COLONY",
+      "address": "champahour khowai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/187c93a98f3a92ab",
+      "name": "Durgapur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.972315,
+        "lon": 91.626811666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Kalyanpur",
+      "habitation": "RATIA HOWAR NORTH",
+      "address": "Near Durgapur GP office",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8815b2e352fb0843",
+      "name": "Hemanta Debbarma Smriti Behalabari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.13220618,
+        "lon": 91.68515284
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Tulasikhar",
+      "habitation": "BHADRA COLONEY",
+      "address": "Kamalpur Khowai Rd, Purba Laxmichhara Behalabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8bf6c8eec3ac537e",
+      "name": "Hezamara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.00323643,
+        "lon": 91.44081284
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Hezamara",
+      "habitation": "Muralangta Para",
+      "address": "Baikunthapur GP Hezamra West Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/852fb7f28a48de44",
+      "name": "ILS Hospitals",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.86805481,
+        "lon": 91.290118
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Bamutia",
+      "habitation": "HOLY CROSS PARA RABIDAS PARA",
+      "address": "Capital Complex Extension Near New Secretariat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40f9aaf8fb9e1724",
+      "name": "Kalyanpur Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.93219207,
+        "lon": 91.60989836
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Kalyanpur",
+      "habitation": "KALYANPUR WEST",
+      "address": "Madhya Kalyanpur Khowai Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fb97b9a8b6c430b",
+      "name": "KANCHANMALA PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.735924398164,
+        "lon": 91.316390640567
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Dukli",
+      "habitation": "GAKUL SARDAR PARA",
+      "address": "Kanchanmala Dukli West Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84fcfd4305849980",
+      "name": "Katlamara Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.066993643463,
+        "lon": 91.396079227846
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Mohanpur",
+      "habitation": "BAIRAGI MURAH",
+      "address": "Megliband part Mohanpur WestTripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5debba59b9b71feb",
+      "name": "Khumulwng Homeopathy Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.80300996,
+        "lon": 91.43991067
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Belbari",
+      "habitation": "Jay Narayan Para",
+      "address": "Zion Church Rd Radhapur Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6707f63af7172763",
+      "name": "Lalsingmura PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.62517854,
+        "lon": 91.27185027
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Charilam",
+      "habitation": "SHIKHARI",
+      "address": "Sekhoria Charilam RD Block Sepahijala Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/142e9a2730a367b2",
+      "name": "Madhupur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.72229855,
+        "lon": 91.22305163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Bishalghar",
+      "habitation": "HOSPITAL CHOWMOHANY",
+      "address": "Madhupur Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ec051099bd28116",
+      "name": "Mandai PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.863657568581,
+        "lon": 91.480309562757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Mandai",
+      "habitation": "Old Mandai",
+      "address": "Old Mandwi Rd Mandwi Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/326d0f72e9dab876",
+      "name": "Microsapara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.38311,
+        "lon": 91.407128333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Kathalia",
+      "habitation": "Dakshin Microsa",
+      "address": "Jagatrampur Kathalia Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fa42f6af8f68c9e",
+      "name": "MODERN PSYCHIATRIC HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.90665308,
+        "lon": 91.24936434
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Bamutia",
+      "habitation": "V.K. PALLI",
+      "address": "BAMUTIA BLOCK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1b489dd7308e0bb",
+      "name": "Mungiakami PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.88041496,
+        "lon": 91.70433291
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Mungiakami",
+      "habitation": "JUM BARI",
+      "address": "Mungiakami Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d97f5b6e35bf18e",
+      "name": "Narsingarh PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.91012677,
+        "lon": 91.25341084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Bamutia",
+      "habitation": "250 COLONEY",
+      "address": "Narsingarh Singarbil Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7083f808f9d68fff",
+      "name": "NETAJI SUBHAS STATE HOMOEOPATHIC HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.807599078387,
+        "lon": 91.297951390625
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Dukli",
+      "habitation": "RENTERS COLONY",
+      "address": "Sadhu Tilla Subhash Nagar Jogendra Nagar Dukli Tri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff5832e15f2ccc30",
+      "name": "Office Tilla Ayurvedic Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.832378333333,
+        "lon": 91.446136666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Jirania",
+      "habitation": "Boimcherra",
+      "address": "Purba Barjalai Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c385afd3ac4ab7c6",
+      "name": "Panchakarma Research And Training Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.88768681,
+        "lon": 91.29250868
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Bamutia",
+      "habitation": "SHALBAGAN BSF PARA",
+      "address": "Bamutia Road Hatipara Salbagan Agartala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8507bec4f2f1b84",
+      "name": "paschim laxmichera primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.1430984,
+        "lon": 91.66353282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Tulasikhar",
+      "habitation": "BELERAM BARI",
+      "address": "Belaram Bari Khowai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfe1430a60427e8f",
+      "name": "Sonamura CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.48433214,
+        "lon": 91.26338998
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Boxanagar",
+      "habitation": "Dakshin Araliapara",
+      "address": "Sonamura Town Sonamura Hospital Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a626835c7c63b891",
+      "name": "Sonamura Sub Divisional Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.49347584,
+        "lon": 91.33228026
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Nalchar",
+      "habitation": "WARD NO - 4",
+      "address": "Melaghar Sonamura Sepahijala Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d23164d3175050b",
+      "name": "St Joseph's Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.860025,
+        "lon": 91.32689
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Old Agartala",
+      "habitation": "LASKAR PARA",
+      "address": "DC Para Main Rd Bodhjung Nagar Agartala Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a09b176069884d7d",
+      "name": "TAKARJALA CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.706582924351,
+        "lon": 91.421150593087
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Jampaijala",
+      "habitation": "THAIPLOK PARA",
+      "address": "Takarjala Jampuijala Sepahijala Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70d0e1a36b3de98f",
+      "name": "TALTAL PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.95523619,
+        "lon": 91.30177556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Bamutia",
+      "habitation": "SONATALA",
+      "address": "BAMUTAI BLOCK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68085c1fe4ec4904",
+      "name": "Teliamura Subdivision Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.83420209,
+        "lon": 91.64185234
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Teliamura",
+      "habitation": "KSHIROD SARKAR PARA",
+      "address": "Teliamura Ampinagar Rd KaliTilla Teliamura Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a47add3f0508d35",
+      "name": "Tripura Medical College and DR Bram Teaching Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.785267876808,
+        "lon": 91.259429378207
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tripura",
+      "reportedDistrict": "West Tripura",
+      "block": "Dukli",
+      "habitation": "JANASANT COLONY",
+      "address": "Hapania Hospital Road Agartala Tripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f0519f624e3bafc",
+      "name": "URMAI PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.45959106,
+        "lon": 91.31320165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Sepahijala",
+      "block": "Mohanbhog",
+      "habitation": "URMAI UTTAR PARA",
+      "address": "URMAI SONAMURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1ce8d097106fa61",
+      "name": "uttar maharanipur primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.92265345,
+        "lon": 91.68385725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tripura",
+      "reportedDistrict": "Khowai",
+      "block": "Mungiakami",
+      "habitation": "FENARAI PARA",
+      "address": "ruhi Chandra para",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tripura.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

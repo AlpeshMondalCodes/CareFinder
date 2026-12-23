@@ -1,0 +1,2626 @@
+{
+  "state": "Karnataka",
+  "district": "Bellary",
+  "records": [
+    {
+      "id": "pmgsy/3fb84148f1e4719d",
+      "name": "Arogya Shema Kendra Hakkandi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.120798333333,
+        "lon": 75.982778333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Hakkandi",
+      "address": "Arogya Shema Kendra Hakkandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d3332f8c79f68c3",
+      "name": "Arogya skehma kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.116355,
+        "lon": 75.9387
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "sovinahalli",
+      "address": "Arogya skehma kendra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80e1ea216295caed",
+      "name": "ayurvedic dispensary ubbalagundi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.115633333333,
+        "lon": 76.65625
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Ubbalagundi",
+      "address": "ayurvedic dispensary ubbalagundi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83a9fa09026ae353",
+      "name": "Community health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.717661654577,
+        "lon": 76.28590897657
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Ujjini",
+      "address": "Community health center Ujjini",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0a4e9f710db2724",
+      "name": "community health center bhujanganagra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.068848649947,
+        "lon": 76.541104602164
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Bhujanganagar",
+      "address": "community health center bhujanganagra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d97eaace62f6965",
+      "name": "Community Health Center Ittigi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.952945,
+        "lon": 76.09658
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Ittigi",
+      "address": "Community Health Center Ittigi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/998a59a87ef7ef24",
+      "name": "community health center Krishnaagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.094377483975,
+        "lon": 76.528062430051
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Krishnagar",
+      "address": "communi health center balapeera masque Krishnaagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43b8dcbd2526453f",
+      "name": "Community Health Center Kurugodu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.34485643,
+        "lon": 76.83358429
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Kurugodu",
+      "address": "Community Health Center Kurugodu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/943ad345370a82cf",
+      "name": "Govt ayurvedic Dispensary antapura",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.109321666666,
+        "lon": 76.712881666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Ananthapura",
+      "address": "Govt ayurvedic Dispensary antapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88b34968c9361ddc",
+      "name": "Govt ayurvedic Dispensary hosa daroji",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.2376734,
+        "lon": 76.69088683
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Hosadaroji",
+      "address": "Govt ayurvedic Dispensary hosa daroji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/beda1a4791918b11",
+      "name": "Govt ayurvedic Dispensary yashwantanagara",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.04497412,
+        "lon": 76.5005725
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Yeshavantha nagar",
+      "address": "Govt ayurvedic Dispensary yashwantanagara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb24ac885c081b2a",
+      "name": "Govt Ayurvedic Hospital Bukkasagar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.35120272,
+        "lon": 76.53145563
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Bukkasagar",
+      "address": "Govt Ayurvedic Hospital Bukkasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b5cc6c66ac13bb0",
+      "name": "Govt Ayurvedic Hospital Chilakanahatti",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.07545038,
+        "lon": 76.34851752
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Chilakanahatti",
+      "address": "Govt Ayurvedic Hospital Chilakanahatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d65060906f6a4f7b",
+      "name": "Govt Ayurvedic Hospital Devasamudra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.35270889,
+        "lon": 76.62400186
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Devasamudra",
+      "address": "Govt Ayurvedic Hospital Devasamudra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa6aade1389ee52e",
+      "name": "Govt Ayurvedic Hospital Hampadevana halli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.32862707,
+        "lon": 76.67757989
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Hampadevana halli",
+      "address": "Govt Ayurvedic Hospital Hampadevana halli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97c3edee7342fa5c",
+      "name": "Govt Ayurvedic Hospital Ittiagi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.4511421,
+        "lon": 76.67877479
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Ittiagi",
+      "address": "Bus Stand Ittiagi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ba9ca43e4c02bcb",
+      "name": "Govt Ayurvedic Hospital Malapanagudi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.28662171,
+        "lon": 76.42955031
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Malapanagudi",
+      "address": "Govt Ayurvedic Hospital Malapanagudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bf503ed5eb2625e",
+      "name": "Govt Ayurvedic Hospital Mettri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.31081276,
+        "lon": 76.62180972
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Chinnapura",
+      "address": "Govt Ayurvedic Hospital Mettri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1ed13c161b805ae",
+      "name": "Govt Ayurvedic Hospital Nagenahalli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.29900658,
+        "lon": 76.40338574
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Neganahalli",
+      "address": "Govt Ayurvedic Hospital Nagenahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd1550884cc08ac4",
+      "name": "Govt Ayurvedic Hospital Ramsagara",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.3769265,
+        "lon": 76.5738238
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Ramsagar",
+      "address": "Govt Ayurvedic Hospital Ramsagara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/152d1d4398fc1d21",
+      "name": "Govt Ayurvedic Hospital Sanapura",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.43305191,
+        "lon": 76.6436357
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Sanapur",
+      "address": "Govt Ayurvedic Hospital Sanapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c25a739290b2aa17",
+      "name": "Govt Ayurvedic Hospital Srirama rangapura",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.30299043,
+        "lon": 76.71463896
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Srirama rangapura",
+      "address": "Primary Health Center Srirama rangapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56502ebc9ceaddb4",
+      "name": "Govt community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 14.694543024525,
+        "lon": 76.503355158493
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "chikkajogihalli",
+      "address": "Govt community health center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b01cf4b1db53ac8",
+      "name": "Govt Community Health Center Hampasagar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.123476666666,
+        "lon": 76.035241666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Hampasagar colony 1",
+      "address": "Govt Community Health Center Hampasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abbc5797226f809f",
+      "name": "Govt Community Health Center Ittigi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 14.955379999999,
+        "lon": 76.098815
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Ittigi",
+      "address": "Govt Community Health Center Ittigi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a491cb753540dbc6",
+      "name": "Govt Community Health Center Moka",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.266485,
+        "lon": 77.089649999999
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Moka",
+      "address": "Govt Community Health Center Moka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/690120fe884426e0",
+      "name": "Govt Community Health Center Rupanagudi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.050401666666,
+        "lon": 77.06245
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Rupanagudi",
+      "address": "Govt Community Health Center Rupanagudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f620a70bd47031ac",
+      "name": "Govt Community Health Center Toranagallu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.19650783,
+        "lon": 76.67593837
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Toranagallu",
+      "address": "Govt Community Health Center Toranagallu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/756a7415c41fa9aa",
+      "name": "Govt Hospital Ramanagara",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.055349999999,
+        "lon": 76.210033333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Ramanagara",
+      "address": "Govt Hospital Ramanagara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46b4ff802651f67a",
+      "name": "Govt primary healty centre chornuru",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.925514999999,
+        "lon": 76.528388333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Chonur",
+      "address": "Govt primary healty centre chornuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4caf35c14fc41de",
+      "name": "Govt primary healty centre metriki",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.052974383792,
+        "lon": 76.720324815555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "metriki",
+      "address": "Govt primary healty centre chornuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ae16f55cdf2fdc6",
+      "name": "Govt primary healty centre taranagaara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.13321877,
+        "lon": 76.60653196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Tara Nagar",
+      "address": "Govt primary healty centre taranagaara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c482d22a113f68fb",
+      "name": "grishna clinic Swamy halli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 14.970631847793,
+        "lon": 76.625794072193
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Swamy halli",
+      "address": "grishna clinic Swamy halli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8105f1c8037d9f32",
+      "name": "Jindal Sanjivini Hospital nursing home tornagallu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.19679695,
+        "lon": 76.65937433
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Toranagallu",
+      "address": "Jindal Sanjivini Hospital nursing home tornagallu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c2b593759449639",
+      "name": "maruti clinic Venkaragiri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.200195,
+        "lon": 76.425103333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Venkatagiri",
+      "address": "maruti clinic community health center Venkaragiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/792d9f8ed0294a38",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.988377345726,
+        "lon": 76.037707077339
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Uttangi",
+      "address": "PHC uttangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ba772eda98c8b0f",
+      "name": "PHC allipua",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.028303333333,
+        "lon": 75.857665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Allipura",
+      "address": "PHC allipua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c168baa320427d87",
+      "name": "PHC BELAGALLU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.133266666666,
+        "lon": 76.83871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Belagallu",
+      "address": "PHC BELAGALLU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98685e131c8b6d2f",
+      "name": "PHC Hirebannimatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.913556666667,
+        "lon": 75.694058333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Hire bannimatti",
+      "address": "PHC Hirebannimatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12fb863f78758eff",
+      "name": "phc Hirekolachi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.909373333333,
+        "lon": 75.8688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Hire Kolachi",
+      "address": "phc Hirekolachi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05a78f7057d3f922",
+      "name": "PHC Hosipital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.094966666667,
+        "lon": 75.89991
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Kombli",
+      "address": "PhC hosipital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e38a581234ffe81c",
+      "name": "PHC KK Thanda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.887291666667,
+        "lon": 75.889866666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "K K Thanda",
+      "address": "PHC KK Thanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebf17ab22d21b42f",
+      "name": "PHC Kuruvatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.785986666667,
+        "lon": 75.7028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Kuravatti",
+      "address": "PHC Kuruvatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dedf1c104a998dde",
+      "name": "PHC Manyaramasalawada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.922548333333,
+        "lon": 75.901278333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Manyara Masalawada",
+      "address": "PHC Manyaramasalawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d529f7286b850f55",
+      "name": "PHC Mylara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.806048333333,
+        "lon": 75.689835
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Mylara",
+      "address": "PHC Mylara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c546eb21f3a30e84",
+      "name": "PHC nagatibasapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.948295,
+        "lon": 75.934658333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Nagathi Basapura",
+      "address": "PHC nagatibasapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9be98fcd941247c7",
+      "name": "PHC Varakanahalli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.947066666667,
+        "lon": 76.008201666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hadagali",
+      "habitation": "Varakanahalli",
+      "address": "PHC Varakanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0997229a0e326565",
+      "name": "primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.825886666667,
+        "lon": 76.466828333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Jermali",
+      "address": "primary health care Jerimary",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bb7af7f5d6986c7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.695267849602,
+        "lon": 76.358017902821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Nimbalagere",
+      "address": "primary health center Nimbalagere",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36d76c308c587041",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.806307991967,
+        "lon": 76.273738620803
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Rampura",
+      "address": "primary health center Rampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3710b902f60e0fbc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.707184652798,
+        "lon": 76.331915482879
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Mangapura",
+      "address": "primary health center Mangapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d33addd7809a7b7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.674541666172,
+        "lon": 76.415849933401
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "B T Guddi",
+      "address": "primary health center B T Guddi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/463e365b13a4c784",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.875166919082,
+        "lon": 76.423072703182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Ammanakere",
+      "address": "primary health center Ammanakeri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c6c664416c88bc5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.766195639968,
+        "lon": 76.438972000033
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Banavikallu",
+      "address": "primary health center Banavikallu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ef915bb1fff4dd0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.609543946572,
+        "lon": 76.530893146992
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Poojara halli",
+      "address": "primary health center poojara hali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dba7fee532b2e98",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.592516403645,
+        "lon": 76.447449875996
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Alur",
+      "address": "primary health center Alur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be691307b6707e19",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.694780567661,
+        "lon": 76.23324489221
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Toolahalli",
+      "address": "primary health center Toolahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f57d340d62ac8d19",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.4853163,
+        "lon": 76.73587979
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Manur sugur",
+      "address": "Mannur sugur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a3ebfc6fd73aa48",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.67123108,
+        "lon": 76.97212581
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Kuruvalli",
+      "address": "Kuruvalli primary Health center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b07096e278a7155",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.801658333333,
+        "lon": 76.528513333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Bellegatta",
+      "address": "Primary health center Bellegatta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5078b1b44195245a",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.801956666666,
+        "lon": 76.574883333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Sidegal",
+      "address": "Primary health center sidegal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b599db5fa7e1513a",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.171,
+        "lon": 76.134195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Bannigola",
+      "address": "Primary health center Bannigola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d136a1808310a6ff",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.853641666666,
+        "lon": 76.546886666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Ramadurga",
+      "address": "Primary health center ramadurga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2145d0e3ae5457ef",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.2106267,
+        "lon": 76.93548674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Sreedaragadda",
+      "address": "primary Health center Sreedaragadda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00f853a8cbb4fdcc",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.203813333333,
+        "lon": 77.078283333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Byalachintha",
+      "address": "PRIMARY HEALTH CENTER",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/031e938d55ec7c2a",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.026431666666,
+        "lon": 76.090531666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Moregere",
+      "address": "PRIMARY HEALTH CENTER MORIGERI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a9cd20bb3754a2d",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.172568333333,
+        "lon": 76.971618333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Sangankal",
+      "address": "PRIMARY HEALTH CENTER SANGANKAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24affc519a288907",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.38505965,
+        "lon": 76.79717855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Mustagatta",
+      "address": "PRIMARY HEALTH CENTER MUSHTAGATTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/264eb5acbf69ffb4",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.960963333333,
+        "lon": 76.254883333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Benakal",
+      "address": "PHC BENAKALLU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30dcca0bcf986844",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.946798333333,
+        "lon": 76.30663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Hansi",
+      "address": "PRIMARY HEALTH CENTER HANSI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b53b3ab3424958d",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.277411666666,
+        "lon": 76.969591666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Korlagundi",
+      "address": "PRIMARY HEALTH CENTER KORLAGUNDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f14844d39ee89a7",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.151745,
+        "lon": 76.147408333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Tambrahalli",
+      "address": "PRIMARY HEALTH CENTER TAMBRAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2a67210e26555e7",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.12343,
+        "lon": 77.131208333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Chellagurki",
+      "address": "PRIMARY HEALTH CENTER CHELLAGURKI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af1824fe1ad6b264",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.35137213,
+        "lon": 76.73413952
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Orvai",
+      "address": "PRIMARY HEALTH CENTER ORVAI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5b1a669e7cf5e49",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.26946,
+        "lon": 77.126581666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "M Gonal",
+      "address": "PRIMARY HEALTH CENTER M GONAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c21556ec43ca4dc8",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.268878333333,
+        "lon": 76.784596666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Siddammanahalli",
+      "address": "PRIMARY HEALTH CENTER SIDDAMANAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8bca7b364438712",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.94029586,
+        "lon": 76.15993742
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Kogali",
+      "address": "PRIMARY HEALTH CENTER KOGALI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d498da3b4d533a95",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.39636486,
+        "lon": 76.69227086
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Yemmiganur",
+      "address": "PRIMARY HEALTH CENTER YAMMIGANUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dca500d6894e69ab",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.173501666666,
+        "lon": 77.073695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Sidiginamola",
+      "address": "PRIMARY HEALTH CENTER SIDIGINAMOLA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee63e13e481c0fd5",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.894051666666,
+        "lon": 76.149921666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Albur",
+      "address": "PHC HALLABURU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e24ee9f5919b062",
+      "name": "primary health center agrahara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.892350485316,
+        "lon": 76.457440951308
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Agrahara",
+      "address": "primary health center agrahara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56309101b49dc3c3",
+      "name": "primary health center antapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.108366666667,
+        "lon": 76.715643333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Ananthapura",
+      "address": "primary health center antapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a51418082e595f6e",
+      "name": "Primary health center arogya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.99090116,
+        "lon": 76.45096006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Bandri",
+      "address": "bandri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a8814a751543967",
+      "name": "Primary Health Center Benakal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.960933333333,
+        "lon": 76.254931666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Benakal",
+      "address": "Primary Health Center Benakal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72c0e306f4587dd3",
+      "name": "Primary Health Center Devasamudra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.35259026,
+        "lon": 76.62409219
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Devasamudra",
+      "address": "Primary Health Center Devasamudra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/175cb7116ef159d6",
+      "name": "Primary health center Gaddikere",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.060013333333,
+        "lon": 76.092095
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Gaddikere",
+      "address": "Primary health center Gaddikere",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74692a23decee95f",
+      "name": "PRIMARY HEALTH CENTER HANDIHAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.328578333333,
+        "lon": 76.99129
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Handihal",
+      "address": "PRIMARY HEALTH CENTER HANDIHAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52b544ce1d675bb0",
+      "name": "primary health center jaisingapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.18245,
+        "lon": 76.439613333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "jaisingapura",
+      "address": "primary health center jaisingapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b66848ca258c4cec",
+      "name": "primary health center kammturu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.014330051015,
+        "lon": 76.59971951561
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Kammatur",
+      "address": "primary health center kammturu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d7e12c9630977f5",
+      "name": "Primary Health Center Magimavinahalli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.091913333333,
+        "lon": 76.321188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hagaribommanahalli",
+      "habitation": "Magi Mavina halli",
+      "address": "Primary Health Center Magimavinahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9783f58f33f1f540",
+      "name": "Primary Health Center Malapanagudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.27763809,
+        "lon": 76.43132359
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Malapanagudi",
+      "address": "Primary Health Center Malapanagudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f28090a9d5895879",
+      "name": "Primary Health Center Mariyamanahalli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.16002772,
+        "lon": 76.35891781
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Mariyamanahalli",
+      "address": "Primary Health Center Mariyamanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12affc8ac3ed7810",
+      "name": "Primary Health Center Ramsagara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.37402313,
+        "lon": 76.5719307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Ramsagar",
+      "address": "Primary Health Center Ramsagara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20d1775fc3a42635",
+      "name": "primary health center saliyappanahli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.907023333333,
+        "lon": 76.628756666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Saliyappanahalli",
+      "address": "primary health center saliyappanahli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac96b0be4c33593f",
+      "name": "Primary Health Center Srirama rangapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.30285603,
+        "lon": 76.71460027
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Srirama rangapura",
+      "address": "Primary Health Center Srirama rangapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd7a523ef504a689",
+      "name": "primary health center SRS halli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.944911666667,
+        "lon": 76.41651
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "S R S Halli",
+      "address": "primary health center SRS halli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b406b117ba7e16f",
+      "name": "primary health center sushilanagra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.118717836647,
+        "lon": 76.486801567556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Shushilanagar",
+      "address": "primary health center sushilanagra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3b30fd5d5fb7cd8",
+      "name": "primary health center Ubbalagandi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.049870044494,
+        "lon": 76.654961258205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Ubbalagundi",
+      "address": "primary health center Ubbalagandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c2d40360a73aee4",
+      "name": "primary health center vittalapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.073070156375,
+        "lon": 76.751963270907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Vittalapura",
+      "address": "primary health center vittalapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c16c1493fe25fbeb",
+      "name": "Primary Health Center yerragudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.266485,
+        "lon": 77.089649999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Yerragudi",
+      "address": "Primary Health Center yerragudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e573e32f72e5c8c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.44008374,
+        "lon": 76.83804467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Sirigeri",
+      "address": "primary health centre SIRIGERI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5337ca4fbcf6c1e8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.79148434,
+        "lon": 76.99876311
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Hatcholli",
+      "address": "primary health centre HATCHOLLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/733e875bc7f21459",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.70402482,
+        "lon": 77.05328851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Ravihal",
+      "address": "primary health centre RAVIHAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97f9a98e105d7f96",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.266499900955,
+        "lon": 77.089570439759
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Yerragudi",
+      "address": "yeragudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba3c6e9f7c49edf8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.39702455,
+        "lon": 77.02155629
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Talur",
+      "address": "primary health centre TALUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e268a785983aa8c9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.62966445,
+        "lon": 76.97498029
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Raravi",
+      "address": "primary health centre RARAVI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef9c9e6c432fe8e5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.43483292,
+        "lon": 76.95109374
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Siruguppa",
+      "habitation": "Karur",
+      "address": "primary health centre KARUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/057654bd016ee31c",
+      "name": "Primary Health Sub Center Bukkasagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.34832908,
+        "lon": 76.52878419
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Bukkasagar",
+      "address": "Primary Health Sub Center Bukkasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2b4784dfc160815",
+      "name": "Primary Health Sub Center Byluvaddageri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.2433065,
+        "lon": 76.52421464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Byluvaddageri",
+      "address": "Primary Health Sub Center Byluvaddageri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b70333d8c211cec",
+      "name": "Primary Health Sub Center Chilakanahatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.07450299,
+        "lon": 76.34920939
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Chilakanahatti",
+      "address": "Primary Health Sub Center Chilakanahatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5c7a2c959b7f90a",
+      "name": "Primary Health Sub Center Danapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.17586999,
+        "lon": 76.36801236
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Danapura",
+      "address": "Primary Health Sub Center Danapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ee853a509f4b34a",
+      "name": "Primary Health Sub Center Devalapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.28339815,
+        "lon": 76.643782
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Devalapura",
+      "address": "Primary Health Sub Center Devalapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf377b0bfc763eb3",
+      "name": "Primary Health Sub Center G Nagalapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.11360045,
+        "lon": 76.39516385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Nagalapur",
+      "address": "Primary Health Sub Center G Nagalapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e986d9ac735dfa2",
+      "name": "Primary Health Sub Center Hampi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.33324648,
+        "lon": 76.45362366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Hampi",
+      "address": "Primary Health Sub Center Hampi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33e3d0dd9a0c786c",
+      "name": "Primary Health Sub Center Jowku",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.319120287895,
+        "lon": 76.661621332169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Jowku",
+      "address": "Primary Health Sub Center Jowku",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae8d7216e2280f3d",
+      "name": "primary Health Sub Center Mettri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.30975142,
+        "lon": 76.62235438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Mettri",
+      "address": "primary Health Sub Center Mettri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49cff045a55c5e45",
+      "name": "Primary Health Sub Center Papinayakana halli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.23998894,
+        "lon": 76.48644158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Papinayakana halli",
+      "address": "Primary Health Sub Center Papinayakana halli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a3beee94fffc462",
+      "name": "Primary Health Sub Center Sanapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.439873337746,
+        "lon": 76.647936701775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Hospet",
+      "habitation": "Sanapur",
+      "address": "Primary Health Sub Center Sanapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c001478f3292bf6",
+      "name": "primary women health center u rajapura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.030504830351,
+        "lon": 76.686334773991
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "U. Rajapur",
+      "address": "primary women health center u rajapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39720199c3369706",
+      "name": "primer helith center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.83292,
+        "lon": 76.62967
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "Gudekote",
+      "address": "primer helith center Gudekote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/970c3931bd1e8aa3",
+      "name": "Rmp clinic primary health jaisingapura",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.183726319193,
+        "lon": 76.438529614804
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "jaisingapura",
+      "address": "Rmp clinic primary health jaisingapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb80faa6507d9a1c",
+      "name": "RMP doctor clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.087017976701,
+        "lon": 76.551627397201
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Dowlathpura",
+      "address": "RMP doctor clinic",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a527ecd59430288",
+      "name": "S M I O R E Deogiri hospital nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 14.980772469804,
+        "lon": 76.660272675474
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Devagiri",
+      "address": "S M I O R E Deogiri hospital nursing home",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/176d9e29afe35358",
+      "name": "S M I O R E Subbarayana halli i hospital nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.013455151643,
+        "lon": 76.580738494891
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Subbarayanahalli",
+      "address": "S M I O R E Deogiri hospital nursing home",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1a26e6609ca3492",
+      "name": "S M I O R E yashwantnagaar hospital nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.04014833,
+        "lon": 76.49624576
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Yeshavantha nagar",
+      "address": "S M I O R E yashwantnagaar hospital nursing home",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b23b490ffd973696",
+      "name": "small family helath women centre vittalapura",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.074905009916,
+        "lon": 76.746937128383
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Vittalapura",
+      "address": "small family helath women centre vittalapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6949554c3e0f1408",
+      "name": "Smiore primary health center swami halli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.972085673238,
+        "lon": 76.626980408972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Swamy halli",
+      "address": "Smiore primary health center swami halli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70c57d5fad807f9e",
+      "name": "Sri laxmi Venkateshwara community helath centre Krishnaagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.094502258095,
+        "lon": 76.528356124312
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Krishnagar",
+      "address": "Sri laxmi Venkateshwara helath centre Krishnaagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17196b6d0adba258",
+      "name": "UPAKENDRA HOSPITAL HIREHADLIGI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.35774,
+        "lon": 77.038676666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Bellary",
+      "habitation": "Hirehadligi",
+      "address": "UPAKENDRA HOSPITAL HIREHADLIGI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62229af1a41af3f1",
+      "name": "Veterinary Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 14.635769999586,
+        "lon": 76.398810110986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Kudligi",
+      "habitation": "H K Kunte",
+      "address": "Veterinary Hospital H K Kunte",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d86552431bd8cfc8",
+      "name": "women community health center sovenhalli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 14.892353480241,
+        "lon": 76.455071939578
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bellary",
+      "block": "Sandoor",
+      "habitation": "Sovenahalli",
+      "address": "women community health center sovenhalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

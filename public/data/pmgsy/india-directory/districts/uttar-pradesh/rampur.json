@@ -1,0 +1,686 @@
+{
+  "state": "Uttar Pradesh",
+  "district": "Rampur",
+  "records": [
+    {
+      "id": "pmgsy/c2d9789da38dfe10",
+      "name": "APHC Sakaniya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.036791666667,
+        "lon": 79.176426666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Udham Singh Nagar",
+      "block": "Gaderpur",
+      "habitation": "Sekeniya",
+      "address": "Sakaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a585b99861243451",
+      "name": "Mirza Nursing Home Ajitpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.766251666666,
+        "lon": 79.020295
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Chamrawa",
+      "habitation": "Ajeetpur",
+      "address": "Mirza Nursing Home Ajitpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73688697e07a7127",
+      "name": "Nagariy Prathmic Swasth kendra Ajitpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.767084999999,
+        "lon": 79.019666666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Chamrawa",
+      "habitation": "Ajeetpur",
+      "address": "Nagariy Prathmic Swasth kendra Ajitpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad9042400dce8e8c",
+      "name": "NHTC Multi Speciality Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.957631666667,
+        "lon": 79.381991666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Bilaspur",
+      "habitation": "Kaushalganj",
+      "address": "Kaushal Ganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/588d08cbe8cf6d65",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.858065074309,
+        "lon": 79.05360921286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Saidnagar",
+      "habitation": "Kashipur",
+      "address": "kashipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34530627f737acba",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.910845583305,
+        "lon": 79.049725038931
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Saidnagar",
+      "habitation": "BARHPURA NORTH",
+      "address": "Barhpura North",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3cd248db9201849e",
+      "name": "P H Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.914314182475,
+        "lon": 79.095755936578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Saidnagar",
+      "habitation": "Jatpura",
+      "address": "Jatpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21a4051cb87b7f28",
+      "name": "P.H.C.Manpur Ojha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.912531666666,
+        "lon": 79.36777
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Bilaspur",
+      "habitation": "Maanpur Ojha",
+      "address": "Manpur Ojha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/224d9ee236696e24",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.894145437516,
+        "lon": 78.97444859147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Saidnagar",
+      "habitation": "Saidnagar Bajarpatti",
+      "address": "Said Nagar Bajarpatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40296a09c32d7b22",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.962149999999,
+        "lon": 79.152291666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Suar",
+      "habitation": "Milak Khanam",
+      "address": "Milak Khanam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5221e7a1c9acfa1c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.047809999999,
+        "lon": 79.013031666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Suar",
+      "habitation": "Darhiyal Ehatmali",
+      "address": "Darhiyal Ehatmali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61f24e9d45996e70",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.900072281249,
+        "lon": 78.951974529773
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Saidnagar",
+      "habitation": "Hameerpur",
+      "address": "Hameerpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/882b625869c6776f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.022296666666,
+        "lon": 79.099631666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Suar",
+      "habitation": "Meerapur Meerganj",
+      "address": "Meerapur Meerganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b085f5e74136982",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.032828333333,
+        "lon": 78.979949999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Suar",
+      "habitation": "Peepli Nayak",
+      "address": "Pipali Nayak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9be163025480e8fb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.460431666666,
+        "lon": 78.973261666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Shahbad",
+      "habitation": "Dhakia",
+      "address": "Dhakia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dd8411fc476681b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.826714999999,
+        "lon": 79.309501666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Bilaspur",
+      "habitation": "Bagmabad",
+      "address": "Begmabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a47797bbd9f1e181",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.513996666666,
+        "lon": 79.033276666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Shahbad",
+      "habitation": "Rampura",
+      "address": "Rampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb1632a7f7d0d22b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.650163333333,
+        "lon": 78.889001666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Shahbad",
+      "habitation": "Safni",
+      "address": "Village Saifni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dca0ae515e189089",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.784336666666,
+        "lon": 79.107463333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Chamrawa",
+      "habitation": "Chamrawwa",
+      "address": "chamrawwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0f9a6a0c71b02c6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.97088,
+        "lon": 79.092803333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Suar",
+      "habitation": "Pegambarpur",
+      "address": "Pegambarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e52c7473b8b4c69a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.93594,
+        "lon": 79.056013333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Suar",
+      "habitation": "Khempur",
+      "address": "Khempur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/130d0d1f7bc4052c",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.737606666666,
+        "lon": 79.00138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Chamrawa",
+      "habitation": "Panjab Nagar",
+      "address": "Primary health center Punjab Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55f806dd2258e495",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.661261666666,
+        "lon": 79.0333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Shahbad",
+      "habitation": "Patwai",
+      "address": "Village Patwai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb0ae312c930a587",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.893574210815,
+        "lon": 79.099204083905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Saidnagar",
+      "habitation": "Nagalia Akil",
+      "address": "Nagalia Akil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a319d06cc0c41ef2",
+      "name": "Primary Health Center Barakhas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.75494778,
+        "lon": 79.12155115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Milak",
+      "habitation": "Bara Khas",
+      "address": "barakhas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52157281f67ace8f",
+      "name": "Primary Health Center Dhamora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.68576694,
+        "lon": 79.11103157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Milak",
+      "habitation": "Dhamora",
+      "address": "Dhamora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6a12254b5ecd73a",
+      "name": "Primary health center Koyla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.822931666666,
+        "lon": 79.07931
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Chamrawa",
+      "habitation": "Koyla",
+      "address": "Primary health center Koyla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1c0f647aa74ed8c",
+      "name": "Primary Health Center Param",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.57479517,
+        "lon": 79.12741288
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Milak",
+      "habitation": "Param",
+      "address": "param",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e20621cb275969e",
+      "name": "Primary Health Center Rajpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.68036435,
+        "lon": 79.19572093
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Milak",
+      "habitation": "Rajpura",
+      "address": "Rajpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25a2b6482d117c21",
+      "name": "Primary health center Shahzadnagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.743046666666,
+        "lon": 79.065585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Chamrawa",
+      "habitation": "Shezad Nagar",
+      "address": "Primary health center Shahzadnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b1d2fad3cbb24ad",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.58645,
+        "lon": 78.937918333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Shahbad",
+      "habitation": "Bara Gaon",
+      "address": "Bara Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7c5bf12e92a5719",
+      "name": "Rajkiya Unani Chikitsalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.763333333333,
+        "lon": 79.328621666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Bilaspur",
+      "habitation": "Ahro",
+      "address": "Ahro",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba959fe259e05175",
+      "name": "StMartin Deporres Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.916756666667,
+        "lon": 79.313563333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Rampur",
+      "block": "Bilaspur",
+      "habitation": "Isa Nagar",
+      "address": "Isa Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a914c60a609fc62",
+      "name": "Sub Center Sakaniya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.036765,
+        "lon": 79.176338333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Udham Singh Nagar",
+      "block": "Gaderpur",
+      "habitation": "Sekeniya",
+      "address": "Sakaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "Tirap",
+  "records": [
+    {
+      "id": "pmgsy/404dd286c1b235ee",
+      "name": "bedded hospital at Khonsa CT",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.99204044,
+        "lon": 95.50070938
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Khonsa (CT)",
+      "address": "khonsa CT Block Khonsa District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f016e1e5f7d26de4",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.885116666667,
+        "lon": 95.321306666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Niausa",
+      "habitation": "Longding HQ",
+      "address": "Longding",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4a3e8153b073e4c",
+      "name": "Community Health Center Lower Pongchau",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.72389571,
+        "lon": 95.26710784
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Lower Pongchau",
+      "address": "Medical Colony Tangcho Road Ponchau Longding",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25221de6ce7520f8",
+      "name": "Community Health Centre at Deomali",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.197950325716,
+        "lon": 95.468221719062
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Namsang",
+      "habitation": "Deomali CT",
+      "address": "Deomali Block Namsang District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59a5acd734f261e3",
+      "name": "community health centre at khela",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.017063333333,
+        "lon": 95.534828333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Khela",
+      "address": "khela village block khonsa Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62f3797007b3d025",
+      "name": "community health centre at Longliang Village",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.8689,
+        "lon": 95.514471666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Lazu",
+      "habitation": "Longliang",
+      "address": "Longliang Block Lazu District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d31a4bb29f549307",
+      "name": "Govt Health care center at Kenon Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.216075888933,
+        "lon": 95.634680715307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Namsang",
+      "habitation": "Kenon",
+      "address": "Kenon Block Namsang District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4004c329a0fcc6e0",
+      "name": "Health and wellness sub centre at Namsang HQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.128491474844,
+        "lon": 95.472887736465
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Namsang",
+      "habitation": "Namsang H.Q",
+      "address": "Namsang HQ Block Namsang District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ca3d74d024b8e17",
+      "name": "Health centre at borduria",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.027266666667,
+        "lon": 95.471425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Borduria",
+      "address": "Borduria village block khonsa Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f43a7cc175126a2",
+      "name": "Health Centre at Charju Project",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.002745,
+        "lon": 95.544381666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Charju Project",
+      "address": "Charju project Block Khonsa District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da96b8569f50b4bc",
+      "name": "health centre at kapu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.966163333333,
+        "lon": 95.403148333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Kapu",
+      "address": "kapu village block khonsa Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/690f790ed9d8e146",
+      "name": "Health sub center, Chanu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.95197974,
+        "lon": 95.33770608
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Kanubari",
+      "habitation": "Chanu",
+      "address": "Kanubari, Distt.Longding",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af450e3c0a0a491d",
+      "name": "PHC at Dadam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.92121,
+        "lon": 95.46537
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Dadam",
+      "address": "Dadam Vill Block Khonsa District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ddff88bd094894ee",
+      "name": "PHC at Hukan Vill",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.950785,
+        "lon": 95.473171666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Hukan",
+      "address": "Hukan Vill Block Khonsa District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38c942dfcb7d8161",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.76267406,
+        "lon": 95.36058373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Kamhua Noknu",
+      "address": "Kamhua Noknu Village, Pongchau circle, Longding District",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5c6a857e1a82f71",
+      "name": "Primary Health Center Jagan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.70753802,
+        "lon": 95.36023725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Jagan",
+      "address": "Jagan Village Pongchau circle Longding District",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6080450e90ae88c6",
+      "name": "Primary Health Center, Assam Rifles",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.67477882,
+        "lon": 95.3177518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Konsa",
+      "address": "Konsa Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb79ddc2aec352b7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.075515,
+        "lon": 95.569113333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Kolagaon",
+      "address": "kolagaon vill.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f664ffa7532bdabc",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.810045,
+        "lon": 95.384406666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Ngissa",
+      "address": "Ngissa Village Longding district",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77840c6675feef1c",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.7211597,
+        "lon": 95.28211886
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Pongchau",
+      "address": "PONGCHAU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81efd65409ad15ef",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.72579808,
+        "lon": 95.26957164
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Pongchau HQ",
+      "address": "PONGCHAU H, Q",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b198bc081f2c34c6",
+      "name": "primary health centre at Kaimai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.043835,
+        "lon": 95.501586666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Kaimai",
+      "address": "Kaimai Block Khonsa District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/975826833c7fe6d9",
+      "name": "Primary Health Centre at Old Bunting",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.989121666667,
+        "lon": 95.543401666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Old Bunting",
+      "address": "Old Bunting Vill Block Khonsa District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c3c5cef9916029f",
+      "name": "Primary Health Centre at Soha Camp",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.147322606953,
+        "lon": 95.563074151196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Namsang",
+      "habitation": "Soha Camp",
+      "address": "Soha Camp Block Namsang District Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16359e311b2cbb4a",
+      "name": "PRIMARY HEALTH CENTRE Bonia Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.74430592,
+        "lon": 95.26056118
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Bonia",
+      "address": "BONIA VILLAGE PONGCHAU CIRCLE LONGDING DISTRICT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f7885df401b6be6",
+      "name": "PRIMARY HEALTH CENTRE KHASA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.71578932,
+        "lon": 95.35632649
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Khasa",
+      "address": "KHASA VILLAGE PONGCHAU CIRCLE LONGDING DISTRICT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4892bb9aef6b8016",
+      "name": "PRIMARY HEALTH CENTRE KOMHUA NOKNU II",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.76562213,
+        "lon": 95.35287644
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Komhua Noknu II",
+      "address": "KOMHUA NOKNU II VILLAGE PONGCHAU CIRCLE LONGDING",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7639dfe7f1f8da3",
+      "name": "Primary health centre Wakka",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.79401743,
+        "lon": 95.44529695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Wakka",
+      "address": "Wakka Longding district Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f447ab260a34653",
+      "name": "Primary health Centre, Changkhao village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.76736346,
+        "lon": 95.43459452
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Changkhao",
+      "address": "Wakka circle, Longding district, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1bac6bdd097e32f",
+      "name": "Primary Health Centre, Chatting.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.874275,
+        "lon": 95.269825
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Niausa",
+      "habitation": "Chatting",
+      "address": "Chatting, Niausa Block, Longding District",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc462e600435d55d",
+      "name": "primary Health Centre, Longphong",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.77917,
+        "lon": 95.291935
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Niausa",
+      "habitation": "Longphong",
+      "address": "Longphong, Niausa Block, Longding District",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e96212cbd0df46e",
+      "name": "Primary Health centre, Medical Colony",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.76835382,
+        "lon": 95.3946871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Khanu",
+      "address": "khanu village, Wakka circle, Longding district, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c539200156b3c7d",
+      "name": "Primary Health Centre, Niaunu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.848688333333,
+        "lon": 95.316876666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Niausa",
+      "habitation": "Nianu",
+      "address": "Niaunu, Niausa Block, Longding district",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2760a8c866039f6",
+      "name": "Primary Health Centre, Niausa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.823081666667,
+        "lon": 95.297533333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Niausa",
+      "habitation": "Niausa",
+      "address": "Niausa, Niausa Block, Longding District.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c77f21e6b7cab021",
+      "name": "Primary Health Centre, Pumao",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.824503333333,
+        "lon": 95.244048333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Niausa",
+      "habitation": "Pumao HQ",
+      "address": "Pumao, Niausa Block, Longding District.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f372391c96e49c0",
+      "name": "Primary Health Centre, Zedua Village.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.881386666667,
+        "lon": 95.312171666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Niausa",
+      "habitation": "Zedua",
+      "address": "Zedua Village, Niausa Block, Longding District.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cf0b9aba8bca0b1",
+      "name": "primary Heath centre at kheti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.959125,
+        "lon": 95.511905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Kheti",
+      "address": "kheti village block khonsa Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5dcab8456c993f33",
+      "name": "rehabilitation centre at charju",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.00209,
+        "lon": 95.544896666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Tirap",
+      "block": "Khonsa",
+      "habitation": "Charju Project",
+      "address": "charju village block khonsa Tirap AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77207b3bf88de623",
+      "name": "Sub Health Centre Chop",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.75856079,
+        "lon": 95.42892608
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Longding",
+      "block": "Pongchau Wakka",
+      "habitation": "Chop",
+      "address": "Chop Village Wakka circle Longding district Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

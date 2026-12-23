@@ -1,0 +1,726 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "East Siang",
+  "records": [
+    {
+      "id": "pmgsy/4f8abdf641dcdcc9",
+      "name": "Bakin Pertin General Hospital Pasighat",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.071838617325,
+        "lon": 95.324238538742
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Pasighat",
+      "habitation": "Pasighat(CT)",
+      "address": "Pasighat East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6f6c8a32e86a288",
+      "name": "Bedded Hospital at Boleng HQ",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.321432172474,
+        "lon": 94.953873077187
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Pangin Boleng",
+      "habitation": "Boleng HQ",
+      "address": "Pangin Boleng Block Siang District A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/feceab5838bb35d5",
+      "name": "Berung Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.9816312,
+        "lon": 95.34563178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Pasighat",
+      "habitation": "Berung",
+      "address": "Berung Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81ebea70d312f8d9",
+      "name": "Community Health Center at Pangin HQ",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.216630781829,
+        "lon": 94.996539231192
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Pangin Boleng",
+      "habitation": "Pangin HQ",
+      "address": "Pangin Boleng Block Siang District A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35644aaef1a54fa3",
+      "name": "Community Health Centre at Nari HQ",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.79425121,
+        "lon": 95.0590475
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Siang",
+      "block": "Ramle Bango",
+      "habitation": "Nari HQ",
+      "address": "Nari HQ Ramle Bango Lower Siang AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59bb36f239487e95",
+      "name": "Dispensary Donyi polo Tea Estate",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.88862308,
+        "lon": 95.33758255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Donyi Polo Tea Estate",
+      "address": "Donyi Polo Tea Estate East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d54c759ace794118",
+      "name": "First referral unit at Ruksin Hq",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.84652775,
+        "lon": 95.21963766
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Ruksin HQ",
+      "address": "Ruksin HQ East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7fb50da413ec220",
+      "name": "First Referral Unit Ruksin",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.84666869,
+        "lon": 95.21985198
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Ruksin HQ",
+      "address": "Ruksin East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fbd8cc34f23739c",
+      "name": "Govt Homoeopathic Dispensary Balek",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.05973696,
+        "lon": 95.28815017
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Pasighat",
+      "habitation": "Balek",
+      "address": "Balek East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58dbfafcd7d63874",
+      "name": "Govt Primary Health Center Bilat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.94295502,
+        "lon": 95.18934461
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Bilat HQ",
+      "address": "Bilat HQ East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a54359646c1514d",
+      "name": "Govt Primary Health Center Sille",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.89230052,
+        "lon": 95.30993906
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Sille village",
+      "address": "Sille Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6af19f97ea7d934e",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.96937329,
+        "lon": 95.32940979
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Rani",
+      "address": "Rani Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e8a3164af538e2d",
+      "name": "Govt Sub Centre Debing",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.82662447,
+        "lon": 95.14641254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Debing",
+      "address": "Debing Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b71cfae6d1555ee",
+      "name": "Govt Sub Centre Mangnang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.91021683,
+        "lon": 95.27700909
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Mangnang",
+      "address": "Mangnang village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/591e7f324cb0159a",
+      "name": "Govt Sub Centre Mikong",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.92314365,
+        "lon": 95.23916669
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Mikong",
+      "address": "Mikong Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31c5bedf1947a4a2",
+      "name": "Health and wellness Centre at Depi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.81461093,
+        "lon": 95.11266684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Siang",
+      "block": "Ramle Bango",
+      "habitation": "Depi Moli",
+      "address": "Depi Ramle Bango Lower Siang AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63588ab5aef35f54",
+      "name": "PHC Medical at Dite Dime",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.362828330139,
+        "lon": 95.067155579497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Pangin Boleng",
+      "habitation": "Dite Dime",
+      "address": "Pangin Boleng Block Siang District A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/57da97346a39bbfc",
+      "name": "Primary Health Centre at Ayeng",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.140935171396,
+        "lon": 95.363583024591
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Mebo",
+      "habitation": "Ayeng",
+      "address": "Ayeng village Mebo Block East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9272917bc1db1b9a",
+      "name": "Primary Health Centre at Borguli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.05014392,
+        "lon": 95.46658117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Mebo",
+      "habitation": "Borguli",
+      "address": "Borguli East Siang District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23e02616b2678859",
+      "name": "Primary Health Centre at Korang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.9428396,
+        "lon": 95.06459908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Siang",
+      "block": "Ramle Bango",
+      "habitation": "Korang",
+      "address": "Korang Ramle Bango Lower Siang AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16735a5e65e5580a",
+      "name": "Primary Health Centre at Namsing",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.92579728,
+        "lon": 95.48785152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Mebo",
+      "habitation": "Namsing",
+      "address": "Namsing East Siang District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4636fe91147793ae",
+      "name": "Primary Health Centre at Pareng village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.429133333333,
+        "lon": 94.89725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Pangin Boleng",
+      "habitation": "Pareng",
+      "address": "Pangin Boleng Block Siang District A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a6ca2babe3c4846",
+      "name": "Primary Health Centre at Riga Hq",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.415568465494,
+        "lon": 95.047870982006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Pangin Boleng",
+      "habitation": "Riga HQ",
+      "address": "Pangin Boleng Block Siang District A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/874a718a5bfdd7de",
+      "name": "Primary Health Centre at Slluk",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.17864,
+        "lon": 95.496815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Mebo",
+      "habitation": "Silluk",
+      "address": "Silluk East Siang District Arunachal Pardesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/766e052b27835bb0",
+      "name": "Primary Health Centre at Telam Camp",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77555619,
+        "lon": 95.00754857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Siang",
+      "block": "Ramle Bango",
+      "habitation": "Telam camp",
+      "address": "Telam camp Ramle Bango Lower Siang AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/549d315db21701ff",
+      "name": "Primary Health Centre at Yembung Camp",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.163620737749,
+        "lon": 95.044147488412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Pangin Boleng",
+      "habitation": "Kebang Denki",
+      "address": "Kebang Denki Siang Distict Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16dfa98c8fabffd7",
+      "name": "Primary Health Centre Sille Camp",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.89218189,
+        "lon": 95.30990668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Sille camp",
+      "address": "Sille Camp East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b9e636fd773bc03",
+      "name": "Primary Homoeopathic Dispensary Sibo village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.05973691,
+        "lon": 95.28799695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Pasighat",
+      "habitation": "Sibo",
+      "address": "Sibo East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63d923b96f374ef2",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.963071666667,
+        "lon": 95.236456666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Remi",
+      "address": "Remi Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c11a6734f7425615",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.902581666667,
+        "lon": 95.228381666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Niglok",
+      "address": "Niglok East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ec8c38cb32a4c25",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.943645,
+        "lon": 95.132203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Ledum",
+      "address": "Ledum Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2fa13ab3a948fd2",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.87646815,
+        "lon": 95.23029206
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Ngorlung",
+      "address": "Ngorlung Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a51c2f79a05f38c",
+      "name": "Sub Centre Sika Tode",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.92292976,
+        "lon": 95.34420556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Sika Tode",
+      "address": "Sika Tode East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/750b7629939503fa",
+      "name": "Subcentre Mirem Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.95877473,
+        "lon": 95.20737473
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Ruksin",
+      "habitation": "Mirem B1 & II",
+      "address": "Mirem Village East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f59ee4263a0f3d26",
+      "name": "Takilalung Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.02323051,
+        "lon": 95.26243726
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Pasighat",
+      "habitation": "Takilalung",
+      "address": "Takilalung East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dcdaa257c0272f4a",
+      "name": "Yagrung Primery Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.01149736,
+        "lon": 95.23715034
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "East Siang",
+      "block": "Pasighat",
+      "habitation": "Yagrung",
+      "address": "Yagrung East Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

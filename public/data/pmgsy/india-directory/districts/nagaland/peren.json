@@ -1,0 +1,166 @@
+{
+  "state": "Nagaland",
+  "district": "Peren",
+  "records": [
+    {
+      "id": "pmgsy/f3c72c7a44c8e140",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.65677693,
+        "lon": 93.66590132
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Jalukie",
+      "habitation": "Jalukie HQ",
+      "address": "Jalukie Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68f412a67522db72",
+      "name": "District Hospital Peren",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.53548228,
+        "lon": 93.73512507
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Peren",
+      "habitation": "Peren Hq",
+      "address": "Peren Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e4357da53085476",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.411940175108,
+        "lon": 93.642880059778
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Tening",
+      "habitation": "Azailong",
+      "address": "Azailong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f0d0531dc19be32",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.352529203519,
+        "lon": 93.602687576785
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Tening",
+      "habitation": "Tenning Hdq",
+      "address": "Tening Hdq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/baec6c9e26fe5a04",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.67186301,
+        "lon": 93.76832174
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Peren",
+      "habitation": "Heningkunglwa",
+      "address": "Hrningkungla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8d5217e74d469be",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.64116826,
+        "lon": 93.73257945
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Peren",
+      "habitation": "Dunki",
+      "address": "Dungki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f625892c72c00f51",
+      "name": "PHC Mbaulwa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.45031147,
+        "lon": 93.64823169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Tening",
+      "habitation": "Mbaulwa",
+      "address": "Mbaulwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f9c5cbc16cdadf0",
+      "name": "PHC Ntuma",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.270703639835,
+        "lon": 93.612715099006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Peren",
+      "block": "Tening",
+      "habitation": "Ntu",
+      "address": "Ntuma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

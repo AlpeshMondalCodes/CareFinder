@@ -1,0 +1,5666 @@
+{
+  "state": "Andhra Pradesh",
+  "district": "Guntur",
+  "records": [
+    {
+      "id": "pmgsy/a7bf5e1c349fb1d0",
+      "name": "b v Sri hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.11889,
+        "lon": 79.603105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bollapalle",
+      "habitation": "Kanumalacheruvu",
+      "address": "kanumalacheruvu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e0c17519a7713d8",
+      "name": "bedde hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.958551810419,
+        "lon": 79.615310927362
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nuzendla",
+      "habitation": "Chintalacheruvu",
+      "address": "chintalacheruvu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1378897533293bbd",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.065109070632,
+        "lon": 79.65581580646
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vinukonda",
+      "habitation": "Dondapadu",
+      "address": "dondapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/240ae1e11fe500dc",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.46946002,
+        "lon": 80.26053546
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakurapadu",
+      "habitation": "Pedakurapadu",
+      "address": "pedakurapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50f8f17ec6b82430",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.10613269,
+        "lon": 79.81790823
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Savalyapuram",
+      "habitation": "Savalyapuram",
+      "address": "savalyapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f7b0bd7ee16f82e",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.02393191,
+        "lon": 80.64063373
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Rambotlavanipalem",
+      "address": "rambotlavanipalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6bad42c283ee27ba",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.98356463,
+        "lon": 80.63182433
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pittalavanipalem",
+      "habitation": "Pvpalem",
+      "address": "pvpalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cb6b7e17b989d29",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.46238144,
+        "lon": 80.29953026
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakurapadu",
+      "habitation": "Patibandla",
+      "address": "patibandla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76f1c88212809807",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.14644648,
+        "lon": 79.86341704
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Savalyapuram",
+      "habitation": "Velpur",
+      "address": "velpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ccd8e9f9ff992c0",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.92396990396,
+        "lon": 79.739576876163
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nuzendla",
+      "habitation": "Nuzendla",
+      "address": "Nuzendla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af2a1384e497c179",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.02517661,
+        "lon": 79.82032334
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vinukonda",
+      "habitation": "Enugupalem",
+      "address": "engupalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6346f6f72a0a985",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.58033835,
+        "lon": 80.35768742
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Amaravathi",
+      "habitation": "Amaravathi",
+      "address": "amaravathi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef25b5e6bc7c8882",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.29207212,
+        "lon": 80.74883474
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kollipara",
+      "habitation": "Kollipara",
+      "address": "kollipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01c698412a003c36",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.41442971,
+        "lon": 80.55790059
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Chinakakani",
+      "address": "chinakakani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12d2dc697c2245fd",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.33134008,
+        "lon": 80.48644869
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakakani",
+      "habitation": "Pedakakani",
+      "address": "Pedakakani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b8f09278bea149a",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.23714045,
+        "lon": 80.55748835
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Chebrole",
+      "habitation": "Vadlamudi",
+      "address": "Vadlamudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a3eab63d87a8f8c",
+      "name": "Bedded hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.427001035675,
+        "lon": 79.534194863993
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Durgi",
+      "habitation": "Durgi",
+      "address": "Mcl nrt Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c68501ff6aa19af7",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.567734729148,
+        "lon": 79.866377867319
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Machavaram",
+      "habitation": "Machavaram",
+      "address": "Pillutla Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3b2324bc2c4d411",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.05104871,
+        "lon": 80.68268365
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Gullapalli",
+      "address": "Gullapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/882264a5f3051665",
+      "name": "beddedhospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.924056866206,
+        "lon": 79.73957017064
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nuzendla",
+      "habitation": "Nuzendla",
+      "address": "Nuzendla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b669063028d93b2",
+      "name": "beded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.23006387,
+        "lon": 80.03686583
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Narasaraopeta",
+      "habitation": "Lingamguntlacolony",
+      "address": "lingamguntla colony",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8b216a06b4089a9",
+      "name": "beded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.529475741511,
+        "lon": 80.007260975328
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bellamkonda",
+      "habitation": "Chandrajupalem",
+      "address": "chandrajupalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/570398f801ab5950",
+      "name": "beeded hospitial",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.18525898,
+        "lon": 80.73086551
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vemuru",
+      "habitation": "Vemuru",
+      "address": "vemuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6c2222094e86997",
+      "name": "bengi clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.117735365405,
+        "lon": 79.687810074537
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bollapalle",
+      "habitation": "Sarikondapalem",
+      "address": "sarikondapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4cbe2d1732e33da",
+      "name": "black primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.19135523,
+        "lon": 79.68653136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bollapalle",
+      "habitation": "Bollapalli",
+      "address": "bollapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a7b31e924b0be37",
+      "name": "Care medical college and hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.9815122,
+        "lon": 80.62219767
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pittalavanipalem",
+      "habitation": "Pittuvaripalem",
+      "address": "Pittalavaripalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07f87e23c655306c",
+      "name": "Community Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.454386228796,
+        "lon": 79.746414588926
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karempudi",
+      "habitation": "Chintapalli",
+      "address": "Temple road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8ab57468e8edf56",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.98341507,
+        "lon": 80.6317471
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pittalavanipalem",
+      "habitation": "Pvpalem",
+      "address": "pittalavari Palem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ea770d4d0d70a32",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.02339463,
+        "lon": 80.51299366
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ponnur",
+      "habitation": "Nanduru",
+      "address": "Nanduru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd6d155d2b87f15f",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.91144498,
+        "lon": 80.66929212
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nizampatnam",
+      "habitation": "Nizampatnam",
+      "address": "nizampatnam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/666a3c4601bada7b",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.51680493,
+        "lon": 79.38421115
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "Tallapalli",
+      "address": "Main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/498b91db2978037b",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.282036760821,
+        "lon": 80.213561262935
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Nudurupadu",
+      "address": "Nudurupadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efabe51e21f83990",
+      "name": "community hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.082453333333,
+        "lon": 80.744761666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Kanagala",
+      "address": "kanagala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3b5a31c464950ce",
+      "name": "Community Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.180488333333,
+        "lon": 80.332546666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Prathipadu",
+      "address": "Prathipadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a01bf5224cff934f",
+      "name": "comunity health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.00167,
+        "lon": 80.724706666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nagaram",
+      "habitation": "Nagaram",
+      "address": "nagaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d759c56bee0ba6ec",
+      "name": "e health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.30431348,
+        "lon": 80.51558059
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakakani",
+      "habitation": "Uppalapadu",
+      "address": "Uppalapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d127f59510ff572b",
+      "name": "Eye hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.07098613,
+        "lon": 80.71267484
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Nadimpalli",
+      "address": "Nadimpalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f374200434546127",
+      "name": "Government ayurveda hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.96888664,
+        "lon": 80.60873745
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pittalavanipalem",
+      "habitation": "Khajipalem",
+      "address": "khajipalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a2812002f888600",
+      "name": "Government Ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.147154,
+        "lon": 80.51851135
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ponnur",
+      "habitation": "Brahmanakodur",
+      "address": "Bramanakoduru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bda9aca4a49fdcf3",
+      "name": "Government Ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.0555004,
+        "lon": 80.52404838
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ponnur",
+      "habitation": "Vallabharaopalem",
+      "address": "Vallabharao palem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8abf13b009aaa57e",
+      "name": "Govt Aurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.25579988,
+        "lon": 79.91382496
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Rompicherla",
+      "habitation": "Santhagudipadu",
+      "address": "santagudipadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8a18fca22a18271",
+      "name": "govt ayurvedic dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.44245881,
+        "lon": 79.7865117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Piduguralla",
+      "habitation": "Julakallu",
+      "address": "Karampudi road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8066417027a5b2db",
+      "name": "h center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.60684128,
+        "lon": 79.65246158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Gurazala",
+      "habitation": "Pulipadu",
+      "address": "m road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6bf031ab01be4e91",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.439898333333,
+        "lon": 79.644551666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karempudi",
+      "habitation": "Narmalapadu",
+      "address": "main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/832a55d3e9a88de8",
+      "name": "health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.54294595,
+        "lon": 79.65175493
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Gurazala",
+      "habitation": "Palligunta",
+      "address": "palligunta road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a624496d83e60cd2",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.509128333333,
+        "lon": 79.713646666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karempudi",
+      "habitation": "Gadevaripalli",
+      "address": "main Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb1d94d7bf4219f7",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.58454831,
+        "lon": 79.74038138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Dachepalle",
+      "habitation": "Kesanapalli",
+      "address": "karm road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3772123d55ce8d0",
+      "name": "Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.219077717998,
+        "lon": 80.65272553922
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tenali",
+      "habitation": "Jaggadaguntapalem",
+      "address": "Jaggadlguntapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03f506fceb0a0b63",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.50641785,
+        "lon": 79.80376189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Piduguralla",
+      "habitation": "Karalapadu",
+      "address": "village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0dfc1867aeef8283",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.05026053,
+        "lon": 79.74031959
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vinukonda",
+      "habitation": "Vinukonda",
+      "address": "vinukonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e14b3bb665cf5314",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.98529639,
+        "lon": 80.75681253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nizampatnam",
+      "habitation": "Pallapatla",
+      "address": "pallapatla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ac903cdb89b2ddd",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.008628089912,
+        "lon": 79.693090841174
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vinukonda",
+      "habitation": "Cheekateegalapalem",
+      "address": "cheekateegalapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1dbbad9195078584",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.39855114,
+        "lon": 80.6073957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Chinavadlapudi",
+      "address": "Chinavadlapudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a75d4f67b145b535",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.46196369,
+        "lon": 80.49816376
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Neerukonda",
+      "address": "neerukonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1ff0c59e386e499",
+      "name": "Healthy Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.48834136,
+        "lon": 80.55740692
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Krishnayapalem",
+      "address": "krishnayaplem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d285b699e416da4",
+      "name": "Helth centar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.637516666667,
+        "lon": 79.603128333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Gurazala",
+      "habitation": "Daida",
+      "address": "Daida road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d64d6e0250ff068a",
+      "name": "hospatal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.35802565,
+        "lon": 79.40170815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Veldurthi",
+      "habitation": "Uppalapadu",
+      "address": "Uppalapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0470902acadddc2f",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.00490092,
+        "lon": 79.61319861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nuzendla",
+      "habitation": "Pnagieddypalli",
+      "address": "pnagireddypalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/096d983a2742cdb4",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.03986073751,
+        "lon": 79.808435132727
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vinukonda",
+      "habitation": "Pedakancherla",
+      "address": "pedakancharla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20758639066bda55",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.59557649,
+        "lon": 79.7381057
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Dachepalle",
+      "habitation": "Dachepalli",
+      "address": "near bridge",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cb05e9885ff0f35",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.55601579,
+        "lon": 79.63751502
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Gurazala",
+      "habitation": "Gurzala",
+      "address": "k road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60c4a2e15d8376a5",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.053225682973,
+        "lon": 79.888515797841
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Savalyapuram",
+      "habitation": "Karumanchi",
+      "address": "karmunchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73e3dca6db1b6763",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.14083795,
+        "lon": 80.04028464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Narasaraopeta",
+      "habitation": "Kotapppakonda",
+      "address": "kotappakonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ded1039c822053a2",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.30986457,
+        "lon": 79.32932421
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Veldurthi",
+      "habitation": "Sirigiripadu",
+      "address": "Srisailam Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6dcc03d29a980fc",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.31315462,
+        "lon": 79.28827813
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Veldurthi",
+      "habitation": "Gangalakunta",
+      "address": "gangalakunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f07e9737f2e0888",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.150590262826,
+        "lon": 79.762185999087
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ipuru",
+      "habitation": "Kotcherla",
+      "address": "kotcherla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be3d4e36d07d8e6c",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.48582185,
+        "lon": 79.33601722
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "Koppunur",
+      "address": "Main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eeab94826299a162",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.182527403565,
+        "lon": 79.741603060071
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ipuru",
+      "habitation": "Muppalla",
+      "address": "muppalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e24d111b1edcf2b4",
+      "name": "Mental illness hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.29014179,
+        "lon": 80.49461879
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakakani",
+      "habitation": "Rcpalem",
+      "address": "RC palem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/507fc2f9ee743fb5",
+      "name": "milk collection center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.56740837,
+        "lon": 80.20131986
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Krosuru",
+      "habitation": "Utukur",
+      "address": "utukur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35ee6c77dfbd0582",
+      "name": "molala hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.345575,
+        "lon": 79.738603333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bollapalle",
+      "habitation": "Mellavagu",
+      "address": "mellavagu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53d5f31a4b2449b5",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.48037373,
+        "lon": 79.39995295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "Kottapalli",
+      "address": "SC Colony",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b287b169aaad8f4d",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.047849655151,
+        "lon": 80.397550910711
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Kakumanu",
+      "address": "Kakumanu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb266c93e49451bb",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.093090600334,
+        "lon": 80.459846975281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Pandrapadu",
+      "address": "Pandrapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8357c3e0d0e444fe",
+      "name": "p health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.525246,
+        "lon": 79.79893383
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Piduguralla",
+      "habitation": "Thummalacheruvu",
+      "address": "karampudi road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43e8ae86975094a6",
+      "name": "pH center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.528953333333,
+        "lon": 79.563936666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Rentachintala",
+      "habitation": "Rentala",
+      "address": "main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8ecc9cf877a699e",
+      "name": "pH center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.558351666666,
+        "lon": 79.459986666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Rentachintala",
+      "habitation": "Thummarkota",
+      "address": "main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88f688e1213ddf04",
+      "name": "pH centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.52706235,
+        "lon": 79.75163476
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Dachepalle",
+      "habitation": "Pedagarlapadu",
+      "address": "c village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a723bfd1e2ea3d3c",
+      "name": "Ph centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.183862630278,
+        "lon": 80.562264695764
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tsundur",
+      "habitation": "Vetapalem",
+      "address": "Vetapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c1a0c5fab68d0fb",
+      "name": "pH sub center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.543636666666,
+        "lon": 79.49834
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Rentachintala",
+      "habitation": "Paluvoi",
+      "address": "main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0526414e9b18a249",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.91748,
+        "lon": 80.856166666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Bondalagaruvu",
+      "address": "bondalagaruvu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3880801b659ca337",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.888168333333,
+        "lon": 80.837215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Mollagunta",
+      "address": "mollagunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e938acdd57a1cd8",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.45537756582,
+        "lon": 79.6219337446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Durgi",
+      "habitation": "Adigoppala",
+      "address": "Near water tank",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37b0f8170f3d9b44",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.539250824902,
+        "lon": 79.898916778044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Machavaram",
+      "habitation": "Mallavolu",
+      "address": "Village Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e36ae8951f74e7c",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.50497333786,
+        "lon": 79.490738013063
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "Kambhampadu",
+      "address": "Gnt Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40181e73acbf2ceb",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.538393347478,
+        "lon": 79.903179324187
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Machavaram",
+      "habitation": "Pillutla",
+      "address": "Village Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/449a7eb6d6b76df2",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.44554472769,
+        "lon": 79.697707502373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karempudi",
+      "habitation": "Oppicherla",
+      "address": "V Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b211369ccee1a87",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.518165687907,
+        "lon": 79.908906719587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Machavaram",
+      "habitation": "Kothaganesunipadu",
+      "address": "Pillutla Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a09e2c588ffe6d41",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.410376991117,
+        "lon": 79.402646469558
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Veldurthi",
+      "habitation": "Mandadi",
+      "address": "Srisailam Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c404cc3c863b7168",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.383115069774,
+        "lon": 79.459865789589
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Durgi",
+      "habitation": "Mutukur",
+      "address": "Uppalapadu road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d58403b9b880aa3e",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.577904238513,
+        "lon": 79.875895004263
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Machavaram",
+      "habitation": "Kothapalem",
+      "address": "V Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4f2b1b1a6e91bc2",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.431415340983,
+        "lon": 79.727795370374
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karempudi",
+      "habitation": "Petasamgandla",
+      "address": "V Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6295e7201914135",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.242413953878,
+        "lon": 80.405887467787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Pulladigunta",
+      "address": "Pulladigunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/308ec53cd61021df",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.98617248,
+        "lon": 80.65127174
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pittalavanipalem",
+      "habitation": "Manthenavaripalem",
+      "address": "Manthenavaripalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/554c9cb513683d85",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.92843914,
+        "lon": 80.50487337
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bapatla",
+      "habitation": "Kbpalem",
+      "address": "KBpalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d31164fba1a8ad8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.162943034433,
+        "lon": 80.585488686338
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tsundur",
+      "habitation": "Tsundur",
+      "address": "Tsundur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f500a4567bb67c7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.181884866624,
+        "lon": 80.446741994486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Vatticherukur",
+      "address": "Vatticherukuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d60f38a72cd7a3b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.192837812991,
+        "lon": 80.425917457665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Katrapadu",
+      "address": "Katrapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1ddc3d8993029e8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.9526394,
+        "lon": 80.39312137
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bapatla",
+      "habitation": "Narasayapalem",
+      "address": "Narasayapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2a3cfd6fc3de934",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.97431773,
+        "lon": 80.50830073
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bapatla",
+      "habitation": "Appikatla",
+      "address": "Appikatla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a31e07bb3265d953",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.29879554,
+        "lon": 79.88694752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nakarikallu",
+      "habitation": "Kunkalagunta",
+      "address": "kunkalagunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba24d0141955c4d3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.066088138144,
+        "lon": 80.327783555742
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Pedanandipadu",
+      "address": "Pedanandipadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4cc3bae3364596d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.157662909281,
+        "lon": 80.296302036957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Gottipadu",
+      "address": "Gottipadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea1054c6685de680",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.937793254852,
+        "lon": 80.518396496773
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karlapalem",
+      "habitation": "Nallamotuvaripalem",
+      "address": "Nallamothuvaripalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f079a5a3f6d2e31e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.97027031,
+        "lon": 80.56528916
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karlapalem",
+      "habitation": "Yazili",
+      "address": "Yazali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c372eee905b9710",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.52663291,
+        "lon": 79.28760712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "Chintalathanda",
+      "address": "Main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/968ac29c1e029052",
+      "name": "PHCCENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.164603531361,
+        "lon": 80.63805998303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tsundur",
+      "habitation": "Manduru",
+      "address": "MANDURU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1456797000de5279",
+      "name": "PhD center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.511556864716,
+        "lon": 79.43701791577
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "AJammalamadaka",
+      "address": "main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e04c384e56a2ab44",
+      "name": "phs center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.457335548475,
+        "lon": 79.471637606621
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "Tummapalli",
+      "address": "main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b38ef33ce12d68f2",
+      "name": "phsc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.19487193,
+        "lon": 80.701869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vemuru",
+      "habitation": "Zampani",
+      "address": "zampani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8848a803302fb8a",
+      "name": "Phv",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.13658773,
+        "lon": 80.70293001
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vemuru",
+      "habitation": "Peravalipalem",
+      "address": "peravalipalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7602c19121dcd44e",
+      "name": "Praja Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 15.94732114,
+        "lon": 80.54963965
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karlapalem",
+      "habitation": "Yatrivaripalem",
+      "address": "Karlapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/442748656b2cdc02",
+      "name": "Primari Healih Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.290573129059,
+        "lon": 80.644794104421
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tenali",
+      "habitation": "Nandivelugu",
+      "address": "Nandivelugu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31f68143f212e0a6",
+      "name": "Primari Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.304393386346,
+        "lon": 80.608910540371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tenali",
+      "habitation": "Kolakaluru",
+      "address": "Kolakaluru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/726576158239be6d",
+      "name": "primary Health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.42959793,
+        "lon": 80.58892026
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Atmakur",
+      "address": "Atmakur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a66612d56495c1e",
+      "name": "Primary health centar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.503216666667,
+        "lon": 79.577058333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Gurazala",
+      "habitation": "Madugula",
+      "address": "Madugola road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd31e840b90e5664",
+      "name": "Primary health centar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.637735,
+        "lon": 79.752985
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Dachepalle",
+      "habitation": "Madinapadu",
+      "address": "Madinapadu villege road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ff81f1ca312f73a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.97727208,
+        "lon": 80.78591977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nagaram",
+      "habitation": "Mantripalem",
+      "address": "mantri palem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1160a6baef13a37c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.06778284,
+        "lon": 80.78694769
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bhattiprolu",
+      "habitation": "Konetipuram",
+      "address": "konetipuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/126acadad83fd75b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.931003333333,
+        "lon": 80.84219
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Pothumeraka",
+      "address": "pothumeraka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e20ee5910fde378",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.63154532,
+        "lon": 80.12013071
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Achampeta",
+      "habitation": "Atchampeta",
+      "address": "atchempeta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36774d6a8b54189f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.919986666667,
+        "lon": 80.886121666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Piratlanka",
+      "address": "piratlanka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42773802a71349e0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.032381666666,
+        "lon": 80.826061666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Morlavaripalem",
+      "address": "morlavaripalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a8adf6fb029ad7f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.41289672,
+        "lon": 80.61110914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Pedavadlapudi",
+      "address": "pedavadlapudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b15de2960628049",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.44274822,
+        "lon": 79.92284616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Rajupalem",
+      "habitation": "Nemalipuri",
+      "address": "nemalipuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/699f1e66e2f2dd6c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.01063,
+        "lon": 80.6774
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Balusulapalem",
+      "address": "balusulapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ae5412778d0cea0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.37639838,
+        "lon": 80.13233106
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Muppalla",
+      "habitation": "Irukupalem",
+      "address": "irukupalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7666cc56101c4a75",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.13852654,
+        "lon": 80.71390674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vemuru",
+      "habitation": "Peravali",
+      "address": "peravali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79f7319ea9ccc188",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.54237647,
+        "lon": 80.13884594
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Krosuru",
+      "habitation": "Krosur",
+      "address": "krosur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dbe056bdb767c19",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.09968447,
+        "lon": 80.78207815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bhattiprolu",
+      "habitation": "Bhattiprolu",
+      "address": "bhattiprolu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f784bb4e96b5823",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.222211666667,
+        "lon": 79.578266666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bollapalle",
+      "habitation": "Manepallithanda",
+      "address": "mannepallu thanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/963bbe4f4deb64a2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.37874833,
+        "lon": 80.61312629
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Chiluvur",
+      "address": "chiluvuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98565a263e9ce6c6",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.05859494,
+        "lon": 80.79871863
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bhattiprolu",
+      "habitation": "Pallikona",
+      "address": "pallikona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99d9b682b66e2158",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.11978,
+        "lon": 79.654158333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bollapalle",
+      "habitation": "Vellaturu",
+      "address": "vellaturu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3f92fcfde1a1a5b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.908335,
+        "lon": 80.841146666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Thummala",
+      "address": "thummala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0a68a6da1df93ac",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.10762994,
+        "lon": 80.61990535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Amruthalur",
+      "habitation": "Moparru",
+      "address": "moparru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec65c1caaf7e5f46",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.46009844,
+        "lon": 80.1838631
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Sattenapalle",
+      "habitation": "Phanidam",
+      "address": "phanidam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0036d12f7abe4f3e",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.46357491,
+        "lon": 80.61802942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Thadepalle",
+      "habitation": "Kunchenapalli",
+      "address": "kunchanapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13708598492bc411",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.48237563,
+        "lon": 80.57644642
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Thadepalle",
+      "habitation": "Penumaka",
+      "address": "penumaka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18ad9f831741881b",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.33220432,
+        "lon": 80.6282076
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Duggirala",
+      "address": "Duggirala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80883e8d07305c2c",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.36187932,
+        "lon": 80.64896738
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Perikalapudi",
+      "address": "perkalapudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa4059a8aa5ef181",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.46249363,
+        "lon": 80.56943348
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Yerrabalem",
+      "address": "yarrabalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2013f2927d86d09",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.46670598,
+        "lon": 80.63676357
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Thadepalle",
+      "habitation": "Pathuru",
+      "address": "pathur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed31c07b2d8f1c12",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.40582998,
+        "lon": 80.55621394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Chinakakani",
+      "address": "chinakakani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33117537e399e22d",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.8782892,
+        "lon": 80.46176259
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bapatla",
+      "habitation": "Marupudivaripalem",
+      "address": "Maruprolucaripalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca0d43c5f3463026",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.03629168,
+        "lon": 80.66001169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Kavuru",
+      "address": "Kavur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b28a451c1d2ad7a",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.19595764,
+        "lon": 80.52516249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Chebrole",
+      "habitation": "Chebrolu",
+      "address": "Chebrolu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/377eab4214306c3d",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.16345835,
+        "lon": 80.5855338
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tsundur",
+      "habitation": "Tsundur",
+      "address": "Tsundur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89f19d696fb9e2f2",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.37687106,
+        "lon": 80.50091897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakakani",
+      "habitation": "Koppuravur",
+      "address": "Koppuravuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e3ba455758c4eb8",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.97443465,
+        "lon": 80.50828022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bapatla",
+      "habitation": "Appikatla",
+      "address": "Appikatla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a20bb79155344c6f",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.16086751,
+        "lon": 80.68303729
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Amruthalur",
+      "habitation": "Mulpuru",
+      "address": "Mulpuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ace22426199f8d06",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.41293399,
+        "lon": 80.6482561
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Nuthakki",
+      "address": "Nutakki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5d87c9f5b5aad25",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.33236318,
+        "lon": 80.65915929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Emani",
+      "address": "emani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6f7796e15b608e6",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.35373523,
+        "lon": 80.48038231
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakakani",
+      "habitation": "Venigandla",
+      "address": "Venigandla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd9453884c6661c4",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.10383965,
+        "lon": 80.49758035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ponnur",
+      "habitation": "Mannava",
+      "address": "Mannava",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e85f2c7cdd94a00d",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.43261219,
+        "lon": 80.52749487
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Nidamarru",
+      "address": "Nidamarru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcfa13788010df43",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.33203937,
+        "lon": 80.48913119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakakani",
+      "habitation": "Pedakakani",
+      "address": "Pedakakani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79701825b7f2a670",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.278005222191,
+        "lon": 80.65110001646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tenali",
+      "habitation": "Kancharlapalem",
+      "address": "Kancharlapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b350c615af30b99",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.98273775,
+        "lon": 80.45876897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bapatla",
+      "habitation": "Jilelamudi",
+      "address": "Jilelamudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90da04f2ee67caeb",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.18396626,
+        "lon": 80.80041726
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kollur",
+      "habitation": "Kollur",
+      "address": "kollur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c31030575ce52177",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.15095407,
+        "lon": 80.81766839
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kollur",
+      "habitation": "Donepudi",
+      "address": "donepudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec6d1ba7fd1d68b4",
+      "name": "primary health centr",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.888091666667,
+        "lon": 80.83727
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Mollagunta",
+      "address": "mollagunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/000baf2661cf19f7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.88741281,
+        "lon": 80.80155248
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nizampatnam",
+      "habitation": "Kothapalem",
+      "address": "kothapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/077e373b1176aa34",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.22754106298,
+        "lon": 80.521411048248
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Amruthalur",
+      "habitation": "Amarthaluru",
+      "address": "Amarthaluru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1283dc76bf6db89d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.08084874,
+        "lon": 80.75673971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bhattiprolu",
+      "habitation": "Ilavaram",
+      "address": "ilavaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13dbd1dc38a421b8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.17730721,
+        "lon": 80.18177482
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nadendla",
+      "habitation": "Nadendla",
+      "address": "nadendla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18532980696c1642",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.188245904632,
+        "lon": 80.811675265431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kollur",
+      "habitation": "Avulavaripalem",
+      "address": "avulavaripalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28e1cbae4f24ff28",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.03627638,
+        "lon": 80.65996117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Kavuru",
+      "address": "kavuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/313beed8e35b3e74",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.00360686,
+        "lon": 80.69917117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nagaram",
+      "habitation": "Pudiwada",
+      "address": "pudiwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/366f706daee65bb8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.03294505,
+        "lon": 80.86920401
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Penumudi",
+      "address": "penumudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/559130224e93a918",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.211810200475,
+        "lon": 80.817737057805
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kollur",
+      "habitation": "Chintalanka",
+      "address": "chinthalanka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56fd2191466367ed",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.99139608,
+        "lon": 80.88168396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Chatragadda",
+      "address": "chatragadda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/575b02f8e08cdf3a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.24071276281,
+        "lon": 80.581004368141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tenali",
+      "habitation": "Sangamjagarlamudi",
+      "address": "s j mudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65d2134f715fa4bb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.91442999,
+        "lon": 80.7714244
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nizampatnam",
+      "habitation": "AdavulaDeevi",
+      "address": "adavuladeevi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a7ae10382909e52",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.03694123,
+        "lon": 80.76894474
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nagaram",
+      "habitation": "Dhulipudi",
+      "address": "dhulipudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f34a35c46bd1df9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.21093890164,
+        "lon": 80.597531720995
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tsundur",
+      "habitation": "Edlapalli",
+      "address": "edlapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84978b8807173985",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.377062699869,
+        "lon": 79.936640233794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nakarikallu",
+      "habitation": "Nakarikallu",
+      "address": "Nakirikallu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a90c05d5a5f1f11",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.06077307,
+        "lon": 80.6260154
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Amruthalur",
+      "habitation": "Inturu",
+      "address": "inturu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8efa5cd42d788b1c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.9052916,
+        "lon": 80.65384949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nizampatnam",
+      "habitation": "Gokarnamatam",
+      "address": "gokarnamatam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f5dd8e1d819ac25",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.178792397933,
+        "lon": 80.446930556383
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Vatticherukur",
+      "address": "vatticherukur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92df21a70bbece12",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.01940132,
+        "lon": 80.81372693
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "MADIGAPALLI",
+      "address": "madigapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94fcbad1e9caf0cd",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.95744271,
+        "lon": 80.87153417
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Singpalem",
+      "address": "singpalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4dfca975c074798",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.95800314,
+        "lon": 80.88706854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Visweswaram",
+      "address": "visweswaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a99f5b75b9f6f856",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.02525002,
+        "lon": 80.6376811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Rambotlavanipalem",
+      "address": "ramvotlavanipalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae68f2e4a05305c9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.01048891,
+        "lon": 80.67706544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Balusulapalem",
+      "address": "balusulapame",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b921dd5b37622429",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.29098352,
+        "lon": 80.64385858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tenali",
+      "habitation": "Nandivelugu",
+      "address": "Nandivelugu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be92a41da5e0fb2b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.00662462,
+        "lon": 80.87129341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Nalluru",
+      "address": "nalluru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cda10053192a7dca",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.039803333333,
+        "lon": 80.84029
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "Peteru",
+      "address": "peteru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfadd6e1b6eaacb2",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.79244175,
+        "lon": 80.84240365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Repalle",
+      "habitation": "LANKAVANIDIBBA",
+      "address": "lankavanidibba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d27bf2d15d8ae03d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.281611666667,
+        "lon": 80.117143333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Narasaraopeta",
+      "habitation": "Dondapadu",
+      "address": "dondapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9db623453e3c074",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.19559008,
+        "lon": 80.63817228
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tsundur",
+      "habitation": "Chinaparimi",
+      "address": "chinaparimi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7dbb6cbbd3ad493",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.96406308,
+        "lon": 80.74972506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nizampatnam",
+      "habitation": "Kuchinapudi",
+      "address": "kuchinapudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4a095ee3bbb5a79",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.89042414,
+        "lon": 80.74119896
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Nizampatnam",
+      "habitation": "Parisavaripalem",
+      "address": "parisavaripalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f719e288add4b53d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.05181188,
+        "lon": 80.68407247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Cherukupalle",
+      "habitation": "Gullapalli",
+      "address": "gullapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6994f2833447dae9",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.53936028,
+        "lon": 79.36241936
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Macherla",
+      "habitation": "Kottur",
+      "address": "Main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eae67493652e274a",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.317756268389,
+        "lon": 80.091426815368
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Muppalla",
+      "habitation": "Muppalla",
+      "address": "Muppalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54678c0bf2dfcef1",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.87785488,
+        "lon": 80.48877503
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bapatla",
+      "habitation": "Muthayapalem",
+      "address": "Muthayapalen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ea8af5a5dcc0d6e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.281647547148,
+        "lon": 80.213459758087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Nudurupadu",
+      "address": "Nudurupadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60c7d5d5c28f6e30",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.097068631635,
+        "lon": 80.850177933396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bhattiprolu",
+      "habitation": "Pesarlanka",
+      "address": "Pesarlanka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/664a8e720228e07b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.087461704834,
+        "lon": 80.828290828096
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bhattiprolu",
+      "habitation": "Pedapulivarru",
+      "address": "Pedapulivarru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e79706cfaa9e735",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.34386303,
+        "lon": 80.30589371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Medikonduru",
+      "habitation": "Medikondur",
+      "address": "Medikonduru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a5e46a79143f11c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.15763248,
+        "lon": 80.48356616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Mutlur",
+      "address": "Mutluru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c36a862dfcd643c0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.287051666666,
+        "lon": 80.371326666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Guntur",
+      "habitation": "Vengalayapalem",
+      "address": "VEngalayapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cdb9ef8dc60604c0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.116573927281,
+        "lon": 80.812145838087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Bhattiprolu",
+      "habitation": "Vellaturu",
+      "address": "Vellaturu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2affadeb89f6500",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.38886493,
+        "lon": 80.3207851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Medikonduru",
+      "habitation": "Mandapadu",
+      "address": "Mandapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c66113dc5e97f17",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.4066003,
+        "lon": 80.40338707
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Ponnekallu",
+      "address": "Ponnekallu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1db8ee684a5d8611",
+      "name": "primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.12799011,
+        "lon": 80.54102126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ponnur",
+      "habitation": "Munipalli",
+      "address": "Munipalle",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04be5f04fd9be53c",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.97011791,
+        "lon": 80.56511107
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Karlapalem",
+      "habitation": "Yazili",
+      "address": "yazili",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/beb26cd0da6f1c00",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.23777998,
+        "lon": 80.5253175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Chebrole",
+      "habitation": "Vejendla",
+      "address": "Vejendla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1bb25f8fbacdc02",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.24596359,
+        "lon": 80.53541763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Chebrole",
+      "habitation": "Suddapalli",
+      "address": "Suddapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da62e86e05f3c63d",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.36111421,
+        "lon": 80.53255124
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedakakani",
+      "habitation": "Nambur",
+      "address": "Nambur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dad14b4b33c66a78",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.22575342,
+        "lon": 80.5582736
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Chebrole",
+      "habitation": "Vadlamudi",
+      "address": "Vadlamudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b9f3a76381b2c2f",
+      "name": "Primary heath centar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.638016666667,
+        "lon": 79.566358333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Gurazala",
+      "habitation": "Gottimukkala",
+      "address": "Gottimukkala villege road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/676685bfd197077e",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.164016127586,
+        "lon": 79.983842968941
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Narasaraopeta",
+      "habitation": "Kakani",
+      "address": "kakani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08ef4cd6197d1811",
+      "name": "Primary sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.11247079,
+        "lon": 80.55773544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ponnur",
+      "habitation": "Dandamudi",
+      "address": "Dandamudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/632a097f5a060a81",
+      "name": "primary sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.34783608,
+        "lon": 80.60531043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Krkondur",
+      "address": "KR kondur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77e3c4264084f8fa",
+      "name": "primary sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.39005389,
+        "lon": 80.53923574
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Kaza",
+      "address": "kaza",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aec89704cfa387ca",
+      "name": "primary sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.38262489,
+        "lon": 80.66057962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Pedapalem",
+      "address": "pedapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de957245ca8ecf54",
+      "name": "primary sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.35321498,
+        "lon": 80.71656871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kollipara",
+      "habitation": "Vallabhapuram",
+      "address": "vallabhapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d8851db20f9a0fc",
+      "name": "primary Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.34505274,
+        "lon": 80.61763384
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Manchikalapudi",
+      "address": "Manchikalapudu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4eec2b68e09d775",
+      "name": "primary subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.43232167,
+        "lon": 80.53967704
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Mangalagiri",
+      "habitation": "Bethapudi",
+      "address": "Bethapudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18bb60f20e7070ca",
+      "name": "primary Subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.37869973,
+        "lon": 80.6131442
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Duggirala",
+      "habitation": "Chiluvur",
+      "address": "chiluvuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f50c3456f89fac66",
+      "name": "Primary subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.44681202,
+        "lon": 80.63242753
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Thadepalle",
+      "habitation": "Gundimeda",
+      "address": "Gundimeda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/806ab47c9a61eed5",
+      "name": "public health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.16649792,
+        "lon": 80.223663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Edlapadu",
+      "habitation": "Edlapadu",
+      "address": "EDLAPADU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4579571720f1639",
+      "name": "PUBLIC HEALTH SUB CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.151640415192,
+        "lon": 80.261569619179
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Edlapadu",
+      "habitation": "Karuchola",
+      "address": "Karuchola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5d874137aeaa091",
+      "name": "samagika arogya kendram",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.22869107,
+        "lon": 79.77317423
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Ipuru",
+      "habitation": "Ipuru",
+      "address": "ipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/756a019319e5e9f3",
+      "name": "sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.067359917797,
+        "lon": 79.584605377167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vinukonda",
+      "habitation": "Koppukonda",
+      "address": "Koppukonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e630083831a68dc2",
+      "name": "sub center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.05767095794,
+        "lon": 79.893716483314
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Savalyapuram",
+      "habitation": "Karumanchi",
+      "address": "Karumanchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82365aa0aa1aa77b",
+      "name": "Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.011813590303,
+        "lon": 79.608949357644
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vinukonda",
+      "habitation": "Andugulapadu",
+      "address": "Andugulapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f23e8e8856a82c9d",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.3721852,
+        "lon": 80.35695535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Bandarupalli",
+      "address": "bandarupalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19ded032c3dc95ba",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.085619966009,
+        "lon": 80.39772805188
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Pusuluru",
+      "address": "Pusuluru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22df866bfcdff6ae",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.132699194909,
+        "lon": 80.354512593565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Ravipadu",
+      "address": "Ravipadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/260075963dcafb08",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.026016012765,
+        "lon": 80.390492007136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Kondapaturu",
+      "address": "Kondapaturu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3274df786684a9d1",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.068824194371,
+        "lon": 80.451925238594
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Garikapadu",
+      "address": "Garikapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/431211b355946019",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.063121756191,
+        "lon": 80.285303631236
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Palaparru",
+      "address": "Palaparru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4edde63dd34c0f1a",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.088380264223,
+        "lon": 80.366413242331
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Katrapadu",
+      "address": "Katrapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/631ddda103a0bb14",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.121471961401,
+        "lon": 80.285477782105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Kopparru",
+      "address": "Kopparru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74db3cc3963592f3",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.075073333333,
+        "lon": 80.240016666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Uppalapadu",
+      "address": "Uppalapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7aa4e435e4c0089a",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.088177145169,
+        "lon": 80.266451027349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Annavaram",
+      "address": "Annavaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0987beef1ce8bf49",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.52986265,
+        "lon": 80.42238791
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Thullur",
+      "habitation": "Vaddamanu",
+      "address": "Vaddamanu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d6b553fa3109434",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.41829634,
+        "lon": 80.35281553
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Ravela",
+      "address": "Ravela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28ef439bf9bb0eb9",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.00357921,
+        "lon": 80.44106737
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Returu",
+      "address": "Returu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b255cfef4a03181",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.239126068539,
+        "lon": 80.427257129922
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Vinjanampadu",
+      "address": "Vinjanampadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c66a3aedec923cc",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.282215253449,
+        "lon": 80.213453136384
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Nudurupadu",
+      "address": "Nudurupadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ceaf64f4e863cf3",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.3334727,
+        "lon": 80.35193654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Medikonduru",
+      "habitation": "Perecherla",
+      "address": "Perecherla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33e58876c632adf0",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.192648886837,
+        "lon": 80.425932409823
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Katrapadu",
+      "address": "Katrapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37c30d94129c775b",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.235240982501,
+        "lon": 80.453812272501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Ananthavarappadu",
+      "address": "Ananthavarapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c45413b703bf2ce",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.29773011431,
+        "lon": 80.301028015092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Ameenabad",
+      "address": "Ameenabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3eabbc31a3f3a6a7",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.157748333333,
+        "lon": 80.363065
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Mallayapalem",
+      "address": "Mallayapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/427ac6a11153faba",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.26806023065,
+        "lon": 80.172700742259
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Merikapudi",
+      "address": "Merikapudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d8483ae589d4064",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.166949773831,
+        "lon": 80.299750538391
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Gottipadu",
+      "address": "Gottipadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e4dd4f4527d5b83",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.065927157178,
+        "lon": 80.359618859365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Kommuru",
+      "address": "Kommuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a9299860a684ced",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.288685412146,
+        "lon": 80.257668346166
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Phirangipuram",
+      "address": "Phirangipuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71ead6c2b38960ef",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.264701141044,
+        "lon": 80.349839022383
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Guntur",
+      "habitation": "Obulnaidupalem",
+      "address": "Obulanaidupalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/767936da75419c24",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.35754704,
+        "lon": 80.32802646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Medikonduru",
+      "habitation": "Visadala",
+      "address": "Visadala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/861c44a87b43b08e",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.24490589369,
+        "lon": 80.385962678119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Kornepadu",
+      "address": "Kornepadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88eb326e7d56fd11",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.024974351748,
+        "lon": 80.482160942628
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "BODIPALEM",
+      "address": "Bodipalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b0c1f34f943d7ce",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.180752807709,
+        "lon": 80.445817225875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Vatticherukur",
+      "address": "Vatticherukuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/941a9e4b12b02859",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.47279624,
+        "lon": 80.4025915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Mothadaka",
+      "address": "Mothadaka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7eb448e86d8d085",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.01832833,
+        "lon": 80.42931696
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Appapuram",
+      "address": "Appapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acf56b7d353c88ad",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.2025796616,
+        "lon": 80.391736803352
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Garlapadu",
+      "address": "Garapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aeda1e70aafe30e2",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.43554211,
+        "lon": 80.36135348
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Bejathapuram",
+      "address": "Bejatpuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af3f71cbdbf765b0",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.116229430772,
+        "lon": 80.450254976749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Kondabalavaripalem",
+      "address": "KB Palem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b02cbafff913eb08",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.182223333333,
+        "lon": 80.333869999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Prathipadu",
+      "address": "Prathipadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1939adfe48f8930",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.375356218777,
+        "lon": 80.459521254524
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Guntur",
+      "habitation": "Jonnalagadda",
+      "address": "Jonnalagadda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3a1b88141559e1c",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.113684999999,
+        "lon": 80.421961666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Kakumanu",
+      "habitation": "Valluru",
+      "address": "Valluru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7125fd62c0dd302",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.430581666667,
+        "lon": 80.440891666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Badepuram",
+      "address": "Badepuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8cb060946e24bf1",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.37671997,
+        "lon": 80.39540296
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Damarapalli",
+      "address": "Damarapalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb43bdc4c6eb639f",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.132058694124,
+        "lon": 80.386623971536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Vangipuram",
+      "address": "Vangipuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc19b0746fbd11e7",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.32624137,
+        "lon": 80.30592371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Medikonduru",
+      "habitation": "Turakapalem",
+      "address": "Turakapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc360c95ddc22a3c",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.287381062284,
+        "lon": 80.255029974505
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Repudi",
+      "address": "Repudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c537be9bd8b82830",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.205485635437,
+        "lon": 80.312872482463
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Nadimpalem",
+      "address": "Nadimpalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d01580c9892613af",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.139313333333,
+        "lon": 80.327183333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Pedanandipadu",
+      "habitation": "Abpalem",
+      "address": "Abbinenigunta palem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d51b99ca3ea03b78",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.350981937721,
+        "lon": 80.231215730309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Takkellapadu",
+      "address": "Takkellapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9d16139d51752d8",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.31718891,
+        "lon": 80.23267201
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Phirangipuram",
+      "habitation": "Tyallur113",
+      "address": "Tyalluru 113",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/deab93e0d1ba3cd9",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.162203333333,
+        "lon": 80.398788333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Vatticherukuru",
+      "habitation": "Pallapadu",
+      "address": "Pallapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfe42cb9eca9e6ca",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.46254503,
+        "lon": 80.45393652
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Thullur",
+      "habitation": "Pedaparimi",
+      "address": "Pedaparimi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2354be7aa5d3b44",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.417938333333,
+        "lon": 80.448016666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Tadikonda",
+      "habitation": "Tadikonda",
+      "address": "Tadikonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e441e74664a02c84",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.38900242,
+        "lon": 80.32098596
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Medikonduru",
+      "habitation": "Mandapadu",
+      "address": "Mandapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e775212fdff505d9",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.22933,
+        "lon": 80.331115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Prathipadu",
+      "habitation": "Yanamadala",
+      "address": "Yenamadala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f204482d4920f091",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.275513586588,
+        "lon": 80.41666701436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Guntur",
+      "habitation": "Lalpuram",
+      "address": "Lalpuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/601403bc0e9366cf",
+      "name": "Sub CEntre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.42740536,
+        "lon": 80.32232502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Medikonduru",
+      "habitation": "Varagani",
+      "address": "Varagani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2bfd1f30d140d05",
+      "name": "veterinary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.06475952,
+        "lon": 80.22754574
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Andhra Pradesh",
+      "reportedDistrict": "Guntur",
+      "block": "Chilakaluripet",
+      "habitation": "Nagabhairavavaripalem",
+      "address": "nagabhairavavaripalemm",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

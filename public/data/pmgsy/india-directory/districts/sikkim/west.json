@@ -1,0 +1,166 @@
+{
+  "state": "Sikkim",
+  "district": "West",
+  "records": [
+    {
+      "id": "pmgsy/30fea24254b48d85",
+      "name": "ayush hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.28983514,
+        "lon": 88.24545473
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Gyalshing",
+      "habitation": "KYONGSHA",
+      "address": "kyongsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ef2520742ac1d21",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.27826846,
+        "lon": 88.2721548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Gyalshing",
+      "habitation": "L Omchung",
+      "address": "Legship",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/914df1a740baa5d7",
+      "name": "District Hospital Gyalshing",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.29095674,
+        "lon": 88.25685996
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Gyalshing",
+      "habitation": "Gyalshing",
+      "address": "gyalshing",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54cbcce9d5714184",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.31310303,
+        "lon": 88.16093119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Gyalshing",
+      "habitation": "Nambu",
+      "address": "nambu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1853b5d39fb6b64",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.326705823652,
+        "lon": 88.286134907976
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Gyalshing",
+      "habitation": "U Lasso",
+      "address": "tashiding",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/deb1bb92cc2fdddc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.1738121,
+        "lon": 88.20224157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Soreng",
+      "habitation": "Soreng Daragaon",
+      "address": "Soreng",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f267847eeb52761e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.23920204,
+        "lon": 88.2687556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Soreng",
+      "habitation": "Upper Rinchenpong",
+      "address": "Rinchenpong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36a8cb835106de1b",
+      "name": "Yuksom PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.370652602986,
+        "lon": 88.225119011477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "West Sikkim",
+      "block": "Gyalshing",
+      "habitation": "Yoksum",
+      "address": "yuksom",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

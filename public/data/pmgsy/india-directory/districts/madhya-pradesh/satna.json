@@ -1,0 +1,1246 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Satna",
+  "records": [
+    {
+      "id": "pmgsy/b0c32ac5d7aded2c",
+      "name": "Aruvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.661864999999,
+        "lon": 80.440293333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Shivrajpur",
+      "address": "shivrajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a6c52c2cf30fec8",
+      "name": "aushdhalaya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.38033725,
+        "lon": 81.22680764
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Kotar",
+      "address": "kotar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d87e4d8a84535456",
+      "name": "Ayurveda ausdhalaya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.80654662,
+        "lon": 80.88935416
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Naugawan",
+      "address": "nayagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8daa06469167625",
+      "name": "Ayurveda aussadhalaya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.87983713,
+        "lon": 81.08476414
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Pratappur",
+      "address": "pratappur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8121559ec988d358",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.503186666666,
+        "lon": 80.50322
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Jaso",
+      "address": "jaso",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a42a3817c5696322",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.176251888275,
+        "lon": 80.972988009453
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Ram Nagar",
+      "habitation": "Sulkhama",
+      "address": "sulkhama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81825a4f7bfd4392",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.57135697,
+        "lon": 80.77150743
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Sohawal (Satna)",
+      "habitation": "Sohawal",
+      "address": "Sohawal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e563c35fc18fa217",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.10365673,
+        "lon": 80.57875596
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Maihar",
+      "habitation": "Amadara",
+      "address": "amadara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6474dd99c85f2acb",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.916393,
+        "lon": 80.80412611
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Majhagawan",
+      "address": "majhgawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4624a515f6ef07f",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43532498,
+        "lon": 81.05627345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Tyondhari",
+      "address": "teondhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22375bcd79a35160",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.34598113,
+        "lon": 81.10328369
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Kathaha",
+      "address": "katha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/516da37ae3fd7ce3",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.40552528,
+        "lon": 81.24758476
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Mukundpur",
+      "address": "mukundpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/448e3208b155bf61",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.65812105,
+        "lon": 80.93261562
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Sohawal (Satna)",
+      "habitation": "Kuwan",
+      "address": "kuwan village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74db0e10b21161bf",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.5602106,
+        "lon": 80.91172918
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Sohawal (Satna)",
+      "habitation": "Madhav Garh",
+      "address": "madhavgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8485ac9841f30b72",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.65858032,
+        "lon": 80.69450038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Sohawal (Satna)",
+      "habitation": "Raigaon",
+      "address": "raigaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4bc137350b6b92d",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.50346946,
+        "lon": 81.0996182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Lami Karahi",
+      "address": "lami jarhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3a86f27747cdbd0",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.82849982,
+        "lon": 80.93370417
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Pagar khurd",
+      "address": "pagar khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a64376363872445",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.83033646,
+        "lon": 81.02304422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Berahna",
+      "address": "berahna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e101c38f8d0a587",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.51940886455,
+        "lon": 80.702075538682
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Uchehra",
+      "habitation": "Kulgarhi",
+      "address": "Kulgarhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3592d7402e080be1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.36783701,
+        "lon": 81.07834929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Dhaurahara",
+      "address": "dhauraha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58aa395424301d62",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.79331598,
+        "lon": 80.86388312
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Khutaha",
+      "address": "khutha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5df134e81e278485",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.88517383,
+        "lon": 80.95838558
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Karigohi",
+      "address": "karigohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/837af46bc8c12683",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.510164363309,
+        "lon": 80.780590390786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Uchehra",
+      "habitation": "Pataura",
+      "address": "pataura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29e8d48c11e10645",
+      "name": "praimari health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.16797513,
+        "lon": 80.92290083
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Maihar",
+      "habitation": "Bara khurd",
+      "address": "bara khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38f1e9b1591b4364",
+      "name": "praimary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.1447618,
+        "lon": 80.62249686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Maihar",
+      "habitation": "Ghunwara",
+      "address": "Ghunwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58aeb15500fc2c08",
+      "name": "praimary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.09254151,
+        "lon": 80.84577207
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Maihar",
+      "habitation": "Latagaon",
+      "address": "latagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c0d3d5fb0e0848d",
+      "name": "praimary helthcenter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.25271333,
+        "lon": 80.95155756
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Maihar",
+      "habitation": "Jariyari",
+      "address": "jariyari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d591f0de5c4c978",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.29186935,
+        "lon": 81.05254249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Bhishampur",
+      "address": "bhisampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12b030a588a7762a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.49849089,
+        "lon": 80.9983043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Rampur Baghelan",
+      "habitation": "Selahna",
+      "address": "selahna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13974809d27adf08",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.224381446838,
+        "lon": 81.340230703353
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Ram Nagar",
+      "habitation": "Budhabaur",
+      "address": "as per GPS location",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/543f4c7aea24da65",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44911184,
+        "lon": 81.21601276
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Ram Nagar",
+      "habitation": "Jhinna",
+      "address": "jhinna distt satna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a9b0b2111b20e8c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.17357537,
+        "lon": 81.00831223
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Ram Nagar",
+      "habitation": "Badwar",
+      "address": "Badwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76f1dd97348a2be7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.75248654,
+        "lon": 80.93985634
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Rampur Baghelan",
+      "habitation": "Choond khurd",
+      "address": "Choond khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90418045df8666de",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.55690616,
+        "lon": 80.97522871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Rampur Baghelan",
+      "habitation": "Sajjanpur",
+      "address": "sajjanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92cc54155da9f82a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48823191,
+        "lon": 81.137491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Baheliya Bhath",
+      "address": "baheliya bhatt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/955405e4d9c4db57",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.3799689,
+        "lon": 81.09691517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Majhgaon",
+      "address": "majhgawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97a35da1ae43780e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.34517538,
+        "lon": 81.02568726
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Raikwar",
+      "address": "padha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b96cf3d0bbdfc110",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.36264662,
+        "lon": 81.18550875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Tala",
+      "address": "tala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd8352483a9d2b16",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.49590481,
+        "lon": 80.97439712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Rampur Baghelan",
+      "habitation": "Guduhuru",
+      "address": "guduhuru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dcc32e8a227159e3",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.24182256,
+        "lon": 81.26762894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Ram Nagar",
+      "habitation": "Maryadpur",
+      "address": "maryadpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4180fba08f50d70",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.63793049,
+        "lon": 81.1156163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Rampur Baghelan",
+      "habitation": "Chhibaura",
+      "address": "chhibaura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7060f90fdf3c227",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.6329896,
+        "lon": 81.02653625
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Rampur Baghelan",
+      "habitation": "Goraiya",
+      "address": "Goraiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f775e225b7b631a7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.17638377,
+        "lon": 80.97272281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Ram Nagar",
+      "habitation": "Sulkhama",
+      "address": "sulkhama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffc14a035c6624b0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.03867203,
+        "lon": 80.63248581
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Baraundha",
+      "address": "baroundha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce22718de9a5baf0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42015973851,
+        "lon": 80.906546758487
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Uchehra",
+      "habitation": "Babupur",
+      "address": "babupur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6e6df7f35e0d9c0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.78015829,
+        "lon": 81.05162351
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Rimari",
+      "address": "rimari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fba979bd9cc27371",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.03876548,
+        "lon": 80.45688883
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Maihar",
+      "habitation": "Sabhaganj",
+      "address": "sbhaganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be360014ae82de45",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.354370184137,
+        "lon": 80.609306644676
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Uchehra",
+      "habitation": "Parasmaniya",
+      "address": "Parasmaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ef2a3e8a6719856",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.47547699,
+        "lon": 80.5621058
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Chunaha",
+      "address": "Chunaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f05850b5cb1d4c4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45356915,
+        "lon": 80.48318482
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Amkui",
+      "address": "Amkui",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34a272e6b0aa8a0f",
+      "name": "primary medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.57028,
+        "lon": 80.731355
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Sitpura",
+      "address": "sitpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/496d85d7cb80d1b1",
+      "name": "primary medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.680931666666,
+        "lon": 80.515464999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Pangara",
+      "address": "pangara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58fb199278be102e",
+      "name": "primary medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.725534999999,
+        "lon": 80.471525
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Durgapur",
+      "address": "durgapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73d31b16ebf2d515",
+      "name": "primary medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.697591666666,
+        "lon": 80.581605
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Singhpur",
+      "address": "singgpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8a7e8e52e541c9f",
+      "name": "primary medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.683105,
+        "lon": 80.536544999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Raund",
+      "address": "raund",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5f45131ca5dddef",
+      "name": "primary medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.503155,
+        "lon": 80.503201666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Jaso",
+      "address": "jaso",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1da7c5eb7b06b273",
+      "name": "primary medical centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.63351,
+        "lon": 80.576011666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Akauna Sathiya",
+      "address": "akauna sathiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2517ff0440dea35a",
+      "name": "shri swami sacchidanad chikitsalaya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.88512127,
+        "lon": 81.0419479
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Birpur",
+      "address": "amua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13ca580c1c7375fc",
+      "name": "sub medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.661839999999,
+        "lon": 80.493923333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Nagod",
+      "habitation": "Bhajikhera",
+      "address": "bhajikhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55477bd14d0bf624",
+      "name": "up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.75855452,
+        "lon": 80.97999902
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Domhai",
+      "address": "domhai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1579726dfc5e4a7",
+      "name": "up swasth Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.46487514,
+        "lon": 81.15891024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Amarpatan",
+      "habitation": "Pagra",
+      "address": "pagra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c4981321970deeb",
+      "name": "Vitnary Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.8844996,
+        "lon": 80.957524
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Satna",
+      "block": "Chitrakut (Majhgawan)",
+      "habitation": "Karigohi",
+      "address": "karigohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

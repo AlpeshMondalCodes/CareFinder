@@ -1,0 +1,886 @@
+{
+  "state": "Chhattisgarh",
+  "district": "Dakshin Bastar Dantewada",
+  "records": [
+    {
+      "id": "pmgsy/58ae231fa6c4da40",
+      "name": "beded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 18.973855,
+        "lon": 81.406718333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Geedam",
+      "habitation": "Geedam",
+      "address": "geedam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/319ad12a74df7bcf",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 18.15714857,
+        "lon": 81.50219294
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Konta",
+      "habitation": "Dornapal",
+      "address": "Dornapal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4c9259c55f9c7af",
+      "name": "CHC Katekalyan",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 18.80158,
+        "lon": 81.637926666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Katekalyan",
+      "habitation": "Katekalyan",
+      "address": "Katekalyan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8724bc11f62035ac",
+      "name": "Community health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 18.52646028,
+        "lon": 81.75023208
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Chhindgarh",
+      "habitation": "Chhindgarh",
+      "address": "Chhindgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0abc0061a5addef0",
+      "name": "district hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 18.89355871,
+        "lon": 81.35129273
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Dantewada",
+      "habitation": "Dantewada",
+      "address": "dantewada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28e7400fe4d41d29",
+      "name": "District Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 18.38804243,
+        "lon": 81.68125654
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Sukma",
+      "habitation": "Sukma",
+      "address": "Sukma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b3edf56d959389d",
+      "name": "Health and Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.032621486112,
+        "lon": 81.334213167429
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Geedam",
+      "habitation": "Kasoli",
+      "address": "Village Kasoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf05360fc25439cd",
+      "name": "nmdc hospital kirandul",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.6343114,
+        "lon": 81.2540141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Kirandul",
+      "address": "kirandul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42b146398c41486f",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.76144434,
+        "lon": 81.37142303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Dantewada",
+      "habitation": "Ganjenar",
+      "address": "ganjenar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6421da556697c217",
+      "name": "p h c",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.70576831,
+        "lon": 81.38864784
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Syamgiri",
+      "address": "syamgiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e09a59305ac6b56a",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.288171416667,
+        "lon": 81.55143485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Sukma",
+      "habitation": "Kerlapal",
+      "address": "kerlapal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54bdf26a66b8fe97",
+      "name": "p h c aranpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.50397869,
+        "lon": 81.30176279
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Aranpur",
+      "address": "aranpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c77ecdd5dab27edf",
+      "name": "p h c bacheli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.703926750807,
+        "lon": 81.256076433009
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Dantewada",
+      "habitation": "Bade Bacheli",
+      "address": "bade bacheli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36c5450c84f7b315",
+      "name": "p h c kirandul",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.643278479576,
+        "lon": 81.255784034729
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Kirandul",
+      "address": "kirandul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08e418da3b8f55c6",
+      "name": "p h c madenda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.53257174,
+        "lon": 81.32906428
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Madenda",
+      "address": "madenda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6be8e9131f5e3715",
+      "name": "p h c palnar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.70140701,
+        "lon": 81.24873084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Palnar",
+      "address": "palnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0730a97b168a2f82",
+      "name": "p h c potali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.5543646,
+        "lon": 81.34977182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Potali",
+      "address": "potali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22165420975a010d",
+      "name": "p h c sameli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.639121055603,
+        "lon": 81.480579972267
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Sameli",
+      "address": "sameli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5312345a07912632",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.137551666667,
+        "lon": 81.387858333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Geedam",
+      "habitation": "Barsoor",
+      "address": "barsoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/734f157c0344b6de",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.97644,
+        "lon": 81.411508333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Geedam",
+      "habitation": "Jawanga",
+      "address": "jawanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d4b5b99e605eeb6",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.72296005,
+        "lon": 81.42004776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Kuakonda",
+      "address": "koakonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16e0df158c25958a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.886176666667,
+        "lon": 81.453165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Dantewada",
+      "habitation": "Pondum",
+      "address": "Pondum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43065a633bdd1904",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.704221666666,
+        "lon": 81.502126666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Katekalyan",
+      "habitation": "Badegudra",
+      "address": "Badegudra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45209761d61fb79f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.70332,
+        "lon": 81.445331666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Mailawada",
+      "address": "Mailawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68329b76cf5dbdab",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.870113333333,
+        "lon": 81.542151666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Dantewada",
+      "habitation": "Metapal",
+      "address": "metapal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eadfe56c75b0a412",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.895495,
+        "lon": 81.348228333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Katekalyan",
+      "habitation": "Jangampal",
+      "address": "jangampal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e74986b1df8d266b",
+      "name": "PHC bhusaras",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.616741666666,
+        "lon": 81.524036666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Katekalyan",
+      "habitation": "Bhusaras",
+      "address": "bhusaras",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc92fb605076088f",
+      "name": "phc kadampal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.66834391,
+        "lon": 81.28559855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Kadampal",
+      "address": "naya para kadampal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/874a94138ac40383",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.766495,
+        "lon": 81.521211666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Katekalyan",
+      "habitation": "Surnar",
+      "address": "surnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51f4d773829c48e6",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.750276666667,
+        "lon": 81.633668333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Katekalyan",
+      "habitation": "Gudse",
+      "address": "Gudse",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8aefef3ab3652557",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.01178826578,
+        "lon": 81.24133547768
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Geedam",
+      "habitation": "Badetumnar",
+      "address": "Village Bade Tumnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a9909ea2314c305",
+      "name": "primary health center kukanar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.63123244,
+        "lon": 81.7297481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Bastar",
+      "block": "Darbha",
+      "habitation": "Homaras",
+      "address": "homaras",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84f99b024f7aab29",
+      "name": "Primary health center sautnar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.70036797,
+        "lon": 81.88373301
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Bastar",
+      "block": "Darbha",
+      "habitation": "Kachirras",
+      "address": "sautnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14ff0d636378a973",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.64720053,
+        "lon": 81.8856144
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Chhindgarh",
+      "habitation": "pushpal",
+      "address": "Puspal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fb77fc12a032331",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.28805082,
+        "lon": 81.55186663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Sukma",
+      "habitation": "Kerlapal",
+      "address": "Kerlapal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47b79f6bfd6f1aba",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.4884706,
+        "lon": 81.54345343
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Sukma",
+      "habitation": "Gadiras",
+      "address": "Gadiras",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/781d6e8404a97ddb",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.727312088012,
+        "lon": 81.809429526329
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Chhindgarh",
+      "habitation": "Tongpal",
+      "address": "Tongpal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6161f1d75573b36",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.49173538,
+        "lon": 81.78783798
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Sukma",
+      "habitation": "Kotra",
+      "address": "kotra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da6521076e4bb20e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.0675452305,
+        "lon": 81.310483664274
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Geedam",
+      "habitation": "Chhindnar",
+      "address": "Village Chhindnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/765197d8ea5c4717",
+      "name": "Primary Helth Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.939510539101,
+        "lon": 81.264344982848
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Geedam",
+      "habitation": "Pharaspal",
+      "address": "Pharaspal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c0b278c02f3046e",
+      "name": "Primary Helth Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.891568932193,
+        "lon": 81.459315682115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Dantewada",
+      "habitation": "Pondum",
+      "address": "Pondum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6efecd2f2c9b7aa6",
+      "name": "Primary Helth Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.869842314543,
+        "lon": 81.542351480708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Dantewada",
+      "habitation": "Metapal",
+      "address": "Metapal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/862cb8d66c6bb776",
+      "name": "Primary Helth Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.596783766666,
+        "lon": 81.537639016666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Sukma",
+      "block": "Sukma",
+      "habitation": "Chingavaram",
+      "address": "Chingawaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b878d34ca9ebca7",
+      "name": "shc hiroli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 18.59932752,
+        "lon": 81.28141228
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Dantewada",
+      "block": "Kuakonda",
+      "habitation": "Hiroli",
+      "address": "hiroli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

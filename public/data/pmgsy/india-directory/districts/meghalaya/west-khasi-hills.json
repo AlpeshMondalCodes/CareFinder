@@ -1,0 +1,406 @@
+{
+  "state": "Meghalaya",
+  "district": "West Khasi Hills",
+  "records": [
+    {
+      "id": "pmgsy/e2b3440771778184",
+      "name": "Camino Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.43741367,
+        "lon": 91.07772687
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Nongstoin",
+      "habitation": "Maweit",
+      "address": "Maweit",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4955c4a302eeddb2",
+      "name": "COMMUNITY HEALTH CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.36557021,
+        "lon": 91.45786247
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mawkyrwat",
+      "habitation": "Mawkyrwat",
+      "address": "MAWKYRWAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62946669cfd8c8cf",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.5855,
+        "lon": 91.493888333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mawthadraishan",
+      "habitation": "Myriaw",
+      "address": "Myriaw",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab3c52ad178e2d2d",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.523251666667,
+        "lon": 91.428876666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mawthadraishan",
+      "habitation": "Nongkasen",
+      "address": "Nongkasen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f822fd9fe38ddada",
+      "name": "Holy Cross Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.56075951,
+        "lon": 91.63074726
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Mairang",
+      "address": "Mairang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61e4976cf62e89b2",
+      "name": "Khonjoy PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.21845052,
+        "lon": 91.05686431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Ranikor",
+      "habitation": "Khonjoy A",
+      "address": "khonjoy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfe436fe2f03ee93",
+      "name": "Madan Maroid PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.63837147,
+        "lon": 91.62724338
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Madan Maroid",
+      "address": "Madan Maroid",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/253c1ab7d716ed24",
+      "name": "Mairang CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.56342879,
+        "lon": 91.64109839
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Mairang",
+      "address": "Mairang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cd81fb538669df3",
+      "name": "Mairang CHC Mairang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.56342879,
+        "lon": 91.64109839
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Mairang",
+      "address": "Mairang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef3fdd1ec8819bcf",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.43697555,
+        "lon": 91.06475698
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Nongstoin",
+      "habitation": "Mawrynniaw",
+      "address": "Mawrynniaw",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f0eb25865f89c07",
+      "name": "Nongum Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.60181988,
+        "lon": 91.52812634
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Nongum",
+      "address": "Nongum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d379000305673c19",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.69362266,
+        "lon": 91.17966713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mawshynrut",
+      "habitation": "Nonglang",
+      "address": "nonglang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/176b8db56aa0de1b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.64854169,
+        "lon": 91.32636948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Nongstoin",
+      "habitation": "Rambrai",
+      "address": "Rambrai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4539a5077c7bb112",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.6311,
+        "lon": 91.56533
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Wahrit",
+      "address": "wahrit",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a2066bac472b123",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.607821666667,
+        "lon": 91.660023333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Mawlieh",
+      "address": "mawlieh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6377bdaf7ac6915",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.75118468,
+        "lon": 91.66631776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mairang",
+      "habitation": "Dongki-ingding",
+      "address": "Dongki Ingding",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3df23d2fe4ca85e9",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.4807384,
+        "lon": 91.4760638
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mawthadraishan",
+      "habitation": "Pathew",
+      "address": "PATHEW, PARIONG",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e03aecdc69472367",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.48078549,
+        "lon": 91.47606901
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mawthadraishan",
+      "habitation": "Pariong",
+      "address": "PARIONG",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc673f13c02a1499",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.5180778,
+        "lon": 91.54509221
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Mawthadraishan",
+      "habitation": "Kynshi Mawteijrong",
+      "address": "KYNSHI MAWTEIJRONG",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e03d4370fe469aef",
+      "name": "Ranikor Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.22205139,
+        "lon": 91.24725234
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Khasi Hills",
+      "block": "Ranikor",
+      "habitation": "Ranikor",
+      "address": "Ranikor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

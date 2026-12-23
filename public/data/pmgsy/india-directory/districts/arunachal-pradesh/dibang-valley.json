@@ -1,0 +1,66 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "Dibang Valley",
+  "records": [
+    {
+      "id": "pmgsy/5de2d5952fd1e26c",
+      "name": "20 Bedded Hospital at Alinye",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.83519127965,
+        "lon": 95.962394652888
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Dibang Valley",
+      "block": "Anini Mipi",
+      "habitation": "Alinye",
+      "address": "Anini Dibang Valley District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7bdcc311c709dd11",
+      "name": "20 Bedded Male and Female Ward Hospital at Endolin",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.514740811661,
+        "lon": 95.821428140625
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Dibang Valley",
+      "block": "Anelieh Arzoo",
+      "habitation": "Endolin",
+      "address": "Anini Dibang Valley",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/666ee926c527f0c3",
+      "name": "District Hospital at Anini",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.796453333333,
+        "lon": 95.91037
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Dibang Valley",
+      "block": "Anini Mipi",
+      "habitation": "Anini HQ",
+      "address": "Anini Dibang Valley Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

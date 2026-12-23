@@ -1,0 +1,266 @@
+{
+  "state": "Nagaland",
+  "district": "Dimapur",
+  "records": [
+    {
+      "id": "pmgsy/35eabffb6d32a81d",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.762498333333,
+        "lon": 93.884711666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Medziphema village",
+      "address": "Medziphema",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c91820dfa010f4e",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.784423333333,
+        "lon": 93.624708333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Dhansaripar",
+      "habitation": "Dhansiripar",
+      "address": "Dhansiripar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a92a8e071321d0c0",
+      "name": "CIHSR Referral Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.86452,
+        "lon": 93.779911666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Diphupar",
+      "address": "Diphupar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bdb5b76b582e9eff",
+      "name": "Dimapur hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.905974999999,
+        "lon": 93.750485
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Purana Bazar",
+      "address": "Purana bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62c82a161d13a826",
+      "name": "HK HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.805805,
+        "lon": 93.782043333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Chumukedima Village",
+      "address": "chumukedima",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b950d5bb16733d3",
+      "name": "Olive hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.886986666666,
+        "lon": 93.756961666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Darogapathar",
+      "address": "Darogapathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85dc2c539fb9da7c",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.775566666666,
+        "lon": 93.920038333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Pherima",
+      "address": "Pherima",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c0e2089b19ff6df",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.714931666666,
+        "lon": 93.787615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Ruzaphema",
+      "address": "Ruzaphiema",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70f1b77de4c63627",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.843,
+        "lon": 93.718075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Dhansaripar",
+      "habitation": "Singrijan",
+      "address": "Sinrijan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f4b7575ff341b12",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.705028333333,
+        "lon": 93.87586
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Zhuikhu",
+      "address": "Zhuikhu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edbb3bddf4b00417",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.749905,
+        "lon": 93.961058333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Piphema Old",
+      "address": "Piphema old",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42d67ad436e0be2d",
+      "name": "Yepthomi Hospital and Health care Clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.876975,
+        "lon": 93.738263333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Thilixu",
+      "address": "Thilixu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1becb73bb42b37f0",
+      "name": "zion hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.915533333333,
+        "lon": 93.748513333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Dimapur",
+      "block": "Medziphema",
+      "habitation": "Purana Bazar",
+      "address": "Purana bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

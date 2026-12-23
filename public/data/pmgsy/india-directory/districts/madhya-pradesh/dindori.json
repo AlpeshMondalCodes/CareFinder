@@ -1,0 +1,2826 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Dindori",
+  "records": [
+    {
+      "id": "pmgsy/9f685b0a2866a871",
+      "name": "ayurved hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.022579937241,
+        "lon": 81.002492308616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Shahpur mal",
+      "address": "shahpur mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36774991c4e19c75",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.937336666666,
+        "lon": 80.654248333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Mehadwani",
+      "address": "mahadwani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2f3bffff366446a",
+      "name": "beded hosipatel",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.67325061,
+        "lon": 81.34884999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Bajag mal",
+      "address": "bajag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3fd0038ff37fef1",
+      "name": "beded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.81827389,
+        "lon": 81.32737296
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Gadasarai mal",
+      "address": "gadasarari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/149a9ed7ee0023b8",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.786370471589,
+        "lon": 80.969373998271
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Amgaon Ryt",
+      "address": "amarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab2df4256c1bae61",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.69342579,
+        "lon": 81.43269112
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Sailwar Mal",
+      "address": "sailwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7144d7f10df16ed",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.075193333333,
+        "lon": 80.90443
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Vikrampur Ryt",
+      "address": "Vikrampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38d287d51e8f28ac",
+      "name": "comunitty health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.67304657,
+        "lon": 81.3487965
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Bajag mal",
+      "address": "bajag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4686c2c44850b4ef",
+      "name": "cristhan primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.00696813967,
+        "lon": 81.060676798224
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Dullopur mal",
+      "address": "dullopurmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01d17d150b2ba275",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.61511228,
+        "lon": 81.36104551
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Tarach",
+      "address": "tarach",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04828459396006aa",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.85567735,
+        "lon": 81.22795311
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Bijhori mal",
+      "address": "bijhori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c54e6360ea74877",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.81801513,
+        "lon": 81.32742328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Gadasarai mal",
+      "address": "gadasarai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/258b22b1dbf5133c",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.85445705,
+        "lon": 81.33081878
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Majhiyakhar mal",
+      "address": "majhiyakhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26fc4480ab727109",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.86693596,
+        "lon": 81.21685577
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Khargahna mal",
+      "address": "kharghna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f540086d25d7162",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.73258264,
+        "lon": 81.51571297
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Ratna Ryt",
+      "address": "goose ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/400bf886bc8e04e7",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.77043391,
+        "lon": 81.41464489
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Musamundi Mal",
+      "address": "musamndi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4aa97d41d391bd01",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.70457274,
+        "lon": 81.26772755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Jalda f.v.",
+      "address": "jalda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f7c000e95baabd7",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.82428295,
+        "lon": 81.25634758
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Bondar mal",
+      "address": "bondar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e063e5cb252014c",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.72230739,
+        "lon": 81.31726639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Sarwahimal",
+      "address": "sarwahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba2e227f1436fd7f",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.77427522,
+        "lon": 81.33570716
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Lalpur mal",
+      "address": "lalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d174b7c836cfd08e",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.74938083,
+        "lon": 81.43919974
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Gorakhpur mal",
+      "address": "gorakhpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3a580ed0fdad9e4",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.86626107,
+        "lon": 81.26148079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Sunha Dadar",
+      "address": "sunhadader",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/861e635d2f1ac161",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.034373333333,
+        "lon": 80.67332
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Kaneri mal",
+      "address": "kaneri mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/682d7e9d8205f4e9",
+      "name": "hospital beds",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.674111577871,
+        "lon": 81.185178203238
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Bamhni",
+      "address": "bamhni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cf9f6dbd321d763",
+      "name": "hospital pre health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.063257397152,
+        "lon": 81.21309810318
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Basaniya mal",
+      "address": "basaniya mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f80a95aa5a80e8b0",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.800900103456,
+        "lon": 80.961658592189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Ramgarh mal",
+      "address": "ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16fcd2f60f7be252",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.731886774557,
+        "lon": 80.949860923738
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Khuddurpani F.V.",
+      "address": "khuddurpani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/182102537e47c9e7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.903625068758,
+        "lon": 80.964903918053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Mudhiya Mal",
+      "address": "mudhiya mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d53561524585875",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.771655133096,
+        "lon": 81.012568873515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Deori mal",
+      "address": "deori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e0d74a939d88de8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.58126265,
+        "lon": 80.95906574
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Kamkomohaniya Ryt",
+      "address": "Kamkohaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41d9db31436afa22",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.785070943109,
+        "lon": 80.992536063721
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Bhakha Mal",
+      "address": "bhaka mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4648b03c94d1c4e9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.748367142352,
+        "lon": 80.997974878957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Mohanjhir mal",
+      "address": "mohanjhir mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47c5efd863eda808",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.884939581024,
+        "lon": 81.028442068268
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Khajaree Mal",
+      "address": "khajree",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/612ffaad27d7f327",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.910110033756,
+        "lon": 80.931161402428
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Kisalpuri Mal",
+      "address": "kisalpuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6820df5431d202de",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.927764561171,
+        "lon": 80.948673234692
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Rampuri mal",
+      "address": "Rampuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71aea1359e0042b9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.690681946637,
+        "lon": 81.016211699303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Bodhghundi Ryt",
+      "address": "bhodhgundi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/907d947c6c1ac731",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.66850606,
+        "lon": 80.96466682
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Charpani Ryt",
+      "address": "charpani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dd1bab95801e538",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.789346088461,
+        "lon": 80.907755570485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Jharana ghughri",
+      "address": "jharana ghughri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2889a703b194484",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.900290799084,
+        "lon": 80.894563637821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Sakka mal",
+      "address": "sakka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6a8afd896632f30",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.926319348585,
+        "lon": 80.879960901451
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Khairda Ryt",
+      "address": "khairda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c46325b65a353f9a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.877250576984,
+        "lon": 80.908224396456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Bhainswahi Ryt",
+      "address": "bheswahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c761c8f237b8b5c3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.66050509,
+        "lon": 81.02030847
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Nighauri Ryt",
+      "address": "nighori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7d70f7a4a839371",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.803121131741,
+        "lon": 81.005032996171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Barsingha mal",
+      "address": "barsingha mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d2ab7ded58fa4ab",
+      "name": "pimary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.803324982524,
+        "lon": 81.005032779649
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Barsingha mal",
+      "address": "barsingha mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df6efc280c0363c9",
+      "name": "priemary sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.023018478415,
+        "lon": 81.005433099344
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Shahpur mal",
+      "address": "shahpur mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de365b23a5be497a",
+      "name": "priemery health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.830083286389,
+        "lon": 81.162075614556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Kanchanpur",
+      "address": "kanchanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10d3b30ddbb352fb",
+      "name": "priemery sub health centee",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.972000306472,
+        "lon": 80.967721072956
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Churiya Nayegaon ryt",
+      "address": "churiya nayegaon ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/699857784d9d7bb0",
+      "name": "primari health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.604796504602,
+        "lon": 81.002696407959
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Amarpur",
+      "habitation": "Junwani ryt",
+      "address": "junwani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21d23273fadcdd91",
+      "name": "Primari sub Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.176159999999,
+        "lon": 80.917781666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Chichringpur Ryt",
+      "address": "Chichringpur ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1372c327d98b40c1",
+      "name": "primary ayus ayurvedic health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.126588333333,
+        "lon": 81.015325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Ajhwar mal",
+      "address": "Ajhwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c176ac5081caa36",
+      "name": "primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.837346666666,
+        "lon": 80.788008333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Bulda mal",
+      "address": "bulda mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c650181a68f05d1",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.077198333333,
+        "lon": 80.63206
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Silthar ryt",
+      "address": "silthar ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cdf77aa0262c315",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.855656666666,
+        "lon": 80.664756666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Khajari mal",
+      "address": "khajari mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19445984c8a30fba",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.907003333333,
+        "lon": 80.839848333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Rai ryt",
+      "address": "rai ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19e8bb5cd0521fbd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.918105,
+        "lon": 80.786033333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Kharagwra ryt",
+      "address": "kharagwara ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a7a7ea8505ab340",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.644625635186,
+        "lon": 81.185183104214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Jadasurang",
+      "address": "jadasurang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22c215c290566377",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.033534999999,
+        "lon": 80.570514999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Bilgarha Kutrai",
+      "address": "bilgarha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/367e579e7bf2e8f5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.950625,
+        "lon": 80.682506666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Sarasdoli mal Mahadwani",
+      "address": "sarasdoli mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/377bb994cfd3b73f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.558356596029,
+        "lon": 81.17746457349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Banjra",
+      "address": "banjra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fa9e6e306200e36",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.910384999999,
+        "lon": 80.73929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Gunjhiyari ryt",
+      "address": "gunjhiyari ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45d95fb2e6174a01",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.735624905593,
+        "lon": 81.121533111212
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Jatadongri mal",
+      "address": "jatadongri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/528c42224bfe698e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.960938333333,
+        "lon": 80.702296666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Jarhanaijhar mal",
+      "address": "jarhanaijhar mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/590569c8988baf4e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.862550657317,
+        "lon": 81.16350194339
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Kukaramath",
+      "address": "kukaramath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d7fd2e3b7a693d3",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.018674999999,
+        "lon": 80.844743333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Khamhariya mal Sidho",
+      "address": "khamariya mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f027df093efb5cb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.751352935592,
+        "lon": 81.205054008897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Madagour mal",
+      "address": "madagour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71189cd7102e8622",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.657471461091,
+        "lon": 81.08623772119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Pipariya",
+      "address": "pipariya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76df8165d3e7567a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.149068723432,
+        "lon": 80.736689921468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Karondi mal Bargaon",
+      "address": "karondimal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fc81cef45aa96e9",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.871003333333,
+        "lon": 80.628545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Dhamni mal",
+      "address": "bhamni mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/844aaa7122bb6a12",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.876403333333,
+        "lon": 80.790191666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Harratola Masoorgughari",
+      "address": "harratola masoorgughari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8827efe22c0fcefe",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.661145615356,
+        "lon": 81.062284873126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Majhgaon ryt",
+      "address": "majhgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94e107ea1ab4b933",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.787811798326,
+        "lon": 81.194740173127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Manikpur",
+      "address": "manikpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a4612a0b6349325",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.892414999999,
+        "lon": 80.682589999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Kathotiya ryt",
+      "address": "kathotiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a33ce1a5a1c85507",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.97056,
+        "lon": 80.779233333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Bahadur mal",
+      "address": "bahadur mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a607e5433d7403af",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.98384,
+        "lon": 80.839323333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Chaubisa mal",
+      "address": "chaubisa mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b55b7b4e569c1151",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.240976666666,
+        "lon": 80.931751666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Amni pipariya mal",
+      "address": "Amnipipriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c923cdce4fef31fc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.64785799,
+        "lon": 81.46255715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Sadwa chhapar",
+      "address": "sadwa chhapar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce3358e8a2a75876",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.74885107,
+        "lon": 81.63402889
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Raitwar mal",
+      "address": "Raitwarmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cebe77df63afedab",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.58749281917,
+        "lon": 81.210215326436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Gaura kanhari",
+      "address": "gaura kanhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1dff08591d4a8aa",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.71990834,
+        "lon": 81.49661359
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Bundela Ryt",
+      "address": "bundles ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dea89a72bcc76c55",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.69285438,
+        "lon": 81.52465328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Persel mal",
+      "address": "percelmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e010e05a80fbfc5b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.196324384771,
+        "lon": 80.563011942431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Deori kala Kohani",
+      "address": "dewarikala kohani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6ed3bca8282fff5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.535670175239,
+        "lon": 81.248289774411
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Ajgar",
+      "address": "ajgar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef39bf095efa284d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.908881666666,
+        "lon": 80.706058333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Umariya mal Sukhlaundi",
+      "address": "umariya mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f53438ad2f85c395",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.075518333333,
+        "lon": 80.674438333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Pindrai Ryt Maneri",
+      "address": "pindrai ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8fd665e1ad85985",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.998963333333,
+        "lon": 80.609608333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Fulwahi ryt",
+      "address": "fulwahi ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff43b44fd3379958",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.101634779013,
+        "lon": 80.817193407565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Amera",
+      "address": "amera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20b1e14eb0245aa8",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.112971666667,
+        "lon": 81.085908333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Sarastal Ryt",
+      "address": "Sarastal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/742e4207afde1094",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.207845,
+        "lon": 80.856433333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Jamgaon mal",
+      "address": "Jamgaonmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/766ca2155148b3b3",
+      "name": "primary health center hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.00704177469,
+        "lon": 81.060203975067
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Dullopur mal",
+      "address": "dullopur mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/533c608bd05cccec",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.20916048,
+        "lon": 80.71710679
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Tikariya",
+      "address": "tikria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5976b4ac0bd0ab2e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.950039999999,
+        "lon": 80.614628333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Mehandwani",
+      "habitation": "Surajpura mal",
+      "address": "Surajpura mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e1318db11fb58f0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.24448472,
+        "lon": 80.65903949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Pipariya Kasturi",
+      "address": "kasturi pipria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9618cd77cc566479",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.14715603,
+        "lon": 80.73585542
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Karondi mal Bargaon",
+      "address": "karondimal bergon 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a183597aa24b9f05",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.2779492,
+        "lon": 80.66728671
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Raipura mal",
+      "address": "raipuramal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a597d8d7882786bd",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.6992,
+        "lon": 81.656271666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Bondar ryt",
+      "address": "binder Ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b94877e3c15dd594",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.12245594,
+        "lon": 80.72868858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Indori mal",
+      "address": "indorimal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba01e01b98aa5850",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.26765678,
+        "lon": 80.62293936
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Manikpur",
+      "address": "manikpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4d0aa1481eeb0ac",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.08464835,
+        "lon": 80.82982265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Khamariya Dungariya",
+      "address": "khamria dungraia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ddb6ea370e6dfd53",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.089430141262,
+        "lon": 81.154335178434
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Narayandih Ryt",
+      "address": "naryandih ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcfcecc682c5ed93",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.32491491,
+        "lon": 80.60968955
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Paharuwa mal",
+      "address": "pahuria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e84381f3652ce4bf",
+      "name": "primary health crnter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.73539147,
+        "lon": 81.57869566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Medhakhar Mal",
+      "address": "medhakharmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c0468f7f067c6c0",
+      "name": "Primary Health sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.114056666666,
+        "lon": 81.092276666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Sarastal Ryt",
+      "address": "Sarastal ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7ed4ec4736e8fb0",
+      "name": "Primary Health sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.106255,
+        "lon": 81.077411666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Chatiya mal",
+      "address": "Chatuwamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81f100a9ba5c596e",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.960445,
+        "lon": 81.128121666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Dhurra mal",
+      "address": "Durramal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8965d936d65fd6f3",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.927293333333,
+        "lon": 81.170565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Madiyaras mal",
+      "address": "Madiyaras",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94ce80706a213e77",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.024116666667,
+        "lon": 81.003206666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Nunkhan Ryt",
+      "address": "Nunkhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3931fcd89d1e9d1d",
+      "name": "primary healthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.14554591,
+        "lon": 80.75000301
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Bargaon mal Karaundi",
+      "address": "beegonmal karondi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47297863041b8d15",
+      "name": "primary healthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.16825217,
+        "lon": 80.80777439
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Dhodha",
+      "address": "dhodha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60c5acc66ffa70e0",
+      "name": "primary healthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.19795049,
+        "lon": 80.52761736
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Sarawahi mal",
+      "address": "sarwahimal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a3d1616f83d7cbd",
+      "name": "primary healthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.03522687,
+        "lon": 80.80792827
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Rakhi mal",
+      "address": "rakhimal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a86a69a382979a9",
+      "name": "primary healthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.23662791,
+        "lon": 80.55567721
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Barhaigarh mal",
+      "address": "badhaigardhmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4d5ba451ff7edca",
+      "name": "primary healthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.08962616,
+        "lon": 80.66993982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Chanti mal Dhangaon",
+      "address": "shantilal dhangon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4225d843ea1a4a0",
+      "name": "primary Heath centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.16045567,
+        "lon": 80.57446244
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Kehenjara",
+      "address": "kehenjrara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aaff008068d86c8d",
+      "name": "primary Heath centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.08827069,
+        "lon": 80.56626278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Bichhiya",
+      "address": "bichhiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16a6cea37867b1a0",
+      "name": "primary sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.022700469009,
+        "lon": 81.109034176915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Padariya mal",
+      "address": "padariyamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbc148b51c66b9ab",
+      "name": "primary sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.026249999999,
+        "lon": 81.163046666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Niwsa Mal",
+      "address": "Niwsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2db5abd4ba35b70",
+      "name": "primary sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.903957944363,
+        "lon": 81.083245240151
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Dhanuwa Sagar",
+      "address": "dhanuwasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92147c37c4973ddd",
+      "name": "Primary sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.072689999999,
+        "lon": 80.990025
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Tendumer mohtara",
+      "address": "Tendumermohtra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78b9cfb4065c70bc",
+      "name": "Primary sub Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.873428333333,
+        "lon": 81.129338333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Simariya mal",
+      "address": "Simariyamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da2a9afe996e98d1",
+      "name": "Primary Sub Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.948505,
+        "lon": 81.07833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Padariya kalan mal",
+      "address": "Padariyakala mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de6bd3e2952ee4f8",
+      "name": "Primary Sub Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.92255,
+        "lon": 81.11911
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Ghanaghat mal",
+      "address": "Ghanaghatmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7226a4ab8ce11be",
+      "name": "Primary Sub Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.036826666666,
+        "lon": 80.90082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Ghusiya Mal",
+      "address": "Ghusiyamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/070d8cce65c63ea4",
+      "name": "Primary sub Health centet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.128623333333,
+        "lon": 81.017833333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Ajhwar mal",
+      "address": "Ajhwarmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b2b0ea562e58529",
+      "name": "primary sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.988830036483,
+        "lon": 81.053914781659
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Hinota Mal",
+      "address": "hinotamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f477c7d072a5ef8",
+      "name": "primary sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.97863651067,
+        "lon": 81.100316410884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Dand Vidaypur mal",
+      "address": "dandvidaypur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1918c03024531aa4",
+      "name": "primaryhealthcenter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.137446,
+        "lon": 80.63166857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Gutalwah",
+      "address": "gutalvah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10c1b3d57ea40bb5",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.1071957,
+        "lon": 80.63127843
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Tikrasarai bansa",
+      "address": "tikrasaraibasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13d805dfd67c02aa",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.23380365,
+        "lon": 80.68986869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Baraudi Mal",
+      "address": "baraudomal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ee5b3ef6b6915fb",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.08820755,
+        "lon": 80.56631609
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Bichhiya",
+      "address": "bichiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/497e6c86a7183083",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21042452,
+        "lon": 80.80304886
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Jagrehta Dungariya",
+      "address": "jhgrethadungria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/953f3bbdfcffa3e0",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35093923,
+        "lon": 80.67934665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Shahpura",
+      "habitation": "Dhirwankala",
+      "address": "dhirvankala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/769863af18a9d954",
+      "name": "primeary sub health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.888171928934,
+        "lon": 81.105172466486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Dindori",
+      "habitation": "Chatuwa Ryt",
+      "address": "chatuwa ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd68374e54e22da9",
+      "name": "public health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.556599974632,
+        "lon": 81.355315446853
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Chanda",
+      "address": "chanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d26d9e0e7dc5419",
+      "name": "samudaik Health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.71260079,
+        "lon": 81.61829466
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Karanjiya mal",
+      "address": "karanjiyamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7e6fd80803a9293",
+      "name": "samudaik swasthya kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.75173027,
+        "lon": 81.09740128
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Smanapur",
+      "habitation": "Samnapur",
+      "address": "Samnapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d97e380ec3436bca",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.811959474347,
+        "lon": 81.362849688157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Bajag",
+      "habitation": "Kikra Talab Ryt",
+      "address": "Kira talabryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18af69c51addc98e",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.785223333333,
+        "lon": 81.389598333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Mohtara",
+      "address": "mohatara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee78b989cbef72f0",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.52276,
+        "lon": 81.393873333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Thadpathara",
+      "address": "Thadpathra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/431c225fa5e923d6",
+      "name": "sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.494835,
+        "lon": 81.419953333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Pandari Pani",
+      "address": "pandari pani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b19dec41c7e3602",
+      "name": "sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.571659999999,
+        "lon": 81.505198333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Gopalpur mal",
+      "address": "Gopalpurmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb36ccfff0168326",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.591363333333,
+        "lon": 81.632861666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dindori",
+      "block": "Karanjia",
+      "habitation": "Chouradadar",
+      "address": "chaudadadar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

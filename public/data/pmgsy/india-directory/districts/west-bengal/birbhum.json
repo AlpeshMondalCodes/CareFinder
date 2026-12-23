@@ -1,0 +1,766 @@
+{
+  "state": "West Bengal",
+  "district": "Birbhum",
+  "records": [
+    {
+      "id": "pmgsy/399b2aa81bd4c06b",
+      "name": "Amarpur Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.79961566,
+        "lon": 87.60295362
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Sainthia",
+      "habitation": "Gargaria",
+      "address": "Gargaria More Birbhum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d397a2937cc41a26",
+      "name": "Baidhara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.243743333333,
+        "lon": 87.726453333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Rampurhat-I",
+      "habitation": "Baidhara",
+      "address": "Baidhara narayanpur GP Rampurhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ac04dab1a2129ab",
+      "name": "Bakreswar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.872068333333,
+        "lon": 87.36929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Dubrajpur",
+      "habitation": "Jhapartala",
+      "address": "Bakreswar PHC, JHAPARTALA METELA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad1b0e161c75e77e",
+      "name": "Basudevpur RH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.93142593,
+        "lon": 87.78553642
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Mayureswar-II",
+      "habitation": "Basudevpur",
+      "address": "Basudevpur Satpalsa Mayureswar II",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af7ffb6274f8b18d",
+      "name": "BHABANIPUR PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.966549999999,
+        "lon": 87.379263333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Rajnagar",
+      "habitation": "Bhabanipur",
+      "address": "Bhabanipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b92c9616e7313f5",
+      "name": "Bhamarkole Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.82231321,
+        "lon": 87.70715951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Sainthia",
+      "habitation": "Bhramarkol",
+      "address": "Bhamarkole Ahmedpur Birbhum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9856f8092833e2b6",
+      "name": "Bharkata Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.080623333333,
+        "lon": 87.613324999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Md.Bazar",
+      "habitation": "Bharkata",
+      "address": "Bharkata Md Bazar Birbhum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15d8f3edbc780b82",
+      "name": "Bolpur Sadar Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.67669057,
+        "lon": 87.72288266
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Bolpur Sriniketan",
+      "habitation": "Sian",
+      "address": "Sian West Bengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/095a08257a06d75a",
+      "name": "BPHC BARACHATURI",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.964711666667,
+        "lon": 87.472615
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Suri-I",
+      "habitation": "Barachaturi",
+      "address": "Barachaturi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f4c204bc84a9555",
+      "name": "Chatra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.373125485144,
+        "lon": 87.852396313101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Murarai-I",
+      "habitation": "Chatra",
+      "address": "Chatra Murarai I",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4d821048d830f6f",
+      "name": "Dinubandhu Endruj MEMORIAL HOSPITAL Visva Bharati",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.672480496012,
+        "lon": 87.66979753201
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Bolpur Sriniketan",
+      "habitation": "Pearson Pally",
+      "address": "Seva Palli Santiniketan West Bengal 731235",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0932cf7dc1e110a",
+      "name": "Dwarka PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.87662728,
+        "lon": 87.80917849
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Labpur",
+      "habitation": "Danrka",
+      "address": "Danrka West Bengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e658b68865f3c23",
+      "name": "Hatinagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.95383072,
+        "lon": 87.73584872
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Mayureswar-II",
+      "habitation": "Hatinagar",
+      "address": "Hatinagar Kotasur Mayureswar II",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/880825229bcf2467",
+      "name": "Idrakpur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.465470756404,
+        "lon": 87.897066827863
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Murarai-II",
+      "habitation": "Idrakpur",
+      "address": "Idrakpur Murarai II",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41c593d6a46af05a",
+      "name": "Iswarpur Ahmedpur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.83334565,
+        "lon": 87.67579215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Sainthia",
+      "habitation": "Iswarpur",
+      "address": "Iswarpur Ahamedpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee39d763e3ea49f0",
+      "name": "Jaydev Keduli Primary Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.646055,
+        "lon": 87.429076666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Illambazar",
+      "habitation": "Joydev Kenduli",
+      "address": "Jaydev Keduli West Bengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b992d87173587e6e",
+      "name": "Kasthogora P.H.C I",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.120816369541,
+        "lon": 87.703686850145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Rampurhat-I",
+      "habitation": "Kasthogora",
+      "address": "Kasthogora Rampurhat I",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/238bdeb225f2fb9a",
+      "name": "KAYTHA PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.292984935455,
+        "lon": 87.914912570267
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Nalhati-I",
+      "habitation": "Kaytha",
+      "address": "KAYTHA NALHATI I",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f21ee9d08bcf939",
+      "name": "Mallarpur RH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.07533594,
+        "lon": 87.71305464
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Mayureswar-I",
+      "habitation": "Mallarpur",
+      "address": "Nh 60 Mallarpur Mayureswar 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2aed160db8017a87",
+      "name": "MD BAZAR BLOCK PRIMARY HEALTH CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.98205775,
+        "lon": 87.58991669
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Md.Bazar",
+      "habitation": "Patelnagar",
+      "address": "patalnagar md bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf7145860aa3c219",
+      "name": "MUKTIPUR PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.902741666667,
+        "lon": 87.336515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Rajnagar",
+      "habitation": "Muktipur",
+      "address": "Muktipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbbab9ab45bc27ab",
+      "name": "Murarai CHC Bedded Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.441789910197,
+        "lon": 87.849401375278
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Murarai-I",
+      "habitation": "Murarai Village",
+      "address": "Murarai Village Murarai I",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5af576a1c42d634",
+      "name": "Nakrakonda Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.80498778,
+        "lon": 87.26258688
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Khoyrasol",
+      "habitation": "Nakrakonda",
+      "address": "Nakrakonda Rural Hospital Nakrakonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfadfcf1fddaa2cc",
+      "name": "Nanoor BPHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.70312574,
+        "lon": 87.86310557
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Nanoor",
+      "habitation": "Chandidas Nanoor",
+      "address": "Chandidas Nanoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b74c6552d6ca8dd9",
+      "name": "Paikar CHC Bedded Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.439246086403,
+        "lon": 87.915009129792
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Murarai-II",
+      "habitation": "Paikar",
+      "address": "Paikar Murarai II",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2546cbcd593ac901",
+      "name": "PURATAN GRAM PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.00606,
+        "lon": 87.617718333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Md.Bazar",
+      "habitation": "Puratangram",
+      "address": "PURATAN GRAM MD BAZAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f8b1b5d4c9ffcca",
+      "name": "RAJNAGAR RURAL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.944283333333,
+        "lon": 87.323538333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Rajnagar",
+      "habitation": "Rajnagar",
+      "address": "Rajnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0d41668ee0cdd0e",
+      "name": "Ramkrishnapur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.7873844,
+        "lon": 87.93191448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Labpur",
+      "habitation": "Ramkrishnapur",
+      "address": "Ramkrishnapur West Bengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a6da0d944177607",
+      "name": "RAMPUR PRIMARY HEALTH CENTRE SRIKANTAPUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.02868646,
+        "lon": 87.535861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Md.Bazar",
+      "habitation": "Rampur",
+      "address": "BIRBHUM DISTRICT MD BAZAR BLOCK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07505365fb448b88",
+      "name": "Rampurhat Govt medical Collage",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.188316666666,
+        "lon": 87.794318333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Rampurhat-I",
+      "habitation": "Batail",
+      "address": "Batail Rampurhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c3b4ac0f2cc39c2",
+      "name": "Ratma PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.02872507,
+        "lon": 87.80703939
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Mayureswar-I",
+      "habitation": "Ratma",
+      "address": "Ratma Mayureswar i",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b7b2e27f000b38a",
+      "name": "Sangra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.85167826,
+        "lon": 87.64760293
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Sainthia",
+      "habitation": "Chhoto Sangra",
+      "address": "Chotosangra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cccf8dd7414f390c",
+      "name": "Sattore Kosba Prathomik Swasthokendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.71360384,
+        "lon": 87.63319278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Bolpur Sriniketan",
+      "habitation": "Saturia",
+      "address": "Saturia West Bengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8ed8c9ed2b7327d",
+      "name": "Sekedda Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.080523333333,
+        "lon": 87.613486666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Md.Bazar",
+      "habitation": "Sekedda",
+      "address": "Sekedda Md Bazar Birbhum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da5074ac4943e91c",
+      "name": "SONARKUNDA BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.265986909158,
+        "lon": 87.78224539943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Nalhati-I",
+      "habitation": "Sonarkundu",
+      "address": "SONARKUNDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d94742c2ba0aee5d",
+      "name": "Talwa PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.0597118,
+        "lon": 87.78174521
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Mayureswar-I",
+      "habitation": "Taloan",
+      "address": "Talowan Mayureswar 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6924e7ce65cf3a3e",
+      "name": "Thaiba PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.8213284,
+        "lon": 87.89189484
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Labpur",
+      "habitation": "Thiba",
+      "address": "Thaiba West Bengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b994a974d8e5485",
+      "name": "Udaypur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.130058333333,
+        "lon": 87.804811666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Birbhum",
+      "block": "Rampurhat-I",
+      "habitation": "Udaypur",
+      "address": "Udaypur Rampurhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

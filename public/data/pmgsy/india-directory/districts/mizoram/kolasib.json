@@ -1,0 +1,66 @@
+{
+  "state": "Mizoram",
+  "district": "Kolasib",
+  "records": [
+    {
+      "id": "pmgsy/4640d19bb5dd0efe",
+      "name": "Bukpui PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.08140987,
+        "lon": 92.78865603
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Kolasib",
+      "block": "Thingdawl",
+      "habitation": "N Chaltlang",
+      "address": "Bukpui",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af3dfbe763024eef",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.497862628478,
+        "lon": 92.761236438491
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Kolasib",
+      "block": "Thingdawl",
+      "habitation": "Vairengte",
+      "address": "Vairengte",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a0dc53441c11ef5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.327716971361,
+        "lon": 92.711821638313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Mizoram",
+      "reportedDistrict": "Kolasib",
+      "block": "Thingdawl",
+      "habitation": "Bilkhawthlir",
+      "address": "Bilkhawthlir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_mizoram.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

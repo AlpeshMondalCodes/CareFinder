@@ -1,0 +1,566 @@
+{
+  "state": "Chhattisgarh",
+  "district": "Narayanpur",
+  "records": [
+    {
+      "id": "pmgsy/5c3f00b5074dfdc9",
+      "name": "Health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.69968032,
+        "lon": 81.34040974
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Nelwad",
+      "address": "Primary health center nelwad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af0d408a1f76ad85",
+      "name": "health and wellness",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.7704994,
+        "lon": 81.31407728
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Platpara",
+      "address": "platpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8553601e3bd6086d",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.74944562,
+        "lon": 81.32968403
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Tadopal",
+      "address": "tadopal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d183373d1a485617",
+      "name": "health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 19.53618102,
+        "lon": 81.36574371
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Khaspara",
+      "address": "khaspara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08b1528010495147",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 19.70204471,
+        "lon": 81.05630788
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Orchha",
+      "habitation": "Kundla",
+      "address": "Community health center kundla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d3250293d0910dd",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.72129679,
+        "lon": 81.26177291
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Bakrupara 1",
+      "address": "Primary health center bakhrupara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3cfcff3f2a7db598",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 19.71294998,
+        "lon": 81.24119555
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Kumaharpara 1",
+      "address": "Assissi shanti hospital kumharpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b42aff4e29680bb",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 19.71141349,
+        "lon": 81.29900567
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Telipara",
+      "address": "primary health centre deogaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74c7a1bb912e3503",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.49419034,
+        "lon": 81.36858557
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Patelpara",
+      "address": "Primary health center patelpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/797847de2dc20147",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.70662229,
+        "lon": 81.27900882
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Khaspara",
+      "address": "Primary health center khaspara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbf61c0bdc53d5fd",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.65293164,
+        "lon": 81.4590416
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Khaspara",
+      "address": "primary health center bhatpal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7f71dcf2777d0da",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.705106019974,
+        "lon": 81.3870459795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Ghotulpara",
+      "address": "Primaru health center remawand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/059e836bcd51100e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.7067222,
+        "lon": 81.27891471
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Dongripara",
+      "address": "gadbengal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f50f2439b3e4f02",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.62277381,
+        "lon": 81.35047321
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Mundapara",
+      "address": "pharasgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69e39171434c0c81",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.44742495,
+        "lon": 81.32622448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Talbhata",
+      "address": "talabhata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c2647c4f0bdd18e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.72363768,
+        "lon": 81.2432298
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Highschoolpara 1",
+      "address": "high schoolpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86534e0c0cc8641f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.66601088037,
+        "lon": 81.418965571977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Bhotapara",
+      "address": "benoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1cbee29b2a1bcfb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.59548958,
+        "lon": 81.39987548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Sanglu Para",
+      "address": "dandwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7cbd5e7b010d9bf",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.75096115,
+        "lon": 81.22953734
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Awaskhas Schoolpara",
+      "address": "sulenga guria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06c3c40aa9377087",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.53613728,
+        "lon": 81.36574109
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Rautpara",
+      "address": "Mahimagawadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ece9677f5286313",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.72355744,
+        "lon": 81.23488914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Brehbeda",
+      "address": "Brehbeda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0300eef515cb0aa",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.65554117,
+        "lon": 81.22557886
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "kasawahipara",
+      "address": "Bakulwahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7ef9fc96ac17e61",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.69340925,
+        "lon": 81.05885642
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Orchha",
+      "habitation": "Kundla",
+      "address": "primary health center kundla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e1cd5df6bf1e63e",
+      "name": "sub health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 19.659060948135,
+        "lon": 81.429140882522
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Schoolpara",
+      "address": "Benoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c6f07eb983b418c",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.75078986,
+        "lon": 81.22933659
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Awaspara",
+      "address": "guria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf511474a03ec1f5",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.74749004,
+        "lon": 81.21450543
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Awaspara",
+      "address": "awaspara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8a9588e8c67d438",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.73667183,
+        "lon": 81.21613068
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Khaspara",
+      "address": "khas para",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f52cfe367cc42952",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.64520455,
+        "lon": 81.25169281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Narayanpur",
+      "block": "Narayanpur",
+      "habitation": "Badejamhri",
+      "address": "badejamhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

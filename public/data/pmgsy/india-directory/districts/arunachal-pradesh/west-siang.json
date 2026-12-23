@@ -1,0 +1,606 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "West Siang",
+  "records": [
+    {
+      "id": "pmgsy/9cd39289f915131f",
+      "name": "Community Health Center at Mechukha",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.59752197,
+        "lon": 94.13530458
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Shi Yomi",
+      "block": "Mechuka",
+      "habitation": "Mechuka HQ.",
+      "address": "Community Health Center, Mechukha, Shi Yomi District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd1cfe1db121d9d5",
+      "name": "Community Health Centre at Rumgong HQ",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.30838304,
+        "lon": 94.88921232
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Rumgong",
+      "habitation": "Rumgong HQ.",
+      "address": "Rungong Block Siang District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c391cb46ddd89f7",
+      "name": "Community Health Centre Yomcha HQ",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.127981666667,
+        "lon": 94.572818333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Liromoba",
+      "habitation": "Yomcha HQ",
+      "address": "Yomcha HQ Liromoba Block West Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f8add0a8d5ce88b",
+      "name": "Dari Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.863728333333,
+        "lon": 94.803448333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lepa Rada",
+      "block": "Basar",
+      "habitation": "New-Daring",
+      "address": "Dari Circle HQ PO Dari Leparada District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bba79e0142713baf",
+      "name": "District Hospital Basar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.981586666667,
+        "lon": 94.68639
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lepa Rada",
+      "block": "Basar",
+      "habitation": "Basar(CT)",
+      "address": "Basar PO Basar Leparada District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0528b4297f36499c",
+      "name": "General Hospital aalo",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.16890818,
+        "lon": 94.80096196
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along East",
+      "habitation": "Along HQ",
+      "address": "west siang District aalo arunachal pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b689ea8605b7253",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.128199162893,
+        "lon": 94.782661730424
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along West",
+      "habitation": "Darka",
+      "address": "WEST SIANG DISTRICT AALO ARUNACHAL PRADESH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0d326769e3a2aa5",
+      "name": "Health Centre at Disi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.944028333333,
+        "lon": 94.747918333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lepa Rada",
+      "block": "Basar",
+      "habitation": "Disi",
+      "address": "Disi Village PO Basar Leparada District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3fbae484352c233",
+      "name": "Kamba Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.266708148798,
+        "lon": 94.673999180959
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Liromoba",
+      "habitation": "Kamba H.Q.",
+      "address": "Kamba Liromoba Block West Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/babd499a9bb1a5c1",
+      "name": "PHC POBDI VILLAGE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.192533915862,
+        "lon": 94.74082455039
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along West",
+      "habitation": "Pobdi",
+      "address": "WEST SIANG DISTRICT AALO ARUNACHAL PRADESH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a30ff4f783ba7c46",
+      "name": "PHC TIRBIN",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.025957336649,
+        "lon": 94.575744979084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lepa Rada",
+      "block": "Basar",
+      "habitation": "Tirbin (C.O.HQ.)",
+      "address": "Tirbin Po Tirbin Distt Leparada Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9db790627a3fe72",
+      "name": "Primary Health Center at Mechukha Block",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.61200159,
+        "lon": 94.10909368
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Shi Yomi",
+      "block": "Mechuka",
+      "habitation": "Singbir",
+      "address": "Mechukha Block Shi Yomi District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/682465f2cd5d572c",
+      "name": "primary health center at Sibe",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.759904833511,
+        "lon": 94.423084454611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Siang",
+      "block": "Gensi",
+      "habitation": "Sibe",
+      "address": "sibe Block Gensi Lower Siang Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfd7d4eb9faf5d74",
+      "name": "primary health center Logum Jini",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.2188961,
+        "lon": 94.85780177
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along East",
+      "habitation": "Logum-Jini",
+      "address": "west siang district aalo arunachal pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/683a31cf4452f787",
+      "name": "Primary Health Center Tato at Mechukha Block",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.52950617,
+        "lon": 94.37412887
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Shi Yomi",
+      "block": "Mechuka",
+      "habitation": "Tato HQ.",
+      "address": "Mechukha Block Shi Yomi Dist AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa009b41a9762e49",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.153031486465,
+        "lon": 94.678091262529
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along West",
+      "habitation": "Nikte",
+      "address": "WEST SIANG DISTRICT AALO ARUNACHAL PRADESH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53110f03e6923998",
+      "name": "PRIMARY HEALTH Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.11306612327,
+        "lon": 94.689894230682
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along West",
+      "habitation": "Nyorak Rakte",
+      "address": "WEST SIANG DISTRICT AALO ARUNACHAL PRADESH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e0070c906d052fd",
+      "name": "Primary Health Centre at Gensi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.841786136851,
+        "lon": 94.625610513613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Siang",
+      "block": "Gensi",
+      "habitation": "Gensi (CO HQ)",
+      "address": "Gensi Hq Lower siang Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d48cccfa56107b2",
+      "name": "Primary Health Centre at Kaying HQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.413292516667,
+        "lon": 94.679816866667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Kaying",
+      "habitation": "Kaying HQ",
+      "address": "Kaying Block Siang District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd11eed16f04b9c8",
+      "name": "Primary Health Centre at Koyu HQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.95666835,
+        "lon": 94.94597344
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Siang",
+      "block": "Ramle Bango",
+      "habitation": "Rami(Koyu HQ)",
+      "address": "Koyu HQ Ramle Bango Lower Siang AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7808b5503640d13",
+      "name": "primary health centre at monigong block",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.783771666667,
+        "lon": 94.277611666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Shi Yomi",
+      "block": "Monigong",
+      "habitation": "Monigong HQ",
+      "address": "Monigong Town monigong block shi yomi district AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c9968d6c3345e71",
+      "name": "Primary Health Centre at Payum HQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.582121966667,
+        "lon": 94.655213816667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Kaying",
+      "habitation": "Payum HQ",
+      "address": "Kaying Block Siang District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62d0087e9128d7ba",
+      "name": "Primary Health Centre at Pessing",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.21445088,
+        "lon": 94.82767965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Siang",
+      "block": "Rumgong",
+      "habitation": "Pessing",
+      "address": "Rumgong Block Siang District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/471253911c40cb41",
+      "name": "Primary Health Centre Darak HQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.21904,
+        "lon": 94.61684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Liromoba",
+      "habitation": "Darak HQ",
+      "address": "Darak HQ Liromoba Block West Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06001378746bcc34",
+      "name": "primary health centre Doji Jeli Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.08429347,
+        "lon": 94.79198396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along East",
+      "habitation": "Doje Jeli",
+      "address": "west Siang district aalo arunachal pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f422e2bcc2fd7a58",
+      "name": "Primary Health Centre Higi Bagra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.072514659725,
+        "lon": 94.75658797659
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along West",
+      "habitation": "Higi Bagra",
+      "address": "WEST SIANG DISTRICT AALO ARUNACHAL PRADESH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b9bf92141e0cbff",
+      "name": "Primary Health centre kombo papak Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.11814941,
+        "lon": 94.83006021
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along East",
+      "habitation": "Kombo Papak",
+      "address": "West siang District aalo arunachal pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69f40998d7a71301",
+      "name": "Primary Health Centre Liromoba",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.073153333333,
+        "lon": 94.495188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Liromoba",
+      "habitation": "Liromoba HQ",
+      "address": "Liromoba Liromoba Block West Siang District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43430966d7d568cd",
+      "name": "primary health centre Ngomdir Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.06109909,
+        "lon": 94.82465929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along East",
+      "habitation": "Ngomdir",
+      "address": "West Siang district Aalo arunachal pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88dea3beccce1107",
+      "name": "Primary Health Centre Nikte",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.153028371744,
+        "lon": 94.678187090904
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Siang",
+      "block": "Along West",
+      "habitation": "Nikte",
+      "address": "WEST SIANG DISTRICT AALO ARUNACHAL PRADESH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

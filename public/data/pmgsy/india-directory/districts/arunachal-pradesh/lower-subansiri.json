@@ -1,0 +1,646 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "Lower Subansiri",
+  "records": [
+    {
+      "id": "pmgsy/2763f4445991c958",
+      "name": "50 Bedded hospital Pistana",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.50923672691,
+        "lon": 93.654495868832
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Pistana Hq.",
+      "address": "Pistana HQ, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11142742e988d7f6",
+      "name": "Community Health Center at Old Ziro",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.59419234,
+        "lon": 93.82660065
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-I",
+      "habitation": "Old Ziro - I",
+      "address": "Old Ziro, Lower Subansiri Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5a595b6b763ce3b",
+      "name": "Community Health Center Raga",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.792741666667,
+        "lon": 94.06455
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kamale",
+      "block": "Raga",
+      "habitation": "Raga Hq",
+      "address": "Raga, Kamle District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de32021cd89d151d",
+      "name": "Community Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.40565832,
+        "lon": 93.74674172
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Yazali",
+      "address": "Yazali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29cb7b7e25b06c8b",
+      "name": "Community Health Centre Bello",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.49068941921,
+        "lon": 93.601199286059
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Bello",
+      "address": "Bello, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2c749a830d51980",
+      "name": "District Tuberculosis centre Ziro at Gano",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.539956276305,
+        "lon": 93.823683410883
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-I",
+      "habitation": "Gano",
+      "address": "Gano Hapoli Lower Subansiri Dist Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c8fb53dd6f745b7",
+      "name": "Gyati Takka general hospital Ziro at Hapoli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.538765501231,
+        "lon": 93.821933018044
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-I",
+      "habitation": "Ziro CT",
+      "address": "Hapoli Lower Subansiri Dist Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/956a420039b2aae2",
+      "name": "Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.47135015,
+        "lon": 93.76135953
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Jath",
+      "address": "Jath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a8698654d913060",
+      "name": "Medical Health Center at Siro",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.523817843758,
+        "lon": 93.836867725477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-I",
+      "habitation": "Siro",
+      "address": "Siro Village, Lower Subansiri District, Ziro",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7821aba88f8e15f",
+      "name": "PHC Yukar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.78830104,
+        "lon": 93.97339337
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kamale",
+      "block": "Raga",
+      "habitation": "Yukar",
+      "address": "Yukar, Kamle District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76108d665b200abb",
+      "name": "Primary Health Care Boa Simla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.735173333333,
+        "lon": 93.993851666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kamale",
+      "block": "Raga",
+      "habitation": "Boa Simla",
+      "address": "Boa Simla, Kamle District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98dfd8bef3f55e47",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.466004253365,
+        "lon": 93.769584177062
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Yachuli Hq.",
+      "address": "Yachuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9b15ec030587906",
+      "name": "Primary Health Center at Gangte",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.86068632,
+        "lon": 93.92915901
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Chambang",
+      "habitation": "Gangte",
+      "address": "Gangte Kra Daadi Distrcit Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edb65799e2fcc1b2",
+      "name": "Primary Health center at Myolyang Pinegroove",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.62078185,
+        "lon": 93.84254071
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-I",
+      "habitation": "Myolyang Pinegroove",
+      "address": "Myolyang Pinegroove Lower subansiri Dist Ar Pr",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c0fafc6de4e672a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.53229596,
+        "lon": 93.75448907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Talo",
+      "address": "talo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51a833aa05639b88",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.509014438838,
+        "lon": 93.654340552166
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Pistana Hq.",
+      "address": "Pistana, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03a29cf628b1da45",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.85864905,
+        "lon": 93.93064684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Chambang",
+      "habitation": "Bump-Hapa",
+      "address": "Bump Hapa village under Tarak Lengdi circle",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33de8f48b5b973ee",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.47222719,
+        "lon": 93.68680713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Sally",
+      "address": "Shally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7159cc3cebaa6a39",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.67539929,
+        "lon": 93.83400412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Tadarko",
+      "address": "Taderko, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f638dd9569586b55",
+      "name": "Primary Health Centre at Guchi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.91468562,
+        "lon": 93.90064001
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Tali",
+      "habitation": "Guchi",
+      "address": "Guchi, Kra Daadi District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e777f667b52fcad9",
+      "name": "Primary Health Centre at Yachuli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.46633119,
+        "lon": 93.76945534
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Yachuli Hq.",
+      "address": "Yachuli Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fea62d39f002df33",
+      "name": "Primary Health Centre Deed",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.596039045602,
+        "lon": 93.678734740242
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Deed",
+      "address": "Deed, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06200702d004703e",
+      "name": "Primary Health centre Dem",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.608638764359,
+        "lon": 93.66185224615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Dem - I",
+      "address": "Dem Village, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d22ca73675d2e571",
+      "name": "Primary Health Centre Dugi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77204548,
+        "lon": 94.04911908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kamale",
+      "block": "Raga",
+      "habitation": "Dugi",
+      "address": "Dugi, Kamle District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca3ef732c357c5da",
+      "name": "Primary Health centre Loth",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.69266005,
+        "lon": 93.88079917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Loth",
+      "address": "Loth Village, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76c4b88d2a1bccd5",
+      "name": "Primary Health centre Poru",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.47200584,
+        "lon": 93.68681474
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Poru",
+      "address": "Poru village, Lower Subansiri A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d75aa0a603f457e",
+      "name": "Primary health centre Seya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.615978629328,
+        "lon": 93.695736257359
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Seya",
+      "address": "Seya Village, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e9f2b93fb091352",
+      "name": "Primary health centre Sito",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.53939053975,
+        "lon": 93.625945597887
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Sito",
+      "address": "Sito Village, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d22aa8081e2c2dc",
+      "name": "Primary Health Sub Centre at Kuchkuth",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.42929108,
+        "lon": 93.69540971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Kuch-Kut",
+      "address": "Kuchkut village Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35e68289241a0214",
+      "name": "Primary Health Sub centre at Miya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.561396639794,
+        "lon": 93.61819091253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Miya",
+      "address": "Miya village, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7230002dd77e5224",
+      "name": "Primary Health Sub Centre Radhpu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.589636528865,
+        "lon": 93.65458521992
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Radhpu",
+      "address": "Radhpu village, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07811e045ee3d624",
+      "name": "Primary Health SubCentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.51093405,
+        "lon": 93.77201275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Lower Subansiri",
+      "block": "Ziro-II",
+      "habitation": "Shuil Joram",
+      "address": "Shuil Joram, Lower Subansiri, A P",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

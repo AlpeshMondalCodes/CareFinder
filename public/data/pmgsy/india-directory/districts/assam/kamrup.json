@@ -1,0 +1,2306 @@
+{
+  "state": "Assam",
+  "district": "Kamrup",
+  "records": [
+    {
+      "id": "pmgsy/54343dde6e726c99",
+      "name": "AIMS Guwahati",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.252757589398,
+        "lon": 91.695922496318
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Gosaibhug",
+      "address": "Changsari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf1de7b21d13fd29",
+      "name": "Alikash Rajyik chikitsalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.106996755115,
+        "lon": 91.260365741327
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Alikash",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d5eaafed9e1ff08",
+      "name": "Alikash SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10604709,
+        "lon": 91.26125244
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Alikash",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a097770c9b603556",
+      "name": "Athgaon PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.30264303,
+        "lon": 91.6362552
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Kamalpur",
+      "habitation": "athgaon thakuria suba 2",
+      "address": "Vil Atgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c234369f900f3d86",
+      "name": "Athiaboi Banmaja PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.267115575,
+        "lon": 91.663691974
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Saster Suba",
+      "address": "Kalakuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/726b6100d24166ec",
+      "name": "Azara 30 beded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.12471459,
+        "lon": 91.61779877
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rani",
+      "habitation": "Azara",
+      "address": "Azara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8229be4dac7ed05d",
+      "name": "Badala phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.1182389,
+        "lon": 91.07725631
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Badla Pathar",
+      "address": "Badala pathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1c46d647f82a630",
+      "name": "Bagan Rangamati CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.9306769,
+        "lon": 91.45380176
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Laduguri",
+      "address": "Bagan Rangamati, PO Bauduar Bagan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f67d22a4af25e64a",
+      "name": "Baihata Chariali MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.350054207134,
+        "lon": 91.731211311649
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Baihata Chariali",
+      "address": "Agdala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14867b2bb1222a04",
+      "name": "Bakulipara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97736363,
+        "lon": 91.40769588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Andheri",
+      "address": "Chaygaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76944dcc76978545",
+      "name": "Balasiddhi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.03371921,
+        "lon": 91.40403249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "No 1 Balasidhi",
+      "address": "Chaygaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c7a56ae5943bae8",
+      "name": "Bamunbari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.03928042,
+        "lon": 91.10647615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Bamunbari",
+      "address": "Bamunbari Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91a6446bd8153635",
+      "name": "Bangalpara Char PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.234515,
+        "lon": 91.448613333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "Tapabari",
+      "address": "Tapabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e92a2a847cfd00a",
+      "name": "Baranghati PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.35709111,
+        "lon": 91.54132313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rangia",
+      "habitation": "Baranghati Mili Juli Suba",
+      "address": "Vil Baranghati, PO Baranghati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ee2829a64280f4b",
+      "name": "Baregaon Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.85541246,
+        "lon": 91.38422523
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Baregaon No. 1",
+      "address": "Baregaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5825d40899ba3c4",
+      "name": "Bartari PHC.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10660622,
+        "lon": 91.4217976
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Bartari",
+      "address": "Bartari PO Bartari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de28571c1b3a58ad",
+      "name": "Baruah Balijhar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0347926,
+        "lon": 91.14182469
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "No. 2 Barua Pathar",
+      "address": "Baruah Balijhar Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbce65c2d002b3cc",
+      "name": "Batakuchi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.471574999999,
+        "lon": 91.572098333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rangia",
+      "habitation": "Mahajan suba",
+      "address": "Vill Batakuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e21c39cbfe8dc697",
+      "name": "Bhalukghata PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.01861527,
+        "lon": 91.19508948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Bhaluksala",
+      "address": "Bhalukghata Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f2f879f0496d642",
+      "name": "Bishnu Ram Medhi Adarsha PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.252798333333,
+        "lon": 91.541395
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "Niz Hajo",
+      "address": "Hajo Patani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5804f8615e7259d",
+      "name": "Boko 30 Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.97973025,
+        "lon": 91.22265722
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Milonpur",
+      "address": "Boko Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36aebca964b43aa9",
+      "name": "Boko FRU",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.97977284,
+        "lon": 91.22260168
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Haripara",
+      "address": "Boko Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7bae912c2e8c44e7",
+      "name": "Bongshar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.19783693,
+        "lon": 91.55704925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Sualkuchi",
+      "habitation": "Bangsor 1",
+      "address": "Bongsar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f85b7afc677ac45",
+      "name": "Borka PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.28379039,
+        "lon": 91.66801678
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Kamalpur",
+      "habitation": "Borka Thakuria suba",
+      "address": "Vil Borka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/593393a31efd9052",
+      "name": "Boromboi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.288666666666,
+        "lon": 91.585333333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "Baramboi Suba",
+      "address": "Boromboi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5953d599d26f9f84",
+      "name": "Buragehaithan PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.318638333333,
+        "lon": 91.564298333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "Gohai Suba",
+      "address": "Dihina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e8afa83c2dd8ef3",
+      "name": "Chamaria PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06653307,
+        "lon": 91.16572598
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Chamaria Satra",
+      "address": "Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d7093a4607579b9",
+      "name": "Champupara CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.068199817091,
+        "lon": 91.22678800486
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Champara Gaon",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/251205a184cebb2e",
+      "name": "Changsari State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.261789552055,
+        "lon": 91.697847791231
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Santipur East",
+      "address": "Changsari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6bfd69f658634f8",
+      "name": "Chatabari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0114487,
+        "lon": 91.2919626
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bongaon",
+      "habitation": "Kakrapara",
+      "address": "Chatabari Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a198b53ea91d1cbc",
+      "name": "Chaygaon Out Door Unit",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.05039867,
+        "lon": 91.39458427
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "No 2 Balasidhi",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c363400114bd325f",
+      "name": "Chaygaon Parthamik Health Care Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.03834984,
+        "lon": 91.35031299
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Chadhury Khat",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb0455b69f0032c9",
+      "name": "Dagaon Katahi CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.0796652,
+        "lon": 91.39627282
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Dagaon Katahi",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74fccbdf55c7ebc8",
+      "name": "Dampur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.2019,
+        "lon": 91.515145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "No 3 Subansah",
+      "address": "Dampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfcaaa96599d0351",
+      "name": "Darakahara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.293455,
+        "lon": 91.71408
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Kamalpur",
+      "habitation": "Dorakahara",
+      "address": "Vil Darakahara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cf20fd01f8bac05",
+      "name": "Dekasang PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10335508,
+        "lon": 91.11994309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Dekachang",
+      "address": "Dekachang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/505412fefef6d36b",
+      "name": "Dhabargaon CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.06112038,
+        "lon": 91.36472539
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Natun Dhabargaon",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20b4c94131b7f635",
+      "name": "Dhanipara Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.990591666667,
+        "lon": 91.453533333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Dhanipara",
+      "address": "Dhanipara PO Dhangargaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/710e448240db1c76",
+      "name": "Dhupguri PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93942278,
+        "lon": 91.14171891
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Dhupguri",
+      "address": "Dhupguri Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a248b54aba1ff704",
+      "name": "DIhina PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.324446666666,
+        "lon": 91.550908333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "Dihina",
+      "address": "Dihina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cff5c7448a62bf1",
+      "name": "Fulung PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.24307879,
+        "lon": 91.7374278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Bamunigaon Muslim Suba 2",
+      "address": "Fulung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02d9ba03f094bc97",
+      "name": "Futuri PHC.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.11770173,
+        "lon": 91.44115218
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Futuri No 2",
+      "address": "Futuri PO Futuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c31d18038a228bf",
+      "name": "Gajendra Bora PHC.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.07866359,
+        "lon": 91.42499494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Amtola No 3",
+      "address": "Amtola No 3 PO Kukurmara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80172ca0397c55df",
+      "name": "Gamerimura PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.8707231,
+        "lon": 91.0925778
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Gamerimura",
+      "address": "Gamerimura Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb3228937a7c7f8a",
+      "name": "Garal Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.13919185,
+        "lon": 91.60759165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rani",
+      "habitation": "Garal",
+      "address": "Garal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23edccec38022e01",
+      "name": "Garigaon Urban PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.15827023,
+        "lon": 91.65779188
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rani",
+      "habitation": "Khanamukh 1",
+      "address": "Satmile",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/298b11f0e04e1b84",
+      "name": "Ghilabari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.01044009,
+        "lon": 91.09913266
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Uttar Ghilabari",
+      "address": "Ghilabari Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab73245101c48c15",
+      "name": "GNRC Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.203318383494,
+        "lon": 91.694567663555
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Cutting Pathar 2",
+      "address": "IIT Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52367355d7179323",
+      "name": "Gororimari CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.104572415351,
+        "lon": 91.243995381519
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Tukrapara",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6c6c8f40262f71c",
+      "name": "Guiya State Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.34010677,
+        "lon": 91.62561304
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Kamalpur",
+      "habitation": "guiya das suba",
+      "address": "Vil Guiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47cc2a90f9c73303",
+      "name": "Gumi MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08340607,
+        "lon": 91.34410989
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Passgumi",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbb23e4c3cdf47bf",
+      "name": "Hahim PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.858211140148,
+        "lon": 91.163320401683
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Athiabari",
+      "address": "Hahim Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01e8018fe802a399",
+      "name": "Halda PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.389847807586,
+        "lon": 91.799032939597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bihdia Jajikona",
+      "habitation": "Baniya Suba",
+      "address": "Village Halda, PO Halda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d815c957ba7c33b",
+      "name": "halogaon mini phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.1754,
+        "lon": 91.50337
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "No 1 Halogaon",
+      "address": "halogaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cc82f4c5e209009",
+      "name": "Hatipara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.089840801432,
+        "lon": 91.305808816105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Uttar Hatipara",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bffb30c50f73c8bc",
+      "name": "Hatipara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.083451067097,
+        "lon": 91.276477267965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Hathipara",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da27367d627ea1ba",
+      "name": "Hekera PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.04732216,
+        "lon": 91.06178202
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Habila Pathar",
+      "address": "Hekera Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87c9179ace9bbfd8",
+      "name": "Jambari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.05449487,
+        "lon": 91.28817136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bongaon",
+      "habitation": "Jambari No. 1",
+      "address": "Jambari Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a986f04675a9d291",
+      "name": "Jamuguri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0643342,
+        "lon": 91.31975281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Jamuguri",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46d15399f96b0042",
+      "name": "Jataibhangra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.439066666666,
+        "lon": 91.733203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bihdia Jajikona",
+      "habitation": "Deka suba",
+      "address": "Village Jatiabhangra, PO Loch",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed7024cfac1fb669",
+      "name": "Jharubari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.062124999999,
+        "lon": 91.494496666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rani",
+      "habitation": "Sanpara 1",
+      "address": "Jharobari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35f004263732e58a",
+      "name": "Jongakhuli PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.9119166,
+        "lon": 91.2323736
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Jungakhuli",
+      "address": "Jongakhuli Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e137167b27ca1f2b",
+      "name": "Jorsimolu New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.11514203716,
+        "lon": 91.188502740114
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Jorsimalu",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12f833b2bb4afaff",
+      "name": "Kahuwa CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.97774308,
+        "lon": 91.39271973
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Kahua",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab3d91da112833f5",
+      "name": "kalitakuchi model hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.277781666667,
+        "lon": 91.515968333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "Bamunbari",
+      "address": "bamunbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/788de4bb613f93e1",
+      "name": "KAMPADALI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.8630957,
+        "lon": 91.1955535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Kampadali",
+      "address": "Kampadali, boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e52432532cc0a75",
+      "name": "Kandulimari PHC.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.09390768,
+        "lon": 91.35642957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Kandulimari",
+      "address": "Kandulimari PO Kandulimari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d5af9b1f72e34e2",
+      "name": "Kaniha PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.35858864,
+        "lon": 91.60190882
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rangia",
+      "habitation": "Kaniha",
+      "address": "Vil Kaniha, PO Kaniha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd6bd19ddf99b911",
+      "name": "Kulsi State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96885949,
+        "lon": 91.42237358
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Nalbari F.v.",
+      "address": "Kulshi, PO Kulshi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac67dc6009588d18",
+      "name": "Lenga Health and welfare centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.25316462,
+        "lon": 91.78236565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Dakhin Lenga Suba",
+      "address": "Lenga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3217d53dffd1f348",
+      "name": "Loharghat PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.984956666667,
+        "lon": 91.473005
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Madanpur",
+      "address": "Madanpur LOHARGHAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3cbb1591efd1809d",
+      "name": "Loharghat PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97823769618,
+        "lon": 91.475038340218
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rani",
+      "habitation": "Garopara",
+      "address": "Loharghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fa1833c76718eec",
+      "name": "Mahadev Dhuhi Balisatra State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.384201666666,
+        "lon": 91.576375
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rangia",
+      "habitation": "Koshtola Suba",
+      "address": "Vil Balisatra, PO Balisatra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9af2f5958a72d99f",
+      "name": "Mahatma Gandhi Adarsha Sikitshalaya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.34454195,
+        "lon": 91.67733261
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Kamalpur",
+      "habitation": "Kamalpur Das Suba",
+      "address": "Vil Kamalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/352468714a819286",
+      "name": "MAHTOLI Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.14149196,
+        "lon": 91.12992237
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Mahtoli",
+      "address": "Sontoli Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f66f2363ab4d4f8",
+      "name": "Malibari phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06368932,
+        "lon": 91.11058353
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Malibari Pathar",
+      "address": "Malibari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5327c750199436c8",
+      "name": "MIRZA 30 Bedded Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.09615214,
+        "lon": 91.52911838
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Mirza",
+      "address": "Mirza, PO Mirza",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c02cf78b40c013ad",
+      "name": "Moniari Tiniali State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0652250016,
+        "lon": 91.528635574486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Chayani Maniari",
+      "address": "Maniari Tiniali, PO Maniari Tiniali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b330bd4560df30f",
+      "name": "Nagarbera PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10994402,
+        "lon": 91.00584401
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Nagarbera",
+      "address": "Nagarbera Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bdd2ef3b561cca71",
+      "name": "Nahira State Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.10862263,
+        "lon": 91.48060017
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Nahira",
+      "address": "Nahira PO Nahira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1053a41ec97d5a8e",
+      "name": "Naitar Kalyanpur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06985498,
+        "lon": 91.00175859
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Naitor PGR",
+      "address": "Naitar Kalyanpur Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed08af4bb72979d8",
+      "name": "Namdhaniya CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.98132856,
+        "lon": 91.33055793
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Namdhania",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/192cc4c168437c9e",
+      "name": "Narayana Super Speciality Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.207972182,
+        "lon": 91.677815838
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Silamohakhati 7",
+      "address": "Amingaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95fe7598bb561f54",
+      "name": "North Guwahati PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.20263653,
+        "lon": 91.7163165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "College Nagar 2",
+      "address": "North Guwahati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b33959bb00d64b15",
+      "name": "North Guwahati Urban PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.1926266,
+        "lon": 91.71945492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Abhayapur Chack 2",
+      "address": "North Guwahati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25a2926a83700f80",
+      "name": "Palara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.31760342,
+        "lon": 91.60406557
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Kamalpur",
+      "habitation": "dhoportal suba",
+      "address": "Vil Palara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/041d4de2ce26a656",
+      "name": "Panikhaiti PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.09994032,
+        "lon": 91.36469595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Charaimari",
+      "address": "Panikhaiti, PO Panikhaiti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/101a20b8df57a9b9",
+      "name": "Patgaon CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.99378791,
+        "lon": 91.37368933
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Patgaon Khalbari",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b12bc49891facc0",
+      "name": "Pukhuripar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.082609524019,
+        "lon": 91.255343053489
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Pukhuripar",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3909066ce39beb6",
+      "name": "Puran Burka PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.33899862,
+        "lon": 91.58545615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rangia",
+      "habitation": "Borigog Suba",
+      "address": "Vil Puran Burka, PO Khudra Dimu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f79d23a8a0dc31f",
+      "name": "Puthimari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.367558133068,
+        "lon": 91.649584925854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Kamalpur",
+      "habitation": "Kendukona Kalita Suba",
+      "address": "Vil Kendukona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6378e75f4077401",
+      "name": "Rajapara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.87247999,
+        "lon": 91.4447337
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Rajapara",
+      "address": "Rajapara, PO Loharghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0805a4a11786ba6f",
+      "name": "Rampur Medical and Health subdivision",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.08604082,
+        "lon": 91.47841597
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Rampur 1",
+      "address": "Rampur, PO Rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b4dfe043a03b06f",
+      "name": "Rampur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08578467,
+        "lon": 91.47859812
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rampur",
+      "habitation": "Rampur 1",
+      "address": "Rampur, PO Rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0da1eea0c06d34c0",
+      "name": "Rangia Mahkuma Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.426278333333,
+        "lon": 91.61166
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Rangia",
+      "habitation": "Sahan Suba",
+      "address": "Vil Sahan, PO Rangia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea6916a3e72a0c04",
+      "name": "Ratanpur CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.0136915,
+        "lon": 91.37980572
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "No 1 Ratanpur",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a03a136357b458b",
+      "name": "Rupnagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.03781194,
+        "lon": 91.20611704
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Rupnagar",
+      "address": "Rupnagar Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d95e342bdf58adf5",
+      "name": "Sajei Heath Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.377138333333,
+        "lon": 91.69626
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bihdia Jajikona",
+      "habitation": "Sajei Suba1",
+      "address": "Village Sajei, PO Dagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be344789c8567f28",
+      "name": "saniadi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.27317,
+        "lon": 91.47841
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Hajo",
+      "habitation": "Barchapori",
+      "address": "saniadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc1371710abff822",
+      "name": "Singimari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.2178097,
+        "lon": 91.62520486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Sualkuchi",
+      "habitation": "Singimari No 3",
+      "address": "Keutpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/142baf135fdec23d",
+      "name": "Sisapeeth PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.99874424,
+        "lon": 91.17867737
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Balapara No.2",
+      "address": "Sisapeeth Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce08f10d96c826f5",
+      "name": "Sontoli PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.14165898,
+        "lon": 91.13014576
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Sontoli Satra",
+      "address": "Sontoli Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8a15f068daff08a",
+      "name": "Sualkuchi MG Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.17558481,
+        "lon": 91.56867631
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Sualkuchi",
+      "habitation": "Naktadal",
+      "address": "Sualkuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40ab43dd96d1992c",
+      "name": "Sualkuchi PHC and FRU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.17564456,
+        "lon": 91.56844229
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Sualkuchi",
+      "habitation": "Naktadal",
+      "address": "Hospital Road Sualkuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8dc90ae2a686752d",
+      "name": "Suktaguri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.29944659,
+        "lon": 91.77938091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Suktaguri",
+      "address": "Suktaguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/446918995fd81fb0",
+      "name": "Takaradia CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.042480238016,
+        "lon": 91.409121412278
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Tokradia",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/885deb511ce5a170",
+      "name": "Tarabari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.01316405,
+        "lon": 91.14253543
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Boko",
+      "habitation": "Nizbekeli",
+      "address": "Tarabari Boko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc28b74308cb009d",
+      "name": "Tarigaon CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.080663204193,
+        "lon": 91.367556452751
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Tarigaon",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1dbbf295e048b31",
+      "name": "Titkuri PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.44475,
+        "lon": 91.701851666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bihdia Jajikona",
+      "habitation": "Titkuri Suba",
+      "address": "Village Titkuri 2, PO Titkuri 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a43511e2cbc1d607",
+      "name": "TRB Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.207968353015,
+        "lon": 91.677983052098
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Bezera",
+      "habitation": "Silamohakhati 9",
+      "address": "Amingaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68c94b01f3aebfe9",
+      "name": "Tukurapara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.086763,
+        "lon": 91.23579925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Tukrapara",
+      "address": "Goroimari Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ce0bc657e3a8d93",
+      "name": "Tupamari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.11868207,
+        "lon": 91.04204074
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chamaria",
+      "habitation": "Tupamari",
+      "address": "Tupamari Chamaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d78238addd7c82ab",
+      "name": "Ukium PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.84482221,
+        "lon": 91.34366972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chaygaon",
+      "habitation": "Jalukbari",
+      "address": "Chaygaon Kamrup Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f39f96fc585b084",
+      "name": "Umakanta Chandrakanta Goswami PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.041371623908,
+        "lon": 91.514839434938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Chayani Borduar",
+      "habitation": "Borihat",
+      "address": "Barihat, PO Amranga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c56e29fc987b7b3",
+      "name": "Uttar Merganda PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.091830413788,
+        "lon": 91.304782703518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kamrup Rural",
+      "block": "Goroimari",
+      "habitation": "Uttar Merganda",
+      "address": "Goroimari Chaygaon Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

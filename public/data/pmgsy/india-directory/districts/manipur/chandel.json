@@ -1,0 +1,546 @@
+{
+  "state": "Manipur",
+  "district": "Chandel",
+  "records": [
+    {
+      "id": "pmgsy/90beeb03284f9cf0",
+      "name": "Ayush Hospital under construction",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.29718966,
+        "lon": 94.26859761
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "K. Zalenmoul",
+      "address": "K. Zalenmoul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73cebd0090c90b82",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.25198645,
+        "lon": 94.30189378
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Moreh",
+      "address": "moreh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0644876add262e7",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.20398102,
+        "lon": 93.90220466
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "Chakpikarong",
+      "address": "Chakpikarong Chandel District",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2849fa36d8a37eb",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.19262761,
+        "lon": 94.01543593
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "Phiran Machete",
+      "address": "Phiran Machete",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc7194da87c243e2",
+      "name": "District TB Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.32860178,
+        "lon": 93.99470497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chandel T.D.Block",
+      "habitation": "Hnatham",
+      "address": "hnatham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca13668459bd9beb",
+      "name": "health and wellness centre PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.43157706,
+        "lon": 94.0131944
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chandel T.D.Block",
+      "habitation": "Kapaam",
+      "address": "kapaam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c3380edf1a011b1",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.4046474,
+        "lon": 94.10262516
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Saivom",
+      "address": "Saivom, tengnoupal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3795ee431b83d11b",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.11385733,
+        "lon": 93.82199355
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "S-Molnom",
+      "address": "S.Molnom",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0744d54680e0c31f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.50072876,
+        "lon": 94.11935843
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Machi T.D.Block",
+      "habitation": "Lamlong Khullen",
+      "address": "Lamlong Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ae7f0aaa0f7ca30",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.32473141,
+        "lon": 94.23395654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Tuipi Mate",
+      "address": "Tuipi Mate",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b61a04a6af14931",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.20782386,
+        "lon": 94.10727245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chandel T.D.Block",
+      "habitation": "Paraolon",
+      "address": "paraolon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2eb56f4837112618",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45329722,
+        "lon": 94.22227206
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Sita",
+      "address": "Sita",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f2dd095b0b731f3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23251718,
+        "lon": 93.95896788
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chandel T.D.Block",
+      "habitation": "Anal Khullen",
+      "address": "anal khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/457c699ec0420ae5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43611841,
+        "lon": 94.28730227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "R_Centre",
+      "address": "Ruilam Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56a0b9fcd32d3819",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45268582,
+        "lon": 93.98847363
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chandel T.D.Block",
+      "habitation": "Khudei Khunou",
+      "address": "khudei khunou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56ba68cc4e883d11",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.39456861,
+        "lon": 94.25511296
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Leibi",
+      "address": "Leibi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f8da2c1e6535d4c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.24673095,
+        "lon": 94.30480321
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Moreh",
+      "address": "Moreh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0e72eaa082faa0e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.33714144,
+        "lon": 94.27844713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Kwatha_K Khunou",
+      "address": "Kwatha Khunou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e69829752989d98d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.143115,
+        "lon": 94.09377
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "New Songjang",
+      "address": "New songjang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed42f4d14a8900a4",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.56026267,
+        "lon": 94.17997419
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Machi T.D.Block",
+      "habitation": "Heikot",
+      "address": "heikot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c74b9f5baf01bb8a",
+      "name": "PHSC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.26880744,
+        "lon": 94.11074748
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chandel T.D.Block",
+      "habitation": "Larong Khullen",
+      "address": "larong khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23b6cd28bd6132f5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.96451323,
+        "lon": 94.18276379
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "Yangoulen",
+      "address": "Yangoulen village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/658ebea8a72ad665",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.17634608,
+        "lon": 93.81909307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Singheu",
+      "address": "L Alpha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a36c2abc16b371b",
+      "name": "Primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.38726642,
+        "lon": 94.14775356
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Tengnoupal T.D.Block",
+      "habitation": "Tengnoupal-A",
+      "address": "Tengoupal A",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e0f80946883bedd",
+      "name": "The Khubung Khullen Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.18407463,
+        "lon": 93.99248806
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "Khubung Khullen",
+      "address": "Khubung Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f617c86fca844171",
+      "name": "Village health and sanitation committee",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.18964221,
+        "lon": 93.90121009
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "K.Kangbung",
+      "address": "K. Kangbung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07aa1c1c829b3d0c",
+      "name": "Village Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.1659801,
+        "lon": 93.85104186
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Chandel",
+      "block": "Chakpikarong T.D.Block",
+      "habitation": "Gelngai",
+      "address": "Gelngai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

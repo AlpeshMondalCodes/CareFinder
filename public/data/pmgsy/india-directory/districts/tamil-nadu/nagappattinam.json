@@ -1,0 +1,806 @@
+{
+  "state": "Tamil Nadu",
+  "district": "Nagappattinam",
+  "records": [
+    {
+      "id": "pmgsy/18a1fa6671e1b2c7",
+      "name": "COHAJ Hospital, Thirupoondi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.62265813,
+        "lon": 79.84383166
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Keelaiyur",
+      "habitation": "Anayanthoppu",
+      "address": "Thirupoondi east",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc161056eb84e1a4",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.39845904,
+        "lon": 79.75113419
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Vedaranyam",
+      "habitation": "Pappurettikuthagai",
+      "address": "PHC, AYAKKARANPULAM-2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5c27c9435abda21",
+      "name": "Government Hospital Nagapattinam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.77311889,
+        "lon": 79.84268399
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Nagapattinam",
+      "habitation": "Keechankuppam",
+      "address": "nagapattinam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d59e50b912e62fab",
+      "name": "Government PHC Melapalayam Edanamal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.24802493,
+        "lon": 79.79876122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kollidam",
+      "habitation": "Melapalayam",
+      "address": "Melapalayam Edanamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a475180bf9a0d52",
+      "name": "Govt PHC Vettangudi Vettangudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.27098459,
+        "lon": 79.80591302
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kollidam",
+      "habitation": "Vettangudi",
+      "address": "Vettangudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73574ee78e2673f9",
+      "name": "Murugesan Hospital Akchathiram",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.33036667,
+        "lon": 79.71803667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kollidam",
+      "habitation": "Kuttiyaveli",
+      "address": "Akchathiram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42341cd7334992d4",
+      "name": "Primary Health center Akchathiram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.32967833,
+        "lon": 79.72219833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kollidam",
+      "habitation": "Anaikkaran Chathiram",
+      "address": "Akchathiram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2eaa8ee32a077e69",
+      "name": "Primary health center kovilpathu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.54348251,
+        "lon": 79.83756303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thalainayar",
+      "habitation": "Kovilpathu",
+      "address": "kovilpathu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1ea7e09a6529f37",
+      "name": "Primary Health center thirumullaivasal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.24086997,
+        "lon": 79.83736501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kollidam",
+      "habitation": "Thoduvai",
+      "address": "Thirumullaivasal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9af2d3b4851e7e32",
+      "name": "Primary Health Center, Agarakonthagai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.87782218,
+        "lon": 79.80458779
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thirumarugal",
+      "habitation": "Agarakonthagai",
+      "address": "Agarakonthagai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce820db13514d19c",
+      "name": "Primary Health Center, Enangudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.88334402,
+        "lon": 79.67940151
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thirumarugal",
+      "habitation": "Enangudi",
+      "address": "Enangudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df55a779e59ab694",
+      "name": "Primary Health Center, Ganapathipuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.90291352,
+        "lon": 79.73647524
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thirumarugal",
+      "habitation": "Ganapathipuram",
+      "address": "Ganapathipuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/961d57913d5f70c3",
+      "name": "Primary Health center, mahendrapali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.361053,
+        "lon": 79.79149098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kollidam",
+      "habitation": "Mahendrapalli",
+      "address": "Mahendrapali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/deac86a89a8d98e7",
+      "name": "primary health center, Naluvedapathi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.50371167,
+        "lon": 79.84025667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thalainayar",
+      "habitation": "Naluvethapathi",
+      "address": "Naluvedapathi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19a623022ebe81ff",
+      "name": "Primary health center, Neermulai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.56362725,
+        "lon": 79.7097508
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thalainayar",
+      "habitation": "Neerumulai",
+      "address": "Neermulai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e7d17ac2a16eb95",
+      "name": "Primary Health center, thirukuvalai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.63172401,
+        "lon": 79.72281145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Keelaiyur",
+      "habitation": "Thirukkuvalai",
+      "address": "thirukuvalai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2838b9f4cb135f51",
+      "name": "Primary health centre Kathiruppu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.16344977,
+        "lon": 79.75899971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sirkali",
+      "habitation": "Thenpathi",
+      "address": "Kathiruppu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/775ecec543692071",
+      "name": "Primary Health Centre KILLIYUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.06753615,
+        "lon": 79.77418779
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Killiyur",
+      "address": "KILLIYUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c176735cdb917ea",
+      "name": "Primary Health Centre maharajapuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.11143962,
+        "lon": 79.7394555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Sembanarkoil",
+      "address": "maharajapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dae2f368695e621a",
+      "name": "Primary Health Centre mathirimangalam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.04566833,
+        "lon": 79.555985
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kuthalam",
+      "habitation": "Mekkirimangalam",
+      "address": "mekirimangalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18d1baa2c917d512",
+      "name": "Primary Health centre pazhayaagram Poombuhar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.14524224,
+        "lon": 79.84325489
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sirkali",
+      "habitation": "Palayagramam",
+      "address": "pazhayaagram Poombuhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b70fa67c45ef3632",
+      "name": "Primary Health Centre Sellakoil",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.13222838,
+        "lon": 79.74744555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Sellakoil",
+      "address": "Sellakoil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98695b7aa8954e74",
+      "name": "Primary Health Centre therazhandur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.04785167,
+        "lon": 79.58471667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Kuthalam",
+      "habitation": "therazhandur",
+      "address": "therazhandur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/943c4b71e5378094",
+      "name": "Primary Health Centre Thirukalachery",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.00956145,
+        "lon": 79.79945158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Thirukalacheri",
+      "address": "Thirukalachery",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcf87404e4661807",
+      "name": "Primary Health Centre thiruvengadu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.17823,
+        "lon": 79.807555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sirkali",
+      "habitation": "Thiruvengadu",
+      "address": "PHC thiruvengadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90d4c831443a01c8",
+      "name": "Primary Health Centre valluvakudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.24154807,
+        "lon": 79.68511198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sirkali",
+      "habitation": "Valluvakudi North AD colony",
+      "address": "valluvakudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74e10f674438acd3",
+      "name": "Primary Health Centre-Sembanarkoil",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.14174001,
+        "lon": 79.80988237
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Melaperumpallam",
+      "address": "Sembanarkoil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3c524ee460f8152",
+      "name": "Primary Health Centre, Ayyapadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.00921424,
+        "lon": 79.80542402
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Ayapadi",
+      "address": "Ayyapadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e37a57d823b34e1a",
+      "name": "Primary Health Centre, elangadambanoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.79296793,
+        "lon": 79.79559138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Nagapattinam",
+      "habitation": "Ilankadambanur",
+      "address": "PHC elangadambanoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ac32206addad64e",
+      "name": "Primary Health Centre, GANDHI VEETHI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.10178884,
+        "lon": 79.78542572
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Akkur",
+      "address": "GANDHI VEETHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4df00b5fe250158",
+      "name": "Primary Health Centre, Kamarajapuram, Thirupayathangudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.83018246,
+        "lon": 79.6976811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thirumarugal",
+      "habitation": "Thirumalampogai",
+      "address": "Kamarajapuram, Thirupayathangudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fbdd2b0479a090ca",
+      "name": "Primary Health Centre, Karuvalakarai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.11503877,
+        "lon": 79.72408126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Sembanarkoil",
+      "habitation": "Karuvalakarai",
+      "address": "Karuvalakarai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bde950487253871f",
+      "name": "Primary Health Centre, kottavasalpadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.76412944,
+        "lon": 79.83770185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Nagapattinam",
+      "habitation": "Jeganathapuram",
+      "address": "PHC kottavasalpadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b742224b3884bbf5",
+      "name": "Primary Health Centre, Manalmedu(varadhampattu)",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.20303941,
+        "lon": 79.61794714
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Mayiladuthurai",
+      "habitation": "Thiruvalaputhur",
+      "address": "Manalmedu(varadhampattu)",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bef549ecf8a4ec90",
+      "name": "primary health centre, prathamaramapuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.65905667,
+        "lon": 79.83929333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Keelaiyur",
+      "habitation": "Thatchartheru",
+      "address": "prathamaramapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1001ad127b884993",
+      "name": "primary health centre, Suraikayur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.971848333333,
+        "lon": 79.60961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruvarur",
+      "block": "Kodavasal",
+      "habitation": "Suraikayur",
+      "address": "Suraikayur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c0edcc59344d31a",
+      "name": "Primary Health Centre, Themangalam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.77324607,
+        "lon": 79.78310658
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Nagapattinam",
+      "habitation": "Puliyur",
+      "address": "Themangalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ee7c80dd1ede8d8",
+      "name": "Primary Health Sub Centre, Polagam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.89006644,
+        "lon": 79.71837926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Thirumarugal",
+      "habitation": "Keela Polagam",
+      "address": "Polagam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0dba02f19a79457",
+      "name": "Private Hospital Nagapattinam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.76734213,
+        "lon": 79.84496881
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Nagapattinam",
+      "habitation": "Keechankuppam",
+      "address": "Nagapattinam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eee2eca05201b52f",
+      "name": "Saravanan Eye Hospital, Srinivasapuram( pattamangalam)",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.08772182,
+        "lon": 79.64765915
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Nagapattinam",
+      "block": "Mayiladuthurai",
+      "habitation": "Melapattamangalam",
+      "address": "Srinivasapuram( pattamangalam)",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

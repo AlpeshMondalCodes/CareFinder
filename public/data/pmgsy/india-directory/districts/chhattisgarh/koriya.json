@@ -1,0 +1,2626 @@
+{
+  "state": "Chhattisgarh",
+  "district": "Koriya",
+  "records": [
+    {
+      "id": "pmgsy/53b1a9abeb73b7c4",
+      "name": "ayurveda aousadhalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.80606976,
+        "lon": 82.21087854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Kamarji",
+      "address": "kamarji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5e434171f082115",
+      "name": "CHC bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.478951666666,
+        "lon": 82.517541666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Sonhat",
+      "address": "SONHAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/053b9e65572a0ab9",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.03952697,
+        "lon": 82.49768216
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Pondi",
+      "address": "pondi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93c08afd621de550",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.7009465,
+        "lon": 82.49892017
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Ugaon",
+      "address": "gp ughao",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/971cdd34f46de0d3",
+      "name": "Dubchhola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.149117841385,
+        "lon": 82.381196022034
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Dubchhola",
+      "address": "Dubchhola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15569f750aecc46a",
+      "name": "Government primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.25092245,
+        "lon": 82.50335598
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Salka",
+      "address": "salka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fd204373571d941",
+      "name": "Government primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.22295449,
+        "lon": 82.46857407
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Mansukh",
+      "address": "mansukh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed43e8b7da310d9e",
+      "name": "govt bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.71976745,
+        "lon": 81.78697561
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Janakpur",
+      "address": "janakpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cb5c2ebe7d71e45",
+      "name": "Govt CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.575801666667,
+        "lon": 81.717148333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Koilara",
+      "address": "Koilara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34556345f84f3029",
+      "name": "Govt community health centre nagar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.3078246,
+        "lon": 82.4720603
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Nagar",
+      "address": "Govt community health centre nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34a255913c7ad97a",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.58171,
+        "lon": 81.706203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Kunwarpur",
+      "address": "Kunwarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36ecba9c9d5bc800",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.534255,
+        "lon": 81.98845
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Barel",
+      "address": "Barel",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60d23faca19d5540",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.619201666667,
+        "lon": 81.850073333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Bahrashi",
+      "address": "Bahrashi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/868f31532edcbc03",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.58118,
+        "lon": 81.89565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Umarwah",
+      "address": "Umarwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a17bbd93c601aaff",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3110636,
+        "lon": 82.4490024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Ratga",
+      "address": "Ratga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b29d2a9c50a75a0b",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.590373333333,
+        "lon": 81.802093333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Ramgarh",
+      "address": "Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2fed23de705cc35",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.595196666667,
+        "lon": 81.752071666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Toji",
+      "address": "Toji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1095647e026e8c68",
+      "name": "Govt Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.261155,
+        "lon": 82.443446666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Gadbadi",
+      "address": "Sara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0454337de18ef377",
+      "name": "Govt Up swathya kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.29834,
+        "lon": 82.500761666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Bishunpur Schoolpara",
+      "address": "Bishunpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/898f0d5eefc3236e",
+      "name": "Govt Up swathya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.192051666667,
+        "lon": 82.624966666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Kadamnara",
+      "address": "Kadamnara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/461395041d038e78",
+      "name": "Govt Up swathya kendra 1",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.58139,
+        "lon": 81.706198333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Kunwarpur",
+      "address": "Kunwarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fde57d2af9a7aaad",
+      "name": "GP ghughra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.408913505264,
+        "lon": 82.521232226864
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Kachardand",
+      "address": "ghughra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c63c5af28e6c3b8a",
+      "name": "Health And Wellness Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.30119229,
+        "lon": 82.62342478
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Jharnapara",
+      "address": "Gram Panchayat Jharnapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/437adc98a5f3cc17",
+      "name": "paraimari hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.693763333333,
+        "lon": 82.475936666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Singhor",
+      "address": "singhor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37e42199f026e45f",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.23597203,
+        "lon": 82.57207216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Kenapara",
+      "address": "kenapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd89e44da1f7c702",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.18845298,
+        "lon": 82.59612202
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Barpara",
+      "address": "barpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3c1d4bb1942dafd",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.10284355,
+        "lon": 82.38381412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Khadagawan",
+      "address": "khadgawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/017acd6e8fa5b094",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.45336558,
+        "lon": 82.00466794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Dodki",
+      "address": "Dodki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05cf16c5419e18bc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.09263565,
+        "lon": 82.41547966
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Karwan",
+      "address": "karwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19616de43f8e9153",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.01504087,
+        "lon": 82.47800459
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Bharda",
+      "address": "Bharda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f2dd46b3961a6d7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.66986745,
+        "lon": 82.41995856
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Ramgarh",
+      "address": "gp Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c0e80738207c2d0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3439306,
+        "lon": 82.17492091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Mahai",
+      "address": "mahai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c3cc03efe1ffaf2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.27923848,
+        "lon": 82.24951936
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Kathotiya",
+      "address": "kathotiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3409f330712aae7d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.01401876,
+        "lon": 82.53781335
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Baima",
+      "address": "baima",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42391db1c223b3dd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.33418202,
+        "lon": 82.6172206
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Murma",
+      "address": "murma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42770d412e82f646",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.17449743,
+        "lon": 82.19453044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Nai Ledri",
+      "address": "Nai Ledri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4df56aadcd958224",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.11376668,
+        "lon": 82.54415258
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Chirmi",
+      "address": "chirmi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a3d247ccfbaa962",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.28869962,
+        "lon": 82.35056733
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Nagpur",
+      "address": "Nagpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/969bb4a1e90e2dd1",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.30519121,
+        "lon": 82.41599774
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Ujiyarpur",
+      "address": "ujiyarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2898a492004e5c0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.20633302,
+        "lon": 82.23260338
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Parasgadi",
+      "address": "parasgadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb152e841e2a8b38",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.17037739,
+        "lon": 82.45206328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Banjaridand",
+      "address": "banjaridand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcbb773d57fe2a58",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.30047797,
+        "lon": 82.39775416
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Barbaspur",
+      "address": "barbaspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d81a1aaeb0675acb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.08719316,
+        "lon": 82.49591192
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Padhita",
+      "address": "sawla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df23e08ad566b70f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.01227636,
+        "lon": 82.5894406
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Geji",
+      "address": "geji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa36bdcdb3e9b3e7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.14477147,
+        "lon": 82.51828176
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Sos",
+      "address": "Sos",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ac6d743eda6a792",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.47772805,
+        "lon": 81.97850729
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Ghaghra",
+      "address": "Ghaghra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29ef115284a6df65",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.1247315,
+        "lon": 82.22119697
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Banji",
+      "address": "Banji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3445cde9362fbb9d",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.39880209,
+        "lon": 82.24142459
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Biharpur",
+      "address": "Biharpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a84825629d715cb",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.34362637,
+        "lon": 82.26033749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Ghutra",
+      "address": "Ghutra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5abe2bd6d4851316",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.42018531,
+        "lon": 82.0687662
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Dugla",
+      "address": "Dugla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cd30ff5ccc2e4f9",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.11118169,
+        "lon": 82.2269495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Bundeli",
+      "address": "Bundeli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67beaf01df366abf",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.29042441,
+        "lon": 82.25724415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Belbahara",
+      "address": "Belbahra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79fe9d0b404dbd0d",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.1776226,
+        "lon": 82.22021166
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Paradol",
+      "address": "Paradol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86a932f7e93b8c82",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.36711847,
+        "lon": 82.11930943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Rokra",
+      "address": "Rokra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88f61faa5a26834a",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.43906891,
+        "lon": 82.13034567
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Pahadhanswahi",
+      "address": "Pahadhaswahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aaeb90f539d1683e",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.45178202,
+        "lon": 82.07583438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Dihuli",
+      "address": "Dihuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbed8405b2deb6c5",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.41375875,
+        "lon": 82.04768392
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Kelhari",
+      "address": "Kelhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7734fd16b9cffa2",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.188181,
+        "lon": 82.16099682
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Khongapani",
+      "address": "Khogapani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3d69c02b57c1041",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.41111665,
+        "lon": 82.18179984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Tarabehra",
+      "address": "Tarabahra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f749e3f9fe71f3c0",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.2965075,
+        "lon": 82.33091941
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Lai",
+      "address": "Lai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e325452b5cb8b4df",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.43397689,
+        "lon": 82.16759587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Kachhaud",
+      "address": "Kachhaud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/010a143b87e5ad80",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.06080994,
+        "lon": 82.54350346
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Badesalhi",
+      "address": "Badesalhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e96e00aa015d9a7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.38284446,
+        "lon": 82.49457804
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Pushla",
+      "address": "pushla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2503d677909e287c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35685852,
+        "lon": 82.6758199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Katkona Bazarpara",
+      "address": "katkona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32f52140907c2f50",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.2367673,
+        "lon": 82.21223693
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Lalpur",
+      "address": "lalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53f80565a326514b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.04832692,
+        "lon": 82.46870436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Bandhapara Jilda",
+      "address": "Jilda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59c0d53310530c58",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.36715711,
+        "lon": 82.52715582
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Katghodi",
+      "address": "katghodi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7697f4a85b027a4d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21245291,
+        "lon": 82.56193718
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Madipara",
+      "address": "modipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d3e8d196ea46121",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21664126,
+        "lon": 82.55434019
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Devri",
+      "address": "devri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad3f4e3ea6381205",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.37072,
+        "lon": 82.544861666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Naughi",
+      "address": "naugai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf6dc63bde5a08b6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.26637028,
+        "lon": 82.36166829
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Morga",
+      "address": "Morga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0cfe45385caf44e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.27750204,
+        "lon": 82.39156857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Manedragarh",
+      "habitation": "Lohari",
+      "address": "Lohari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3ad195a791e33d3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.44151273,
+        "lon": 82.42204572
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Bhainswar",
+      "address": "Bhaiswar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22d2625b277833f2",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.653266666667,
+        "lon": 81.658325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Kanjiya",
+      "address": "Kanjiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8879fdebf32fd796",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.655773333333,
+        "lon": 81.825476666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Sheri",
+      "address": "Sheri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf9819db80ecdbc6",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3112,
+        "lon": 82.472616666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Umjhar",
+      "address": "Umjhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2d05fd48d8a14bb",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.623181666667,
+        "lon": 81.626816666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Malakdol",
+      "address": "Malakdol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09a73ffe3d5a5149",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.987839463167,
+        "lon": 82.512630801648
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Badekalua",
+      "address": "Badekalua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37f3df6751eb6f13",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.016177881509,
+        "lon": 82.215893156827
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Belbahra",
+      "address": "Belbahra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a8443405c06d2f7",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.31567153,
+        "lon": 82.73647169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Tengani",
+      "address": "Gram Panchayat Tengani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3bfd463dd7afe67f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.019754271954,
+        "lon": 82.515887506306
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Tolga",
+      "address": "Tolga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f2ec2b906902b74",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.023180584423,
+        "lon": 82.291768155992
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Salka",
+      "address": "Salka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4905898c6e5c057c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.055510548875,
+        "lon": 82.232860140502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Mendra",
+      "address": "Mendra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6769ee7e659e2cb5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.019853848964,
+        "lon": 82.391401743516
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Bodemuda",
+      "address": "Bodemuda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9681ec2c3c85cdfd",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.05896401871,
+        "lon": 82.353892056271
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Bardar",
+      "address": "Bardar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e1e1b3231c60908",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.956208004616,
+        "lon": 82.24565461278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Jaraundha",
+      "address": "Jaroundha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e45c5e978a31f37",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.981863333844,
+        "lon": 82.281055664644
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Katkona",
+      "address": "katkona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa0a14630b48dd3d",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.075536005199,
+        "lon": 82.199340742081
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Koda",
+      "address": "Koda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d40d6584c47df620",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.010961697437,
+        "lon": 82.247291598469
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Funga",
+      "address": "Funga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6a207f1ed2bd0ba",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.096051551402,
+        "lon": 82.347900923342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Senda",
+      "address": "senda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f60b2ce54aec5043",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.044369784184,
+        "lon": 82.421132354066
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Ratanpur",
+      "address": "Ratanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/057dde8758b4c802",
+      "name": "Primary Health Centres",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.123676627874,
+        "lon": 82.408334696665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Thaggon",
+      "address": "Thaggon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1aa8b4fec831a12b",
+      "name": "Primary Health Centres",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.054907764308,
+        "lon": 82.270144689828
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Penari",
+      "address": "Penari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bed9bca2d3479b46",
+      "name": "Primary Health Centres",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.135669203475,
+        "lon": 82.263821046799
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Mero",
+      "address": "Mero",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd1b00146cbf9007",
+      "name": "Primary Health Centres",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.099993728101,
+        "lon": 82.283242084086
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Khadgawan",
+      "habitation": "Udnapur",
+      "address": "Udhanapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66cbac69dce84c91",
+      "name": "Primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.517816666667,
+        "lon": 81.651175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Phuljhar",
+      "address": "Phuljhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a3cb774e6ca1631",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.80355859,
+        "lon": 82.2569603
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Murkil",
+      "address": "murkil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e08c3e1484d5f39",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.75284037,
+        "lon": 81.7049583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Deogarh",
+      "address": "deogarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d332050516185703",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.7226341,
+        "lon": 82.06658965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Kotadol",
+      "address": "kotadol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d63e49f2343d8d8b",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.84930652,
+        "lon": 81.68306606
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Madisari",
+      "address": "madisari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd6bee5bc57df7b7",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.73219798,
+        "lon": 81.7684572
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Bharatpur",
+      "address": "bartapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b9dd99f45d310a5",
+      "name": "Secl Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.34622058,
+        "lon": 82.73233139
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Khonad Pandopara",
+      "address": "Gram Panchayat Khond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a5f488bee0be1ed",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3118791,
+        "lon": 82.5573159
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Chhurchha",
+      "address": "chhachha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80008374163cdd9b",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.459568333333,
+        "lon": 82.545138333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Keshganwan",
+      "address": "keshganwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b05d2ef599edd72f",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.38408,
+        "lon": 82.5956
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Sundarpur",
+      "address": "sundarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e002c52300029496",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.43060027,
+        "lon": 82.38963894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Aklasarai",
+      "address": "Aklasrai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de58e288e0cfb819",
+      "name": "Sub Health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.22823395,
+        "lon": 82.5950029
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Amapara",
+      "address": "Gram Panchayat Amapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f1421e086440cc4",
+      "name": "Sub health centre beliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.474995,
+        "lon": 82.55053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Baliya",
+      "address": "beliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f913935fc803266c",
+      "name": "Sub health centre kadna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.530542254448,
+        "lon": 82.407733798027
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Kadna",
+      "address": "kadana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09d04ab3ac85c361",
+      "name": "sub health senter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.4703714,
+        "lon": 82.45443165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Rajoli",
+      "address": "rajouli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf9cb80afe2c6fc2",
+      "name": "sub heath centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.38036229,
+        "lon": 82.50767431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Kushmaha",
+      "address": "kushmaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d0035a01585eb1e",
+      "name": "SUB HEATH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.24172158,
+        "lon": 82.45416988
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Amarpur",
+      "address": "amarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2dbfdf092572d9f1",
+      "name": "sub helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35235179,
+        "lon": 82.46778083
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Damuj",
+      "address": "damuj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c4eef729abfad4c",
+      "name": "sub helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.42261669,
+        "lon": 82.48728772
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Kushaha",
+      "address": "kushha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad18b756c589915c",
+      "name": "sub helth center damuj",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35234809,
+        "lon": 82.46776173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Damuj",
+      "address": "damuj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7113734527ac13ea",
+      "name": "up swasath kendr",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.75504577,
+        "lon": 81.82382254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Semriha",
+      "address": "bharatpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07d2e0afa7882a0f",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.72156645,
+        "lon": 82.0574486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Kotadol",
+      "address": "kotadol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b6c8af79e053da5",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.67125684,
+        "lon": 81.97698466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Juily",
+      "address": "juily",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25e8c0f61830c801",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.77620153,
+        "lon": 81.89560772
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Chule",
+      "address": "chule",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2635d9816e15770f",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.76766358,
+        "lon": 81.72998706
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Singroli",
+      "address": "singrol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35593623418c421c",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.71888792,
+        "lon": 81.85261084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Bhagwanpur",
+      "address": "bhagwanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/423dbd6c2871f819",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.79182521,
+        "lon": 81.74037181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Domhra",
+      "address": "domhra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5174c7894038dd8d",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.57123864,
+        "lon": 82.12704233
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Badgoankala",
+      "address": "badgoankala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/667705f8a8ea1c57",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.74756536,
+        "lon": 82.01316776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Nerua",
+      "address": "neruwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/704c5e7638010d88",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.90455908,
+        "lon": 81.65145977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Badwahi",
+      "address": "badwahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e72beb5148771506",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.71865862,
+        "lon": 81.92118855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Ghaghar",
+      "address": "ghaghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1ff8f5883c7cc01",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.86040498,
+        "lon": 81.70757373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Harchoka",
+      "address": "harchoka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5eb9eb7089f13a3",
+      "name": "up swasath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.70236294,
+        "lon": 81.98317491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Bharatpur",
+      "habitation": "Kamrodh",
+      "address": "kamrodh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61e7fa53887f7c90",
+      "name": "upswast kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.446539341274,
+        "lon": 82.474277963748
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Odari",
+      "address": "odari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf50da6a647206c4",
+      "name": "upswast kendra sakgwakala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.462410498437,
+        "lon": 82.508312926951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Sonhat",
+      "habitation": "Salgaonkala",
+      "address": "salgwakala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f8cef7c975f1cdb",
+      "name": "zila chikitsalay",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.26009053,
+        "lon": 82.56411847
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Koria",
+      "block": "Baikunthpur",
+      "habitation": "Kanchanpur",
+      "address": "baikunthpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

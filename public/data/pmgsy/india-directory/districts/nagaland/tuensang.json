@@ -1,0 +1,366 @@
+{
+  "state": "Nagaland",
+  "district": "Tuensang",
+  "records": [
+    {
+      "id": "pmgsy/358f4aac39de9e73",
+      "name": "Ayush Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.21509675,
+        "lon": 95.0096506
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Noklak",
+      "habitation": "Noklak Hq",
+      "address": "Noklak Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f05abc4f93d880bf",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.23291549,
+        "lon": 94.81524117
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Sangsangnyu",
+      "habitation": "NGANGPONG VILLAGE",
+      "address": "Ngangpong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19f441c34e422aa1",
+      "name": "CHC Noklak town",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.20096634,
+        "lon": 95.02466774
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Noklak",
+      "habitation": "Noklak Hq",
+      "address": "Noklak hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ca7388e86646e8d",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.06978714,
+        "lon": 94.8757988
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Shamator",
+      "habitation": "Shamator hdq",
+      "address": "Shamator Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cba19840b5a963e",
+      "name": "New Pangsha PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.25955874,
+        "lon": 95.09699747
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Noklak",
+      "habitation": "Pangsha New",
+      "address": "New Pangsha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a38138932b16bf14",
+      "name": "ngochung PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.34025412,
+        "lon": 94.82899273
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Sangsangnyu",
+      "habitation": "NGOCHUNG VILL",
+      "address": "Ngochung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3597ef33d07cdd0",
+      "name": "Panso PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.1059612,
+        "lon": 94.92689489
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Noklak",
+      "habitation": "panso",
+      "address": "Panso",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa575e3e2743b047",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.26459999,
+        "lon": 94.88558197
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Sangsangnyu",
+      "habitation": "KONYA VILLAGE",
+      "address": "Konya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1457ccf267170083",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.397852,
+        "lon": 94.77317688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Noksen",
+      "habitation": "YANGPI",
+      "address": "Yangpi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4beb42a985267777",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.21534854,
+        "lon": 94.69479345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Longkhim",
+      "habitation": "Anganba",
+      "address": "Angangba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6f449e832427837",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.26751078,
+        "lon": 94.81845678
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Sangsangnyu",
+      "habitation": "TUENSANG VILLAGE",
+      "address": "TUENSANG VILLAGE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7b15d6b76e7c5a2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.25500413,
+        "lon": 94.76382893
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Sangsangnyu",
+      "habitation": "KHUDEI",
+      "address": "Khudei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3763edc0f344b97b",
+      "name": "PHC Chare",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.29426676,
+        "lon": 94.61428172
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Chare",
+      "habitation": "Chare Hq",
+      "address": "Chare Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e84123f3f9535be",
+      "name": "PHC Thonoknyu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.99144223,
+        "lon": 94.91909538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Thonknyu",
+      "habitation": "Thonoknyu Hq",
+      "address": "Thonoknyu Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86f4a6de3b2af151",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.18136628,
+        "lon": 94.81468757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Chessore",
+      "habitation": "Kuthur",
+      "address": "Kuthur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1ec781c54872f59",
+      "name": "Public Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0815377,
+        "lon": 94.72813062
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Chessore",
+      "habitation": "Chessore Hq",
+      "address": "Chessore Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/348b5e181688fda3",
+      "name": "Sangsangnyu PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.326646666666,
+        "lon": 94.894526666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Sangsangnyu",
+      "habitation": "SANGSANGNYU VILLAGE",
+      "address": "Sangsangnyu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/180bdececa2f76cd",
+      "name": "Shamator PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06100712,
+        "lon": 94.87469313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Tuensang",
+      "block": "Shamator",
+      "habitation": "Shamator hdq",
+      "address": "Shamator",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

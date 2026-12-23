@@ -1,0 +1,966 @@
+{
+  "state": "Chhattisgarh",
+  "district": "Korba",
+  "records": [
+    {
+      "id": "pmgsy/8b5135f58ed8bb65",
+      "name": "Ayushman health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.220606666667,
+        "lon": 82.82698
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Fattehganj",
+      "address": "fatteganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/386df9fb83f1ad4d",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.293784059584,
+        "lon": 82.675571897998
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Japeli",
+      "address": "Japeli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6bc8d779b19200f4",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.37958335,
+        "lon": 82.8145812
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Rajgamar",
+      "address": "Rajgamar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/811e1a89ae872d4a",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.333226865157,
+        "lon": 82.509983796626
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "chainpur",
+      "address": "chainpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de1fa1ac04a7045a",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.634663083882,
+        "lon": 82.806868418842
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Devpahari",
+      "address": "Devpahari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b19d948c6c0a598",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.295873333333,
+        "lon": 82.961551666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Kartala",
+      "address": "kartala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cf60c61fc326e07",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.44742175,
+        "lon": 82.28547623
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "Lafa",
+      "address": "Lafa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a078227fb4b04163",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.5978919,
+        "lon": 82.55493399
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Pondi",
+      "address": "pondiuproda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0125868b7d3bc3c0",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.47180396,
+        "lon": 82.6201279
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Chhurikala",
+      "address": "chhurikala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7e62cf5230f4bce",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.41328589,
+        "lon": 82.55167197
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Chakabuda",
+      "address": "chakabuda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05a91a972c77e8e8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.269103192849,
+        "lon": 82.491518889971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "Utarda",
+      "address": "Utarda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f4a0091a3fbffb2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.4027383,
+        "lon": 82.49869388
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Ranjana",
+      "address": "Ranjana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f6e17d03240d282",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.251098975243,
+        "lon": 82.557680626274
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "Korbi",
+      "address": "Korbi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/578bf069ad456bc5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.52232048,
+        "lon": 82.71065143
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Ajagarbahar",
+      "address": "Ajgarbahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70e520833563ef04",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.436670039396,
+        "lon": 82.430639454835
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "Chaitma",
+      "address": "PHC bulding chaitma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/977076484ed1f151",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.650177399152,
+        "lon": 82.833314733883
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Lemaru",
+      "address": "Lemaru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a249dc565fd0678a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.31056729,
+        "lon": 82.57626712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Raliya",
+      "address": "Raliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac4cb2c854386655",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.536015890896,
+        "lon": 82.325067816087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "Sapalwa",
+      "address": "sapalwa PHC building",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7f2960f3021f5ea",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.59200385,
+        "lon": 83.06863612
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Shyang",
+      "address": "Shyang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df6fdfb958dc60e4",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.31809331,
+        "lon": 82.60449316
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Bhilai Bazar",
+      "address": "bhilaibazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c81f71fb987b1b5e",
+      "name": "PHC BUILDING",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.312223438533,
+        "lon": 82.54933978982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "Hardibazar",
+      "address": "Hardibazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13297c5e03e61088",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.838053177111,
+        "lon": 82.196325352415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Pasan",
+      "address": "Pasan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22739a2c10c274b5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.109521666666,
+        "lon": 82.701406666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Kharwani",
+      "address": "kharwani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25d85925c636080c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.252906900831,
+        "lon": 82.735613062978
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Patadhi",
+      "address": "Patadhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e8519150bb90f6d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.872443329542,
+        "lon": 82.447585053741
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Korbi",
+      "address": "korbi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5287f450f621c7a5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.20366,
+        "lon": 82.877553333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Kerakachhar",
+      "address": "kerakachhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/884a13f403d85f51",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.953639621846,
+        "lon": 82.522679362446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Sirminakala",
+      "address": "sirminakala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b231466e202de962",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.324402942322,
+        "lon": 83.073921343312
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Kudmura",
+      "address": "kudmura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e69a4580c7b9cff5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.952704872005,
+        "lon": 82.31887162663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Pipariya",
+      "address": "pipariya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f541f1a7b35b3618",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.597184311599,
+        "lon": 82.603618875146
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Machadoli",
+      "address": "Machadoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc2d068d5c6d86ce",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.194743333333,
+        "lon": 82.982215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Rampur",
+      "address": "rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e00f266d49e3b2c",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.20546361059,
+        "lon": 82.802708689123
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Chiknipali",
+      "address": "Chiknipali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e92e02206fd97490",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.75310489349,
+        "lon": 82.645487906411
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Morga",
+      "address": "Morga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5de85769bc6e1338",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.53287409,
+        "lon": 82.50489215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Mahora",
+      "address": "Mahora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82c1697f7723f176",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.6961756,
+        "lon": 82.37347315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Jadga",
+      "address": "Jadga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de01716fefbb4a38",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.57676556,
+        "lon": 82.42345809
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Tuman",
+      "address": "Tuman",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec5ce047c741ca96",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.67277452,
+        "lon": 82.38002084
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Katorinagoi",
+      "address": "Katorinagoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc31302bd6adff43",
+      "name": "primary health center kothari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.138666212558,
+        "lon": 82.687580985948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Kothari",
+      "address": "kothari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/948abbf0c590936e",
+      "name": "primary health center pharaswani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.100974009372,
+        "lon": 82.673886716365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Pharaswani",
+      "address": "pharaswani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bf358da3d7a1234",
+      "name": "primary health center saragbundiya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.229048525914,
+        "lon": 82.731654373928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Kartala",
+      "habitation": "Saragbundia",
+      "address": "saragbundiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b45b5531da39be3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.76933868,
+        "lon": 82.47837903
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Podiuproda",
+      "habitation": "Chotiya",
+      "address": "Chotiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0048e3fb5109d814",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.41331383,
+        "lon": 82.55158903
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Chakabuda",
+      "address": "Chakabuda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/029b1f98faf2142f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.23517564,
+        "lon": 82.75738708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Tilkeja",
+      "address": "Tilkeja",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4143f0e7e0f8d555",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.268626737282,
+        "lon": 82.779701348671
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Bhaisma",
+      "address": "Bhaisma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d25e48aa29d3dd2",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.35095489,
+        "lon": 82.87027671
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Korba",
+      "habitation": "Korkoma",
+      "address": "Korkoma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cca1fbcc68435c1c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.47168646,
+        "lon": 82.61999717
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Chhurikala",
+      "address": "Chhurikala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0dd28165bf2cbfc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.40777021,
+        "lon": 82.57457155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Katghora",
+      "habitation": "Dewari",
+      "address": "Dewari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82b7221afd1deda3",
+      "name": "Veded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.37757815,
+        "lon": 82.32080541
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Korba",
+      "block": "Pali",
+      "habitation": "Pali",
+      "address": "pali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

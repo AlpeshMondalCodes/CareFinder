@@ -10,6 +10,10 @@
     "test": "node --test tests/core.test.ts",
     "opencity:refresh": "node scripts/build-opencity-data.mjs",
     "hospital-directory:build": "node scripts/build-hospital-directory.mjs",
+    "osm-india:build": "node scripts/build-osm-india-directory.mjs",
+    "pmgsy:build": "node scripts/build-pmgsy-directory.mjs",
+    "district-report:build": "node scripts/build-district-coverage-report.mjs",
+    "osm-district:verify": "node scripts/verify-district-directory.mjs",
     "osm-delhi:refresh": "node scripts/build-delhi-osm-cache.mjs",
     "osm-delhi:check-expiry": "node scripts/check-delhi-osm-cache-expiry.mjs"
   },
@@ -22,13 +26,13 @@
     "react-leaflet": "^5.0.0"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
     "@types/leaflet": "^1.9.16",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@tailwindcss/vite": "^4.1.11",
     "@vitejs/plugin-react": "^4.3.4",
     "tailwindcss": "^4.1.11",
     "typescript": "~5.7.2",
-    "vite": "^6.0.7"
+    "vite": "^6.4.6"
   }
 }

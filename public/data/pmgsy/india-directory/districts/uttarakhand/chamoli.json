@@ -1,0 +1,3586 @@
+{
+  "state": "Uttarakhand",
+  "district": "Chamoli",
+  "records": [
+    {
+      "id": "pmgsy/c6542d2b3d353774",
+      "name": "APHC Chopata",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.18095268,
+        "lon": 79.37228749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Chopata",
+      "address": "Chopata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfa24f21fcc7db6a",
+      "name": "APHC Jainbist",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.074283333333,
+        "lon": 79.594875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Losari",
+      "address": "Jainbisht",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebbb018313a3189e",
+      "name": "APHC Jasyara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.225918333333,
+        "lon": 79.302191666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Jasyara",
+      "address": "Jasyara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66e670d7df96d8e0",
+      "name": "APHC Maithan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.954428333333,
+        "lon": 79.408603333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Kot",
+      "address": "Maithan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56ab8353e421cd76",
+      "name": "APHC Malasi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12364027,
+        "lon": 79.27095857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Malasi",
+      "address": "Malasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca9cef2decdf0884",
+      "name": "APHC Urgam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.530155,
+        "lon": 79.469998333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Lyari Thana",
+      "address": "Lyari Thana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4945e4be1b00844",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.300506666667,
+        "lon": 79.386811666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Kandai",
+      "address": "Kandai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8919c8834e6439b",
+      "name": "CHC Joshimath",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.556001666667,
+        "lon": 79.565888333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Auli Laga Joshimath",
+      "address": "Auli Laga Joshimath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/633ee11451bd5af1",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.46246,
+        "lon": 79.268301666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Mandal",
+      "address": "Mandal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64955a29ca31f0c9",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.98487,
+        "lon": 79.321501666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Mehal Chauri",
+      "address": "Mehal Chauri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6bf4c7b1ef4665e7",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.744581666667,
+        "lon": 79.491458333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Mana",
+      "address": "Badrinath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8818c28e3b9fb072",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.03946,
+        "lon": 79.51485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Talwari State",
+      "address": "Talwari State",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88da346980f34473",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.632878333333,
+        "lon": 79.547573333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Pandukaswar",
+      "address": "Pandukaswar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9827eb290464c70a",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.19676,
+        "lon": 79.239998333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Jhurkhandey Urf Bhatoli",
+      "address": "Bhatoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbcbcabaa3a0f5e6",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.255103333333,
+        "lon": 79.406053333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Dhurma",
+      "address": "Dhurma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8399be2d1252aad",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.167315,
+        "lon": 79.178641666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Giwar",
+      "address": "Dewalkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea79504c200d7368",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09385,
+        "lon": 79.525976666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Kurad",
+      "address": "Kurad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f82e1b10a1d4e1d9",
+      "name": "Govt Ayurvadic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.21343,
+        "lon": 79.480461666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Bhainti",
+      "address": "Bhainti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0228958b556442fd",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.054763333333,
+        "lon": 79.581741666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Silkhola Laga Ichchholi",
+      "address": "Silkhola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0535cfe136a0f209",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.34904445,
+        "lon": 79.25637022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Trishula",
+      "address": "Trishula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c169b1bb30ff072",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16633,
+        "lon": 79.28637
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Jainta",
+      "address": "Jainta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19e5d5010f536c83",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.380253333333,
+        "lon": 79.346811666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Lasiyari",
+      "address": "Lasiyari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ddaa10ec67d6b92",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22807,
+        "lon": 79.258756666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Pipalsera",
+      "address": "Simli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f61d332db92249f",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.315758333333,
+        "lon": 79.42832
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Pagna",
+      "address": "Pagna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2300b69e6dd4a8cd",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.28715261,
+        "lon": 79.18307012
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Sugi",
+      "address": "Sugi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28c5372af87ce7f7",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08300373,
+        "lon": 79.37350558
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Khainoli",
+      "address": "Khainoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34b7be8f6c74910a",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.37511,
+        "lon": 79.288926666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Sonala",
+      "address": "Sonala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b553324efbe9d80",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.334581666667,
+        "lon": 79.341721666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Mutrai",
+      "address": "Mutrai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a5ece292a2ef570",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.17036541,
+        "lon": 79.34652501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Nalgaon Sirgur",
+      "address": "Nalgaon Sirgur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b235718953fce44",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.204965,
+        "lon": 79.619346666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Vaan",
+      "address": "Vaan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/533753d6cd6cba91",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.159206666667,
+        "lon": 79.22546
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Hali Sera Urf Adibadari",
+      "address": "Heli Sera Urf Adibadari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5376380a67d3bf9d",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.50814,
+        "lon": 79.383423333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Dumak",
+      "address": "Dumak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58abd80df6c446bd",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.113145,
+        "lon": 79.222921666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Pajyana Malla",
+      "address": "Pajyana Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5db6f00ff19796e6",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.976558333333,
+        "lon": 79.434385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Nail",
+      "address": "Nail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f3afcdb7b5d88d8",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.097136666667,
+        "lon": 79.252973333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Parawari",
+      "address": "Bhararisain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60402b96805decd3",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.986376666667,
+        "lon": 79.25886
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Rohira",
+      "address": "Rohira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6087109325e99828",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.27153,
+        "lon": 79.618893333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Sutol",
+      "address": "Sutol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d631d97c9dafbb5",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12405999,
+        "lon": 79.50556566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Dungri",
+      "address": "Dungri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79d69c171f839c51",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.10847546,
+        "lon": 79.39434436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Hans Koti",
+      "address": "Hanskoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/817ca8d7f98e5fc7",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.324121666667,
+        "lon": 79.386381666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Matai",
+      "address": "Matai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83aea6fa1f5f4918",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.960291666667,
+        "lon": 79.433225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Jhuma Khet Talla",
+      "address": "Jhuma Khet Talla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85e0736a2d8dd1e5",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16818828,
+        "lon": 79.37556108
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Chaliya Pani",
+      "address": "Chaliya Pani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ca28fe223f19290",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.47771,
+        "lon": 79.463045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Tangni talli",
+      "address": "Tangni Talli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90f00c5accec2765",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.96939,
+        "lon": 79.416918333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Bacchuwa Ban Talla",
+      "address": "Bacchuwa ban talla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/960ce3214afc646e",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.682158333333,
+        "lon": 79.88968
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Malari",
+      "address": "Malari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b6d56ed45ee07eb",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.315546666667,
+        "lon": 79.51081
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Ramani",
+      "address": "Ramani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f1dad2ee41ba74e",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.43249,
+        "lon": 79.373976666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Kunjonmaikot",
+      "address": "Kunjonmaikot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a24ce215b66e3076",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.04813,
+        "lon": 79.53812
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Chepadon",
+      "address": "Chepadon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7bb57bdcb97d860",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.490965,
+        "lon": 79.630095
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Tapovan",
+      "address": "Tapovan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa749fa71cea9442",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.412863333333,
+        "lon": 79.417993333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Batula",
+      "address": "Batula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b42ce79fcb244115",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.360553333333,
+        "lon": 79.289418333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Ghorsal",
+      "address": "Ghorsal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b43f110fff7874cc",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.3098183,
+        "lon": 79.24710464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Ali",
+      "address": "Ali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3d12146bd2623b2",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22597002,
+        "lon": 79.35564754
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Kothali",
+      "address": "Kothali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecba526c5e50efb9",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.28337642,
+        "lon": 79.20631415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Khas khal",
+      "address": "Khas khal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2b27a839e208724",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.42780347,
+        "lon": 79.20435868
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Shrigadh",
+      "address": "Shrigadh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8e7ced3a3aca1f0",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.37426479,
+        "lon": 79.20729016
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Raduva",
+      "address": "Chandnikhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9b0c9a5cfec1284",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.10705255,
+        "lon": 79.43089734
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Harmani Talli",
+      "address": "Harmani Talli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb429de6979d8066",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.41608,
+        "lon": 79.365615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Chhinka",
+      "address": "Chhinka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7aa7cfbeddee557",
+      "name": "Govt Ayurvedic Hospital Chamola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.204166666667,
+        "lon": 79.242351666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Chamola",
+      "address": "Chamola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab438981d5e4f230",
+      "name": "Govt Homeopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.101808333333,
+        "lon": 79.43511
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Paingadh",
+      "address": "Paingadh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b5e432d123dec4a",
+      "name": "Govt Homeopethic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05333497,
+        "lon": 79.28959662
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Gair",
+      "address": "Gairsain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6772657c117717ab",
+      "name": "Govt Homeopethic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.465681666667,
+        "lon": 79.444633333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Pakhi",
+      "address": "Pakhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc37222fbb44d16a",
+      "name": "Govt Homoeopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.365851666667,
+        "lon": 79.45946
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "BarachakSainji",
+      "address": "Barachaksainji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1200c825d478f24a",
+      "name": "MCH Center Kevar Talla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.14654856,
+        "lon": 79.37451559
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Kevar Talla",
+      "address": "Kevar Talla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8020d33629acedb",
+      "name": "PHC Bampa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.74522,
+        "lon": 79.828261666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Bampa",
+      "address": "Bampa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95aa3e78309f9200",
+      "name": "PHC Bunga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12922239,
+        "lon": 79.5178396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Bunga",
+      "address": "Bunga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86bac341ac60f40b",
+      "name": "PHC Devpuri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.10730351,
+        "lon": 79.41747614
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Devpuri",
+      "address": "Devpuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65c13f17752207bf",
+      "name": "PHC Dewal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.054016666667,
+        "lon": 79.57778
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Silkhola Laga Ichchholi",
+      "address": "Dewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d358a4bae71dc1a4",
+      "name": "PHC Dungri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16372098,
+        "lon": 79.38514318
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Dungri",
+      "address": "Dungri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abaaf44ad40f1ce9",
+      "name": "PHC Hapla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.41598276,
+        "lon": 79.20856762
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Masauli",
+      "address": "Hapla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/063ba5a452ab421f",
+      "name": "PHC Jalam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.638006666667,
+        "lon": 79.825145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Jalam",
+      "address": "Jalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f690f6e892f300f6",
+      "name": "PHC Kei painti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.148528333333,
+        "lon": 79.416971666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Kei painti",
+      "address": "Kei painti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c57845a2605c7078",
+      "name": "PHC Khaintoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.20545886,
+        "lon": 79.35253906
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Khaintoli",
+      "address": "Khaintoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97008597384c5124",
+      "name": "PHC Kimoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.10783747,
+        "lon": 79.32464861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Kimoli",
+      "address": "Kimoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86fc15f10d848213",
+      "name": "PHC Lolti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05293148,
+        "lon": 79.4991022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Lolti",
+      "address": "Lolti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d28aefef5b06abce",
+      "name": "PHC Paingadh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.10479022,
+        "lon": 79.44310972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Paingadh",
+      "address": "Paingadh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba1a7eaa121c622b",
+      "name": "PHC Pipalkoti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.432515,
+        "lon": 79.433208333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Naurakh",
+      "address": "Naurakh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ed0d09ab350a149",
+      "name": "PHC Ramani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.317306666667,
+        "lon": 79.508283333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Ramani",
+      "address": "Ramani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6bfe851943a3a8e",
+      "name": "Sub Center Adibadari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.171896666667,
+        "lon": 79.216773333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Khal Kumkhori",
+      "address": "Khal Khumkhori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c09ddc78fe54f887",
+      "name": "Sub Center Airas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.29793786,
+        "lon": 79.25162641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Airas",
+      "address": "Airas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1dbae6c52d3d811",
+      "name": "Sub Center Ased Simali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.143108333333,
+        "lon": 79.404366666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Simali",
+      "address": "Ased Simali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/864c603a5bcff0d7",
+      "name": "Sub Center Bacchuwa ban Talla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.961773333333,
+        "lon": 79.411866666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Bacchuwa Ban Talla",
+      "address": "Bacchuwa ban Talla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9400baca36780b03",
+      "name": "Sub Center Bamoth",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.2763634,
+        "lon": 79.17343882
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Bamoth",
+      "address": "Bamoth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/27cf8d94b3acc292",
+      "name": "Sub Center Bhairni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.318891666667,
+        "lon": 79.350306666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Bhairni",
+      "address": "Bhairni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a6688cfa21beb97",
+      "name": "Sub Center Bhyudar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.633205,
+        "lon": 79.570786666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Bhyudar",
+      "address": "Bhyudar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b369c6ce094bb81",
+      "name": "Sub Center Chaien",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.564748333333,
+        "lon": 79.537713333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Chaien",
+      "address": "Chaien",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/721a4db948dc41a9",
+      "name": "Sub Center Chhinka",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.417325,
+        "lon": 79.366846666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Chhinka",
+      "address": "Chhinka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25f1c853e7ffb3ff",
+      "name": "Sub Center Chorda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.095946666667,
+        "lon": 79.251806666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Parawari",
+      "address": "Parawari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/834837720a7531fb",
+      "name": "Sub Center Dewar Khandora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.427111666667,
+        "lon": 79.343773333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Dewar Khandora",
+      "address": "Dewar Khandora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e5bc2ecf37f9a37",
+      "name": "Sub Center Dhurma",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.255028333333,
+        "lon": 79.406023333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Dhurma",
+      "address": "Dhurma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08be99045102425f",
+      "name": "Sub Center Dronagiri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.619583333333,
+        "lon": 79.827665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Dronagiri",
+      "address": "Dronagiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af435e1425de8949",
+      "name": "Sub Center Dungri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12461,
+        "lon": 79.505091666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Dungri",
+      "address": "Dungri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03fbe1c416212650",
+      "name": "Sub Center Dwing",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.487345,
+        "lon": 79.46101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Dwing",
+      "address": "Dwing",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49276577a926f3ce",
+      "name": "Sub Center Gadora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.418945,
+        "lon": 79.431393333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Gadora",
+      "address": "Gadora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a57580c59dab34d5",
+      "name": "Sub Center Ganai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.47173,
+        "lon": 79.502116666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Ganai",
+      "address": "Ganai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb824eddc97d0a32",
+      "name": "Sub Center Gauhana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.37288,
+        "lon": 79.487231666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Gauhana",
+      "address": "Gauhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10c000c692e5f76e",
+      "name": "Sub Center Gulabkoti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.504506666667,
+        "lon": 79.491988333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Gulabkoti",
+      "address": "Gulabkoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4f38e06dad30034",
+      "name": "Sub Center Irani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.375521666667,
+        "lon": 79.575641666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Irani",
+      "address": "Irani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/081d8ceab9f41621",
+      "name": "Sub Center Kalgoth",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.516408333333,
+        "lon": 79.415178333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Kalgoth",
+      "address": "Kalgoth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b440535ea80b1bc6",
+      "name": "Sub Center Kandai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.300535,
+        "lon": 79.386733333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Kandai",
+      "address": "Kandai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cd0b500c111ba9f",
+      "name": "Sub Center Kansuwa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.162806666667,
+        "lon": 79.19619
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Daramoli",
+      "address": "Daramoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c770c36544526d4",
+      "name": "Sub Center karchhuna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.2978679,
+        "lon": 79.1854436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Karchhuna Talla",
+      "address": "karchhuna Talla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2f791089768019d",
+      "name": "Sub Center Kheti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.132948333333,
+        "lon": 79.262295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Kheti",
+      "address": "Kheti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b529322c374377d6",
+      "name": "Sub Center Kimana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.497718333333,
+        "lon": 79.452225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Kimana",
+      "address": "Kimana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35ea0a4140296f25",
+      "name": "Sub Center Kimoda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.38204941,
+        "lon": 79.20364929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Kimoda",
+      "address": "Kimoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea44015ba5971f89",
+      "name": "Sub Center Kunigar Malli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.94461,
+        "lon": 79.31313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Kunigar Malli",
+      "address": "Kunigar Malli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e8de813fca0b1fa",
+      "name": "Sub Center Kunjonmaikot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.438283333333,
+        "lon": 79.372056666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Kunjonmaikot",
+      "address": "Kunjonmaikot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/811dd735f3d0ea38",
+      "name": "Sub Center Langsi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.493803333333,
+        "lon": 79.4827
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Langsi",
+      "address": "Langsi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdce13d93305a310",
+      "name": "Sub Center Lata",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.498348333333,
+        "lon": 79.716006666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Lata",
+      "address": "Lata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2287eeaf4d20acf",
+      "name": "Sub Center Latu Gair",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.947168333333,
+        "lon": 79.378713333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Latu Gair",
+      "address": "Latu Gair",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d06ac448fdbd94c",
+      "name": "Sub Center Lolti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05296474,
+        "lon": 79.49906261
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Lolti",
+      "address": "Lolti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7706444e7485f6c3",
+      "name": "Sub Center Lwani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.295736666667,
+        "lon": 79.472961666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Lwani",
+      "address": "Lwani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39174da8c63d32d5",
+      "name": "Sub Center Lyari Thana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.529986666667,
+        "lon": 79.470468333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Lyari Thana",
+      "address": "Lyari Thana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37245b05f8abc40b",
+      "name": "Sub Center Maithana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.361595,
+        "lon": 79.316846666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Maithana",
+      "address": "Maithana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6783ced80a02ae7",
+      "name": "Sub Center Majothi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.371926666667,
+        "lon": 79.352205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Majothi",
+      "address": "Majothi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/387599c3bb91182b",
+      "name": "Sub Center Malai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.188591666667,
+        "lon": 79.186343333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Malai",
+      "address": "Malai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3557822e7350012f",
+      "name": "Sub Center Math Jhadeta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.450126666667,
+        "lon": 79.420838333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Math Jhadeta",
+      "address": "Math Jhadeta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bc504c1592c5c12",
+      "name": "Sub Center Mehal Chauri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.984855,
+        "lon": 79.321573333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Mehal Chauri",
+      "address": "Mehal Chauri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7a8675fd1e87201",
+      "name": "Sub Center Merag",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.529536666667,
+        "lon": 79.596353333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Merag",
+      "address": "Merag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94b51fc42133f349",
+      "name": "Sub Center Mohankhal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.37709454,
+        "lon": 79.15221446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Bamanthala",
+      "address": "Mohankhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fb79652e4e63e7f",
+      "name": "Sub Center Nail",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.41940096,
+        "lon": 79.23524929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Nail",
+      "address": "Nail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61ac0da3f2248272",
+      "name": "Sub Center Pajyana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.041696666667,
+        "lon": 79.261705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Pajyana",
+      "address": "Pajyana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf62fa5831fa3545",
+      "name": "Sub Center Pajyana Malla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.113536666667,
+        "lon": 79.22285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Pajyana Malla",
+      "address": "Pajyana Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81d214c49ef515b5",
+      "name": "Sub Center Pakhi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.465686666667,
+        "lon": 79.444651666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Pakhi",
+      "address": "Pakhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9277103c433e642",
+      "name": "Sub Center Pandukaswar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.634321666667,
+        "lon": 79.545788333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Pandukaswar",
+      "address": "Pandukaswar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0ec8af74d647609",
+      "name": "Sub Center Pungaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.193075,
+        "lon": 79.12609
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Bisauna",
+      "address": "Pungaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39b657577b4b0ab3",
+      "name": "Sub Center Ramani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.317335,
+        "lon": 79.508115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Ramani",
+      "address": "Ramani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af86a094ce777584",
+      "name": "Sub Center Ramara Malla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.045261666667,
+        "lon": 79.240855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Ramara Malla",
+      "address": "Ramara Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e34ffafac560c30",
+      "name": "Sub Center Ramara Talla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.006536666667,
+        "lon": 79.310106666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Ramara Talla",
+      "address": "Ramara Talla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cac04d1b119de8a9",
+      "name": "Sub Center Rauta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.34901131,
+        "lon": 79.15034416
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Rauta",
+      "address": "Rauta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f77fa490e0d2af4d",
+      "name": "Sub Center Rohira",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.986521666667,
+        "lon": 79.259725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Rohira",
+      "address": "Rohira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa2fdd0e7c669167",
+      "name": "Sub Center Saikot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.369025,
+        "lon": 79.304163333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Saikot",
+      "address": "Saikot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bf73ede86caba59",
+      "name": "Sub Center Salna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.39028827,
+        "lon": 79.19882075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Salna",
+      "address": "Salna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9a9e2ade5ecaa1b",
+      "name": "Sub Center Salud Dugra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.509511666667,
+        "lon": 79.51693
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Salud Dugra",
+      "address": "Salud Dugra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a173cf94f5cb5c0f",
+      "name": "Sub Center Sera Vijaypur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.046618333333,
+        "lon": 79.530855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Vijaypur",
+      "address": "Vijaypur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c37148325315ba9a",
+      "name": "Sub Center Simlasu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.33881588,
+        "lon": 79.16032981
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Simlasu",
+      "address": "Simlasu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4de18f8fccf9cd79",
+      "name": "Sub Center Sonala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.37656,
+        "lon": 79.289533333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Sonala",
+      "address": "Sonala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/780784544b4c02ed",
+      "name": "Sub Center Syuni Malli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.014375,
+        "lon": 79.328805
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Syunimalli",
+      "address": "Syunimalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e5e576d2d6740e4",
+      "name": "Sub Center Talwari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.038185,
+        "lon": 79.515485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Tharali",
+      "habitation": "Talwari State",
+      "address": "Talwari State",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e0cc0c9bd6de615",
+      "name": "Sub Center Tangni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.477908333333,
+        "lon": 79.462976666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Tangni talli",
+      "address": "Tangni Talli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5dc16dcbb438d17a",
+      "name": "Sub Center Tangsa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.412321666667,
+        "lon": 79.297206666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dasoli",
+      "habitation": "Nagartangsa",
+      "address": "Tangsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ffd3d3aa70df058",
+      "name": "Sub Center Tolma",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.531058333333,
+        "lon": 79.742716666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Joshimath",
+      "habitation": "Tolma",
+      "address": "Tolma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8aa9fd34810e645f",
+      "name": "Sub Center Trishula",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.3520878,
+        "lon": 79.24971898
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Trishula",
+      "address": "Trishula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a800f461c9593c5",
+      "name": "Sub Center Udamanda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.31867995,
+        "lon": 79.19165944
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Pokhri",
+      "habitation": "Sinau Talla Malla",
+      "address": "Sinau Talla Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45e278370bdd5b89",
+      "name": "Sub Center Ustoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.25739,
+        "lon": 79.448245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Ghat",
+      "habitation": "Ustoli",
+      "address": "Ustoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f9049d4a6c596dc",
+      "name": "Sub Centre Alkot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.07118569,
+        "lon": 79.44627969
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Alkot",
+      "address": "Alkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec5676f2563f6034",
+      "name": "Sub Centre Chula",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.178611666667,
+        "lon": 79.307136666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Chula",
+      "address": "Chula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/293264524de2f7bf",
+      "name": "Sub Centre Dewal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.054135,
+        "lon": 79.57795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Silkhola Laga Ichchholi",
+      "address": "Dewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ea8f4d2a2b90868",
+      "name": "Sub Centre Gadkot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0952995,
+        "lon": 79.38561805
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Gadkot",
+      "address": "Gadkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19facc41cd26110a",
+      "name": "Sub Centre Ghes",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.127466666667,
+        "lon": 79.710753333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Ghes",
+      "address": "Ghes",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a5e52f6bdf0aa3d",
+      "name": "Sub Centre Harmal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.056231666667,
+        "lon": 79.788611666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Harmal",
+      "address": "Harmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70080e4b925cdc21",
+      "name": "Sub Centre Harmani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.10448599,
+        "lon": 79.4327467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Harmani Talli",
+      "address": "Harmani Talli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c09a45f7ad4961be",
+      "name": "Sub Centre Jainta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.168495,
+        "lon": 79.285058333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Jainta",
+      "address": "Jainta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e896ba7432092c6",
+      "name": "Sub Centre Jhirkoti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.268933333333,
+        "lon": 79.166968333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Jhirkoti",
+      "address": "Jhirkoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ceb7e5e9b4860ba",
+      "name": "Sub Centre Kafoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16300277,
+        "lon": 79.32165328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Kafoli Malli",
+      "address": "Kafoli Malli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d87629e7619fd5c",
+      "name": "Sub Centre Kandwal Gaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.15287324,
+        "lon": 79.3375389
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Kandwal Gaon",
+      "address": "Kandwal Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a074c56b570ebfa",
+      "name": "Sub Centre Kankhul",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.24867,
+        "lon": 79.270348333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Bidoli",
+      "address": "Bidoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5392373ad93d889e",
+      "name": "Sub Centre Kedarukhal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.207728333333,
+        "lon": 79.259913333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Baskwali",
+      "address": "Baskwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5036a65808349f87",
+      "name": "Sub Centre Kot Kandara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.28925,
+        "lon": 79.326213333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Kandara",
+      "address": "Kandara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/57deb2c45545cbe6",
+      "name": "Sub Centre Kothali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22608526,
+        "lon": 79.35593569
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Kothali",
+      "address": "Kothali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee1a10f916b403f3",
+      "name": "Sub Centre Kulsari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08854391,
+        "lon": 79.45749842
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Kulsari",
+      "address": "Kulsari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/662c73c230a1631d",
+      "name": "Sub Centre Langasu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.290866666667,
+        "lon": 79.279715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Langasu",
+      "address": "Langasu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22b0fa5da498a1e3",
+      "name": "Sub Centre Losari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.074351666667,
+        "lon": 79.594941666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Losari",
+      "address": "Losari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ddadda4b38aa26d",
+      "name": "Sub Centre Maikhura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.270061666667,
+        "lon": 79.27096
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Kanda Maikhura",
+      "address": "Maikhura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a1043b8affe914f",
+      "name": "Sub Centre Mundoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.126321666667,
+        "lon": 79.614621666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Mundoli",
+      "address": "Mundoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31072ee1d4c3d925",
+      "name": "Sub Centre Naini",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.196451666667,
+        "lon": 79.204755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Naini",
+      "address": "Naini",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/704e28a217b16af4",
+      "name": "Sub Centre Nalgaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.17029446,
+        "lon": 79.34602044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Narayan Bagar",
+      "habitation": "Nalgaon Sirgur",
+      "address": "Nalgaon Sirgur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11ddde1b91b54ec2",
+      "name": "Sub Centre Nand Keshari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.041893333333,
+        "lon": 79.568143333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Nand Keshari",
+      "address": "Nandkesri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c615d6f5bc13931",
+      "name": "Sub Centre Nanisain",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.220105,
+        "lon": 79.304336666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Kandara",
+      "address": "Kandara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b50eddafd598982",
+      "name": "Sub Centre Nauti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.202806666667,
+        "lon": 79.197196666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Nauti",
+      "address": "Nauti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e3020a97eb6aff5",
+      "name": "Sub Centre Sainji",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0254584,
+        "lon": 79.29798018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Gairsain",
+      "habitation": "Sainji",
+      "address": "Sainji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60e0c7a10794509c",
+      "name": "Sub Centre Sawad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.074836666667,
+        "lon": 79.60763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Sawad",
+      "address": "Sawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a89c845e3ede493",
+      "name": "Sub Centre Shaileshwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.187926666667,
+        "lon": 79.207168333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Bainoli",
+      "address": "Shaileshwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6827ee487d74b43c",
+      "name": "Sub Centre Sidoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.247491666667,
+        "lon": 79.114961666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Sidoli",
+      "address": "Sidoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6543f75f95f599c6",
+      "name": "Sub Centre Silangi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.264688333333,
+        "lon": 79.299255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Silangi",
+      "address": "Silangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/568079a767b49467",
+      "name": "Sub Centre Simli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.229821666667,
+        "lon": 79.254716666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Simli",
+      "address": "Simli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ad3772e6dd38b62",
+      "name": "Sub Centre Thirpak",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.30454,
+        "lon": 79.354976666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Thirpak",
+      "address": "Thirpak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fabe88d98ff55e77",
+      "name": "Sub Centre Umatta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.27674,
+        "lon": 79.238993333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Karanprayag",
+      "habitation": "Umatta",
+      "address": "Umatta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e33caf13f428d77",
+      "name": "Sub Centre Vaan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.206005,
+        "lon": 79.618488333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Chamoli",
+      "block": "Dewal",
+      "habitation": "Vaan",
+      "address": "Vaan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

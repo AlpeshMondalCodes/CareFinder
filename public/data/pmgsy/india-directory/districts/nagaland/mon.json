@@ -1,0 +1,286 @@
+{
+  "state": "Nagaland",
+  "district": "Mon",
+  "records": [
+    {
+      "id": "pmgsy/32f29957075dd2f7",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.60472427,
+        "lon": 94.96624764
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Chen",
+      "habitation": "Aboi",
+      "address": "Aboi HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bdfa7ad8d24fa946",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.817852258682,
+        "lon": 94.80950653553
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Wakching",
+      "habitation": "Naginimora Hq",
+      "address": "Naginimora Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ece82901164b577",
+      "name": "District Hospital Mon",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.72424341,
+        "lon": 95.02812182
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Mon",
+      "habitation": "Mon hq",
+      "address": "Mon Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad11c9394843bcfc",
+      "name": "Eastern health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.72132562,
+        "lon": 95.02674884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Mon",
+      "habitation": "Mon hq",
+      "address": "Mon hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0612e4e51fd7050e",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.666956543922,
+        "lon": 94.847202301025
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Wakching",
+      "habitation": "Wanching",
+      "address": "Wanching",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3562b87e0e156547",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.70228845,
+        "lon": 94.89640205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Wakching",
+      "habitation": "Wakching",
+      "address": "Wakchig",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d25c49c72cdca66",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.85097457,
+        "lon": 94.96299196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Mon",
+      "habitation": "Oting",
+      "address": "Oting",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da619960c4f9ca78",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.63807057,
+        "lon": 95.1239723
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Phomching",
+      "habitation": "S Chingnyu",
+      "address": "S Chingnyu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2b82fb3dc7859a8",
+      "name": "Phomching PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.68388123,
+        "lon": 95.18504522
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Phomching",
+      "habitation": "Phomching",
+      "address": "Phomching",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3f7390cfd2496a6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.66907305,
+        "lon": 94.99777828
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Mon",
+      "habitation": "Totok Chingnyu",
+      "address": "totok chingnyu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2810f405dde91d4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.53692149,
+        "lon": 95.03174847
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Chen",
+      "habitation": "Chingkao Chingnyu",
+      "address": "Chingkhao Chingnyu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/898ca3494a3d319b",
+      "name": "Primary Health Centre (PHC)",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.57596692,
+        "lon": 95.06688545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Chen",
+      "habitation": "Chen",
+      "address": "Chen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd23947aa0cc4272",
+      "name": "Shangnyu PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.76546082,
+        "lon": 95.12882356
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Mon",
+      "habitation": "Shangnyu",
+      "address": "Shangnyu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0ff71c422548d68",
+      "name": "Yianghong Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.50197882,
+        "lon": 94.98493587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mon",
+      "block": "Chen",
+      "habitation": "Angphang",
+      "address": "Angphang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "state": "Assam",
+  "district": "Karbi Anglong",
+  "records": [
+    {
+      "id": "pmgsy/b6774e657729a720",
+      "name": "Baithalangso PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.968626118265,
+        "lon": 92.594438334926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Baithalangso",
+      "address": "Baithalangso, PO and PS Baithalangaso, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce2d15f4262bb583",
+      "name": "Balijuri Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.46729969,
+        "lon": 93.11238878
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongmongwe",
+      "habitation": "Balijuri",
+      "address": "Balijuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8098bdd930643c3a",
+      "name": "Balipathar MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.15044417,
+        "lon": 93.79196163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Bokajan",
+      "habitation": "Prothomika Saishtya Kendra",
+      "address": "Balipathar PO Balipathar PS Bokajan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5259083745665e10",
+      "name": "Bhoksong PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.106728333333,
+        "lon": 92.513054999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Amri",
+      "habitation": "Bhoksong",
+      "address": "Vill Bhoksong P O Laopani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87383413855f308e",
+      "name": "Bokolia CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.06389,
+        "lon": 93.18313
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Howraghat",
+      "habitation": "Udali",
+      "address": "udali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35e8b5b47d4387fa",
+      "name": "Borgaon MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0775,
+        "lon": 92.430971666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Amri",
+      "habitation": "Borgaon",
+      "address": "Vill Borgaon PO Borgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1682ca2c8027e00",
+      "name": "Borlangpher MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.756246666667,
+        "lon": 93.247646666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "Sarmen Phangcho",
+      "address": "Borlangpher",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9e91b3400582ed7",
+      "name": "Centre Bazar MPHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.126133333333,
+        "lon": 93.148346666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Langsomepi",
+      "habitation": "Jokan Anglong",
+      "address": "Centre Bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/250dc627e0e29094",
+      "name": "Deithor MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.575569072738,
+        "lon": 93.716317350044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongmongwe",
+      "habitation": "Basa Terang",
+      "address": "Deithor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7583330713b7f241",
+      "name": "Dengaon MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.21923823,
+        "lon": 92.9752892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Samelangso",
+      "habitation": "Den gaon Christian",
+      "address": "Dengaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dedefdcd092599ad",
+      "name": "Dhonsiri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.802608333333,
+        "lon": 93.607385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "Bheta Goan",
+      "address": "dhonsiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89b6ab44b00543ab",
+      "name": "Dillai SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.973381666666,
+        "lon": 93.592651666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Bokajan",
+      "habitation": "Dilai Bazar",
+      "address": "Dillai PO Dillai PS Dillai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d274375a3f4b8d7",
+      "name": "Diphu Christian Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.866211666667,
+        "lon": 93.442078333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "Rongjangphong",
+      "address": "Near Electricity Board",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7f71efb34476bba",
+      "name": "Diphu Medical College and Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.8359961,
+        "lon": 93.4332718
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "baghmari",
+      "address": "Diphu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e7369af3de67741",
+      "name": "Diphu Medical College and Hospital old block",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.842335,
+        "lon": 93.434791666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "Rongmili",
+      "address": "diphu town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0c5d14a210a7ef1",
+      "name": "Diphu Urban Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.858808333333,
+        "lon": 93.441665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "Rongkhelan Dillaji",
+      "address": "Rongkhelan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62f1a3f71b2ced17",
+      "name": "DOKMOKA MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.210945,
+        "lon": 93.053311666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Howraghat",
+      "habitation": "Mahamaya Sing Teron",
+      "address": "Thanaroad NH 36 Near Dokmoka Police station",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3e9d0724a64e68e",
+      "name": "Donkamokam CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.920936232432,
+        "lon": 92.695110607892
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Artu Kekang",
+      "address": "Donkamokam, PO Kheroni, PS Kheroni, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff789481c77f328f",
+      "name": "Hamren Sub Divisional Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.84547635,
+        "lon": 92.57856176
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Chinthong",
+      "habitation": "Ambinong",
+      "address": "Hamren New Market, PO & PS Hamren",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7d735a84f691a3e",
+      "name": "Hanlokrok PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.019629124727,
+        "lon": 92.699685613687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Hanlokrok",
+      "address": "Hanlokrok PO Hanlokrok PS Baithalangso West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f77159719338d5f",
+      "name": "Hidipi SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.003451666666,
+        "lon": 93.630576666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Bokajan",
+      "habitation": "Hidipi Bazar",
+      "address": "Hidipi PO Dillai PS Dillai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d25df8aa1b2acd3",
+      "name": "Howraghat BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.114038333333,
+        "lon": 93.035069999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Howraghat",
+      "habitation": "Howraghat Town",
+      "address": "Howraghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef82e3cde9738016",
+      "name": "Jaipong PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.229233333333,
+        "lon": 93.190188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Langsomepi",
+      "habitation": "Lakhan Bey gaon",
+      "address": "Jaipong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f9e2d21ca657e3d",
+      "name": "Kolonga SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.891655,
+        "lon": 92.747236666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Kolonga",
+      "address": "Kolonga, PO Kolonga, PS Baithalangso, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1154f9621b97d6d",
+      "name": "Kungripi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.917021666666,
+        "lon": 92.435233333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Chinthong",
+      "habitation": "Kungripi",
+      "address": "Vill Kungripi PO Ulukunchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c21c77b0a5f99289",
+      "name": "LANGHIN MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.201099999999,
+        "lon": 93.134419999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Howraghat",
+      "habitation": "Phulani gaon",
+      "address": "Langhin NH 36 Nagaon Diphu Road opposite Mt evere",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba5111257c2656d0",
+      "name": "Longpai F W Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.80635465,
+        "lon": 92.48277792
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Chinthong",
+      "habitation": "Longpai",
+      "address": "Vill Longpai PO & PS Hamren Karbi Anglong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19aa2d742c8fa153",
+      "name": "Mailoo SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.83464259,
+        "lon": 92.98792981
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Mailoo",
+      "address": "Mailoo, PO Mailoo Bazar, PS Kheroni, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08f871a1ce1bfa85",
+      "name": "Manja Block Primary Health Care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.9665421,
+        "lon": 93.4389499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "Manza Tiniali",
+      "address": "Manja Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ced74ed56c75a06d",
+      "name": "Mohongdijua SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.994655,
+        "lon": 93.411043333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Lumbajong",
+      "habitation": "Hamlai Gaon",
+      "address": "mohongdijua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8247f9b1debd308",
+      "name": "OK KERENG SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.163005,
+        "lon": 92.996946666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Howraghat",
+      "habitation": "Ok Kereng Rongkimi",
+      "address": "Near Ok kereng Siva Bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbad28701bafbc71",
+      "name": "P H C Chowkihola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.422206666666,
+        "lon": 93.744126666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Nilip",
+      "habitation": "Mai Kro",
+      "address": "Chowkihola PO Chowkihola PS Chowkihola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c73c9d906672210f",
+      "name": "Phuloni MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.170986666667,
+        "lon": 93.136636666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Langsomepi",
+      "habitation": "Dosi Teron",
+      "address": "Phuloni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49ecd578d8319c97",
+      "name": "Putsari MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.980535,
+        "lon": 92.238288333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Amri",
+      "habitation": "Phutsari",
+      "address": "Vill Putsari PO Putsari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d4f875044111460",
+      "name": "Rajapathar MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.049744999999,
+        "lon": 93.122939999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Howraghat",
+      "habitation": "Dharamtul",
+      "address": "Rajapathar Dharamtul gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86e5c2a0eaa0cf55",
+      "name": "Rongchek MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.87827695,
+        "lon": 92.46636801
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Chinthong",
+      "habitation": "Rongchek",
+      "address": "Rongchek Hamren Karbi Anglong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30fb44836bf4b93d",
+      "name": "Rongjangphong MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.904406666666,
+        "lon": 92.348073333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Chinthong",
+      "habitation": "Rongjangphong",
+      "address": "Vill Rongjangphong, PO Ulukunchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f87d378f3889c7b4",
+      "name": "Rongmandu MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.84666846,
+        "lon": 92.50968481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Chinthong",
+      "habitation": "Rongmandu Engti Gaon",
+      "address": "Rongmandu Engti Gaon Hamren Karbi Anglong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d34214752836882c",
+      "name": "Rongpangbong MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.72020222,
+        "lon": 92.50236765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Socheng",
+      "habitation": "Rongpangbong",
+      "address": "Rongpangbong, PO Umchera, PS Hamren, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92e3eb9a01a42e8c",
+      "name": "Samaguri Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.078608333333,
+        "lon": 93.159488333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Howraghat",
+      "habitation": "Samuguri No 2",
+      "address": "Samuguri No 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad927ec3c7c98edd",
+      "name": "Sildubi MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.913259849476,
+        "lon": 92.833552528363
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Sildubi",
+      "address": "Sildubi, PO Sildubi, PS Kheroni, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf12019b015f2a01",
+      "name": "Silonijan SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.325801666666,
+        "lon": 93.873058333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Bokajan",
+      "habitation": "Ahat guri",
+      "address": "Silonijan PO Silonijan PS Barpathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68b181af8c498950",
+      "name": "Taradubi MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.91758332,
+        "lon": 92.69361603
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Namtaradubi",
+      "address": "Taradubi, PO Taradubi, PS Baithalangso, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfb86d1ae0117489",
+      "name": "Tumpreng SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.003881666666,
+        "lon": 92.742128333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Rongkhang",
+      "habitation": "Tumpreng",
+      "address": "Tumpreng, PO Tumpreng, PS Baithalangaso, West KA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/808315d77b7df634",
+      "name": "Umlapher PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.784315,
+        "lon": 92.229203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Chinthong",
+      "habitation": "Umlapher",
+      "address": "Vill Umlapher PO Umpanai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73202c43baad1b7e",
+      "name": "Umpanai PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93728,
+        "lon": 92.298831666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Amri",
+      "habitation": "Umpanai",
+      "address": "Vill Umpanai PO Umpanai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a7fe497cadbaf81",
+      "name": "Zirikindeng PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.66539859,
+        "lon": 92.70338058
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karbi Anglong",
+      "block": "Socheng",
+      "habitation": "Zirikindeng",
+      "address": "Zirikindeng",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

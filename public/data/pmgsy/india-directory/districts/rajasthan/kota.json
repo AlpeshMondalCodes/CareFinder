@@ -1,0 +1,666 @@
+{
+  "state": "Rajasthan",
+  "district": "Kota",
+  "records": [
+    {
+      "id": "pmgsy/cde1b676a8626374",
+      "name": "CHC Modak Station",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.72515978,
+        "lon": 75.97093506
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Kherabad",
+      "habitation": "Askali",
+      "address": "modak dabadeh Road modak station",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63955e6de20b8b74",
+      "name": "community health center Sangod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.92441647,
+        "lon": 76.29232821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Talchhi",
+      "address": "community health center Sangod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/125197c3900c2d69",
+      "name": "Government community health Center Kanwas",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.869130933657,
+        "lon": 76.127346502617
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Kanwas",
+      "address": "Government community health Cente Kanwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85e1a3a63658ccd3",
+      "name": "Government Primary Health Center Awan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.93109757,
+        "lon": 76.0946577
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Awan",
+      "address": "Government Primary Health Center Awan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9234f6428f1b34fe",
+      "name": "Government Primary health Center Baloohera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.94987786,
+        "lon": 76.16293348
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Baloohera",
+      "address": "Government Primary health Center Baloohera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfe61e839153ae04",
+      "name": "Government Primary Health Center Bapawar Kalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.92352295,
+        "lon": 76.43663894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Bapawar Kalan",
+      "address": "Government Primary health Center Bapawar Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e78e7c5b8aae84ad",
+      "name": "Government Primary health Center Dhoolet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.813892808742,
+        "lon": 76.203365251421
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Dhoolet",
+      "address": "Government Primary health Center Dhoolet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd0bec129a96103f",
+      "name": "Government Primary health Center kamolar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.92556434,
+        "lon": 76.36428232
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Kamolar",
+      "address": "Government Primary health Center Kamolar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a16286378005749",
+      "name": "Government Primary health Center Kundanpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.02431517,
+        "lon": 76.23243018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Kundanpur",
+      "address": "Government Primary health Center Kundanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40dd7cc2e7ba2921",
+      "name": "Government Primary health Center Moru Kalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.832359147258,
+        "lon": 76.017034873366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Moru Kalan",
+      "address": "Government Primary health Center Moru Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbd44dfc34a8bc9d",
+      "name": "Government Primary health CenterMoikalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.86035387,
+        "lon": 76.41623955
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sangod",
+      "habitation": "Moikalan",
+      "address": "Government Primary health Center Moikalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94dcc9942252116f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.6568546,
+        "lon": 76.0020617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Kherabad",
+      "habitation": "Durjanpura",
+      "address": "PHC SATALKHEDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/002068c51e162641",
+      "name": "PHC Bamori",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.18858037,
+        "lon": 76.18863493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sultanpur",
+      "habitation": "Bamori",
+      "address": "PHC Bamori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f894a312d1db7ba5",
+      "name": "PHC Bhanda Hera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.122249965879,
+        "lon": 76.076850507617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sultanpur",
+      "habitation": "Bhanda Hera",
+      "address": "PHC Bhanda Hera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02aa99bafa4e0c89",
+      "name": "PHC Budhadeet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.39657283,
+        "lon": 76.24543593
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sultanpur",
+      "habitation": "Budhadeet",
+      "address": "PHC Budhadeet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a53a3ee92815dce",
+      "name": "PHC Digod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.214206722236,
+        "lon": 76.053399042332
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sultanpur",
+      "habitation": "Digod",
+      "address": "PHC Digod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dad07223a70b3df",
+      "name": "PHC Seemalya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.172831516405,
+        "lon": 76.111318196645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sultanpur",
+      "habitation": "Seemalya",
+      "address": "PHC Seemalya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a094b10aaad128c",
+      "name": "Primary Health Center Arand Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.03953938,
+        "lon": 76.03229843
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Ladpura",
+      "habitation": "Arand Khera",
+      "address": "Primary Health Center Arand Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8a682685268770a",
+      "name": "Primary Health Center Godalyaheri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.144633066617,
+        "lon": 76.016182188871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Ladpura",
+      "habitation": "Godalyaheri",
+      "address": "Primary Health Center Godalyaheri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0dbb4e877905b2c6",
+      "name": "Primary Health Center Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.146750399269,
+        "lon": 75.95320152825
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Ladpura",
+      "habitation": "Khera",
+      "address": "Primary Health Center Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b843629724d248db",
+      "name": "Primary Health Center Manasgaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.225446966005,
+        "lon": 75.989541831587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Ladpura",
+      "habitation": "Manasgaon",
+      "address": "Primary Health Center Manasgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af2107fb53164bff",
+      "name": "Primary Health Center Mawasa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.07756344,
+        "lon": 75.96855189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Ladpura",
+      "habitation": "Mawasa",
+      "address": "Primary Health Center Mawasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf866c469fb73492",
+      "name": "Primary Health Centre Choma Maliyan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.10012198,
+        "lon": 76.1224604
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Sultanpur",
+      "habitation": "Choma Maliyan",
+      "address": "Primary Health Centre Choma Maliyan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5986b14c5e7387f",
+      "name": "primary health centre deoli khurd",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.59788,
+        "lon": 75.944781666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Kherabad",
+      "habitation": "Deoli Khurd",
+      "address": "primary health centre deoli khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef9329f2392a584d",
+      "name": "Primary health centre dheepari Chambal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.70079439,
+        "lon": 76.34799529
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Itawa",
+      "habitation": "Dheepri (Chambal)",
+      "address": "Primary health centre dheepari Chambal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/134c37358ca933ec",
+      "name": "Primary Health Centre Genta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.57680575,
+        "lon": 76.30587253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Itawa",
+      "habitation": "Genta",
+      "address": "Primary Health Centre Genta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf6ac0ab7c8f5638",
+      "name": "primary health centre julmi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.58996174,
+        "lon": 75.99386803
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Kherabad",
+      "habitation": "Julmi",
+      "address": "primary health centre julmi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24025bca8d65f871",
+      "name": "Primary Health Centre Khatauli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.67992488,
+        "lon": 76.47375093
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Itawa",
+      "habitation": "Khatauli",
+      "address": "Primary Health Centre Khatauli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d489ea1823aec300",
+      "name": "primary health centre khera rudha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.844146666666,
+        "lon": 75.824765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Kherabad",
+      "habitation": "Khera Rudhda",
+      "address": "primary health centre khera rudha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d997bb6f223447ec",
+      "name": "Primary Health Centre Luhawad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.474236323498,
+        "lon": 76.482661915943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Itawa",
+      "habitation": "Luhawad",
+      "address": "Primary Health Centre Luhawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9dd590ba3b62c03",
+      "name": "Primary Health Centre Peepalda Kalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.552841266617,
+        "lon": 76.456763930618
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Itawa",
+      "habitation": "Peepalda Kalan",
+      "address": "Primary Health Centre Peepalda Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bc044b9da373d73",
+      "name": "Primary Health Centre Rampuriya Dhabai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.74551077,
+        "lon": 76.47468042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Itawa",
+      "habitation": "Rampuriya",
+      "address": "Primary Health Centre Rampuriya Dhabai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c93d51b07e66b52",
+      "name": "Shri Mangalam Samudayik Hospital Ramganjmandi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.634608,
+        "lon": 75.9526348
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Kota",
+      "block": "Kherabad",
+      "habitation": "Sandpur",
+      "address": "Shri Mangalam Samudayik Hospital Ramganjmandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

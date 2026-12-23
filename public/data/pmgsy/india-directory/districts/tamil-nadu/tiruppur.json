@@ -1,0 +1,966 @@
+{
+  "state": "Tamil Nadu",
+  "district": "Tiruppur",
+  "records": [
+    {
+      "id": "pmgsy/a53ae2ba33c234e9",
+      "name": "1BALAJI CLINIC 2POORANI CLINIC 3SIVA HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.97074261,
+        "lon": 77.37093858
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Pongalur",
+      "habitation": "Pongalur",
+      "address": "Pongalur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67ac99814e841d73",
+      "name": "Divyaa hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.01235,
+        "lon": 77.562998333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kangayam",
+      "habitation": "Gandhinagar",
+      "address": "Divyaa hospital kangayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69d4b78d00b155d0",
+      "name": "Goverment primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.52073234,
+        "lon": 77.22779728
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Udumalpet",
+      "habitation": "Kongalakurichi",
+      "address": "kongalakurichi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01e778f4a9c0fc48",
+      "name": "Government Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.197476941161,
+        "lon": 77.216763747856
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Avinashi",
+      "habitation": "Nambiampalayam",
+      "address": "Nambiyampalayam Avinashi Tamil Nadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d186aa1e7d8f695",
+      "name": "Govt hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.50734976,
+        "lon": 77.20368354
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Udumalpet",
+      "habitation": "Jallipatti",
+      "address": "Govt Hospital jallipatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4292e72f44d6be85",
+      "name": "Govt phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.084053333333,
+        "lon": 77.446396666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Pongalur",
+      "habitation": "Nachi Palayam",
+      "address": "kangayam road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f913622c2e9f008a",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.88043544,
+        "lon": 77.48747928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kundadam",
+      "habitation": "Thayampalayam",
+      "address": "Thayampalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d750d9713944b74",
+      "name": "GOVT PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.970421666667,
+        "lon": 77.374081666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Pongalur",
+      "habitation": "Kallimettu Palayam",
+      "address": "Kallimettupalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/879b067c36a0bbbf",
+      "name": "GOVT PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.920345,
+        "lon": 77.31712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Pongalur",
+      "habitation": "Kalli Palayam",
+      "address": "Evadugapalayan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/706191af30a17c96",
+      "name": "govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.931347282603,
+        "lon": 77.213896885514
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Palladam",
+      "habitation": "Puliampatti",
+      "address": "Puliampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5934bf4ab5a4813c",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.009746565705,
+        "lon": 77.236917561958
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Palladam",
+      "habitation": "Sukkampalayam",
+      "address": "Sukkampalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fedaad3919b0e9d7",
+      "name": "Govt primary health cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.08903178,
+        "lon": 77.5173972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kangayam",
+      "habitation": "Savadipalayam",
+      "address": "Govt primary health cetre savadipalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9977f8ebf2e6028",
+      "name": "Govt Primary Health Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.86092599,
+        "lon": 77.72146987
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Vellakoil",
+      "habitation": "Kasthuripalayam",
+      "address": "Kasthooripalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab324aa7eed7fdc3",
+      "name": "Govt primary Helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.92092977,
+        "lon": 77.31707122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Pongalur",
+      "habitation": "Vaduga Palayam",
+      "address": "Kethanur Road E Vadugapalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6c8d435f830505d",
+      "name": "Govt primary Helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.942113333333,
+        "lon": 77.43839
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Pongalur",
+      "habitation": "Koduvai",
+      "address": "dharapuram road koduvai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/509d59d1d990e173",
+      "name": "HSC Salvanaickenpattipudur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.7658983,
+        "lon": 77.19026616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Gudimangalam",
+      "habitation": "Salavanaickenpattipudur",
+      "address": "HSC Salvanaickenpattipudur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5577a15289e165c",
+      "name": "Karaipudhur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.038183397613,
+        "lon": 77.314044451341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Palladam",
+      "habitation": "Thaneerpandal",
+      "address": "Arulpuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8cdebad9cb3657a5",
+      "name": "KGL Government hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.962213808671,
+        "lon": 77.19479762949
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Palladam",
+      "habitation": "Karadivavi",
+      "address": "Karadivavi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b0df40c1ea816ae",
+      "name": "palayavelliyampalayam primary health cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.08225934,
+        "lon": 77.66342296
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kangayam",
+      "habitation": "Palaya Velliampalayam H Colony",
+      "address": "HG",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1771e9c33c2bb1dd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.829758333333,
+        "lon": 77.583248333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kundadam",
+      "habitation": "Sankarandampalayam",
+      "address": "Sankarandampalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2edfb402c84aca74",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.718338333333,
+        "lon": 77.205703333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Gudimangalam",
+      "habitation": "Illuppanagaram",
+      "address": "Illuppanagaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a9253dde1855e3e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.931295128766,
+        "lon": 77.532965344989
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kundadam",
+      "habitation": "Kullampalayam",
+      "address": "Kullampalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbbb4567086fe854",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.823528320485,
+        "lon": 77.371950254414
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kundadam",
+      "habitation": "Eswarachettipalayam",
+      "address": "Eswarachettipalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e149518f6e4b8149",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.049783753896,
+        "lon": 77.7413818327
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Vellakoil",
+      "habitation": "Velampalayam",
+      "address": "Muthur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8dd40cc4cb1f958",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.209285,
+        "lon": 77.35712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Tiruppur",
+      "habitation": "Karukankattupudur",
+      "address": "Perumanallur Rakkiyapatty road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8805ec633b23f7e1",
+      "name": "PHC Anikadavu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.733475,
+        "lon": 77.17812
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Gudimangalam",
+      "habitation": "Anikadavu",
+      "address": "PHC Anikadavu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c161060d3bcaaa0c",
+      "name": "PHC Moongiltholuvu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.768815,
+        "lon": 77.212938333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Gudimangalam",
+      "habitation": "Moongiltholuvu",
+      "address": "PHC Moongiltholuvu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7c47b4426a058dc",
+      "name": "PHC Pethappampatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.679451666667,
+        "lon": 77.219171666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Gudimangalam",
+      "habitation": "Pedappampatti",
+      "address": "PHC Pethappampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8cdc896a94ddf87",
+      "name": "Pongalur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.97039899,
+        "lon": 77.37402102
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Pongalur",
+      "habitation": "Pongalur",
+      "address": "Pongalur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/511392400a66f7b7",
+      "name": "ponnapuram phc Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.70002067,
+        "lon": 77.39043002
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Dharapuram",
+      "habitation": "Ponnapuram",
+      "address": "ponnapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61c9913487fa4e62",
+      "name": "primaray health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.855019395627,
+        "lon": 77.803800895659
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Mulanur",
+      "habitation": "Punjai thalaiyur",
+      "address": "primary health centre punjai thalaiyur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cea47527e7f2f92c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.67520454,
+        "lon": 77.14964157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Gudimangalam",
+      "habitation": "Adivalli",
+      "address": "Adivalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a92211b3fdd7ba2",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.007446145652,
+        "lon": 77.754315636892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Vellakoil",
+      "habitation": "Mangalapatti",
+      "address": "Mangalapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1709fa6ddd523f2",
+      "name": "Primary Health Centre Kadathur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.61148349,
+        "lon": 77.39705943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Madathukulam",
+      "habitation": "Kadathur",
+      "address": "Primary Health Centre Kadathur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a430bebe0664825",
+      "name": "Primary health centre Kolumam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.48438702,
+        "lon": 77.36322666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Madathukulam",
+      "habitation": "Kolumum",
+      "address": "Primary health Centre Kolumam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78ef680cb29c0ddc",
+      "name": "primary health centre kottaimaruthur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.7288524,
+        "lon": 77.76280824
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Mulanur",
+      "habitation": "Kilakkuvalasu",
+      "address": "primary health centre kottaimaruthur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c515243407ac0f2",
+      "name": "primary health centre mudalipalayam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.11036545597,
+        "lon": 77.424601251259
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Tiruppur",
+      "habitation": "Mudalipalayam",
+      "address": "mudalipalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b2018973c8d075d",
+      "name": "Primary Health Centre pappankulam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.52569891,
+        "lon": 77.32672583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Madathukulam",
+      "habitation": "Pappan Kulam",
+      "address": "Primary Health Sub Centre pappankulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fbe433154714080",
+      "name": "Primary Health Centre solamadevi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.57621678,
+        "lon": 77.37301228
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Madathukulam",
+      "habitation": "Sholamadevi",
+      "address": "Primary Health Centre solamadevi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de1008ae50254858",
+      "name": "primary health centre vadugapatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.73090832,
+        "lon": 77.7608866
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Mulanur",
+      "habitation": "Vadugapatti",
+      "address": "primary health centre vadugapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50dd8d58f3671fba",
+      "name": "primary health cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.11302926,
+        "lon": 77.64675816
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kangayam",
+      "habitation": "Marudurai",
+      "address": "primary health cetre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3718758f0f4f737",
+      "name": "PSG hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.972714698873,
+        "lon": 77.189284600318
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Palladam",
+      "habitation": "Karadivavipudur",
+      "address": "Karadivavipudhur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8c8fffa54b9acd1",
+      "name": "Rainbow hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.997505714818,
+        "lon": 77.275672517467
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Palladam",
+      "habitation": "Mahavishnu Nagar",
+      "address": "palladam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55cfabd608a6f1d6",
+      "name": "Sanjeeve Nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.998315387533,
+        "lon": 77.273409351422
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Palladam",
+      "habitation": "Mahavishnu Nagar",
+      "address": "palladam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ba1c88e40398dde",
+      "name": "Surya Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 10.73264072,
+        "lon": 77.50993977
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Dharapuram",
+      "habitation": "Kavandachipudur",
+      "address": "Pollachi Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03f3bff791ecf28b",
+      "name": "thamburettipalayam PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 10.86105772,
+        "lon": 77.48698544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Kundadam",
+      "habitation": "Thamburettipalayam",
+      "address": "PHC Thamburettipalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98395cf63973222d",
+      "name": "Upgrated Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.2478685,
+        "lon": 77.23059216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Avinashi",
+      "habitation": "Muriyandampalayam",
+      "address": "Cheyur avinashi tk tirupur dt tamilnadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6af1fcb2bac31ea",
+      "name": "Velampalayam PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.280211666667,
+        "lon": 77.443085
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tiruppur",
+      "block": "Uthukuli",
+      "habitation": "Velampalayam",
+      "address": "Vellampalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

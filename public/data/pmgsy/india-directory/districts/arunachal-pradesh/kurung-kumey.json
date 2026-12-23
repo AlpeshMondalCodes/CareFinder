@@ -1,0 +1,566 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "Kurung Kumey",
+  "records": [
+    {
+      "id": "pmgsy/6cdcd6120dfeb08c",
+      "name": "100 Beded Hospital at Jorung",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.674246666667,
+        "lon": 93.623918333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Palin",
+      "habitation": "Jorung",
+      "address": "Jorung, Kra Daadi Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/160325faf8f31106",
+      "name": "CHC Tali",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.011165,
+        "lon": 93.74907
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Tali",
+      "habitation": "Tali Block HQ",
+      "address": "Tali, Kra Daadi District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b51a9e56d31b1690",
+      "name": "Chera talo District Hospital at Taipa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.91037381,
+        "lon": 93.35181411
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Koloriang",
+      "habitation": "Taipa",
+      "address": "Koloriang Town Block Koloiang Kurung kumey dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25d11844b7dc9f4a",
+      "name": "Community Health Centre at Bokam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.719526666667,
+        "lon": 93.675681666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Palin",
+      "habitation": "Bokam",
+      "address": "Bokam village, Kra Daadi Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b1badb289d70cf8",
+      "name": "Community Health Centre at Raibalo",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.81252846,
+        "lon": 93.90352378
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Chambang",
+      "habitation": "Raibalo",
+      "address": "Rai Balo village under Gangte Circle Kra Daadi Dis",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c9a5561ec19cf7e",
+      "name": "COMMUNITY HEALTH CENTRE HINGGO HAPPA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.724333333333,
+        "lon": 93.70359
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Palin",
+      "habitation": "Hinggo Happa",
+      "address": "HINGGO HAPPA, Kra Daadi Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/026525624c6e2311",
+      "name": "DOT Center Hospital at Koloriang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.899968028069,
+        "lon": 93.349762558937
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Koloriang",
+      "habitation": "Koloriang Block HQ",
+      "address": "Koloriang Town Block Koloiang, Dist Kurung Kumey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae5bdb0543100dff",
+      "name": "Primary health center at Damin town HQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.1040898,
+        "lon": 93.33594708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Damin",
+      "habitation": "Damin Block HQ",
+      "address": "Damin town Headquater Damin Block Arunachal prades",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18dbb6f94b957e00",
+      "name": "Primary Health Center at Ha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.113578333333,
+        "lon": 93.75478
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Tali",
+      "habitation": "Ha",
+      "address": "Ha, Kra Daadi District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a34394015ddac079",
+      "name": "Primary Health center at Leel Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.844608333333,
+        "lon": 93.49692
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Sangram",
+      "habitation": "Leel Camp",
+      "address": "Leel Village Sangram Block kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7628c0e8e41c131b",
+      "name": "Primary Health Center at Raibalo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.81303233,
+        "lon": 93.90416385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Chambang",
+      "habitation": "Raibalo",
+      "address": "Rai Balo Kra Daadi Distrcit Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/194622694d3d653e",
+      "name": "Primary health center at Sangram Hq",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.807883333333,
+        "lon": 93.541645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Sangram",
+      "habitation": "Sangram Block HQ",
+      "address": "sangram Hq Sangram Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c740ee8a243bbdc3",
+      "name": "Primary Health Centre at Chebang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.736347913742,
+        "lon": 93.345932364464
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Nyapin",
+      "habitation": "Chebang",
+      "address": "Chebang Village Nyapin Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef6f2f97ff8e3304",
+      "name": "primary health centre at Hiya Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.774035,
+        "lon": 93.464003333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Nyapin",
+      "habitation": "Hiya",
+      "address": "Hiya village Nyapin Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6bcd64f780357cf",
+      "name": "PRIMARY HEALTH CENTRE at Joru",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.755111666667,
+        "lon": 93.649073333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Palin",
+      "habitation": "Joru",
+      "address": "Joru, Kra Daadi Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69ce15b7d46be935",
+      "name": "primary health centre at Lengro Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.850073333333,
+        "lon": 93.555658333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Sangram",
+      "habitation": "Lengro",
+      "address": "Langro village Sangram Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5623166ca60f4189",
+      "name": "primary health centre at Lungsa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.727723952903,
+        "lon": 93.282091158113
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Nyapin",
+      "habitation": "Lungsa",
+      "address": "Lungsa village Nyapin Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97497799e7287aa8",
+      "name": "Primary Health Centre at Pinchi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77453496,
+        "lon": 93.31948303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Nyapin",
+      "habitation": "Pinchi",
+      "address": "Pinchi village Nyapin Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86afd902fd954eb2",
+      "name": "Primary Health Centre at Sango Village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.73787207,
+        "lon": 93.31922543
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Nyapin",
+      "habitation": "Sango",
+      "address": "Sango village Nyapin Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5021d8eefddba6d6",
+      "name": "primary health centre at Sarli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.96213058,
+        "lon": 93.18697126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Sarli",
+      "habitation": "Sarli Block HQ",
+      "address": "New Sarli Town Sarli Block Dist Kurung Kumey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b6c72e975cf5cc3",
+      "name": "Primary Health Centre at Yangte",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.823193333333,
+        "lon": 93.622845
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Palin",
+      "habitation": "Yangte Dist HQ",
+      "address": "Yangte, Kra Daadi Dist, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f886de8241509a56",
+      "name": "primary Health centre at Yarda village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.774403333333,
+        "lon": 93.463933333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Nyapin",
+      "habitation": "Yarda",
+      "address": "yarda village Nyapin Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0893370e217e7d24",
+      "name": "Primary health centre at Yorda village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.983625,
+        "lon": 93.738798333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Tali",
+      "habitation": "Yorda",
+      "address": "Yorda, Kra Daadi District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef45b2533c1a5a2e",
+      "name": "Primary Health Centre Kembing",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77096433,
+        "lon": 93.86075957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Chambang",
+      "habitation": "Kembing",
+      "address": "Village Kembing Tarak Lengdi circle",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52abb557faab580e",
+      "name": "Primary Health Centre Nyobia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.113571666667,
+        "lon": 93.752996666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Tali",
+      "habitation": "Nabiya",
+      "address": "PHC Nyobia, Kra Daadi District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee9cd486afcb01db",
+      "name": "Primary Health Centres Chambang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.79862862,
+        "lon": 93.77536453
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kra Daadi",
+      "block": "Chambang",
+      "habitation": "Chambang",
+      "address": "Chambang Kra Daadi District Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc55af8dfd514de7",
+      "name": "public health centre at Nyokuriang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.99947961,
+        "lon": 93.54014341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Damin",
+      "habitation": "Nyokuriang",
+      "address": "Nyokuriang Village Damin Block Kurung kumey dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd261298b2835410",
+      "name": "Tadar Taniang community Health Centre at Nyapin HQ",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.751418333333,
+        "lon": 93.403265
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Kurung Kumey",
+      "block": "Nyapin",
+      "habitation": "Nyapin H.Q.",
+      "address": "Nyapin HQ Nyapin Block Kurung Kumey Dist",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}
