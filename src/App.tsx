@@ -48,7 +48,6 @@ import {
   type SourceId,
 } from "./lib/sourceRegistry";
 import type { MapCanvasProps } from "./components/MapCanvas";
-import UnconfirmedLocations from "./components/UnconfirmedLocations";
 import {
   addressConflictsWithCoordinates,
   loadDistrictReference,
@@ -972,7 +971,6 @@ function App() {
                   exact results because the address names a different state from the coordinate.
                 </p>
               )}
-              <UnconfirmedLocations origin={selectedLocation?.coordinates ?? null} radiusKm={radiusKm} />
             </div>
           </details>
 
