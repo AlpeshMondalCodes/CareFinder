@@ -237,6 +237,11 @@ function ResultCard({
     : place.specialties;
   const openCitySources = place.sources.filter((source) => source.sourceId === "opencity");
   const isGovernmentListed = openCitySources.some((source) => source.governmentListed);
+  const sourceDetailsRef = useRef<HTMLDetailsElement>(null);
+
+  useEffect(() => {
+    if (sourceDetailsRef.current) sourceDetailsRef.current.open = active;
+  }, [active]);
 
   return (
     <article
@@ -303,7 +308,7 @@ function ResultCard({
             Directions
           </a>
         </div>
-        <details className="source-details">
+        <details className="source-details" ref={sourceDetailsRef}>
           <summary>
             <span className="source-summary-label">
               Sources <span className="source-count">{place.sources.length}</span>

@@ -3598,3 +3598,9 @@ a {
   background: #14201b;
   color: #9adbc5;
 }
+
+:root[data-theme="dark"] .map-key {
+  border-color: #34443d;
+  background: #1b2622e6;
+  color: #b5c2bb;
+}
