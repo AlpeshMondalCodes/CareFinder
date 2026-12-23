@@ -1,0 +1,5186 @@
+{
+  "state": "Kerala",
+  "district": "Pathanamthitta",
+  "records": [
+    {
+      "id": "pmgsy/a023619d0b005680",
+      "name": "Addon Dental Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.15542612,
+        "lon": 76.7506762
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Parakode",
+      "address": "Addon Dental Hospital parakode po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8eeade5fa93faf4b",
+      "name": "alpha ayurveda clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.244013428688,
+        "lon": 76.671717166901
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Panangadu",
+      "address": "Alpha ayurveda clinic kulanada po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7effa103d6f92be",
+      "name": "AMM hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.347556156501,
+        "lon": 76.687258540243
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Chettimukku",
+      "address": "pullad po pullad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3143a74332984400",
+      "name": "Amma hospital V kottayam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.20835,
+        "lon": 76.817961666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "V kottayam",
+      "address": "Amma hospital V kottayam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9ba3f3a613d15f8",
+      "name": "anima ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.451550844349,
+        "lon": 76.650436713556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Mallappally East",
+      "address": "anima ayurveda hospital mallapally po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e30e27907cf9db84",
+      "name": "anugraha hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.451773333333,
+        "lon": 76.746023333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Chungapara",
+      "address": "anugraha hospital, chungapara PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb776bf0381a199a",
+      "name": "ayurveda clinic kumbazha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.260225,
+        "lon": 76.8092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Kumbazha",
+      "address": "rudrah ayurveda clinic kumbazha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d6d5d38a15db227",
+      "name": "ayurveda dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.204395,
+        "lon": 76.878923333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Ootupara",
+      "address": "government ayurveda dispensary kalleli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4eea2d0b6b1c68a6",
+      "name": "ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.264,
+        "lon": 76.792428333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Vazhamuttom East",
+      "address": "govt ayurveda dispensary vazhamuttam east",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c6ddcddc4ac8d9d",
+      "name": "ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.393573333333,
+        "lon": 76.780456666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Angadi",
+      "address": "ayurveda dispensary Ranni angady",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/856358a543a3b2fd",
+      "name": "ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.337729811668,
+        "lon": 76.707787513733
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Melukara South",
+      "address": "kottakkal ayurveda dispensary kozhencherry po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e54ff46b7e8ce269",
+      "name": "ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.241873333333,
+        "lon": 76.80367
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Mallaserry",
+      "address": "Deepa ayurveda dispensary mallassery",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffb10f0cf8f8eae7",
+      "name": "ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.43587563,
+        "lon": 76.85307744
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Vechoochira",
+      "address": "government ayurveda dispensary vechoochira grama panchayath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32b566dcb3624c19",
+      "name": "Ayurveda Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.192921666667,
+        "lon": 76.85313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Vakayar",
+      "address": "Vakayar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7abc742bd61e3b11",
+      "name": "ayurveda hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.382675,
+        "lon": 76.792513333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Ranny",
+      "address": "Private ayurveda hospital pazhavangadi ranni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb34279082dcbffb",
+      "name": "ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.3967747,
+        "lon": 76.73812424
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kumbalathanam",
+      "address": "punarjeevan ayurveda hospital theeadickkal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b5798b921961546",
+      "name": "Ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.124161666667,
+        "lon": 76.846756666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Poothankara",
+      "address": "anvanthari ayurveda hospital poothankara kalanjoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60cb447185ef2f31",
+      "name": "Ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.386031666667,
+        "lon": 76.787895
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Ranny",
+      "address": "ashvini ayurveda hospital ranny",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acccbc1dee3e3e30",
+      "name": "Ayurveda Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.32648041,
+        "lon": 76.70271922
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kunnathukara",
+      "address": "Aranmula po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94e55e24e201381b",
+      "name": "ayurveda hospital chittar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.328065,
+        "lon": 76.92757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Chittar",
+      "address": "susrutha ayurveda hospital chittar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48fb405d94c78077",
+      "name": "ayurveda hospital kumplampoika",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.320781666667,
+        "lon": 76.811481666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Kumpalampoika",
+      "address": "shaanthigiri ayurveda hospital kumplampoika",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/912bba8ec7753394",
+      "name": "ayurveda hospital kurishumukku nedumonkavu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.164078333333,
+        "lon": 76.834476666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kurishimoode",
+      "address": "ayurveda hospital nedumonkavu kurishumukku",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ac1766169530458",
+      "name": "ayurveda hospital madathumoozhy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.362978333333,
+        "lon": 76.862896666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Madathumoozhy",
+      "address": "Devi ayurveda hospital and paanchakarma center madathumoozhy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f2ef069c66a340c",
+      "name": "ayurveda hospital manakkayam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.339915,
+        "lon": 76.92651
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Manakayam",
+      "address": "mahima ayurveda hospital manakkayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40ba55e982cfc49c",
+      "name": "ayurveda hospital manjali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.104918333333,
+        "lon": 76.705666666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Manjali",
+      "address": "ayurveda hospital manjali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f64d29ce1905ebe3",
+      "name": "ayurveda hospital maroorpalam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.22004,
+        "lon": 76.852436666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Puthiyakavu",
+      "address": "ayurveda dispensary maroorpalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9ee0108471a6910",
+      "name": "ayurvedic hospital attachackal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.250465,
+        "lon": 76.844981666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Attachakal",
+      "address": "aswathy ayurvedic centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/137cf288b1836eb9",
+      "name": "ayurvedic hospital thattayil",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.211113333333,
+        "lon": 76.746525
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Tholuzham",
+      "address": "anandha ayurvedic hospital thattayil po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e380ce5508b21f5",
+      "name": "ayurvedic speciality clinik thazhoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.225916666667,
+        "lon": 76.781491666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Thazhoor kurisu",
+      "address": "akshara ayurvedic clinic thazhoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c485d0129388548f",
+      "name": "ayush ayurveda treatment centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.336812364428,
+        "lon": 76.53449668513
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Kadapra",
+      "address": "niranam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22d08021b0862187",
+      "name": "beded hospital kaithaparambu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.20396,
+        "lon": 76.783315
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kaithaparambu",
+      "address": "kaithaparambu govt hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f2d7aaa17102628",
+      "name": "beded hospital pannikuzhy",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.25558,
+        "lon": 76.72708
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Pannikuzhi",
+      "address": "dinachakra hospital pannikuzhy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/462210a4a99b2d09",
+      "name": "believers clinic kalloppara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.420983540842,
+        "lon": 76.640677506133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Puthuserry",
+      "address": "belivers clinic kalloppara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ea64fbe8d871447",
+      "name": "believers hospital eliyarakal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.218083333333,
+        "lon": 76.8522
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Eliyarakkal",
+      "address": "believers church medical center eliyarackal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0a1a6477424c831",
+      "name": "C M hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.218698740005,
+        "lon": 76.680219769478
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "CMH Jn",
+      "address": "cm hospital pandalam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9355d407d05fb125",
+      "name": "CHC Elanthur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.29904978,
+        "lon": 76.7318572
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Elanthoor",
+      "address": "Nellikala po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa7db9d59bcbcdc6",
+      "name": "chitra hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.213308867942,
+        "lon": 76.683713065931
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Chitra JN",
+      "address": "pandalam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1e660352b94ec20",
+      "name": "chungapara dental hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.450808333333,
+        "lon": 76.745313333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Chungapara",
+      "address": "chungapara dental hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abbfe06b077f8832",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.33002902,
+        "lon": 76.92347816
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Chittar",
+      "address": "Community Health center Ranni Block Panchayath Chittar po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b21d2aea035078f5",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.122583333333,
+        "lon": 76.820778333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Maroor",
+      "address": "community health center enadimangalam maroor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c88b02974d76ac6b",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.42509649,
+        "lon": 76.85301096
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Vechoochira",
+      "address": "community Health center Ranni Block panchayath vechoochira po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcc9530e2c032744",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.35874968,
+        "lon": 76.67713672
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Kanjeetukara",
+      "address": "Kanjeetukara Ayroor PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/235902e4d74a5168",
+      "name": "community health center kanjirappara",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.287413333333,
+        "lon": 76.829245
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Malayalappuzha",
+      "address": "community health sub centre kanjirappara malayalapuzha pathanamthitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa07711b0ccfd492",
+      "name": "community health center kurichimuttom",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.29743931,
+        "lon": 76.66773559
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Vallana Laxamveedu colony",
+      "address": "kurichimuttom p o",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/189340ee73eb760b",
+      "name": "community health center nallanikunnu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.263286666667,
+        "lon": 76.71446
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Nallanikunnu",
+      "address": "community health center nallanikunnu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22c239889041d53a",
+      "name": "community health center pathanamthitta",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.270033333333,
+        "lon": 76.79051
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Mylapra",
+      "address": "health center office pathanamthitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7e8a24d49058660",
+      "name": "community health center prakkanam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.270861666667,
+        "lon": 76.73502
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Prakkanam",
+      "address": "community health center prakkanam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a3c78755039d2cf",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.441358986632,
+        "lon": 76.613021707212
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Malampara",
+      "address": "kunnumthanam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ab21e3378b9ce18",
+      "name": "community Health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.36756670475,
+        "lon": 76.855528950691
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Perunadu Hospital Jn",
+      "address": "perunad community health center Ranni perunad po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8af44374d8bbc642",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.410738024342,
+        "lon": 76.634737137956
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kadamankulam",
+      "address": "kadamankulam kalloppara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e152479392e01dc",
+      "name": "community health centre chathenker",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.379423828282,
+        "lon": 76.524340999928
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Chathenkari PHC Jn",
+      "address": "community health centre chathenkery po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed029984ecc8924d",
+      "name": "community health subcentre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.134983333333,
+        "lon": 76.818356666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Poothankara",
+      "address": "community health subcentre poothankara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3dd3c8243079d06b",
+      "name": "Dental clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.24442654,
+        "lon": 76.67127196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Njettoor",
+      "address": "kulanada po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0dd7b8fe533d8aca",
+      "name": "Dental Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.33442942,
+        "lon": 76.70928821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kozhenchery East",
+      "address": "Kozhencherry po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b28ad799d31ef43f",
+      "name": "dental hospital kumbazha north",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.275908333333,
+        "lon": 76.802096666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Kumbazha north",
+      "address": "dental hospital kumbazha north",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b49f02de4712246",
+      "name": "dental hospital vaaseikara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.340811666667,
+        "lon": 76.829118333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Vadasserikkara",
+      "address": "dental clinic vadaserikara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68b0fb090d2d7983",
+      "name": "dental hospitalil",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.3831938,
+        "lon": 76.70731283
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Thelliyoor",
+      "address": "specialist dental hospitalil Thadiyoor po thiruvalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cabbcca9cdd52750",
+      "name": "diabetic medical centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.39598335,
+        "lon": 76.61405431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kaviyoor",
+      "address": "sree anjanya diabetic medical centre kaviyoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4652019a2df0a9e4",
+      "name": "Doctors medicine Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.383220076561,
+        "lon": 76.709949374199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Thadiyoor",
+      "address": "DMC Hospital Thadiyoor po thiruvalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff7d58ff9634d9d8",
+      "name": "ESI dispensary azhoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.25682,
+        "lon": 76.783881666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Thazhoor Kadavu",
+      "address": "ESI dispensary azhoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54da56803bfd93dc",
+      "name": "Eye hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.227142333984,
+        "lon": 76.677902340889
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Pandalam",
+      "address": "Karunya Hospital Pandalam PO Pathanamthitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc427a9eb69f8b4b",
+      "name": "Family Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.35536887,
+        "lon": 76.63003341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Pazhayakave",
+      "address": "Othara East PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e59b0e7858522b3",
+      "name": "family health center than thannithod e",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.280166666667,
+        "lon": 76.928868333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Medappara",
+      "address": "family health center thannithode",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9d393586b49100c",
+      "name": "family welfare centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.379228460903,
+        "lon": 76.543362278708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Peringara",
+      "address": "primary health centre peringara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f804f9d4ef6076ce",
+      "name": "Family welfare centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.425058324758,
+        "lon": 76.656990273634
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Thuruthikkad",
+      "address": "thuruthikkad po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/107d3758aa8ebe9b",
+      "name": "family welfare centre thekkuthodu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.258538333333,
+        "lon": 76.961908333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Karimanthodu",
+      "address": "family welfare subcentre thekkuthodu karimanthodu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d80f1f88d585be3e",
+      "name": "family welfare health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.34991248,
+        "lon": 76.54708768
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Valanootam",
+      "address": "family welfare health centre valanjavettam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/905964c5c3ea57b7",
+      "name": "FWC primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.428087069145,
+        "lon": 76.602922330039
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Anjilithanam",
+      "address": "fwc primary health centre kunthanam po anjilithanam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64a792982b706afa",
+      "name": "GMM Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.44473900763,
+        "lon": 76.665210884263
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Muttathumon",
+      "address": "GMM Hospital mallapally east po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d29b5b0984b32d37",
+      "name": "Gokulam Homeo clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.39757043,
+        "lon": 76.63496403
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kalloppara",
+      "address": "Gokulam Homeo Clinic kallooppara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e35087c2e0491a3",
+      "name": "Gov Homeao dispendary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.43155439475,
+        "lon": 76.670044907438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Keezhvaipur",
+      "address": "keezhvaipur po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22de3ec02fdd7a06",
+      "name": "Government Ayurveda Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.44382287,
+        "lon": 76.61508104
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kunnamthanam North",
+      "address": "Government Ayurveda Dispensary Kunnathanam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70bfa10f720e9d74",
+      "name": "Government Ayurveda veda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.20969477,
+        "lon": 76.73668699
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Muttom vayanashala",
+      "address": "Government Ayurveda Dispensary thumpamon po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/494fb13d3501b1f5",
+      "name": "Government Homeo Clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.2260551,
+        "lon": 76.6673009
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Muttar",
+      "address": "Government Homeo Clinic mudiyoorkonam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4e64fe8b4434c1c",
+      "name": "Government Homeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.420529603958,
+        "lon": 76.598793268204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Anjilithanam",
+      "address": "kunnathanam Government Homeo dispensary Anjilithanam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d734640ff2c49038",
+      "name": "Government Homeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.324206113815,
+        "lon": 76.683390140533
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Nalkkalikkal",
+      "address": "Government Homeo dispensary aranmula po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c3b20b3e15a7625",
+      "name": "Government Homeo Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.330965,
+        "lon": 76.709151666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kozhenchery",
+      "address": "Kozhenjery PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df3a5e24473ed31e",
+      "name": "Government homeo dispensary manneera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.238756666667,
+        "lon": 76.928985
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Mannera",
+      "address": "Kerala Government Homeo dispensary manneera po Thannithodu panchayath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afb0dea4d82f1334",
+      "name": "Government Homeo Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.42949723,
+        "lon": 76.65338769
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Thuruthikkad",
+      "address": "Government Homeo Hospital thurthikkad po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4b1f2e44884fac5",
+      "name": "Government Homeo Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.40441057,
+        "lon": 76.72519182
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Vellayil",
+      "address": "Government Homeo Hospital Vellayil po thiruvalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7545ed161e83ebe",
+      "name": "government primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.22465726,
+        "lon": 76.68209156
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Kadakkad",
+      "address": "government public health centre pandalam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41e1693d797bbb2c",
+      "name": "Government Taluk Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.37779162,
+        "lon": 76.78011068
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Ranny",
+      "address": "Government Taluk Hospital Ranni Po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/369c66aef54113ba",
+      "name": "govt ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.126688333333,
+        "lon": 76.817608333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Elamannur",
+      "address": "enadimnagalm grama panchayath gov ayurveda dispensary",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f677e0f957f94100",
+      "name": "Govt ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.34183510141,
+        "lon": 76.524103049712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Niranam",
+      "address": "Govt Ayurveda dispensary niranam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46bbd375cea07010",
+      "name": "Govt Ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.378405606609,
+        "lon": 76.657962301476
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Mundamala",
+      "address": "mundamala PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f2a8730f4d9a1cc",
+      "name": "Govt Ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.416508223381,
+        "lon": 76.730482964903
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Chalappally",
+      "address": "chalapally po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6a7ced074fa7b42",
+      "name": "Govt Ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.384893011942,
+        "lon": 76.528949402249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Chathenkery",
+      "address": "Govt Ayurveda dispensary peringara chathenkery po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7753835e4049625",
+      "name": "Govt Ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.429931854138,
+        "lon": 76.66853386921
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Keezhvaipur",
+      "address": "keezhvaipur po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1249338c76d4543",
+      "name": "Govt Ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.394020878387,
+        "lon": 76.533335625167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Mapral",
+      "address": "Ayurveda dispensary mepral po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b7735d459bf96cb",
+      "name": "Govt Ayurveda Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.373655695265,
+        "lon": 76.613752437811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Nanoor",
+      "address": "vallamkulam PO Thiruvalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/552eaced514fbf37",
+      "name": "Govt Ayurveda Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.29142497,
+        "lon": 76.71774037
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Elanthoor",
+      "address": "K Kumar G Govt Ayurveda Dispensary Elanthoor po Pathanamthitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6afb4e6665f418a2",
+      "name": "govt ayurveda dispensary kalleli aruvapulam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.206583333333,
+        "lon": 76.875228333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kalleli",
+      "address": "govt ayurveda dispensary kalleli aruvapulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/474f51b5a5b41d5d",
+      "name": "Govt Ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.331134499954,
+        "lon": 76.508884215061
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Kadapra",
+      "address": "Govt Ayurveda hospital kadapara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94378a38b1c78560",
+      "name": "Govt Ayurveda Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.352650631246,
+        "lon": 76.730443456077
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Cherukolpuzha",
+      "address": "Ayroor south Po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d1e95860d076dca",
+      "name": "Govt Ayurveda Hospital Elanthoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.29144515,
+        "lon": 76.71792736
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Elanthoor",
+      "address": "Elanthoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a7f48e0d19abc61",
+      "name": "Govt Ayurveda Hospital Neerviakam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.31547316,
+        "lon": 76.65178708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Neervilakom",
+      "address": "Neervilakom po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d427e1292f48bda5",
+      "name": "govt ayurveda hospital thazhoorkadavu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.254358333333,
+        "lon": 76.787803333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Thazhoor Kadavu",
+      "address": "govt ayurveda hospital thazhoorkadavu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb15694ada5316a0",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.35874968,
+        "lon": 76.67713672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "charalkunnu",
+      "address": "Charalkunnu, Kalabhagom PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f7ae8f4443f4d3c",
+      "name": "Govt homaeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.095812385622,
+        "lon": 76.75419429641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Enathu",
+      "address": "eanath po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02954cdec289ee68",
+      "name": "Govt homeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.354660386635,
+        "lon": 76.541126277936
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Pulikeezhu",
+      "address": "Govt homeo dispensary valanjavattom po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a98216319cd40f5",
+      "name": "govt homeo dispensary mallapuzhassery",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.296436666667,
+        "lon": 76.709678333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kuzhikkala West",
+      "address": "govt homeo dispensary mallapuzhassery",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bd9102ebcaa64fe",
+      "name": "govt homeo dispensary mylapra part",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.278945,
+        "lon": 76.799983333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Mylapra part",
+      "address": "govt homeo dispensary mylapra part",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f649f62eb40b650",
+      "name": "govt homeo dispensary oonnukal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.251026666667,
+        "lon": 76.734863333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Oonnukal East",
+      "address": "govt homeo dispensary oonnukal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1204ff5d7ace482c",
+      "name": "Govt homoeao dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.33633952744,
+        "lon": 76.691671475149
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Maramon",
+      "address": "maramon PO, maramon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3831350259875795",
+      "name": "Govt homoeao dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.351867125052,
+        "lon": 76.607534142478
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "West Othera",
+      "address": "Govt homeao dispensary West othera po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c41fe9bf0dc85155",
+      "name": "Govt Homoeao Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.375361528185,
+        "lon": 76.61100628811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Nanoor",
+      "address": "vallamkulam PO Thiruvalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3e427789e442207",
+      "name": "govt homoeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.20396,
+        "lon": 76.783315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kodumon",
+      "address": "homoeo hospital kodumon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22d1087bd32e73d6",
+      "name": "Govt homoeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.39177834,
+        "lon": 76.54782147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Swamipallam",
+      "address": "Homoeopathic PH Center Swamy palam Karackal PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b50cd0cf2e225290",
+      "name": "Govt homoeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.363598506656,
+        "lon": 76.539709212674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Nedumpuram",
+      "address": "homoeo dispensary nedumpuram podiyadi po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f40786f9ccfa8416",
+      "name": "Govt Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.416286349297,
+        "lon": 77.067493200302
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Pamba",
+      "address": "Govt Hospital Arogya bhavan pamba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/898af3e3478b6846",
+      "name": "govt hospital konni",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.230753333333,
+        "lon": 76.845728333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Konni",
+      "address": "thaluk hospital konni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c520d4ccf3955ee",
+      "name": "gurudeva clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.118716666667,
+        "lon": 76.85393
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kalanjoor1",
+      "address": "gurudeva clinic kalanjoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e7f712db0f25812",
+      "name": "Hanna Dental care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.244254827499,
+        "lon": 76.671266555786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Kulanada",
+      "address": "Hanna Dental care hospital kulanada po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70e5ae2beea53bcf",
+      "name": "Hanna Dental hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.244217276573,
+        "lon": 76.67158305645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Njettoor",
+      "address": "Hanna Dental hospital kulanada po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c2e985a11464a86",
+      "name": "Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.365066666667,
+        "lon": 76.818463333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Cherukulanj",
+      "address": "primary health center valiyakulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e2516f8be837d2a",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.321609735489,
+        "lon": 76.966588497162
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Seethathodu",
+      "address": "seethathode grama panchayath primary health centre seethathode po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd47923fb768b4ff",
+      "name": "high line hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.106654508666,
+        "lon": 76.693875048394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Thuvayoor",
+      "address": "thuvayoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/825b6b7157f3eeee",
+      "name": "homeo clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.277331666667,
+        "lon": 76.815616666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Malayalappuzha",
+      "address": "chithram homeo clinic myladumpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac0f6cdbdc39e822",
+      "name": "homeo clinic angadickal south",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.186266666667,
+        "lon": 76.794436666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Angadickal",
+      "address": "aadithya homeo clinic angadickal south",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2358c1dafa6575e4",
+      "name": "homeo clinic koodal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.137878333333,
+        "lon": 76.856436666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Koodal",
+      "address": "shanthy homeo clinic koodal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1d8d424fff1a197",
+      "name": "Homeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.389103333333,
+        "lon": 76.787198333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Angadi",
+      "address": "Homeo dispensary Ranni angady",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d280db25fc24a42",
+      "name": "homeo hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.394141666667,
+        "lon": 76.841166666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Naranammoozhy church",
+      "address": "naranammozhy homeo hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a264dfb65cd8aff",
+      "name": "homeo hospital angadickal vayanamukku",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.183373333333,
+        "lon": 76.79927
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Angadickal",
+      "address": "homeo hospital angadickal vayanamukku",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a1a355dd2855819",
+      "name": "homeo suspensory vayana mukku angadikkal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.183358333333,
+        "lon": 76.799246666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Angadickal",
+      "address": "home dispensary vayana mukku angadikkal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4172da2c27faac82",
+      "name": "homeopathic clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.148761666667,
+        "lon": 76.760016666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Parakode",
+      "address": "homeopathic clinic near parakodu market parakodu po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c00127ee086a5fe0",
+      "name": "Homoeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.31427761,
+        "lon": 76.75450249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Alunkal",
+      "address": "Naranganam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07db36d830f32741",
+      "name": "Homoeo Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.2732512,
+        "lon": 76.6854853
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Ullannur",
+      "address": "Ullannur po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48bd74747cf662ba",
+      "name": "Homoeopathic Hospital Puramattom",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.38898052,
+        "lon": 76.65190771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Puramattom",
+      "address": "Puramattam PO puramattom",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/885776c4a4331619",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.36422112,
+        "lon": 76.86082946
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Perunadu Hospital Jn",
+      "address": "MTMM Bethany Hospital perunad po Ranni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1581939669b3cc6",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.38922228,
+        "lon": 77.01001196
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Nilakkal",
+      "address": "govt hospital nilakkal pamba po Ranni pathanamthitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d06052b59c237f52",
+      "name": "ilappumkangal ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.404024668682,
+        "lon": 76.668161089852
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Vennikulam",
+      "address": "vennikulam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17d48b2486eff3d6",
+      "name": "indira multi specialty dental clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.2976652,
+        "lon": 76.68729695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Kedangennur",
+      "address": "indira multi specialty dental clinic kedegennure po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cee6f813e1316d1",
+      "name": "jaya dental clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.14499,
+        "lon": 76.76851086
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Ezhamkulam",
+      "address": "jaya dental clinic parakode po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/913d9c2c9eceeaea",
+      "name": "jm hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.288245,
+        "lon": 76.721216666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Elanthoor",
+      "address": "marthoma valiya palli jm hospital elanthoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a11efa459910050f",
+      "name": "karthika Ayurveda clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.391961241989,
+        "lon": 76.551809133525
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Azhiyidathuchira",
+      "address": "karthika ayurveda clinic azhiyidathuchira po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3633ebaa5127429",
+      "name": "karthika Homeo Clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.1326386,
+        "lon": 76.73673251
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Vadakkadathu cavu",
+      "address": "karthika Homeo Clinic vadakadathucave po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5e8957a9b9137d9",
+      "name": "Kens dental care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.39373780361,
+        "lon": 76.618121861111
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Njalikandam",
+      "address": "njalikandam kaviyoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/471a01321a395c2e",
+      "name": "KG thomas memorial hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.286696666667,
+        "lon": 76.797176666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Mannarkulanj pamba",
+      "address": "KG Thomas memorial hospital Mannarakulanji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c4beed7dfe6002c",
+      "name": "Kottakkal ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.206805825233,
+        "lon": 76.727882623672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Keerukuzhi",
+      "address": "kottakkal ayurveda hospital keerukuzhi po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffc546c4e47f2c7f",
+      "name": "krishna medical centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.324844479561,
+        "lon": 76.683942675591
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Aranmula",
+      "address": "krishna medical centre aranmula po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/556ffa1d2ca86071",
+      "name": "life care hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.101913311165,
+        "lon": 76.688641802315
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kallukuzhy",
+      "address": "kallukuzhy po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2a7f11d5d5a5966",
+      "name": "life line hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.163182991817,
+        "lon": 76.70609758486
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Peringanadu",
+      "address": "meludu po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afbd1869946032c1",
+      "name": "lifecare hospital poomkavu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.23929,
+        "lon": 76.799568333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Poomkavu",
+      "address": "lifecare hospital poomkavu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b933f24d06e844f",
+      "name": "lifecare medical center nellikala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.311068333333,
+        "lon": 76.726175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Nellikala",
+      "address": "lifecare medical center nellikala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0800d1079c52fb5c",
+      "name": "Manak hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.371176143771,
+        "lon": 76.520699092286
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Manak Hospital",
+      "address": "Manak Hospital nedumpram po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/880b64d4f872aaf6",
+      "name": "Mary memmorial hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.35912815,
+        "lon": 76.61083826
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "West Othera",
+      "address": "M M hospital west othera, west othera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2c6de4df8e19819",
+      "name": "matha ayurveda clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.410578608513,
+        "lon": 76.55423104763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Pazhayathuruthi",
+      "address": "matha ayurveda clinic perumthurthi po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d906f088c7f701d6",
+      "name": "Medi care hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.24530637,
+        "lon": 76.65744259
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Venmoney",
+      "address": "punthala po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90cdb3170f2a1fe1",
+      "name": "medical centre hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.40584872,
+        "lon": 76.66896092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Vennikulam",
+      "address": "medical centre hospital venmikulam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fee94871ac1b8b36",
+      "name": "medical college",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.22658,
+        "lon": 76.879608333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Vattamon",
+      "address": "konni medical college hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d469a13a3507996",
+      "name": "medical college pamba",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.41280885,
+        "lon": 77.06899519
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Pamba",
+      "address": "sree ayyappa medical college Travancore devaswam board",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f5515f9a79adfd1",
+      "name": "MGM Detal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.223046728372,
+        "lon": 76.678725168191
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "CMH Jn",
+      "address": "pandalam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3d77fb4625c9095",
+      "name": "Modern Homoeo clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.27551679,
+        "lon": 76.69344282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Mezhuveli west",
+      "address": "Mezhuveli po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de6117ac0c1b5909",
+      "name": "molammottil eye hospital kozhencherry",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.337141666667,
+        "lon": 76.705941666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kozhenchery East",
+      "address": "mulammoottil eye hospital kozhencherry",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3c3393fc0274278",
+      "name": "monut sinai hospital paranthal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.188807818221,
+        "lon": 76.707620762634
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Paranthal",
+      "address": "paranthal po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c52b70e179583191",
+      "name": "Mount Zion Medical College",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.130221666667,
+        "lon": 76.794001666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Chayalod",
+      "address": "Chayalodu P O",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e57d5a598fb1c7f",
+      "name": "N S S ayurveda dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.317516684532,
+        "lon": 76.683797836304
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Edasserymala",
+      "address": "NSS ayurveda dispensary aranmula po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cdb68278b8b19d6",
+      "name": "navajoythi ayurveda clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.36915337,
+        "lon": 76.57513195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Kuttoor jn",
+      "address": "navajoythi ayurveda clinic kuttoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a29c9c0134f1d4ea",
+      "name": "NSS medical mission",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.215594592013,
+        "lon": 76.680917226914
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "MM Jn",
+      "address": "pandalam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1420f0e6482b8f4d",
+      "name": "paanchakarma hospital kozhencherry",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.339773333333,
+        "lon": 76.705425
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kozhenchery East",
+      "address": "sree Veda paanchakarma hospital nagaarjuna kozhencherry",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abf827610735d72c",
+      "name": "Parumal hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.326325097936,
+        "lon": 76.539186449832
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Parumala",
+      "address": "parumala hospital parumala po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/865fe11bf7a1d70c",
+      "name": "perangattu dental clinic poomkavu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.239361666667,
+        "lon": 76.801261666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Poomkavu",
+      "address": "perangattu dental clinic poomkavu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe24e22a1487af59",
+      "name": "PH Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.24533995,
+        "lon": 76.67057616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Kulanada",
+      "address": "Kulanada po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dccbe290cb77dbdd",
+      "name": "plamthottathil homaeo clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.418992896693,
+        "lon": 76.7074010972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Ezhumattoor",
+      "address": "ezhumattoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7719ce424c19e57",
+      "name": "poly detal clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.095846819951,
+        "lon": 76.752788095677
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Enathu",
+      "address": "eanath po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46a0bc1a8cd8dd0a",
+      "name": "primary ayurveda health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.270858333333,
+        "lon": 76.735046666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Prakkanam",
+      "address": "ayurveda dispensory",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b3e1aae50501ac4",
+      "name": "primary ayurvedic health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.245461666667,
+        "lon": 76.859771666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Payyanaman",
+      "address": "kgm ayurvedic health center payyanamon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01702cc003030514",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.394196666667,
+        "lon": 76.84026
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Naranammoozhy church",
+      "address": "primary health center naraanamoozhy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/018d1780fb170352",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.33246189,
+        "lon": 76.93285438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Chittar",
+      "address": "care well multi speciality Homeo clinic Chittar po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e5d6345475907a8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.247261666667,
+        "lon": 76.90291
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Elimullu",
+      "address": "primary health center elimullumplackal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f0e27fe67c20963",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.35505279,
+        "lon": 76.86132289
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Mampara",
+      "address": "primary health centre mambara po ranni pathanamthitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c0ba72a2641eddb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.457103333333,
+        "lon": 76.676691666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Pullukuthy",
+      "address": "pullukuthy, anicad po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3acb039037c56316",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.271255,
+        "lon": 76.815701666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Kumbazhz east",
+      "address": "primary health center kumbazha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ee86eddbbff6a35",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.40006846,
+        "lon": 76.54889169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Vengal Alamthuruthy",
+      "address": "kavumbhagam primary health centre alamthuruthy po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6254a7df80462adb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.204381666667,
+        "lon": 76.880021666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Ootupara",
+      "address": "homotopy clinik kalleli aruvapulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6e3a6d50c159b4e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.194388333333,
+        "lon": 76.972778333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Kokkathodu",
+      "address": "primary health center kokkathodu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bedcd76a49b7007d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.294278333333,
+        "lon": 76.831671666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Malayalapuzha Puthukulm",
+      "address": "primary health center pothyapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3d1e6946348b5fb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.35789971,
+        "lon": 76.98677454
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Angamoozhy",
+      "address": "primary health centre angamuzhi po seethathode",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2bfaf28201c1ea6",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.221064448357,
+        "lon": 76.657608747482
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Cherikkal",
+      "address": "primary health centre mudiyoorkonam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fff38792baacaa5",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.402323333333,
+        "lon": 76.76703
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Nellickmon",
+      "address": "Nellikkamon P O",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b54cca528f930775",
+      "name": "primary health center aanikadu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.456781666667,
+        "lon": 76.698658333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Vaipur",
+      "address": "primary health center vaipur po aanikadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a74d81088f9ae18",
+      "name": "primary health center athumpumkulam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.20396,
+        "lon": 76.783315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Adamankulam",
+      "address": "primary health center athumpumkulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dad48567bbd92c49",
+      "name": "primary health center ayathil",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.276551666667,
+        "lon": 76.706
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Ayathil",
+      "address": "primary health center ayathil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/754ba7010552f992",
+      "name": "primary health center eanath one",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.092755,
+        "lon": 76.75518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Enathu",
+      "address": "primary health center eanath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98d2115cd2b0dd42",
+      "name": "primary health center gavi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.431153333333,
+        "lon": 77.159916666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Gavii",
+      "address": "primary health center gavi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05953a6027799a23",
+      "name": "primary health center homeo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.13511,
+        "lon": 76.818368333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Poothankara",
+      "address": "govt homeo dispensary poothamkara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94063400be5ae50e",
+      "name": "primary health center kaithaparambu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.20396,
+        "lon": 76.783315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kaithaparambu",
+      "address": "primary health center kaithaparambu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e625b6ae290bf96",
+      "name": "primary health center kottamonpara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.348355,
+        "lon": 76.975105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Kottamanpora Anga",
+      "address": "primary health center kottamonpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c010e65273922ab",
+      "name": "primary health center kumbazha north",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.26985,
+        "lon": 76.808168333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Kumbazha north",
+      "address": "primary health center kumbazha north",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/599b7c2dab76b5f8",
+      "name": "primary health center manakkala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.116986666667,
+        "lon": 76.71763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Manakkala",
+      "address": "primary health center manakkala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8b6d2ec1786810c",
+      "name": "primary health center manjali south",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.10432,
+        "lon": 76.717998333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Manjali",
+      "address": "primary health center manjali south",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ddbe5a6422904772",
+      "name": "primary health center manneera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.20396,
+        "lon": 76.783315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Mannera",
+      "address": "primary health center manneera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7f9a54bf16096ef",
+      "name": "primary health center mekozhoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.307066666667,
+        "lon": 76.794496666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Mekkozhoor",
+      "address": "primary health center mekozhoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70809a428db7e2f1",
+      "name": "primary health center mernkuzhy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.317731666667,
+        "lon": 76.947495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Meenkudithadam",
+      "address": "primary health center meenkuzhy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7f25a682f5fb7e1",
+      "name": "primary health center nedumonkavu colony",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.158061666667,
+        "lon": 76.843551666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Nedumonkavucolony",
+      "address": "primary health center nedumonkavu colony",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cb130e26360b60f",
+      "name": "primary health center omalloor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.244918333333,
+        "lon": 76.764361666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Omalloor",
+      "address": "primary health center omalloor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3bb3bf7727a0a1bc",
+      "name": "primary health center ottathakku south",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.182681666667,
+        "lon": 76.8008
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Ottatheku",
+      "address": "primary health center ottathakku",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54f01027e9b9f311",
+      "name": "primary health center pookode",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.297035,
+        "lon": 76.751716666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Pookode",
+      "address": "primary health center pookode",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d632ff6635c5f272",
+      "name": "primary health center pulayanpara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.300165,
+        "lon": 76.96206
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Pulimpara",
+      "address": "primary health center pulayanpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28ffc5a48948da6e",
+      "name": "primary health center thattarupady",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.108528333333,
+        "lon": 76.76373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Thattarupady",
+      "address": "primary health center thattarupady",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee721b69748e055c",
+      "name": "primary health center thoduvakkadu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.15003,
+        "lon": 76.783955
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Ezhamkulam",
+      "address": "primary health center thoduvakadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/804c4f9f612f9341",
+      "name": "primary health center thottupuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.273536666667,
+        "lon": 76.746525
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Prakkanam",
+      "address": "primary health center thottupuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2695c95d01f5045f",
+      "name": "primary health center thumpamon earam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.243891666667,
+        "lon": 76.732633333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Thumbon North",
+      "address": "primary health center thumpamon earam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48525b21b2a21979",
+      "name": "primary health center v Kottayam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.20396,
+        "lon": 76.783315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "V kottayam",
+      "address": "primary health center v Kottayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2dedb6f9581fb33",
+      "name": "primary health center valamchuzhy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.26005,
+        "lon": 76.791775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Valanchuzhiy",
+      "address": "primary health center valamchuzhy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1143169097d3016",
+      "name": "primary health center vallicode",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.224373333333,
+        "lon": 76.773466666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Vallikodu",
+      "address": "primary health center vallicode po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47d7d008ba9bd71b",
+      "name": "primary health center vallikode",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.232843333333,
+        "lon": 76.796411666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Vallikodu",
+      "address": "primary health center vallikode",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79327c11bf82722a",
+      "name": "primary health center vayala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.121601666667,
+        "lon": 76.759898333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Vayala",
+      "address": "primary health center vayala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4670854dfc748f9",
+      "name": "primary health center vayanashalapadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.115561666667,
+        "lon": 76.73202
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Vayanashala padi",
+      "address": "primary health center vayanashalapadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a75634ac424f9d4a",
+      "name": "primary health center vayattupuzha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.310801666667,
+        "lon": 76.957656666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Vayyattupura",
+      "address": "primary health center vayattupuzha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81b0c9b897cbc023",
+      "name": "primary health center vettoolimala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.254863333333,
+        "lon": 76.737761666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Vettoolmala colony",
+      "address": "primary health center vettolimala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/147f48f13ceaecd9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.34679005178,
+        "lon": 76.524214660687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Niranam",
+      "address": "Primary health centre niranam niranam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17621974cbc20b9f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.395114975052,
+        "lon": 76.684235156334
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Thelliyur",
+      "address": "vennikulam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/267004a3dd71d045",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.40232775,
+        "lon": 76.74342929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Vrindavananm",
+      "address": "primary health centre koottanad po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49af76f275712823",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.094217419624,
+        "lon": 76.730280518532
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Mannady",
+      "address": "government Homeo dispensary mannady po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53bcafe883d12d64",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.35803791888,
+        "lon": 76.591269732784
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Kuttoor jn",
+      "address": "primary health centre kuttoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7783b0869b42556e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.150151110835,
+        "lon": 76.693969967569
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Puttanchanda Chala",
+      "address": "periganadu po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/901da60e95087ef4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.476896666667,
+        "lon": 76.666866666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Punnaveli",
+      "address": "punnaveli po, anicad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91b5d6bec314ad6c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.19114612,
+        "lon": 76.74016787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Pandalam Thekkekara",
+      "address": "government public centre thattayil po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b80da225ea7f028",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.33405300057,
+        "lon": 76.652859183007
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Nellickal",
+      "address": "koipuram po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cdcb549d3900ef7c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.41049955,
+        "lon": 76.73891378
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Mardathumchal",
+      "address": "kottanad primary health center koottanad po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da698ac1c2225c64",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.452575,
+        "lon": 76.745731666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Chungapara",
+      "address": "primary health center chungapara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e89a5a5c24c27438",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.341844320297,
+        "lon": 76.831378340721
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Vadasserikkara",
+      "address": "Govt Ayurveda dispensary hospital vadasserikara po Pathanamthitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcded22374ab229c",
+      "name": "primary health centre chandana pally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.209238333333,
+        "lon": 76.764513333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Chandanappally",
+      "address": "primary health centre chandana pally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5103da5b1a131406",
+      "name": "primary health centre kadamanitta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.314361666667,
+        "lon": 76.774683333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kadammanitta",
+      "address": "primary health center kadamanitta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25763ead8836fec9",
+      "name": "primary health centre kurangumala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.337575,
+        "lon": 76.721175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kozhenchery",
+      "address": "primary health centre kurangumala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/983813e4b19b0159",
+      "name": "primary health centre perumpetty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.4277282,
+        "lon": 76.73539052
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kottanad",
+      "address": "perumpatty primary health centre perumpatty po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e688ab32980df8ef",
+      "name": "private hospital puthenpeedika",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.263301666667,
+        "lon": 76.792095
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Puthenpeedika",
+      "address": "mount zion hospital puthenpeedika",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/216d062dc26204f2",
+      "name": "pulikkal detal clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.434963611017,
+        "lon": 76.610011268017
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kunnamthanam",
+      "address": "kunnumthanam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e99e01dbfea7746",
+      "name": "pushapagiri Gramin health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.37273395,
+        "lon": 76.56489655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Kizhakkumuri",
+      "address": "pushapagiri Gramin health centre podiyadi po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ac955ed1f26f809",
+      "name": "Radians Dental hospitalil",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.339006543159,
+        "lon": 76.710539460182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Melukara",
+      "address": "Radians Dental hospitalil kozhencherry po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fb586351445fd44",
+      "name": "revive health care hospital chittar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.333068333333,
+        "lon": 76.927848333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Chittar",
+      "address": "revive health care hospital chittar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3af85cddefd8c909",
+      "name": "sanjiveeni hospital mallappally west",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.449154521979,
+        "lon": 76.652504460637
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Mallappally East",
+      "address": "mallapally west po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef8a6afdc71bfb87",
+      "name": "santhi ayrvedic clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.410872013144,
+        "lon": 76.756664627054
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kandamperoor",
+      "address": "kandamperoor kottanadu po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9d2f6b4c1d5dfe9",
+      "name": "SGHE project dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.315095,
+        "lon": 77.06891
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Gavi",
+      "address": "KSEB SGHE PROJECT MOOZHIYAR DISPENSARY",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efc948af91c514f0",
+      "name": "SH Medical center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.29662703,
+        "lon": 76.68781652
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Kidanganoor",
+      "address": "Kidangannur po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d64c23a80a651b7b",
+      "name": "shereena hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.451898333333,
+        "lon": 76.746411666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Chungapara",
+      "address": "Shereena medical center chungapara PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd53a34f93ee2497",
+      "name": "SN hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.342587964133,
+        "lon": 76.534450242897
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Kadapra",
+      "address": "SN hospital kadapara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5c546bb996836de",
+      "name": "southern clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.337694433292,
+        "lon": 76.707656558823
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Church Junction",
+      "address": "kozhenchery po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ed808c9740e8fa5",
+      "name": "spanthana ayurveda hospital karamveli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.313361666667,
+        "lon": 76.723836666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Karamveli",
+      "address": "spanthana ayurveda hospital karamveli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/898554df91b052e5",
+      "name": "spero Homeo Clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.255568385124,
+        "lon": 76.661433577538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Manthuka west",
+      "address": "spero Homeo Clinic kulanada po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf1eff51d2cfec92",
+      "name": "sree ayyapans homeo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.11289936,
+        "lon": 76.71577994
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Anthichira",
+      "address": "sree ayyapans Homeo Clinic manakala po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cd8cc162ad0c186",
+      "name": "sree visakh ayurveda hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.12118434906,
+        "lon": 76.730656027794
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Anthichira",
+      "address": "sree visakh ayurveda hospital manakala po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e5888fc399dba44",
+      "name": "Sreedevi Nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.33798949,
+        "lon": 76.70520757
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Kozhenchery",
+      "address": "Kozhencherry po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d22e97774cdfaf3",
+      "name": "St Thomas Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.32749095,
+        "lon": 76.6548713
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Malekara",
+      "address": "Malekara po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/033ef3aae230508c",
+      "name": "St Vincent Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.121323823929,
+        "lon": 76.700250506401
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Thuvayoor",
+      "address": "St Vincent Hospital thuravoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5273b87798adda02",
+      "name": "susrutha hospital kodumon",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.189555,
+        "lon": 76.770813333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Kodumon",
+      "address": "susrutha hospital kodumon po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cc65d1267a12231",
+      "name": "Taluk hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.454006259621,
+        "lon": 76.648365472741
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Mallappally",
+      "address": "mallapally west po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a865b3cb055f6ff9",
+      "name": "thannithode estate dispensary thakethodu plantation",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.20396,
+        "lon": 76.783315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Konni",
+      "habitation": "Thekkuthodu",
+      "address": "thannithode estate dispensary thakethodu plantation",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1484f0da93979a6",
+      "name": "the obed healing hospital thekkemala",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.323248333333,
+        "lon": 76.713665
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Elanthur",
+      "habitation": "Thekkemala",
+      "address": "the obed healing hospital thekkemala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b2a9453150871c2",
+      "name": "thumpamon grama panchayath primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.221332669258,
+        "lon": 76.713345050812
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Thumpamon",
+      "address": "thumpamon grama panchayath primary health center thumpamon po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91db1cb0d97d89ab",
+      "name": "TSM dental clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.423507063417,
+        "lon": 76.705915700345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Ezhumattoor",
+      "address": "ezhumattoor po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c832498a1b670e2",
+      "name": "upasana hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.142126666667,
+        "lon": 76.854383333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Koodal",
+      "address": "upasana hospital koodal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cdbe492937413a9",
+      "name": "V care detal clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.434885317736,
+        "lon": 76.61670220326
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Mallappally",
+      "habitation": "Kunnamthanam",
+      "address": "kunnumthanam po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4b93cac2ce55e77",
+      "name": "Vadasserikkara Grama Panchayath Family Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.342013333333,
+        "lon": 76.838791666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Ranny",
+      "habitation": "Vadasserikkara",
+      "address": "Vadasserikkara PO",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/079089062a6c2782",
+      "name": "Vallabhasseril Kunju Panickers Ayurveda clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.361907243729,
+        "lon": 76.562728285789
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pulikeezh",
+      "habitation": "Venpala",
+      "address": "Thiruvalla po, Mathilbhagom",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6225a708488729be",
+      "name": "Vettathe Homeo dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.35662815,
+        "lon": 76.67397482
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Koipuram",
+      "habitation": "Chettimukku",
+      "address": "vettathe Homeo dispensary pullad po chettimukke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c26f8a3655591bf",
+      "name": "vijay nursing home",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.211192161419,
+        "lon": 76.729499157193
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Pandalam",
+      "habitation": "Oripuram",
+      "address": "keerukuzhy po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fe238cf14da242d",
+      "name": "vijaya hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.161728620529,
+        "lon": 76.724776625633
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Kerala",
+      "reportedDistrict": "Pathanamthitta",
+      "block": "Parakode",
+      "habitation": "Puttanchanda Chala",
+      "address": "vijaya hospital peringanad po",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

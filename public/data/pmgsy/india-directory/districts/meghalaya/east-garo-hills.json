@@ -1,0 +1,546 @@
+{
+  "state": "Meghalaya",
+  "district": "East Garo Hills",
+  "records": [
+    {
+      "id": "pmgsy/4b74e9f311539c71",
+      "name": "Badaka",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.883189747696,
+        "lon": 90.970631715497
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Badaka",
+      "address": "Badaka Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d301e82ec7af6d2f",
+      "name": "Bansamgre PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.56877167,
+        "lon": 90.43930289
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Samanda",
+      "habitation": "Rongsak Bazar",
+      "address": "Rongsak Bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81bc4228736e0267",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.817386666667,
+        "lon": 90.793736666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Wageasi",
+      "address": "Wageasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11a524f0f1bdabbe",
+      "name": "Chotcholja Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.898416666667,
+        "lon": 90.886406666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Adokgri",
+      "address": "Chotcholja",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6c1aab9b78268b8",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.89973695,
+        "lon": 90.61028668
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Resubelpara",
+      "habitation": "Resubelpara",
+      "address": "Resubelpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/134f5ccb940e96b8",
+      "name": "Dokongsi Subcenter",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.793178845197,
+        "lon": 90.902112554759
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Dokongsi A",
+      "address": "Dokongsi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32375a5799ab5637",
+      "name": "Imsambal Sub Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.847863135859,
+        "lon": 90.924376482144
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Imsambal",
+      "address": "Insambal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1861b2929fdd7766",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.835901666667,
+        "lon": 90.842131666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Golde Nengbrak",
+      "address": "Golde Nengbrak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a6478868afd0c90",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.869646666667,
+        "lon": 90.793446666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Lower Sambrak",
+      "address": "Lower Sambrak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d7401024f1a7553",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.57572468,
+        "lon": 90.49144502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Samanda",
+      "habitation": "Samanda Chinemgre",
+      "address": "samanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9aa39dcc6af4ead",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.845265,
+        "lon": 90.816751666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Lower Chima Impel",
+      "address": "Lower Chima Impel",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f802ae006b8b0d6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.918181666667,
+        "lon": 90.892848333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Adokgri",
+      "address": "Upper Kharkutta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34ac7eaefb4f4504",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.514840148389,
+        "lon": 90.578795308247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Samanda",
+      "habitation": "Nengmandalgre",
+      "address": "Nengmandalgre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba0a03b2ec3e1d88",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.91533,
+        "lon": 90.891505
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Upper Kharkutta",
+      "address": "upper Kharkutta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/427ad823cdad4e6e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90806244,
+        "lon": 90.77455235
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Resubelpara",
+      "habitation": "Dainadubi",
+      "address": "Dainadubi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6af3e81d3436d81c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.64459467,
+        "lon": 90.60764256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Songsak",
+      "habitation": "Songsak Agitokgre",
+      "address": "Songsak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9267421f46668d4a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.89621953,
+        "lon": 90.50476762
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Resubelpara",
+      "habitation": "Bajengdoba",
+      "address": "Bajengdoba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/941814c8af41d54b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.70072482,
+        "lon": 90.44620186
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Songsak",
+      "habitation": "Gabil Songgitcham",
+      "address": "Gabil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2d53581a4211300",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.67066023,
+        "lon": 90.91064483
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Dambo Rongjeng",
+      "habitation": "Mangsang Bamil",
+      "address": "Mangsang Bamil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc7ab271460c952e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.78726882,
+        "lon": 90.428195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Songsak",
+      "habitation": "Rem Kantolgre",
+      "address": "Rari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c2fafef71716f52",
+      "name": "Primary Health Centre Adokgri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.883641666667,
+        "lon": 91.003185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Adokgri",
+      "address": "Adokgri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/451769d4099b0bcb",
+      "name": "Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.93209524,
+        "lon": 90.79927007
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Chilpara",
+      "address": "Chilpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac41b0b7bfc1ab74",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.917803333333,
+        "lon": 90.912993333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Adokgri",
+      "address": "Konchikol Apal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2ed4dab84d54582",
+      "name": "Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.91043804,
+        "lon": 90.85702594
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Chibongga",
+      "address": "Chibongga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b3b590f3f1d0b9e",
+      "name": "Sub Centre Baksalpara",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.92951894,
+        "lon": 90.85782904
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Bakanda",
+      "address": "Bakanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e2c21f5eca906b9",
+      "name": "SUB CENTRE Ildek Akong",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.82993041,
+        "lon": 90.96647129
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Ildek Akong",
+      "address": "Ildek Akong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abb4f247e8eb1191",
+      "name": "Waramja",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.8466761,
+        "lon": 90.95595202
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Garo Hills",
+      "block": "Kharkutta",
+      "habitation": "Waramja",
+      "address": "Waramja Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

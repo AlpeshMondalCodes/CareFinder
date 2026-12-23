@@ -1,0 +1,1606 @@
+{
+  "state": "Jammu and Kashmir",
+  "district": "Punch",
+  "records": [
+    {
+      "id": "pmgsy/d701678265643410",
+      "name": "ayush health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.74980388,
+        "lon": 74.17340135
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Khanetar Lower",
+      "address": "khanater",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1e57ad613e059c4",
+      "name": "bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.756891223602,
+        "lon": 74.22926033847
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Sathra",
+      "habitation": "Fatehpur",
+      "address": "Fatehpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f91d53ea045f06e5",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.66337273,
+        "lon": 74.07079917
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Ochhad",
+      "address": "uchhad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/577d19664f9727b7",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.615586983972,
+        "lon": 74.383669430942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Sailan",
+      "address": "Sailan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78d1383f33c05111",
+      "name": "governmnt health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.68142046,
+        "lon": 74.29136986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Marhote Lower",
+      "address": "mundaymar lower right panchayat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c19f02c3ea192ba1",
+      "name": "Govt. SUB CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.69725977,
+        "lon": 74.15875427
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Chhungan Upper",
+      "address": "CHAROON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc6483e356442511",
+      "name": "gursai sar health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.640532805584,
+        "lon": 74.2078988906
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Gursahi Middle",
+      "address": "gursai hundi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cc942b5b68e9759",
+      "name": "health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.71294991,
+        "lon": 74.18433592
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Lassana",
+      "habitation": "Shindhra",
+      "address": "sheindara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efab73c3edb3339c",
+      "name": "health and wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.74275343,
+        "lon": 74.1033467
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Kanuian",
+      "address": "kanuyian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf7c25478e250ff7",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.812364251353,
+        "lon": 74.247847963125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Azamabad",
+      "address": "Azamabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a151bef9b5862a9f",
+      "name": "health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.815363333333,
+        "lon": 74.309996666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Loran",
+      "habitation": "Brachhar",
+      "address": "Brachhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edb998c84146d161",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.636435270309,
+        "lon": 74.265201687813
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Samote",
+      "address": "smote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee1858c9cceea162",
+      "name": "ISM DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.7321641,
+        "lon": 74.2148143
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Lassana",
+      "habitation": "Seri Khawaja",
+      "address": "SERI KHAWAJA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30dcd3554d6e6f30",
+      "name": "medical dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.615586983972,
+        "lon": 74.383669430942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Sailan",
+      "address": "Sailan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa4170dad682501e",
+      "name": "Medical Dispensary Building",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.615586983972,
+        "lon": 74.383669430942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Sailan",
+      "address": "Sailan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0f8b5807bed887a",
+      "name": "Medical Dispensary Sailan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.615586983972,
+        "lon": 74.383669430942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Sailan",
+      "address": "Sailan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0011e16625f81e76",
+      "name": "NTPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.68595085,
+        "lon": 74.10615417
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Kas Balari",
+      "address": "Kasblari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/735bf68882a6ad77",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.60681128,
+        "lon": 74.41376749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Behramgalah",
+      "address": "behramgallah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/adff66d1bd86f57a",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.69794031,
+        "lon": 74.23471275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Lassana",
+      "habitation": "Lassana",
+      "address": "lassana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8e27218df2c306f",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.644548333333,
+        "lon": 74.166168333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Salwah lower",
+      "address": "phc salwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9054e12b378f156",
+      "name": "pHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.779207956977,
+        "lon": 74.238025797531
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Baila",
+      "address": "baila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c3ad83aee63a41c",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.66395145,
+        "lon": 74.18965875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Pathanatir",
+      "address": "pathaneer",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b88c5a1342be48c8",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.68124729,
+        "lon": 74.17149627
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Kala Ban Lower",
+      "address": "awan kalaban",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/755f13f469fe480f",
+      "name": "PHc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.78923975,
+        "lon": 74.07016863
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Degwar Maldyalan",
+      "address": "degwar maldalayan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1028222b2ca1945f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.66533571,
+        "lon": 74.11288316
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Topa",
+      "address": "Topa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14e21e03d318c8f0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.78313718,
+        "lon": 74.04935845
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Kosalian",
+      "address": "kosalian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/175eccd759d6651f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.77283659,
+        "lon": 74.08906141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Banpat",
+      "address": "banwat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29a02c65952d2ceb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.78346195,
+        "lon": 74.14878908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Nangali Sahib Sain Baba",
+      "habitation": "Bandichechian",
+      "address": "bandichaichan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fced76e160d9be5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.68168022,
+        "lon": 74.29140069
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Marhote Upper",
+      "address": "Marhote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bde65797b844d2d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.66038424,
+        "lon": 74.14623765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Chitral",
+      "address": "Chitral",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c26569a7291b602",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.63813217,
+        "lon": 74.0377938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Dobraj",
+      "address": "Dabraj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52006ceec0608360",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.623339122087,
+        "lon": 74.293988412369
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Fazlabad Gundi",
+      "address": "Fazalabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5240f82649dd5745",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.60189179,
+        "lon": 74.11615264
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Dharana",
+      "address": "Dharana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70d64632e65628a0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.78341114,
+        "lon": 74.14883001
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Nangali Sahib Sain Baba",
+      "habitation": "Nona Bandi",
+      "address": "bandichaichan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71f207346782f777",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.812364251353,
+        "lon": 74.247847963125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Azamabad",
+      "address": "Azamabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/734109ff96d19398",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.615317296255,
+        "lon": 74.325041823899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Dhara Mohara",
+      "address": "Dhara Mohra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/759eb07e96dc4aa7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.774674520828,
+        "lon": 74.221450835466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Sathra",
+      "habitation": "Sathra",
+      "address": "sathea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/805ac7711790f497",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.731232164428,
+        "lon": 74.015308152884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Salotri",
+      "address": "salotri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c55b1d78377397c7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.621633333333,
+        "lon": 74.094305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Chhajla Lower",
+      "address": "chajjla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d927de314cda4b17",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.7431313,
+        "lon": 74.08178082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Mangnar",
+      "address": "mangnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9b086effcdaee5b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.643302769866,
+        "lon": 74.373627727233
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Morha",
+      "address": "Murrah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1f7ce901b9122a2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.69679196,
+        "lon": 74.086087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Nabna",
+      "address": "Nabna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb6dc95348aa42db",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.63327286,
+        "lon": 74.07895308
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Mankote Upper",
+      "address": "Mankote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d96f1fca3af68009",
+      "name": "PHc ajote",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.77082161,
+        "lon": 74.05879765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Ajote",
+      "address": "ajote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8478947307e2599",
+      "name": "PHC BALNOI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.700813333333,
+        "lon": 74.016265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mankote",
+      "habitation": "Balnoi",
+      "address": "balnoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15ab4e0dc3b7dff8",
+      "name": "PHC CHANDAK",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.75388852,
+        "lon": 74.16723773
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Nangali Sahib Sain Baba",
+      "habitation": "Chandak",
+      "address": "chandak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3b731c3c6d9e91c",
+      "name": "PHC Chungan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.68317819,
+        "lon": 74.14136406
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Chhungan Lower",
+      "address": "Chhungana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0793e48601aa118",
+      "name": "PHC Harni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.59919546,
+        "lon": 74.20358869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Galhuta Lower",
+      "address": "Harni Tehsil Mendhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d82428c9be5257a",
+      "name": "PHC lathung",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.67777346,
+        "lon": 74.2581526
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Lathung",
+      "address": "lathung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bb7ff699bf8057b",
+      "name": "PHC Pamrote",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.652646535457,
+        "lon": 74.275916149188
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Pamrote",
+      "address": "Pamrote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/923dc1a5764bc828",
+      "name": "PHC Potha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.65436553931,
+        "lon": 74.244060529722
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Potha",
+      "address": "Potha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bf3ce63c1aa6be1",
+      "name": "PHC Sanei Upper",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.667884288834,
+        "lon": 74.234644398101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Sanei Upper",
+      "address": "Sanei Upper",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d798fca9ebbd6347",
+      "name": "PHC under constructions",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.66174281,
+        "lon": 74.30743905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Sangla Lower",
+      "address": "sangla lower",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bb38fd69552f042",
+      "name": "primary health cebtre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.82234001,
+        "lon": 74.26826225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Bedar",
+      "address": "w.no. 1 mohalla bedar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db692ecde4db81b8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.61013869,
+        "lon": 74.34747598
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Bufliaz",
+      "address": "bufliaz",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05b90c97cd53638d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.731232164428,
+        "lon": 74.015308152884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Poonch",
+      "habitation": "Salotri",
+      "address": "salotri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81c4f23d6d74c3e6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.79746187,
+        "lon": 74.22093366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Sathra",
+      "habitation": "Salunian",
+      "address": "ward no 3 mohalla jattan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a60ea686e66c520",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.56679762,
+        "lon": 74.27500295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Balakote",
+      "habitation": "Sangiot",
+      "address": "sanghoite",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4997ed2e34ad8ea8",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.59207794,
+        "lon": 74.26358456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Balakote",
+      "habitation": "Bhata Durian Middle",
+      "address": "Bhata Dhurian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce7126233fed05e0",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.56218126,
+        "lon": 74.19676553
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Balakote",
+      "habitation": "Dhargloon Upper",
+      "address": "Dhargloon upper",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8611006012ab65c0",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.5804504,
+        "lon": 74.24408797
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Balakote",
+      "habitation": "Nar Upper",
+      "address": "Nar upper",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9d2b217f3005468",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.602641,
+        "lon": 74.23427263
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Balakote",
+      "habitation": "Naka Majiari U",
+      "address": "Nakka Manjhari upper",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41a47e21216d73f4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.643302769866,
+        "lon": 74.373627727233
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Morha",
+      "address": "Murrah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/461b7878a6f378d6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.77918481,
+        "lon": 74.23783163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Baila",
+      "address": "Village Baila Tehsil Mandi District Poonch",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/756f3f706ff43ba0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.488566666667,
+        "lon": 74.206588333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Balakote",
+      "habitation": "Bhroti",
+      "address": "Village Behrooti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd9cb0957ace659b",
+      "name": "Primary Health Centre Kalsan Baila",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.77923495,
+        "lon": 74.23808305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Baila",
+      "address": "Village Baila Tehsil Mandi District Poonch",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/589985c69c0fce15",
+      "name": "primary Heath centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.807798333333,
+        "lon": 74.28665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Loran",
+      "habitation": "Plera",
+      "address": "plera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30374cd5d0640765",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.574570664205,
+        "lon": 74.176977882162
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Balakote",
+      "habitation": "Moh Bhattian",
+      "address": "dhargloon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e316dcdf327f0fa8",
+      "name": "SC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.85173924733,
+        "lon": 74.266103412956
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Chhambar Kanaria",
+      "address": "chamber",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f05fa29ddd1e176a",
+      "name": "sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.62601516,
+        "lon": 74.35193782
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Traranwali",
+      "address": "taranwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c39caa5d8eb523e3",
+      "name": "Sub center Pathaneer",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.65551635,
+        "lon": 74.18729328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mendhar",
+      "habitation": "Pathanatir",
+      "address": "Pathaneer",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d9c5154190fc1e1",
+      "name": "sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.822939698584,
+        "lon": 74.238298628479
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Chilla",
+      "address": "chilla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67700b5e7fd9bf6f",
+      "name": "sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.800571416505,
+        "lon": 74.345300160348
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Loran",
+      "habitation": "Markote",
+      "address": "markote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1e8ead05dbbca8a",
+      "name": "sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.85173924733,
+        "lon": 74.266103412956
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Chhambar Kanaria",
+      "address": "chamber",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2798f1c872ef416",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.612476666667,
+        "lon": 74.422875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Bufliaz",
+      "address": "Buffliaz B Dandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2886b8245fbe2298",
+      "name": "Sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.756891223602,
+        "lon": 74.22926033847
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Sathra",
+      "habitation": "Fatehpur",
+      "address": "Fatehpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a61023083be9e337",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.624662228981,
+        "lon": 74.343886133184
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Sangliani",
+      "address": "Sangliani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc3f92f4acb46ee2",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.609649876754,
+        "lon": 74.386824955585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Bufliaz",
+      "habitation": "Mahara",
+      "address": "Mahara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ad6ea8c2f60a5bc",
+      "name": "sub Distt. Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.796875,
+        "lon": 74.255821666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Mandi",
+      "habitation": "Mandi",
+      "address": "mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2125458d4157ff03",
+      "name": "Under construction PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.649226960856,
+        "lon": 74.301075209916
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Poonch",
+      "block": "Surankote",
+      "habitation": "Dandidhara",
+      "address": "Dandidhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "state": "Meghalaya",
+  "district": "Jaintia Hills",
+  "records": [
+    {
+      "id": "pmgsy/24a6b82a6d913e1b",
+      "name": "ALOYSIUS HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.52778642,
+        "lon": 92.13624075
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Ummulong",
+      "address": "Ummulong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/088744232cfea181",
+      "name": "Bamkamar Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.64143036,
+        "lon": 92.15976987
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Bamkamar",
+      "address": "Bamkamar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad56a651ef3ce4a8",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.37326262,
+        "lon": 92.43324987
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Khliehriat",
+      "habitation": "Sutnga",
+      "address": "wailong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef463f2426b246f6",
+      "name": "Ferrando Home Care and Support Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.46447606,
+        "lon": 92.27700996
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Ialong",
+      "address": "Ialong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d6f613a654d2665",
+      "name": "NONGBAH PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.51826999,
+        "lon": 92.24557472
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Nongbah",
+      "address": "NONGBAH VILLAGE WEST JAINTIA HILLS DISTRICT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b1b933a6092865a",
+      "name": "Nongkhroh Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.60217528,
+        "lon": 92.13230241
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Nongkhroh",
+      "address": "Nongkhroh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e70191b103b131a9",
+      "name": "Nongtalang Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.21114866,
+        "lon": 92.05918605
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Amlarem",
+      "habitation": "Nongtalang Main",
+      "address": "Nongtalang Main",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fbaa21abc06c262",
+      "name": "Pamrakmai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.40914667,
+        "lon": 92.31454749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Khliehriat",
+      "habitation": "PamraKmai",
+      "address": "Pamra Paithlu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfd718f2a0f83b7f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.33649863,
+        "lon": 92.62046537
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Saipung",
+      "habitation": "Saipung",
+      "address": "Saipung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cffd9267e5301cc",
+      "name": "PHC Kyndong Tuber",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.52320953,
+        "lon": 92.29980528
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Laskein",
+      "habitation": "Kyndongtuber",
+      "address": "Kyndong Tuber",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9137310d30c45a12",
+      "name": "PHC Mukhla Mission",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.49530805,
+        "lon": 92.18262549
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Mukhla Mission",
+      "address": "Mukhla Mission",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd01b63ac8e414c4",
+      "name": "PHC Sahsniang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.556991666667,
+        "lon": 92.51908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Laskein",
+      "habitation": "Sahsniang A",
+      "address": "Sahsniang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0a2bc96ff74db01",
+      "name": "Primary Health Center Nartiang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.57639688,
+        "lon": 92.22276614
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Nartiang",
+      "address": "Nartiang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36df22372081b5fc",
+      "name": "Primary Health Center Pdengshakap",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.23320687,
+        "lon": 92.14981334
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Amlarem",
+      "habitation": "Pdengshakap",
+      "address": "Pdengshakap",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a7487866f623a39",
+      "name": "Public Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.55328669,
+        "lon": 92.33086781
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Laskein",
+      "habitation": "Mynso A",
+      "address": "Mynso 'A'",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15891b05532b1a21",
+      "name": "Rasongli Nursing Home Amshipai",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.28720851,
+        "lon": 92.09707495
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Amlarem",
+      "habitation": "Amshipai",
+      "address": "Amshipai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d4ee7d1a5de9e59",
+      "name": "Rymbai to Deinchynrum",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.33889221,
+        "lon": 92.3291248
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Khliehriat",
+      "habitation": "Rymbai",
+      "address": "Rymbai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14e8d9ceacb43821",
+      "name": "Sohphoh Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.5712637,
+        "lon": 92.16853837
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Sohphoh",
+      "address": "Sohphoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/594c6abdd409d030",
+      "name": "Woodland Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.46907063,
+        "lon": 92.23960079
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "Jaintia",
+      "block": "Thadlaskein",
+      "habitation": "Sabahmuswang",
+      "address": "Sabahmuswang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

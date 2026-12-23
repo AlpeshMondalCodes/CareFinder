@@ -1,0 +1,3686 @@
+{
+  "state": "Uttarakhand",
+  "district": "Nainital",
+  "records": [
+    {
+      "id": "pmgsy/702f5eb70a25ff23",
+      "name": "ANM Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.3275558,
+        "lon": 79.14129246
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Khushhalpur Buxa",
+      "address": "Khushhalpur Buxa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0acb603452cf8b3a",
+      "name": "APHC Chorgalia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.12617558,
+        "lon": 79.68410367
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Indrapur",
+      "address": "Chorgalia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65b45f1f7eb28126",
+      "name": "APHC Daulatpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.1628447,
+        "lon": 79.59333192
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Daulatpur",
+      "address": "Daulatpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42bc6f40f18253a9",
+      "name": "APHC Kaniya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.39339701,
+        "lon": 79.09051225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Kaniya",
+      "address": "Kaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c207f0665de6ecc1",
+      "name": "APHC Pandey Newar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.18725083,
+        "lon": 79.4695074
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Pandey Newar",
+      "address": "Pandey Newar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c436d50e5a033c9",
+      "name": "APHC Pirumadara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34867363,
+        "lon": 79.05676775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Gumanpur",
+      "address": "Pirumadara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/694fd9006d82d396",
+      "name": "APHC Uchakot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.544878333333,
+        "lon": 79.394178333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Talla Gaon",
+      "address": "Uchakot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a869a30a1aaa25d",
+      "name": "Baba Neem Karori Multispecialty Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.33809017,
+        "lon": 79.06378431
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Pirumadara",
+      "address": "Pirumadara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88703e6942269138",
+      "name": "Barijesh Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.38696035,
+        "lon": 79.12120693
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Shivlalpur Pandey",
+      "address": "Shivlalpur Pandey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26d8d2012069c6b0",
+      "name": "CHC Kotabagh",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.398758333333,
+        "lon": 79.300578333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Awala Khot",
+      "address": "Kotabagh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f5c387b5cc99555",
+      "name": "CHC Ramgarh",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.42826086,
+        "lon": 79.55078436
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Umagarh",
+      "address": "Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/914de0ce05f16c9d",
+      "name": "CHC Suyal Bari",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.53889585,
+        "lon": 79.56246828
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Suyal Bari",
+      "address": "Suyal Bari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c22610c5415670d9",
+      "name": "City Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.17816993,
+        "lon": 79.52014616
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Gaujajali Bichli",
+      "address": "Gaujajali Bichli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb7079d7fda94eba",
+      "name": "Government Hospital Pugrari",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.46826501,
+        "lon": 79.68688609
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Pokhri",
+      "address": "Pokhri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1311c518080d558f",
+      "name": "Govt Allopathic Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.33360374,
+        "lon": 78.9887454
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Devipura",
+      "address": "Devipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24ef63fdc962e3c4",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.47409813,
+        "lon": 79.60556705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Nathuakhan",
+      "address": "Nathuakhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2558f45d1180e69d",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.337998333333,
+        "lon": 79.76127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Tusrar",
+      "address": "Tusrar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c342dffab6af277",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.16218035,
+        "lon": 79.48358643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Chandani Chowk Ghurdaura",
+      "address": "Futkuan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9557bb7b0aa9055a",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36477912,
+        "lon": 79.85905708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Dholi Gaon",
+      "address": "Dholi Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fe166f78d1ae359",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.244275,
+        "lon": 79.816451666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Dall Kanya",
+      "address": "Dall Kanya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da1f7133d7fb34e3",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.44516165,
+        "lon": 79.55987516
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Bohrakote",
+      "address": "Talla Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/123f5e46eb3b2384",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.16851019,
+        "lon": 79.52093458
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Haripur Tularam",
+      "address": "Goraparaw",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17b4965992004036",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.47331372,
+        "lon": 79.60559486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Nathuakhan",
+      "address": "Nathuakhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/210c67502c58f6a1",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.17210581,
+        "lon": 79.48837856
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Dewalchaur Bandobasti",
+      "address": "Dewalchaur Bandobasti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25fca5d6dd65a26c",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.53277695,
+        "lon": 79.4174028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Talla Bardho",
+      "address": "Talla Bardho",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/296b8614c058bd7a",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.18088,
+        "lon": 79.821901666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Gauniyaraw",
+      "address": "Gauniyaraw",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c9bcae1f04e6507",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34384151,
+        "lon": 79.66661634
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Churigar",
+      "address": "Churigar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5145329ee54eacbe",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34686698,
+        "lon": 79.38746425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Mangoli",
+      "address": "Mangoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5856eeec13bb3d32",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.22181798,
+        "lon": 79.51132267
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Cheenpur",
+      "address": "Cheenpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88b6239ca38635cb",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.427288333333,
+        "lon": 79.40997
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Bagar Malla",
+      "address": "Bagar Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a04a47eda6c149e",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36929311,
+        "lon": 79.82069273
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Kachila Kot",
+      "address": "Kachila Kot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93e020f11f446b6e",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.23449155,
+        "lon": 79.48008438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Loharia Salmalla",
+      "address": "Loharia Salmalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9781d7007f229d7f",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.441896666667,
+        "lon": 79.310613333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Dola",
+      "address": "Dola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9352077a2937c97",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.538038,
+        "lon": 79.4271824
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Halsau",
+      "address": "Halsau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0c62135c0046f9e",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.24698648,
+        "lon": 79.65760316
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Murkariya",
+      "address": "Hairakhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b35832380cd95356",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.267543333333,
+        "lon": 79.80643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Bhadretha",
+      "address": "Patlot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1a080ded840def3",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34134038,
+        "lon": 79.43146794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Devidhura",
+      "address": "Devidhura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9f3066fa1a1d871",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.398545,
+        "lon": 79.300703333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Awala Khot",
+      "address": "Kotabagh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ced9882cfb08a3bf",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.28797648,
+        "lon": 79.54715305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Ranibagh",
+      "address": "Ranibagh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3692e86c297ea21",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.503006666667,
+        "lon": 79.22322
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Daun",
+      "address": "Daun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02342b145186668e",
+      "name": "Govt Homeopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.19430059,
+        "lon": 79.56650043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Kunwarpur",
+      "address": "Kunwarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9711017bf5ac6b88",
+      "name": "Govt Homeopathic Hospital Harish Taal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.208163333333,
+        "lon": 79.757251666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Hatyari Taal",
+      "address": "Harish Taal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16d711ddfdec48f1",
+      "name": "HMT Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.29427803,
+        "lon": 79.55371403
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Amritpur",
+      "address": "Amritpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56542ddeba459d7a",
+      "name": "Human Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.47348387,
+        "lon": 79.64700987
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Mukteshwar",
+      "address": "Mukteshwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b36afd543c9ca6cc",
+      "name": "Kailash Heritage Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.33469276,
+        "lon": 79.05926713
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Pirumadara",
+      "address": "Pirumadara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fb5a31c0d506d66",
+      "name": "Mattrix Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.22154442,
+        "lon": 79.51108672
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Cheenpur",
+      "address": "Cheenpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb60b8c43d0bce61",
+      "name": "MCH Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.1399776,
+        "lon": 79.52056326
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Padlipur",
+      "address": "Padlipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94b55e75f22f34d0",
+      "name": "MCH Sub Center Bail Parao",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.31118445,
+        "lon": 79.20322419
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Bail Parao",
+      "address": "Bail Parao",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a4d61c2ecfb54aa",
+      "name": "PHC Bail Parao",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.3105201,
+        "lon": 79.20304299
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Bail Parao",
+      "address": "Bail Parao",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d7d93dc10a77528",
+      "name": "PHC Bithoria No 2",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.22927989,
+        "lon": 79.50423908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Bithoria No2",
+      "address": "Bithoria No 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49a2cdc061dae55a",
+      "name": "PHC Dhaniyakot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.49189915,
+        "lon": 79.44885283
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Mallakote",
+      "address": "Mallakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/716aec46aed614e8",
+      "name": "PHC Dhari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.3838304,
+        "lon": 79.61975896
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Ladfora Talla",
+      "address": "Padampuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb79e3fa7d3d0bec",
+      "name": "PHC Ghuggu Sigdi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.441701666667,
+        "lon": 79.41179
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Ghuggu",
+      "address": "Ghuggu Kham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/96608e3e520b8102",
+      "name": "PHC Jyolikot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.35069547,
+        "lon": 79.47711716
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Beluwakhan",
+      "address": "Jyolikot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99113521994fe6a4",
+      "name": "PHC Karampur Baruwa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.35475052,
+        "lon": 79.14742054
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Karampur Baruwa",
+      "address": "Karampur Baruwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/853ed56c67e3c389",
+      "name": "PHC Kathgodam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.2715188,
+        "lon": 79.54409098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Ranibagh",
+      "address": "kathgodam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f97f3fa3ae219d30",
+      "name": "PHC Khansyun",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.292435,
+        "lon": 79.748545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Khansyun",
+      "address": "Khansyun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78549bfb7a951821",
+      "name": "PHC Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.22045808,
+        "lon": 79.55843698
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Nawar Khera",
+      "address": "Nawar Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de33bf0f303d8619",
+      "name": "PHC Mona",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.52669837,
+        "lon": 79.65386886
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Mona",
+      "address": "Mona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4f6ca0022dcb4eb",
+      "name": "PHC Motahaldu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.14002155,
+        "lon": 79.52058663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Padlipur",
+      "address": "Motahaldu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cf6827f5c4cd9a7",
+      "name": "PHC Okhal Dunga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.24241416,
+        "lon": 79.61617368
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Okhal Dunga",
+      "address": "Okhal Dunga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daf3e7e75dc305c2",
+      "name": "PHC Patkot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.45044985,
+        "lon": 79.26166125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Patkot",
+      "address": "Patkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/398d20e602d4426e",
+      "name": "PHC Pyura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.50350476,
+        "lon": 79.61218327
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Satkhol",
+      "address": "Satkhol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f127f7f9c0c11ac",
+      "name": "PHC Shundar Khal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.41541071,
+        "lon": 79.6724053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Shundar Khal",
+      "address": "Shundar Khal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be1b935df89a048d",
+      "name": "PHC Simalkhan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.51061602,
+        "lon": 79.42835077
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Simalkhan",
+      "address": "Simalkhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae1b103e821488a0",
+      "name": "Rudra Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.22192279,
+        "lon": 79.5004609
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Harinagar",
+      "address": "Harinagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43204956adce2671",
+      "name": "Rural Health And Training Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.1400134,
+        "lon": 79.52026465
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Padlipur",
+      "address": "Motahaldu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e36c13608e0b4aa",
+      "name": "Sub Center Alchunaa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.35902511,
+        "lon": 79.59541207
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Alchaunaa",
+      "address": "Alchunaa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cec7825374df4cf0",
+      "name": "Sub Center Babiyar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.30109527,
+        "lon": 79.69691104
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Babiyar",
+      "address": "Babiyar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c8dc92d6b833982",
+      "name": "Sub Center Bana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.43781194,
+        "lon": 79.62857345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Bana",
+      "address": "Bana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d445cc30331b10fa",
+      "name": "Sub Center Betalghat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5545295,
+        "lon": 79.33706127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Chapar",
+      "address": "Betalghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/030d2e843d51c9e5",
+      "name": "Sub Center Bhaursa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.2837656,
+        "lon": 79.60810882
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Bhauvasa",
+      "address": "Bhaursa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82294deba0a3e5fb",
+      "name": "Sub Center Bhawanipur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.37008592,
+        "lon": 79.08213217
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Bhawanipur",
+      "address": "Bhawanipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d0f2c9f75f38210",
+      "name": "Sub Center Bhowali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.38383887,
+        "lon": 79.52433634
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Kalahpeera",
+      "address": "Bhowali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e14e9ec4d3e5481c",
+      "name": "Sub Center Binkote",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.58900862,
+        "lon": 79.34068905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Binkote",
+      "address": "Binkote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c529075a45302ccd",
+      "name": "Sub Center Chilkia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36208167,
+        "lon": 79.10265336
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Chilkia",
+      "address": "Chilkia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55858f53b15b1643",
+      "name": "Sub Center Chorgalia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.12637107,
+        "lon": 79.68401108
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Indrapur",
+      "address": "Chorgalia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e212195617b5a2b4",
+      "name": "Sub Center Cool",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.53346314,
+        "lon": 79.59780473
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Cool",
+      "address": "Cool",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad74aabcbccefead",
+      "name": "Sub Center Dankiniya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5202982,
+        "lon": 79.67119342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Dankiniya",
+      "address": "Dankiniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/797ae4c674aa50e7",
+      "name": "Sub Center Darima",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.4623597,
+        "lon": 79.63514715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Darima",
+      "address": "Darima",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfe9d0ea010c0456",
+      "name": "Sub Center Devidhura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34108718,
+        "lon": 79.43422164
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Devidhura",
+      "address": "Devidhura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ce5374b59850e36",
+      "name": "Sub Center Dewalchaur Bandobasti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.17198653,
+        "lon": 79.48831754
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Dewalchaur Bandobasti",
+      "address": "Dewalchaur Bandobasti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65a036ad411fdffa",
+      "name": "Sub Center Duhra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.29908373,
+        "lon": 79.57145701
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Duhra",
+      "address": "Duhra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/640d8fff58247c9e",
+      "name": "Sub Center Dungsil shah",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.33474489,
+        "lon": 79.55801767
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Dungsil Shah",
+      "address": "Dungsil shah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b85adf63712d64b",
+      "name": "Sub Center Fatehpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.24697153,
+        "lon": 79.45204255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Fatehpur",
+      "address": "Fatehpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f6da138fbfd740e",
+      "name": "Sub Center Futkuan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.16222836,
+        "lon": 79.48250861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Chandani Chowk Ghurdaura",
+      "address": "Futkuan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e118da4c7b0e1cf3",
+      "name": "Sub Center Gabua Khas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.32382736,
+        "lon": 79.17612328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Gabua Khas",
+      "address": "Gabua Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6d64ae08bbbaf82",
+      "name": "Sub Center Gahna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.44975388,
+        "lon": 79.67269199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Gahna",
+      "address": "Gahna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e57594148e33260c",
+      "name": "Sub Center Gangapur Kabdwal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.11345907,
+        "lon": 79.49833109
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Gangapur Kabdwal",
+      "address": "Gangapur Kabdwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73effa135e7e0637",
+      "name": "Sub Center Gethiya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.3578825,
+        "lon": 79.48793179
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Gethiya",
+      "address": "Gethiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17de3a4c0d808c60",
+      "name": "Sub Center Ghuna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.44480368,
+        "lon": 79.47684831
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Ghuna",
+      "address": "Ghuna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/337e8a8ca7cc41a5",
+      "name": "Sub Center Hairakhan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.23496552,
+        "lon": 79.65287993
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Suera",
+      "address": "Suera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7d3ff5dab57c7e5",
+      "name": "Sub Center Hairiya gaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.37033514,
+        "lon": 79.5596656
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Hairiya Gaon",
+      "address": "Hairiya gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c63017a520a92cc2",
+      "name": "Sub Center Halduchaur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.10985065,
+        "lon": 79.52630044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Halduchaur Dina",
+      "address": "Halduchaur Dina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b3f7b689e00563c",
+      "name": "Sub Center Hartola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.47209183,
+        "lon": 79.55133695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Hartola",
+      "address": "Hartola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2314fcdbd5bb457",
+      "name": "Sub Center Himmatpur Block",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.31254783,
+        "lon": 79.05468522
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Himmatpur Block",
+      "address": "Himmatpur Block",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d460e734c499058",
+      "name": "Sub Center Jangalia Gaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.32727685,
+        "lon": 79.6115175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Jangalia Gaon Ganja",
+      "address": "Jangalia Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62f7cd1967bddb80",
+      "name": "Sub Center Jogipura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.37568811,
+        "lon": 79.12275082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Jogipura",
+      "address": "Jogipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/995d36161f936755",
+      "name": "Sub Center Jyolikot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.35095738,
+        "lon": 79.47708566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Beluwakhan",
+      "address": "Jyolikot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53adbedbd647ceca",
+      "name": "Sub Center Kaniya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.39347715,
+        "lon": 79.09054461
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Kaniya",
+      "address": "Kaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e849b4c3289f4d7",
+      "name": "Sub Center Karampur Baruwa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.35475256,
+        "lon": 79.14734922
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Karampur Baruwa",
+      "address": "Karampur Baruwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1233c8215abcf146",
+      "name": "Sub Center Khairali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.53825688,
+        "lon": 79.39910537
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Khairali",
+      "address": "Khairali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d589611f13d66ce",
+      "name": "Sub Center Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.22032909,
+        "lon": 79.55790468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Khera",
+      "address": "Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b76088fa844735e4",
+      "name": "Sub Center Khurpatal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36904239,
+        "lon": 79.42742111
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Kurpankha",
+      "address": "Khurpatal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7924f36f950de79",
+      "name": "Sub Center Khushhalpur Buxa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.32728256,
+        "lon": 79.14105111
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Khushhalpur Buxa",
+      "address": "Khushhalpur Buxa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/843beeb8d87761f8",
+      "name": "Sub Center Kiari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36751444,
+        "lon": 79.1894572
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Kiari Bandobast",
+      "address": "Kiari Bandobast",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49a68e78f87cbe77",
+      "name": "Sub Center Kishanpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.1454527,
+        "lon": 79.58356278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Sitapur",
+      "address": "Sitapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c52b4b887d51b1b",
+      "name": "Sub Center Kunwarpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.19415021,
+        "lon": 79.56706308
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Kunwarpur",
+      "address": "Kunwarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45a829269374d224",
+      "name": "Sub Center Lakhan Mandi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.12436668,
+        "lon": 79.70103861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Lakhan Mandi",
+      "address": "Lakhan Mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d428ef30dfda6fc2",
+      "name": "Sub Center Lamachaur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.21786256,
+        "lon": 79.42718601
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Rampur Lamachaur",
+      "address": "Rampur Lamachaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcc6f415f4df0656",
+      "name": "Sub Center Lohali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.49276468,
+        "lon": 79.51206978
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Lohali",
+      "address": "Lohali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66a5a435eca9ac0d",
+      "name": "Sub Center Maharagaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.37142239,
+        "lon": 79.5379218
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Mahara gaon",
+      "address": "Maharagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e3f22643e54853d",
+      "name": "Sub Center Mangoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34564763,
+        "lon": 79.38789686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Mangoli",
+      "address": "Mangoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5401caa9076854d1",
+      "name": "Sub Center Meetha Anwala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.27283013,
+        "lon": 79.42801085
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Meetha Anwala",
+      "address": "Meetha Anwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a39bdbbe2250ff3",
+      "name": "Sub Center Mona",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.52966276,
+        "lon": 79.65268376
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Mona",
+      "address": "Mona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4037fbdea8b9731f",
+      "name": "Sub Center Motahaldu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.14007298,
+        "lon": 79.5203121
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Padlipur",
+      "address": "Motahaldu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b564976873d7bb8",
+      "name": "Sub Center Muhan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.54589443,
+        "lon": 79.10734883
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Muhan",
+      "address": "Muhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b5e496f27a1a3c9",
+      "name": "Sub Center Naisela",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.30183142,
+        "lon": 79.44952137
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Naisela",
+      "address": "Naisela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf3dd168d3562798",
+      "name": "Sub Center Nathuakhan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.47271439,
+        "lon": 79.60602562
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Nathuakhan",
+      "address": "Nathuakhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25a4477dec6e9197",
+      "name": "Sub Center Naughar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.59240937,
+        "lon": 79.31832892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Naughar",
+      "address": "Naughat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ab035dfa93f3fc1",
+      "name": "Sub Center Naula",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.33651824,
+        "lon": 79.58578162
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Naula",
+      "address": "Naula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9ae8417465277b2",
+      "name": "Sub Center Nawar khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.22057545,
+        "lon": 79.5582118
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Nawar Khera",
+      "address": "Nawar khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa8a60b7318c44a2",
+      "name": "Sub Center Niglat Malla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.405196666667,
+        "lon": 79.517218333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Niglat Malla",
+      "address": "Niglat Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b6d4163c6cd7da0",
+      "name": "Sub Center Panday Newar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.18724298,
+        "lon": 79.4693138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Pandey Newar",
+      "address": "Panday Newar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f018d2ec3861fcb",
+      "name": "Sub Center Pathri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.50349229,
+        "lon": 79.5693775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Salkuli",
+      "address": "Salkuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbe664a97be3cf50",
+      "name": "Sub Center Patkot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.45052555,
+        "lon": 79.26168351
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Patkot",
+      "address": "Patkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abfe7691fbd668f1",
+      "name": "Sub Center Pawalgarh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.35289795,
+        "lon": 79.22794545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Pauvalgarh",
+      "address": "Pavalgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d6cb0a332f635aa",
+      "name": "Sub Center Phoolchaur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.17184248,
+        "lon": 79.48836749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Haldwani",
+      "habitation": "Dewalchaur Bandobasti",
+      "address": "Phoolchaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4b6e59ecffc04af",
+      "name": "Sub Center Pinrao",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.2948116,
+        "lon": 79.63168133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Banana",
+      "address": "Banana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7815748f15fbff1",
+      "name": "Sub Center Pirumadara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34878394,
+        "lon": 79.0572283
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Gumanpur",
+      "address": "Prumadara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba04b4527e2ae566",
+      "name": "Sub Center Pugrari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.46801884,
+        "lon": 79.68718547
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Pokhri",
+      "address": "Pokhri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/632c4f01f09a6273",
+      "name": "Sub Center Pyura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.50393795,
+        "lon": 79.61132923
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Satkhol",
+      "address": "Satkhol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad7a06d186cc3c0a",
+      "name": "Sub Center Ramgarh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.43010971,
+        "lon": 79.55062623
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Umagarh",
+      "address": "Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/178a1550b8464efa",
+      "name": "Sub Center Ranibagh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.28826284,
+        "lon": 79.54653517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Ranibagh",
+      "address": "Ranibagh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/520b9dc44a7aa887",
+      "name": "Sub Center Rausil",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.27598797,
+        "lon": 79.59009173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Rausil",
+      "address": "Rausil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38d558141c3770a6",
+      "name": "Sub Center Satbunga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.44203643,
+        "lon": 79.60839794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Satbunga",
+      "address": "Satbunga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2eaa8ca25ec80e7a",
+      "name": "Sub Center Sawaldeh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.40744043,
+        "lon": 79.04665862
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Sawal Deh West",
+      "address": "Sawaldeh West",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a98d8eb0876eb82",
+      "name": "Sub Center Sethi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.557637572289,
+        "lon": 79.289537072182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Sethi Majhgaon",
+      "address": "Sethi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43a3862ecf961f2b",
+      "name": "Sub Center Shyamkhet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.38850963,
+        "lon": 79.53641477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Shyamkhet",
+      "address": "Shyamkhet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e542dedb9a07a16a",
+      "name": "Sub Center Siloti Pant",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.32667902,
+        "lon": 79.58135353
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Siloti Pant",
+      "address": "Siloti Pant",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a087c82b89f9ccd1",
+      "name": "Sub Center Simalkhan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5134433,
+        "lon": 79.42343873
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Simalkhan",
+      "address": "Simalkhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43316c0beaa955ae",
+      "name": "Sub Center Suyal Bari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.53922097,
+        "lon": 79.56155889
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Suyal Bari",
+      "address": "Suyal Bari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c4a69c8002eb812",
+      "name": "Sub Center Talla Gaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.54487393,
+        "lon": 79.38989967
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Talla Gaon",
+      "address": "Uchakot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b2cfb21a8e81033",
+      "name": "Sub Center Talla Ramgarh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.44767361,
+        "lon": 79.56413124
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramgarh",
+      "habitation": "Naikana",
+      "address": "Talla Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03795b073d5e89db",
+      "name": "Sub Center Thapla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36299919,
+        "lon": 79.37968902
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Bhimtal",
+      "habitation": "Thapla",
+      "address": "Thapla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/526a97edae6d18b6",
+      "name": "Sub Center Thapli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.531292915344,
+        "lon": 79.432139396667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Thapli",
+      "address": "Thapli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f92e1eaa370666eb",
+      "name": "Sub Center Thari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.28142881,
+        "lon": 79.0491975
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Ramnagar",
+      "habitation": "Thari",
+      "address": "Thari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2300713dc9b93065",
+      "name": "Sub Center Tiwaregaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.55201089,
+        "lon": 79.38190831
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Betalghat",
+      "habitation": "Tiwaregaon",
+      "address": "Tiwaregaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bfc5e3f7859821c",
+      "name": "Sub Centre Adhora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.244221666667,
+        "lon": 79.857285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Adhora",
+      "address": "Adhora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b17165280934c66c",
+      "name": "Sub Centre Amgarhi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.469955,
+        "lon": 79.242948333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Amgarhi",
+      "address": "Amgarhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19509cc8fb6f60c3",
+      "name": "Sub Centre Bagar Malla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.421163333333,
+        "lon": 79.404596666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Bagar Malla",
+      "address": "Bagar Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fb6eda8368a1938",
+      "name": "Sub Centre Baghni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.471055,
+        "lon": 79.322608333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Baghni",
+      "address": "Baghni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67328f769153bf10",
+      "name": "Sub Centre Baron",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.28072,
+        "lon": 79.714258333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Baron",
+      "address": "Baron",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54c9daeca5b9b527",
+      "name": "Sub Centre Bausi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.46576,
+        "lon": 79.348473333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Bausi",
+      "address": "Bausi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b41576202445e6eb",
+      "name": "Sub Centre Chak Dalar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.38125839,
+        "lon": 79.74279112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Chak Dalar",
+      "address": "Chak Dalar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9e7e30741413fca",
+      "name": "Sub Centre Chaukhuta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.42503067,
+        "lon": 79.63727852
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Chaukhuta",
+      "address": "Chaukhuta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8191e3bde5ea4798",
+      "name": "Sub Centre Dall Kanya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.242361666667,
+        "lon": 79.818266666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Dall Kanya",
+      "address": "Dall Kanya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/686c5f641fabe2e4",
+      "name": "Sub Centre Deeni Tallee",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.40339451,
+        "lon": 79.71456045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Deeni Tallee",
+      "address": "Deeni Tallee",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d00437d92fc2a4e2",
+      "name": "Sub Centre Dhanachuli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.39773054,
+        "lon": 79.65303666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Dhanachuli",
+      "address": "Dhanachuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19ffa78b6ff325d2",
+      "name": "Sub Centre Dhari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.39454729,
+        "lon": 79.63688395
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Ladfora Malla",
+      "address": "Dhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34df4af7aed22239",
+      "name": "Sub Centre Dholi Gaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36467735,
+        "lon": 79.85925461
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Dholi Gaon",
+      "address": "Dholi Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66798963618fe892",
+      "name": "Sub Centre Ginti Gaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.383145,
+        "lon": 79.305185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Ginti Gaon",
+      "address": "Ginti Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/892c4e54b5814786",
+      "name": "Sub Centre Guniyalekh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36109682,
+        "lon": 79.64900027
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Guniyalekh",
+      "address": "Guniyalekh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00f1996278460eeb",
+      "name": "Sub Centre Joshaura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.38287441,
+        "lon": 79.80717625
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Joshaura",
+      "address": "Joshaura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4771948f7b7b994",
+      "name": "Sub Centre Kachila Kot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36913395,
+        "lon": 79.82077718
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Kachila Kot",
+      "address": "Kachila Kot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63d341b87123f92a",
+      "name": "Sub Centre Kala Agar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.25871,
+        "lon": 79.758148333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Kala Agar",
+      "address": "Kala Agar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f5564b87a1fc6d3",
+      "name": "Sub Centre Kaladungi Bandobasti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.283388333333,
+        "lon": 79.350228333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Kaladungi Bandobasti",
+      "address": "Kaladungi Bandobasti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5607ac156f8cbdff",
+      "name": "Sub Centre Kamola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.284005,
+        "lon": 79.290363333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Kamola",
+      "address": "Kamola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13e4691bf8c5032a",
+      "name": "Sub Centre Katna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.41537492,
+        "lon": 79.82906834
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Katna",
+      "address": "Katna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d0ecf2a995fe883",
+      "name": "Sub Centre Khansyun",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.292441666667,
+        "lon": 79.748493333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Khansyun",
+      "address": "Khansyun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cad7cbeb5f083018",
+      "name": "Sub Centre Kotabagh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.39861,
+        "lon": 79.30062
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Awala Khot",
+      "address": "Kotabagh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70b196933761bb4a",
+      "name": "Sub Centre Okhal Dhunga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.518366666667,
+        "lon": 79.213056666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Okhal Dhunga",
+      "address": "Okhal Dhunga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48de635063c11a03",
+      "name": "Sub Centre Okhalkanda Malla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.323516666667,
+        "lon": 79.730721666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Okhalkanda Malla",
+      "address": "Okhalkanda Malla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06630c1ed082ba15",
+      "name": "Sub Centre Paharpani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.427913,
+        "lon": 79.70951701
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Majuli",
+      "address": "Paharpani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d3b4d029c33f8a2",
+      "name": "Sub Centre Palra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.3533131,
+        "lon": 79.64677261
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Dhari",
+      "habitation": "Khuni Gaon",
+      "address": "Khuni Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d43c3c69199134a",
+      "name": "Sub Centre Parewa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.502766666667,
+        "lon": 79.220115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Parewa",
+      "address": "Parewa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1334218ff7b87b15",
+      "name": "Sub Centre Pataliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.36713,
+        "lon": 79.314185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Pataliya",
+      "address": "Pataliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84b20261ea684422",
+      "name": "Sub Centre Pataliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.408725,
+        "lon": 79.781918333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Pataliya",
+      "address": "Pataliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42b2d3d0917c3437",
+      "name": "Sub Centre Patlot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.267416666667,
+        "lon": 79.806015
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Bhadretha",
+      "address": "Patlot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea3532e8ad024ca8",
+      "name": "Sub Centre Saal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.291571666667,
+        "lon": 79.770765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Shalore",
+      "address": "Saal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6def9f33f20440bf",
+      "name": "Sub Centre Saur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.460031666667,
+        "lon": 79.379575
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Saur",
+      "address": "Saur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19fee1ff5a32feb3",
+      "name": "Sub Centre Suie",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.31450922,
+        "lon": 79.70924382
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Suie",
+      "address": "Suie",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae5246bbbcd5697a",
+      "name": "Sub Centre Syaat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.388505,
+        "lon": 79.32492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Kotabagh",
+      "habitation": "Syaat",
+      "address": "Syaat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b55f15297312bd04",
+      "name": "Sub Centre Tusrar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.338103333333,
+        "lon": 79.761425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Nainital",
+      "block": "Okalkanda",
+      "habitation": "Tusrar",
+      "address": "Tusrar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -61,20 +61,74 @@ export function placeMatchesSelection(
   return selectedKey !== null && place.sources.some((source) => sourceRecordKey(source) === selectedKey);
 }
 
-export function formatIndianPhoneNumber(value: string): { display: string; dial: string } {
+export type VerifiedPhoneNumber = {
+  raw: string;
+  primary: string;
+  alternate?: string;
+  info?: string;
+};
+
+/**
+ * Normalizes Indian phone strings that contain more than one number.
+ * The first 10 national digits are kept; if the remainder starts with 91,
+ * those two digits are treated as a country code and the next 10 digits are
+ * kept as an alternate number. Non-Indian international numbers pass through.
+ */
+export function verifyPhoneNumber(value: string): VerifiedPhoneNumber {
+  const raw = value.trim();
+  const allDigits = raw.replace(/\D/g, "");
+  if (raw.startsWith("+") && !raw.startsWith("+91")) {
+    return { raw, primary: allDigits };
+  }
+  if (raw.startsWith("00") && !raw.startsWith("0091")) {
+    return { raw, primary: allDigits };
+  }
+
+  let digits = allDigits;
+  if (digits.startsWith("0091") && digits.length >= 14) digits = digits.slice(4);
+  else if (digits.startsWith("91") && digits.length >= 12) digits = digits.slice(2);
+  if (digits.length === 11 && digits.startsWith("0")) digits = digits.slice(1);
+
+  let primary = digits;
+  let alternate: string | undefined;
+  let info: string | undefined;
+  if (digits.length > 10) {
+    primary = digits.slice(0, 10);
+    let remainder = digits.slice(10);
+    if (remainder.startsWith("91")) remainder = remainder.slice(2);
+    if (remainder.length >= 10) alternate = remainder.slice(0, 10);
+    info = `Numbers are processed. Dataset shows {${raw}}`;
+  }
+
+  return {
+    raw,
+    primary,
+    ...(alternate ? { alternate } : {}),
+    ...(info ? { info } : {}),
+  };
+}
+
+export function formatIndianPhoneNumber(value: string): {
+  display: string;
+  dial: string;
+  alternate?: { display: string; dial: string };
+  info?: string;
+} {
   const trimmed = value.trim();
   const digits = trimmed.replace(/\D/g, "");
-  const dial = trimmed.startsWith("+")
-    ? `+${digits}`
-    : digits.startsWith("00")
-      ? `+${digits.slice(2)}`
-      : digits.length === 10
-        ? `+91${digits}`
-        : digits.length === 11 && digits.startsWith("0")
-          ? `+91${digits.slice(1)}`
-          : digits.length === 12 && digits.startsWith("91")
-            ? `+${digits}`
-            : digits;
+  const verified = verifyPhoneNumber(value);
+  const dial =
+    verified.primary.length === 10
+      ? `+91${verified.primary}`
+      : trimmed.startsWith("+")
+        ? `+${digits}`
+        : digits.startsWith("00")
+          ? `+${digits.slice(2)}`
+          : digits.length === 11 && digits.startsWith("0")
+            ? `+91${digits.slice(1)}`
+            : digits.length === 12 && digits.startsWith("91")
+              ? `+${digits}`
+              : digits;
   const nationalNumber = dial.startsWith("+91") ? dial.slice(3) : "";
   const display =
     nationalNumber.length === 10
@@ -82,8 +136,19 @@ export function formatIndianPhoneNumber(value: string): { display: string; dial:
       : dial.startsWith("+")
         ? dial
         : trimmed;
+  const alternate = verified.alternate
+    ? {
+        display: `+91 ${verified.alternate.slice(0, 5)} ${verified.alternate.slice(5)}`,
+        dial: `+91${verified.alternate}`,
+      }
+    : undefined;
 
-  return { display, dial };
+  return {
+    display,
+    dial,
+    ...(alternate ? { alternate } : {}),
+    ...(verified.info ? { info: verified.info } : {}),
+  };
 }
 
 export type PlaceField =
@@ -325,6 +390,8 @@ function stableIdentifiers(place: HealthcarePlace): string[] {
 
 function normalizedName(value: string): string {
   const expansions: Record<string, string[]> = {
+    bphc: ["block", "primary", "health", "centre"],
+    bphcs: ["block", "primary", "health", "centre"],
     chc: ["community", "health", "centre"],
     chcs: ["community", "health", "centre"],
     center: ["centre"],
@@ -332,6 +399,10 @@ function normalizedName(value: string): string {
     centres: ["centre"],
     phc: ["primary", "health", "centre"],
     phcs: ["primary", "health", "centre"],
+    sc: ["sub", "centre"],
+    scs: ["sub", "centre"],
+    subcenter: ["sub", "centre"],
+    subcentre: ["sub", "centre"],
     uphc: ["urban", "public", "health", "centre"],
     uphcs: ["urban", "public", "health", "centre"],
     uchc: ["urban", "community", "health", "centre"],
@@ -354,6 +425,51 @@ function normalizedName(value: string): string {
 function hasMeaningfulName(value: string): boolean {
   const tokens = normalizedName(value).split(" ").filter(Boolean);
   return tokens.length >= 2 && tokens.some((token) => !GENERIC_NAME_TOKENS.has(token));
+}
+
+export type HealthFacilityLevel =
+  | "sub-centre"
+  | "phc"
+  | "bphc"
+  | "chc"
+  | "hospital"
+  | "medical-college"
+  | "mixed"
+  | "other";
+
+/**
+ * Classifies the level named in a facility name. Abbreviations are expanded
+ * first (BPHC = Block Primary Health Centre, SC = Sub Centre, ...). A name that
+ * mixes levels (for example "PHC Sub Centre") returns "mixed" so callers never
+ * merge two different levels by accident.
+ */
+export function healthFacilityLevel(name: string): HealthFacilityLevel {
+  const value = String(name ?? "")
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase()
+    .replace(/[^\p{Letter}\p{Number}]+/gu, " ")
+    .trim();
+  const levels = new Set<Exclude<HealthFacilityLevel, "mixed" | "other">>();
+  const bphc = /\bbphcs?\b|\bblock\s+(?:primary\s+)?health\s+cent(?:re|er)\b/.test(value);
+  if (bphc) levels.add("bphc");
+  else if (/\bphcs?\b|\bprimary\s+health\s+cent(?:re|er)\b/.test(value)) levels.add("phc");
+  if (/\bchcs?\b|\bcommunity\s+health\s+cent(?:re|er)\b/.test(value)) levels.add("chc");
+  if (/\bscs?\b|\bhsc\b|\bsub\s*cent(?:re|er)\b|\bhealth\s+sub\s+cent(?:re|er)\b/.test(value)) {
+    levels.add("sub-centre");
+  }
+  if (/\bmedical\s+college\b/.test(value)) levels.add("medical-college");
+  if (/\bhospital\b|\bnursing\s+home\b/.test(value)) levels.add("hospital");
+
+  const nonHospital = [...levels].filter((level) => level !== "hospital");
+  if (nonHospital.length > 1) return "mixed";
+  if (levels.has("medical-college")) return "medical-college";
+  if (levels.has("bphc")) return "bphc";
+  if (levels.has("chc")) return "chc";
+  if (levels.has("phc")) return "phc";
+  if (levels.has("sub-centre")) return "sub-centre";
+  if (levels.has("hospital")) return "hospital";
+  return "other";
 }
 
 function normalizedNameSimilarity(a: string, b: string): number {
@@ -423,12 +539,29 @@ function canMergeByIdentity(a: HealthcarePlace, b: HealthcarePlace): boolean {
 }
 
 function canMergeHeuristically(a: HealthcarePlace, b: HealthcarePlace): boolean {
+  const levelA = healthFacilityLevel(a.name);
+  const levelB = healthFacilityLevel(b.name);
+  if (
+    levelA !== "other" &&
+    levelB !== "other" &&
+    levelA !== "mixed" &&
+    levelB !== "mixed" &&
+    levelA !== levelB
+  ) {
+    return false;
+  }
+  const sameLevel =
+    levelA === levelB && levelA !== "other" && levelA !== "mixed";
+  const categoriesCompatible =
+    a.category === b.category ||
+    (sameLevel && (a.category === "other" || b.category === "other"));
+  const distanceLimit = sameLevel ? 0.075 : MERGE_DISTANCE_KM;
   return (
-    a.category === b.category &&
+    categoriesCompatible &&
     !shareOpenCityLayer(a, b) &&
     !hasConflictingIdentifiers(a, b) &&
     !hasConflictingWard(a, b) &&
-    distanceBetween(a.coordinates, b.coordinates) <= MERGE_DISTANCE_KM &&
+    distanceBetween(a.coordinates, b.coordinates) <= distanceLimit &&
     hasMeaningfulName(a.name) &&
     hasMeaningfulName(b.name) &&
     normalizedNameSimilarity(a.name, b.name) >= MERGE_NAME_SIMILARITY

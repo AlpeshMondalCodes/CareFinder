@@ -1,0 +1,406 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "Anjaw",
+  "records": [
+    {
+      "id": "pmgsy/356216b49d461c65",
+      "name": "Community Health Centre Metengliang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.20558384,
+        "lon": 96.53116359
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Matengliang",
+      "address": "Metengliang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a68b3d348f01ccd",
+      "name": "Community Health Centre Naraliang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.053781666667,
+        "lon": 96.458203333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Naraliang",
+      "address": "Naraliang, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2281944b155635a8",
+      "name": "Drug deadiction and rehabilitation centre Swami Camp Hayuliang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.07199,
+        "lon": 96.496748333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Swami Camp",
+      "address": "Swami Camp, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c65ae5faec24499e",
+      "name": "Govt primary health centre Chiliang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.01755683,
+        "lon": 96.58380754
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Chiliang",
+      "address": "Chiliang, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db14831382321d99",
+      "name": "Govt Primary Health centre Dingliang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.992691666667,
+        "lon": 96.417528333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Dingliang",
+      "address": "Dingliang, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2db72bb58ba24659",
+      "name": "govt primary health centre Manchal HQ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.97937222,
+        "lon": 96.6454966
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Manchal H.Q.",
+      "address": "Manchal HQ, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08b03c5f9323fb6f",
+      "name": "Kalikho Pul Memorial District Hospital Swami Camp",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.07410169,
+        "lon": 96.50013576
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Swami Camp",
+      "address": "Swami Camp, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86e0146e95e05b77",
+      "name": "Primary Health Center Goiliang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.14728,
+        "lon": 96.63672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Goiliang H.Q.",
+      "address": "Goiliang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e656b156eb3c8bd",
+      "name": "Primary Health Centre Chaglagam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.30888603,
+        "lon": 96.60227313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Chaglagam H.Q.",
+      "address": "Chaglagam, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09b3b9cf705c632c",
+      "name": "Primary Health Centre Nilang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.176183333333,
+        "lon": 96.655718333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Nilang",
+      "address": "Nilang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d7f1ac908ff7013",
+      "name": "Primary health centre Quibang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.96030672,
+        "lon": 96.69533055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Quibang",
+      "address": "Quibang, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dba36ed2e4224228",
+      "name": "Primary health centre suplang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.04584,
+        "lon": 96.58480366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Suplang",
+      "address": "Suplang, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09c31cb46d2711d2",
+      "name": "Primary Health Centre Walong",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.128931666667,
+        "lon": 97.014965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hawai-Walong",
+      "habitation": "Walong H.Q.",
+      "address": "Walong, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2987bf429d4e53b6",
+      "name": "Primary Health Sub Center Blong",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.935538333333,
+        "lon": 96.744951666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hawai-Walong",
+      "habitation": "Blong",
+      "address": "Blong, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f45a701cf31586ab",
+      "name": "Primary Health Sub center Halaikron",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.86615,
+        "lon": 96.822073333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hawai-Walong",
+      "habitation": "Halaikrong",
+      "address": "Halaikrong, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07cd42eac9ead205",
+      "name": "Primary Health Sub center Kherang Camp",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.938646666667,
+        "lon": 96.77406
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hawai-Walong",
+      "habitation": "Kherang Camp",
+      "address": "Kherang, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf706ff65a866a4b",
+      "name": "Primary Health Sub center Kibithoo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.283291666667,
+        "lon": 97.015968333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hawai-Walong",
+      "habitation": "Kibithoo H.Q.",
+      "address": "Kibithoo, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0bdf58e0f838074",
+      "name": "Primary Health Sub center Wamliang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.949923333333,
+        "lon": 96.708715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hawai-Walong",
+      "habitation": "Wamliang",
+      "address": "Wamliang, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5dc150a38069ba8e",
+      "name": "Primary Health Sub Centre Lautul",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.955481666667,
+        "lon": 96.720648333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hawai-Walong",
+      "habitation": "Lautul",
+      "address": "Lautul, Anjaw Dist, Arunachal Pradseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f163930f0edca344",
+      "name": "Sub Health Centre Kromna",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.219623333333,
+        "lon": 96.518311666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "Anjaw",
+      "block": "Hayuliang",
+      "habitation": "Kromna",
+      "address": "Kromna, Anjaw District, Arunachal Pradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

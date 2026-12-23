@@ -1,0 +1,1186 @@
+{
+  "state": "Tamil Nadu",
+  "district": "Virudunagar",
+  "records": [
+    {
+      "id": "pmgsy/8f5240ad98f7bd63",
+      "name": "Ayyanapuram Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.415671667,
+        "lon": 77.60319
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "Ayyanarpuram",
+      "address": "Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6506e058314e407f",
+      "name": "Chokkanathanputhur Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.360985,
+        "lon": 77.45771667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "chokkanathanputhur",
+      "address": "chokkanathanputhur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed3976fd9b85d94b",
+      "name": "Devadhanam Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.386828333,
+        "lon": 77.462205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "therkkudevadanam",
+      "address": "Southdevadhanam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4469e9a341a5c49",
+      "name": "ESI hospital South venganallur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.43772485,
+        "lon": 77.56856421
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "ESI Colony",
+      "address": "ESI hospital South venganallur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e68bac99e8805fb9",
+      "name": "goverment hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.438603333,
+        "lon": 77.53766
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "South Venganallur",
+      "address": "Goverment hospital south venganallur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38d5cd215e2a443c",
+      "name": "government phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.56189759,
+        "lon": 77.86686517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Virudhunagar",
+      "habitation": "Amathur",
+      "address": "amathur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4265784d1b31a02b",
+      "name": "GOVT HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.63989,
+        "lon": 77.63515167
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Watrap",
+      "habitation": "Sethunarayanapuram",
+      "address": "SETHUNARAYANAPURAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9b248cc7e52e279",
+      "name": "Govt Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.65948749,
+        "lon": 78.20425651
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Kariapatti",
+      "habitation": "Sirukulam",
+      "address": "Srikulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2580b1719279e258",
+      "name": "Govt Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.53435801,
+        "lon": 77.67457373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Srivilliputhur",
+      "habitation": "Meenakshipuram",
+      "address": "Meenachipuram Poovani Panchayat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3379772e46a35ad",
+      "name": "Govt Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.49519133,
+        "lon": 77.64925894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Srivilliputhur",
+      "habitation": "Chithalamputhur",
+      "address": "Chitalamputhur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8c554921f854b52",
+      "name": "Govt Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.484753716,
+        "lon": 78.00165061
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Aruppukottai",
+      "habitation": "Malaipatti",
+      "address": "PHC Malaipatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8ce058c23fa213b",
+      "name": "Krishnapuram Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.470368333,
+        "lon": 77.52355167
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "Krishnapuram",
+      "address": "Aravind herbal centre mudangiyar road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c81464e878fc81b9",
+      "name": "Muthukudi Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.398468333,
+        "lon": 77.56077333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "Mudugudi",
+      "address": "Muthukudi Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93ef0fc0f760ab7e",
+      "name": "Muthusamypuram Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.39127117,
+        "lon": 77.47655112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "muthusamyapuram",
+      "address": "Asaiyamani vilaku road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93e4ebcfc240f04e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.33316332,
+        "lon": 77.7669983
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Vembakottai",
+      "habitation": "Vembakottai",
+      "address": "Main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/706b34daad595fe2",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.72845104,
+        "lon": 78.20477394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Narikudi",
+      "habitation": "Pillaiyarkulam",
+      "address": "Pillayarkulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/062e11cc1b133d6c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.602576117,
+        "lon": 78.09542139
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Kariapatti",
+      "habitation": "Kalkurichi",
+      "address": "Kalkurichi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1674d7aa95ef67e5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.47337924,
+        "lon": 77.6035013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Srivilliputhur",
+      "habitation": "Padikasuvaithanpatti",
+      "address": "Padikasuvaithanpatti post",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16a4081438953ad2",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.65104749,
+        "lon": 78.28864429
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Narikudi",
+      "habitation": "Naalur",
+      "address": "Nalur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19c8135419ce8766",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.569621994,
+        "lon": 78.28883163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Thiruchuli",
+      "habitation": "Vidathakulam",
+      "address": "vidathakulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c25e709aa58ce7c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.397036667,
+        "lon": 77.52227167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "Zaminkollankondan",
+      "address": "Zaminkollankondam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d48b9d766e633c8",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.325115,
+        "lon": 77.87166333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sattur",
+      "habitation": "Pudusoorangudi",
+      "address": "Soorangudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33983e55bb8b7c7e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.36120357,
+        "lon": 77.59098303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "kilavikulam",
+      "address": "Kilavikulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35a9ba978b0fffbf",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.41437621,
+        "lon": 77.64924098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Srivilliputhur",
+      "habitation": "Reddiapatti",
+      "address": "Reddiapatti main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3dacde9e9dd5b718",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.587553333,
+        "lon": 78.30877167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Narikudi",
+      "habitation": "Chathira Narikudi",
+      "address": "narikudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/425f9c2e0bdbdf8e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.40196,
+        "lon": 77.57385667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "s.ramaligapuram",
+      "address": "Ramalingapuram Sub centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4597c13f2e00d471",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.421356667,
+        "lon": 77.50570167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "Krishnapuram",
+      "address": "Krishnapuram Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5400200336eef680",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.413978333,
+        "lon": 77.59737167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "chatrapatti",
+      "address": "Chathrappatti PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bd4db5a2c45d538",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.435083333,
+        "lon": 77.80894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sivakasi",
+      "habitation": "Viswanatham",
+      "address": "VISWANATHAM PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/627e16f554b4c5f4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.390736667,
+        "lon": 77.50073
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "Dhalavaipuram",
+      "address": "Dhalavoipuram PHC Dhalavoipuram to Ammaiyappapuram road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62987c15f8b52bd2",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.3501,
+        "lon": 78.21128833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Thiruchuli",
+      "habitation": "Suthamadam",
+      "address": "suthamadam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f260c31d04a1003",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.54787482,
+        "lon": 77.65001882
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Srivilliputhur",
+      "habitation": "Melatghottiyapatti",
+      "address": "Melathottiyapatti village Pillayarnatham Panchayat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a95a38faf76755f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.509304268,
+        "lon": 78.19733821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Thiruchuli",
+      "habitation": "Tamilpadi",
+      "address": "Thiruchuli Panchayat Union MReddiapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9785581a380d938a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.29118195,
+        "lon": 77.78525227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Vembakottai",
+      "habitation": "Sankarapandiyapuram",
+      "address": "Main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0a0f541f1068f02",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.586066667,
+        "lon": 77.69891833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Watrap",
+      "habitation": "Kunnur",
+      "address": "KUNNUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0aa44086cdcd56c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.462863333,
+        "lon": 77.53955833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "PSK Malaiyapuram",
+      "address": "PSK Malaiyapuram PHC Sub centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5bbfce6c0098a1e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.37341664,
+        "lon": 77.80247125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Vembakottai",
+      "habitation": "pasupon nagar",
+      "address": "phc thail patti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9e83a36f389e75b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.3888499,
+        "lon": 78.10371147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Aruppukottai",
+      "habitation": "Pandalkudi",
+      "address": "PHC Pandalkudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be7c2fde9ee96710",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.374736667,
+        "lon": 77.56074833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "sholapuram",
+      "address": "Cholapuram Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de0f316f2c6fce88",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.50219153,
+        "lon": 77.71831977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Srivilliputhur",
+      "habitation": "T Managaseri",
+      "address": "T managaseri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df495a227efe5bbc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.50880079,
+        "lon": 78.17962519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Thiruchuli",
+      "habitation": "Keelakandamangalam",
+      "address": "Keelakkandamangalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb6a5e1d74688b6d",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.37707148,
+        "lon": 77.79988007
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Vembakottai",
+      "habitation": "Thayilpatti",
+      "address": "Main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3a2e32d33cf007b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.417871667,
+        "lon": 78.210815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Thiruchuli",
+      "habitation": "M Reddiapatti",
+      "address": "Thiruchuli Panchayat Union MReddiapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcecee5708306956",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.71516662,
+        "lon": 78.14969852
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Kariapatti",
+      "habitation": "Mustakurichi",
+      "address": "Mustakuichi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcfdd2efa86b5fd7",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.46764523,
+        "lon": 77.8381041
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sivakasi",
+      "habitation": "Alamarathupatti",
+      "address": "ALAMARATHUPATTI PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdca1374fbe3060e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.55340102,
+        "lon": 78.00905553
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Aruppukottai",
+      "habitation": "Palavanatham",
+      "address": "Palavanatham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffff1b51af52364c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.26835779,
+        "lon": 77.83219979
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Vembakottai",
+      "habitation": "Elayirampannai",
+      "address": "kovilpatti road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b4a6d234e03967e",
+      "name": "Primary Health Centre Nalli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.23492374,
+        "lon": 77.90619035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sattur",
+      "habitation": "Nalli",
+      "address": "Primary Health Centre Nalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac9a3faa71aa9975",
+      "name": "Primary Health Centre Nenmeni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.32402378,
+        "lon": 78.00402013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sattur",
+      "habitation": "Nenmeni",
+      "address": "Primary Health Centre Nenmeni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b54b2a9fe32a0b85",
+      "name": "Primary Health Centre Pethureddipatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.28054614,
+        "lon": 77.89898277
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sattur",
+      "habitation": "Pethureddiapatti",
+      "address": "Primary Health Centre Pethureddipatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ae1ed8811229946",
+      "name": "Primary Health Centre VADAMALAPURAM",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.50569264,
+        "lon": 77.841032
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sivakasi",
+      "habitation": "Vadamalapuram",
+      "address": "Vadamalapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3f4e12c037efbaa",
+      "name": "private fuel station",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.577535,
+        "lon": 77.96361
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Virudhunagar",
+      "habitation": "Kottaipatti",
+      "address": "kottaipatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d637dd1805017ccd",
+      "name": "Puthur Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.360163333,
+        "lon": 77.49554833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "puthur",
+      "address": "Puthur Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2d95f994dfa58b4",
+      "name": "Shanthi multi speciality hospitalAathipatti",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 9.50084451,
+        "lon": 78.11778062
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Aruppukottai",
+      "habitation": "Athipatti",
+      "address": "Shanthi multi speciality hospitalAathipatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56e47140436edf2c",
+      "name": "SIVAKASI ESI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.46463435,
+        "lon": 77.7657536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sivakasi",
+      "habitation": "Saminatham",
+      "address": "SIVAKASI ESI PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3ed548256b472bb",
+      "name": "SIVAKASI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.46290103,
+        "lon": 77.76554101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Sivakasi",
+      "habitation": "Arumugam Colony",
+      "address": "SIVAKASI PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9b7439c2831e395",
+      "name": "Sub Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.50167326,
+        "lon": 77.66605141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Srivilliputhur",
+      "habitation": "Nakkamangalam colony",
+      "address": "Nakkamangalam main road Achankulam Post",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcf8f99760711a16",
+      "name": "Thayil primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.37304839,
+        "lon": 77.80253044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Vembakottai",
+      "habitation": "Pernaickenpatti",
+      "address": "phc thayil patti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7830d4c0dfd666b",
+      "name": "Therkkuvenganallur Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.4048,
+        "lon": 77.54064667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Virudhunagar",
+      "block": "Rajapalayam",
+      "habitation": "South Venganallur",
+      "address": "Therkkuvenganallur Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -17,6 +17,10 @@ hospital_directory.csv
 # Local downloaded input; publish only the sanitized generated dataset.
 something u downloaded @copilot.csv
 
+# Local bulk OSM extracts and extractor output for the India directory build.
+.osm-india-input/
+*.osm.pbf
+
 # Local research notes and source-data sample; not required by the application.
 Doctor-Finder-Plan.md
 Doctor-Finder-Research-Plan.md

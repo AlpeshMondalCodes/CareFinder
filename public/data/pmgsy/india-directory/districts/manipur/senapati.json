@@ -1,0 +1,966 @@
+{
+  "state": "Manipur",
+  "district": "Senapati",
+  "records": [
+    {
+      "id": "pmgsy/bca285249c8dd2eb",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.14953729,
+        "lon": 93.97065191
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Kangpokpi",
+      "address": "Kangpokpi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/573f2e73d5428a81",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.470485,
+        "lon": 94.098508333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Mao Pundung",
+      "address": "Mao Pundung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30b6ea4abbc025f3",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.520665,
+        "lon": 94.151146666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Punanamei",
+      "address": "Punanamei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e55d57784901e07",
+      "name": "Health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.06237761,
+        "lon": 94.02506525
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Saikul T.D.Block",
+      "habitation": "Saikul",
+      "address": "saikul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f57d7b470edb49ca",
+      "name": "Health and Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.530323333333,
+        "lon": 94.15654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Pudunamei",
+      "address": "Pudunamei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ce15d9a06f22869",
+      "name": "Kangchup Chiru PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.858685741201,
+        "lon": 93.800326902419
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Saitu Gamphazol T.D.Block",
+      "habitation": "Kangchup Chiru",
+      "address": "kangchup Chiru Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38db4bb22f46e111",
+      "name": "Kangpokpi Christian Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.16001134,
+        "lon": 93.96373767
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Kangpokpi",
+      "address": "Kangpokpi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bca0de9e529a98d6",
+      "name": "Koide Mathak PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.385606666667,
+        "lon": 94.185258333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Koide Mathak",
+      "address": "Koide Mathak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1380192002744aa",
+      "name": "lakhamei primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.38836012,
+        "lon": 94.29737832
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Lakhamai",
+      "address": "lakhamei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c7eb4b51657efb2",
+      "name": "Phaibung Khounou PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.39487696,
+        "lon": 94.35504873
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Phaibung Khunou",
+      "address": "Phaibung Khounou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87da12ee910a777b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.332988333333,
+        "lon": 94.270798333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Khongdei Khuman",
+      "address": "Khongdei khuman PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c043e8806a0728f0",
+      "name": "PHSC Tungjoy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.484296666667,
+        "lon": 94.232618333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Paomata T.D.Block",
+      "habitation": "Tungjoi",
+      "address": "Tungjoy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc8e5c98b239883e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.343286666667,
+        "lon": 94.329301666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Ngari Khullen",
+      "address": "ngari khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e401b485b0366dc",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.00626963,
+        "lon": 94.14424602
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Saikul T.D.Block",
+      "habitation": "Dongsum",
+      "address": "New dongsum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72212acf58fe591d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0363712,
+        "lon": 94.00055578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Saikul T.D.Block",
+      "habitation": "Thangal Surung",
+      "address": "Thangal surung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a739a2e9f91417db",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.426413333333,
+        "lon": 94.332691666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Phaibung Khullen",
+      "address": "phaibung khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a86833a38cbe41db",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.48236,
+        "lon": 93.88962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Chakha",
+      "address": "kangjang village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb9859999d9949f8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.11265416,
+        "lon": 94.07805755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Saikul T.D.Block",
+      "habitation": "Molkon",
+      "address": "molkon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d6dd73acfdf51aa",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.416991666667,
+        "lon": 94.108588333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Maram Bazar",
+      "address": "Maram Bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f2336375d45f97a",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.482118333333,
+        "lon": 94.14319
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Tadubi",
+      "address": "Tadubi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/296a383bf217441d",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.439735,
+        "lon": 94.107208333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Makhan Centre",
+      "address": "Makhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c28ca119ddd2fbc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.11379376,
+        "lon": 93.95378421
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Lower Kalapahar",
+      "address": "Lower Kalapahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d17574d1e7adc22",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.460761666667,
+        "lon": 94.114316666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Chawanamei Khullen",
+      "address": "Chowainanei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6484a9bda81b5a41",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.478505,
+        "lon": 94.207998333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Paomata T.D.Block",
+      "habitation": "Paomata",
+      "address": "Paomata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b40c6f1732e17541",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.35003,
+        "lon": 94.199041666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Oinam",
+      "address": "Oinam village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b74dba78b40bf6bf",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.506678333333,
+        "lon": 94.167611666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Chawainu",
+      "address": "Chawainu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc6401a3edcd16b6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.494193333333,
+        "lon": 94.387148333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Paomata T.D.Block",
+      "habitation": "Laii",
+      "address": "Laii",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d90b39759f83a264",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.281993333333,
+        "lon": 94.303365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Thiwa",
+      "address": "Thiwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2005dbaca4b84b6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.415301666667,
+        "lon": 94.212058333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Maiba",
+      "address": "Maiba village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e658af1a43b18fa0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.19030912,
+        "lon": 93.98560434
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "T. Khullen",
+      "address": "T. Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3885f3f968f7522f",
+      "name": "Primary health centre koide",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.385493333333,
+        "lon": 94.18555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Koide Makha",
+      "address": "koide makha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c50835079765c69",
+      "name": "primary health centre maphou kuki",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.81581384,
+        "lon": 94.13587391
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Saikul T.D.Block",
+      "habitation": "Maphou Kuki",
+      "address": "maphou kuki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e652ce26bf72be0",
+      "name": "primary health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.287718333333,
+        "lon": 94.225215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Ngamju",
+      "address": "ngamju",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/584054bdb37a756e",
+      "name": "primary health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.33961,
+        "lon": 94.16993
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Thingba Khullen",
+      "address": "thingba khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c44c538eff3a793a",
+      "name": "primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.34955,
+        "lon": 94.10917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Keije",
+      "address": "keije",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fd7f0f03ef84b1e",
+      "name": "Primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.460406666667,
+        "lon": 94.27027
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Paomata T.D.Block",
+      "habitation": "Liyai Khullen",
+      "address": "Liyai Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f8a2d09f709d1e4",
+      "name": "Primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.317721666667,
+        "lon": 94.16248
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Thingba Khunou",
+      "address": "Thingba Khunou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daf4591dfacca931",
+      "name": "Primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.426526666667,
+        "lon": 94.085733333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Maram Khullakpa Sagei",
+      "address": "Maram khullakpa sagei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d4ac5d9511083f2",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.09450691,
+        "lon": 93.94835743
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Keithelmanbi",
+      "address": "Keithelmanbi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5838e84f24d6f922",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.24800611,
+        "lon": 93.91876856
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Thonglang Akutpa",
+      "address": "Thonglang Akutpa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f354d7eddaef7ee",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.16434946,
+        "lon": 93.95566295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Lungphou",
+      "address": "Lungphou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd0b8ca12d99442d",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.22209365,
+        "lon": 93.99834058
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Hengbung",
+      "address": "Hengbung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/415bd1f14150d3dd",
+      "name": "Primary healthcare",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.543466666667,
+        "lon": 93.945683333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Bendramei",
+      "address": "Bendramei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84c95b174c62ffa8",
+      "name": "Purul Akutpa PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.369453333333,
+        "lon": 94.230378333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Purul T.D.Block",
+      "habitation": "Purul Akutpa",
+      "address": "Purul Akutpa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e550f566bf6de523",
+      "name": "Sub district hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.51664,
+        "lon": 94.144828333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Kalinamei",
+      "address": "Kalinamei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1426b67104f8a230",
+      "name": "TNNC Othopeadic Clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.14939778,
+        "lon": 93.96798332
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Kangpokpi T.D.Block",
+      "habitation": "Kangpokpi",
+      "address": "Kangpokpi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e00d1787b8ed28e0",
+      "name": "Urban Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.303273333333,
+        "lon": 94.045156666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Mao Maram T.D. Block",
+      "habitation": "Khabung Karong",
+      "address": "Karong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df06c4bc908560d8",
+      "name": "Wainem Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.685505186208,
+        "lon": 93.764098556712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Senapati",
+      "block": "Saitu Gamphazol T.D.Block",
+      "habitation": "Wainem Kabui",
+      "address": "Wainem Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,1366 @@
+{
+  "state": "Punjab",
+  "district": "Muktsar",
+  "records": [
+    {
+      "id": "pmgsy/b1ac154eaec43da2",
+      "name": "Bedded Hospital Village Madhir",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.288555747829,
+        "lon": 74.618623042479
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Madhir",
+      "address": "Madhir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aacf16bdcf62d744",
+      "name": "Bedded Hospital Village Theri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.21500784,
+        "lon": 74.551926
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Thehri",
+      "address": "Theri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36965e3600ffb1ef",
+      "name": "Civil Dispensary Village Jhurar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.280383643694,
+        "lon": 74.486527433618
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Jhurar",
+      "address": "Jhurar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e10051aa6e6adf8",
+      "name": "Community Health Center Alamwala",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.2613312006,
+        "lon": 74.41746625118
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Alamwala",
+      "address": "Alamwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b399e974a7521da",
+      "name": "Community Health Center Village Doda",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.382758113556,
+        "lon": 74.630613941699
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Doda",
+      "address": "Doda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfe723a294087f20",
+      "name": "community health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.387133173645,
+        "lon": 74.383241934702
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Chack Chibberanwali",
+      "address": "chack chibberanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31ce852b667c62cd",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.589439752512,
+        "lon": 74.51784465462
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Lande Rode",
+      "address": "Village lande rode",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80e5f320516106eb",
+      "name": "Community Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.625777440146,
+        "lon": 74.522075336427
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Kanianwali",
+      "address": "Village Kanianwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/840c7500b5857521",
+      "name": "Community health Centre Village Chappianwali",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.15592149,
+        "lon": 74.49301022
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Chappianwali",
+      "address": "Chappianwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1589c9b041e586f4",
+      "name": "Community Health Centre Village Lambi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.05428188,
+        "lon": 74.60840814
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Lambi",
+      "address": "Lambi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9569442307492f6",
+      "name": "community health centre Village Sarawan Bodla",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.22072119,
+        "lon": 74.40163882
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Sarawan Bodla",
+      "address": "Sarawan Bodla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab1bcfbbabf73fce",
+      "name": "Govt Civil bedded hospital Village Badal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.06700284,
+        "lon": 74.65493366
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Badal",
+      "address": "Badal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90106d05873e6c4f",
+      "name": "panchyat headquarter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.52735297,
+        "lon": 74.44422933
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Sohnewala",
+      "address": "sohnewala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a149cbcad5f0e2f",
+      "name": "permary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.442261666667,
+        "lon": 74.402738333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Bhagsar",
+      "address": "bhagsar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0a95cc5713cc006",
+      "name": "permary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.368621666667,
+        "lon": 74.426126666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Khunde Hallan",
+      "address": "khunde hallan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fef2902412a61805",
+      "name": "Pimary health centre Village Inna khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.25645724,
+        "lon": 74.49603599
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Innakhera",
+      "address": "Inna khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/760311b384d93f90",
+      "name": "Pramairy health centre Village Ghumiara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.96959403,
+        "lon": 74.62026524
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Ghumiara",
+      "address": "Ghumiara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b4540ceb9f392eb",
+      "name": "Pramairy health centre Village Lalbhai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.14097171,
+        "lon": 74.6181536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Lalbhai",
+      "address": "Lalbhai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/976b425a07ce5263",
+      "name": "Pramairy health centre Village Luhara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.96827659,
+        "lon": 74.64172079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Luhara",
+      "address": "luhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf2832db95e55e3d",
+      "name": "Pramairy health centre Village Mehna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.01677516,
+        "lon": 74.63912737
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Mehna",
+      "address": "Mehna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5ea3a8242f1a3c8",
+      "name": "Pramairy health centre Village Middu khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.95929744,
+        "lon": 74.58578623
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Middu Khera",
+      "address": "Middu Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e45b262225ed85cb",
+      "name": "Pramairy health centre Village Singewala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.02039778,
+        "lon": 74.69161139
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Singewala",
+      "address": "Singewala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/396badfcd9b639c3",
+      "name": "Pramairy health centre Village Waring Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.92928941,
+        "lon": 74.64508723
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Waring Khera",
+      "address": "waring Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65981f99610f38f8",
+      "name": "Priamary health centre Village Bhullar Wala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.95924181,
+        "lon": 74.52996883
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Bhullarwala",
+      "address": "Bhullar wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1398061e7ae24129",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.625785444863,
+        "lon": 74.522068630904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Kanianwali",
+      "address": "Kanianwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d85de65ed55d27c",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.446266117506,
+        "lon": 74.351512994617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Lakhewali",
+      "address": "Village Lakhewali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/494bdf41a340609a",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.44642851688,
+        "lon": 74.502757983282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Goniana",
+      "address": "Village Goniana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5070ae593962a688",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.482567888685,
+        "lon": 74.678458264098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Khokhar",
+      "address": "Khokhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2a4bf00ec86038f",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.406319559552,
+        "lon": 74.52646125108
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Rupana",
+      "address": "Village rupana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e34a9531ba2b369",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.46676778,
+        "lon": 74.58626621
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Thandewala",
+      "address": "village thandewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2a0748ea4614691",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.394605,
+        "lon": 74.403736666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Chibberanwali",
+      "address": "chibberan wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa3706d81911d899",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.97655472,
+        "lon": 74.49790578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Bhitti wala",
+      "address": "Bhittiwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d9e2b4afbb719f4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.339620397426,
+        "lon": 74.642647253349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Sukhna Ablu",
+      "address": "Sukhna Ablu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ba790d141ab684d",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.28701402247,
+        "lon": 74.543015761301
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Wadian",
+      "address": "Wadian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36d7b6991491d6ac",
+      "name": "primary health centre Village Abul khurana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.13871707,
+        "lon": 74.53694425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Abul Khurana",
+      "address": "Abul khurana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81e6cd21b9be91b4",
+      "name": "Primary health centre Village Adhanian",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.07542231,
+        "lon": 74.55265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Adhania",
+      "address": "Adhanian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7038b3ebd8be8421",
+      "name": "Primary health centre Village Burj Sidhwan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16048913,
+        "lon": 74.46149627
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Burj Sidhwan",
+      "address": "burjsidhwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35846f58d80e47d7",
+      "name": "Primary Health Centre Village Butter Bakhua",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.251628770493,
+        "lon": 74.663393385708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Butter Bakhua",
+      "address": "Butter Bakhua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9a1d0fe406bbe31",
+      "name": "Primary Health Centre Village Channu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09995038,
+        "lon": 74.6094187
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Channu",
+      "address": "Channu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f463f568ae1cf176",
+      "name": "Primary health centre Village Deon khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0973042,
+        "lon": 74.51200272
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Deon Khera",
+      "address": "Deon Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b7832ce2a3e5732",
+      "name": "Primary Health Centre Village Duhewala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.346350898035,
+        "lon": 74.543316168711
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Duhe wala",
+      "address": "Duha Wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff77568863cdd573",
+      "name": "Primary health centre Village Fatehpurmanian",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05641204,
+        "lon": 74.49505053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Fatehpur Manian",
+      "address": "Fatehpurmanian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7eb5cdd7599678a",
+      "name": "Primary health centre Village Fatuhi Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.02585791,
+        "lon": 74.50694596
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Fatuhi Khera",
+      "address": "Fatuhi khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3d4b6d13eff52a1",
+      "name": "Primary Health Centre Village Fatuhi Wala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.02047274,
+        "lon": 74.69156286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Fatuhi wala",
+      "address": "Fatuhi wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a011e84484a99789",
+      "name": "Primary health centre Village Kabbarwala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.1943669,
+        "lon": 74.40837415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Kabbarwala",
+      "address": "Kabbarwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe0e8674449f090a",
+      "name": "Primary health centre Village Karamgarh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.19531687,
+        "lon": 74.44513278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Karamgarh",
+      "address": "Karamgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0a2cc6c9f3a5379",
+      "name": "Primary health centre Village Karampatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.24672594,
+        "lon": 74.31119777
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Patto Karan",
+      "address": "Karampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d2d55ca649547fb",
+      "name": "primary health centre village kheowali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.04325089,
+        "lon": 74.62574296
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Kheowali",
+      "address": "kheowali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a99520bbbc6454fe",
+      "name": "Primary Health Centre Village Khunan kalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.363477556966,
+        "lon": 74.396174205467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Khunan Kallan",
+      "address": "Khunan Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2ee63bda7932870",
+      "name": "Primary health Centre Village Killianwali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.97066167,
+        "lon": 74.66672025
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Killianwali",
+      "address": "killianwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c34d1610e078cf5",
+      "name": "primary health centre Village mahuana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.11068696,
+        "lon": 74.56004534
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Mahuana",
+      "address": "Mahuana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e666cd68822e937",
+      "name": "Primary Health Centre Village Mani khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.098626,
+        "lon": 74.38887492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Mani Khera",
+      "address": "Mani khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c03409462f79dcf",
+      "name": "Primary health centre Village mehmood Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.07660987,
+        "lon": 74.41514604
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Mehmood Khera",
+      "address": "Mehmood Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bb6dc2828a05c37",
+      "name": "Primary Health Centre Village Pakki tibbi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16702448,
+        "lon": 74.35958178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Pakki Tibbi",
+      "address": "Pakki tibbi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aeb8655d0f818e09",
+      "name": "Primary Health Centre Village Panni wala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.314000188373,
+        "lon": 74.326361669227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Panniwala Fatta",
+      "address": "panniwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6f1404211c4711f",
+      "name": "Primary health centre Village Phullu khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.06415228,
+        "lon": 74.46155263
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Phulle Khera",
+      "address": "Phullu khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24c93fa2a8ee812f",
+      "name": "Primary Health centre Village Ramnagar Khajan Singh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.295739416033,
+        "lon": 74.49747679755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Ramnagar Khajan Singh",
+      "address": "Ramnagar Khajan Singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac3c13c9c53667ff",
+      "name": "Primary Health Centre Village Ratta Tibba",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.25429854,
+        "lon": 74.28901038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Ratta Tibba",
+      "address": "Ratta Tibba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ea5d68e7047c510",
+      "name": "Primary health centre Village Roranwali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0092069,
+        "lon": 74.50763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Roranwali",
+      "address": "Roranwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/153ebbf84cd79b2c",
+      "name": "primary health centre Village Singewala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.02050321,
+        "lon": 74.69196264
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Singewala",
+      "address": "Singewala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d73f513ef1ee3c5",
+      "name": "primary Health Centre Village Smagh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.307039059699,
+        "lon": 74.604441616684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Kot Bhai At Gidderbaha",
+      "habitation": "Samagh",
+      "address": "Samagh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/247d6401c9157428",
+      "name": "Primary Health Centre Village Tarkhanwala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.32231566,
+        "lon": 74.38092011
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Tarkhanwala",
+      "address": "Tarkhanwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4372c15b3b1a420f",
+      "name": "primary health centre Village Virk Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.24589851,
+        "lon": 74.4402354
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Virak Khera",
+      "address": "Virk Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fe5deb27e135e6b",
+      "name": "primary health centre Villlage Fatta Khera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.93748584,
+        "lon": 74.5759564
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Fatta Khera",
+      "address": "Fatta Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a165c01afadbd2f1",
+      "name": "Primary Health Centre Villlage Midda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.29395816,
+        "lon": 74.35717216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Midda",
+      "address": "Midda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fab7aea748d1d320",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.488673811778,
+        "lon": 74.395963149145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Muktsar",
+      "habitation": "Ramgarh",
+      "address": "Village Ramgarh chunghan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d45d226a45b104a9",
+      "name": "Sub health centre Village Bedowali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.10411423,
+        "lon": 74.63615799
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Lambi",
+      "habitation": "Bedowali",
+      "address": "bedowali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d29add4ea2969cb0",
+      "name": "Sub health centre Village Rathiran",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.15753857,
+        "lon": 74.53150862
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Mukatsar",
+      "block": "Malout",
+      "habitation": "Rathrian",
+      "address": "Rathrian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

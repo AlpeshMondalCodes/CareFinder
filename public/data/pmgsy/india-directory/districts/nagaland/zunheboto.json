@@ -1,0 +1,626 @@
+{
+  "state": "Nagaland",
+  "district": "Zunheboto",
+  "records": [
+    {
+      "id": "pmgsy/10626da929869c52",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.92886461,
+        "lon": 94.44980749
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Satakha Hq",
+      "address": "Satakha Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4b32ce9789f3d9d",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.091146618127,
+        "lon": 94.490923387929
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Akuluto",
+      "habitation": "Asukhuto",
+      "address": "Asukhuto HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdd5fc1a7b4bc348",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.000366666666,
+        "lon": 94.625536666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Tokiye",
+      "habitation": "Aghunato Hq",
+      "address": "Aghunato Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce84f09e289d0a94",
+      "name": "CHM",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.000388333333,
+        "lon": 94.625478333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Tokiye",
+      "habitation": "Aghunato Hq",
+      "address": "Aghunato Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db4fa2bf7b49eea7",
+      "name": "Ghukiye PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.99786171,
+        "lon": 94.45140925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Ghukiye",
+      "address": "Ghukiye",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e3e9b75a56a8e78",
+      "name": "Hezukhu Memorial Hospital zunheboto",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.00235558,
+        "lon": 94.5238766
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Zunheboto",
+      "habitation": "Zunheboto Hq",
+      "address": "zunheboto",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/faf84ae869b4694d",
+      "name": "Kichilimi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.944278333333,
+        "lon": 94.355181666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Kichilimi",
+      "address": "Kichilimi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c0a606468b9a6a1",
+      "name": "Lizu Old PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.04376938,
+        "lon": 94.5000775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Zunheboto",
+      "habitation": "Lizu Old",
+      "address": "Lizu Old",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c8d5bfdd42c74e4",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.959035,
+        "lon": 94.424681666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Shoipu",
+      "address": "Shoipu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/011b666db273a521",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.039663333333,
+        "lon": 94.600013333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Tokiye",
+      "habitation": "Lutsumi",
+      "address": "Lutsumi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1eba5f08e095705a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.8898089,
+        "lon": 94.46517687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Xuvi",
+      "address": "Xuivi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/237e1f4767546e38",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.98768183,
+        "lon": 94.39636735
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Saptiqa",
+      "address": "Saptiqa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/239567d0f0e86c99",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.100328333333,
+        "lon": 94.636105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Tokiye",
+      "habitation": "Satami",
+      "address": "Saatami",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30dab4733b12f658",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.17181233596,
+        "lon": 94.494653670117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Akuluto",
+      "habitation": "Akuluto Hq",
+      "address": "Akuluto Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3785d216c73095c8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.114504258148,
+        "lon": 94.639838123694
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Suruhuto",
+      "habitation": "Asuto",
+      "address": "Asuto HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d1151fc92757a0f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.954226666666,
+        "lon": 94.556346666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Tokiye",
+      "habitation": "Khukishe",
+      "address": "Khukishe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42ad57ae213c8c5c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93657402,
+        "lon": 94.49354955
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Aghuyito",
+      "address": "Aghuyito",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4de7d9a57e37b334",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.01910722,
+        "lon": 94.38716963
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Shena Old",
+      "address": "Shena old",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66d3b9a29f27dcd1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.956511666666,
+        "lon": 94.585316666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Tokiye",
+      "habitation": "Tokiye",
+      "address": "Tokiyw hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/904e6a00c8e415b9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.180497286841,
+        "lon": 94.413035726174
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Akuluto",
+      "habitation": "VK Hq",
+      "address": "VK Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc75a1b6558bfa57",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.902608333333,
+        "lon": 94.553215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Tokiye",
+      "habitation": "Hoshepu",
+      "address": "Hoshepu hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0128e6955268abd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.84214306,
+        "lon": 94.49878585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Kivikhu",
+      "address": "Kivikhu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c93984dde230b9dd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.139134396798,
+        "lon": 94.583306042477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Suruhuto",
+      "habitation": "Suruhuto Hq",
+      "address": "Suruhuto Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efdadf84ff840a51",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.102946619503,
+        "lon": 94.513012636452
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Akuluto",
+      "habitation": "Atoizu Hq",
+      "address": "Atoizu Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63a3906eefc3b91f",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.05969707,
+        "lon": 94.57749051
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Zunheboto",
+      "habitation": "Yezami",
+      "address": "Yezami village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19806fa3b32c90bf",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.07620538,
+        "lon": 94.5413394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Zunheboto",
+      "habitation": "Asukhomi",
+      "address": "Asukho Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc3a16e428e82c67",
+      "name": "Rochill hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.01458492,
+        "lon": 94.52606023
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Zunheboto",
+      "habitation": "Zunheboto Hq",
+      "address": "zunheboto",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/408b6eff7fd7ccf4",
+      "name": "Sukhalu PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.9756281,
+        "lon": 94.51197849
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Zunheboto",
+      "habitation": "Sukhalu",
+      "address": "Sukhalu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9944ee1e51de86d9",
+      "name": "Unit Hospital 8th NAP",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.100863800384,
+        "lon": 94.577797371894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Suruhuto",
+      "habitation": "Naltoqa",
+      "address": "Naltoqa HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fee8ff9ffc92b1c",
+      "name": "Ustomi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97108982,
+        "lon": 94.38210547
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Satakha",
+      "habitation": "Ustomi",
+      "address": "Ustomi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d1610451bea2c97",
+      "name": "Yemishe PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.95734562,
+        "lon": 94.51785994
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Zunheboto",
+      "block": "Zunheboto",
+      "habitation": "Yemishe",
+      "address": "Yemishe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

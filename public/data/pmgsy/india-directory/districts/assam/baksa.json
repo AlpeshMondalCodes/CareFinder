@@ -1,0 +1,666 @@
+{
+  "state": "Assam",
+  "district": "Baksa",
+  "records": [
+    {
+      "id": "pmgsy/c74ebba8baf32c88",
+      "name": "Adalbari SD PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.60597719,
+        "lon": 91.33979241
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Baksa",
+      "habitation": "Odalbari",
+      "address": "Vill Adalbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e8a787524d4c596",
+      "name": "Anchali Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.66273,
+        "lon": 91.206741666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Anchali",
+      "address": "VILL PO Anchali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/610ea1253904a681",
+      "name": "Athiabari SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.59616353,
+        "lon": 91.27685125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Baksa",
+      "habitation": "boro supa",
+      "address": "Vill Athiabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/156e6ea2b96cf980",
+      "name": "Bangalipara MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.717821666666,
+        "lon": 91.711581666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Goreswar",
+      "habitation": "Banglipara",
+      "address": "Bangalipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbc22fa0ca1944fc",
+      "name": "Barama block primary health centre cum Barama comunity health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.524562174454,
+        "lon": 91.34619760327
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Tihu Barama",
+      "habitation": "Barama",
+      "address": "Barama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1d02a230170a880",
+      "name": "Barama Model hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.533520626835,
+        "lon": 91.355086360126
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Tihu Barama",
+      "habitation": "Swarang Nagar 5",
+      "address": "Barama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2fd9f91fbd90710",
+      "name": "Betbari Subsidiary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.69364621,
+        "lon": 91.1659844
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Chalsali",
+      "address": "Vill Chalsali PO Betbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ccdff17eab60b0d",
+      "name": "Charna Bazar Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.63611267,
+        "lon": 91.17435674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Charna",
+      "address": "Vill Charna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a4b87cf5b98dc49",
+      "name": "Dekadong Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.7179976,
+        "lon": 91.33533934
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Baksa",
+      "habitation": "Line No. 3",
+      "address": "Vill Doomni Bagan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ab35e54215ad935",
+      "name": "Doomni Tea Estate Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.71825339,
+        "lon": 91.31618537
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Baksa",
+      "habitation": "line no. 10",
+      "address": "Vill Doomni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b170e366c8a22c5",
+      "name": "Dr Ravi Boro Civil Hospital Mushalpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.66438329,
+        "lon": 91.34006999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Baksa",
+      "habitation": "Ambari",
+      "address": "Mushalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec6d679460b907ba",
+      "name": "Fatemabad Tea Estate Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.65227861,
+        "lon": 91.00955831
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Gobardhana",
+      "habitation": "Raghabil",
+      "address": "Vill Raghabil PO Barangabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/754f32149b3ef56f",
+      "name": "Golagaon Block PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.72323453,
+        "lon": 91.25017874
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Golagaon",
+      "address": "Vill PO Golaga on",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/256f2aa9599595a7",
+      "name": "Jalagaon Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.70361946,
+        "lon": 91.27292236
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Dakhin Dhakiabari supa",
+      "address": "Vill Dakhin dhakiabari Supa po Betbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59b85513d36dbdc0",
+      "name": "Jalah CHC and Block PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.63536312,
+        "lon": 91.22678796
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Aliguri supa",
+      "address": "VILL Pub Khagrabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/779048ee62669310",
+      "name": "Jogen Basumatary 30 bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.65175984,
+        "lon": 91.7122279
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Goreswar",
+      "habitation": "Suagpur V",
+      "address": "Suklai Suagpur V",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be9745a79cabff4a",
+      "name": "Kachukata MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.62474662,
+        "lon": 91.62206157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Nagrijuli",
+      "habitation": "Kachukata 1",
+      "address": "Vill Kachukata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9a556370ef0db5f",
+      "name": "Kahitama PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.62178915,
+        "lon": 90.92918944
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Gobardhana",
+      "habitation": "Kahitama NC",
+      "address": "Vill Po Kahitama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f9456e7e5aa8844",
+      "name": "Kalakuchi Health and welness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.58668308,
+        "lon": 91.54609758
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Tamulpur",
+      "habitation": "Kalakuchi",
+      "address": "Vill Kalakuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e796eacce8d60bf",
+      "name": "Kumarikata SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.72644213,
+        "lon": 91.55833465
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Tamulpur",
+      "habitation": "Kumarikata",
+      "address": "Vill Kumarikata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/902685afa8c850d2",
+      "name": "Leprosy Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.57937366,
+        "lon": 90.95250786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Gobardhana",
+      "habitation": "Uttar Pub Barapeta",
+      "address": "Vill Uttar Pub Barapeta PO Mainamata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c994d483a0bc4f43",
+      "name": "Majrabari NRHM",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.68819324,
+        "lon": 91.12631333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Mazrabari",
+      "address": "Vill Mazrabari PO Salbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/803e4a917871b0ce",
+      "name": "Mushalpur MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.66343713,
+        "lon": 91.34283215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Baksa",
+      "habitation": "Bikrampur supa",
+      "address": "Vill Mushalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82331a920ddd0267",
+      "name": "Nagrijuli Model Hospita",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.71114593,
+        "lon": 91.6530971
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Nagrijuli",
+      "habitation": "sen supa",
+      "address": "Vill Bhowraguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74213e5d6bcb8b16",
+      "name": "Naokata MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.6244944,
+        "lon": 91.72682363
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Goreswar",
+      "habitation": "Pub Naokata",
+      "address": "Pub Naokata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ebe22865e6195e9",
+      "name": "Nikasi SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.72881389,
+        "lon": 91.3780438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Baksa",
+      "habitation": "Nikashi",
+      "address": "Vill Nikashi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f47d3df97ce14464",
+      "name": "Parkijuli Christian Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.769344999999,
+        "lon": 91.491989999999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Tamulpur",
+      "habitation": "Patkijuli",
+      "address": "Vill Parkijuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83de946b7b9e37b0",
+      "name": "Salbari Model Health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.63409084,
+        "lon": 91.09706643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Salbari",
+      "address": "Vill PO salbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41bafceff406304d",
+      "name": "Saurdarvita Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.583073893561,
+        "lon": 91.097724884748
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Jalah",
+      "habitation": "Saudar Vita",
+      "address": "Vill PO Saurdarvita",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4678f6503def83d3",
+      "name": "Subankhata SD Subankhata",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.75903,
+        "lon": 91.415958333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Dhamdhama",
+      "habitation": "Subankhata",
+      "address": "Vill Subankhata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea69f629a9df6a25",
+      "name": "Tamulpur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.615034999999,
+        "lon": 91.573643333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Tamulpur",
+      "habitation": "Tamulpur",
+      "address": "Vill Tamulpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa4aed00667de7a1",
+      "name": "Tupalia Baganpara MPHC Baganpara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.654261666666,
+        "lon": 91.449431666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Dhamdhama",
+      "habitation": "Baganpara",
+      "address": "Vill Baganpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7b26ffb02b55b7c",
+      "name": "Uttar Betna SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.58994823,
+        "lon": 91.72324571
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Baksa",
+      "block": "Goreswar",
+      "habitation": "Maharipara",
+      "address": "Maharipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

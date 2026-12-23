@@ -1,0 +1,546 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Jhabua",
+  "records": [
+    {
+      "id": "pmgsy/08dca608b12e5990",
+      "name": "aayorvedik ooshyadhayal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.00891472,
+        "lon": 74.79347992
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "petlawad",
+      "address": "petlawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffe8b812e56b4c87",
+      "name": "aayurvedik ooshdhalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.92994062,
+        "lon": 74.84929339
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Bani",
+      "address": "bani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5e3b1ffd0681ebc",
+      "name": "aayurvedikv ooshdhayal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.87742266,
+        "lon": 74.88313713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Bolasa",
+      "address": "bolasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6cea4af115b0d37",
+      "name": "ayrvadic osdalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.70766833,
+        "lon": 74.55438968
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Jhabua",
+      "habitation": "Dhekalbadi",
+      "address": "sakal badi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d9ca4d574a9f2c0",
+      "name": "CSC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.87264524,
+        "lon": 74.64146771
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Jhabua",
+      "habitation": "Kalyanpura",
+      "address": "kalyanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88dc0c71cdb1671f",
+      "name": "homyopethik ooshyadhyal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.00889322,
+        "lon": 74.7935122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "petlawad",
+      "address": "petlawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bc0a100ee3820bc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.1028468,
+        "lon": 74.86903064
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Karwad",
+      "address": "karwad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c59ffe7bf646449",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.0925511,
+        "lon": 74.76566687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Bamniya",
+      "address": "bamniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0048d29dd0ed3b1",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.013015389442,
+        "lon": 74.795871376991
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Kardawad",
+      "address": "kardawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f886f1ceb46245e4",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.642129999999,
+        "lon": 74.714823333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Rama",
+      "habitation": "Pthampur",
+      "address": "pithanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51b0c23f01d75e12",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.785485,
+        "lon": 74.846086666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Rama",
+      "habitation": "Umarkot",
+      "address": "umarkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a46db95cf40d849e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.635816666666,
+        "lon": 74.397089999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Ranapur",
+      "habitation": "Kanjawani Khas",
+      "address": "kanjawani khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a64fa9c59f50aa70",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.99805691,
+        "lon": 74.4514758
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Meghnagar",
+      "habitation": "Madrani",
+      "address": "madrani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac5ae2542b3a6978",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.656366666666,
+        "lon": 74.446805
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Ranapur",
+      "habitation": "Samoi",
+      "address": "samoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3d94bd807e57f8f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.10728766,
+        "lon": 74.71941928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Thandla",
+      "habitation": "Khawasa",
+      "address": "khawasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3884f12eef97f4b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.04438978,
+        "lon": 74.42403964
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Thandla",
+      "habitation": "Kakanwani",
+      "address": "kakanwa i",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5a824739c45e3ca",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.91617965,
+        "lon": 74.49235164
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Meghnagar",
+      "habitation": "Rambhapur",
+      "address": "rambhapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dcd1276659321892",
+      "name": "primary health kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.9107593,
+        "lon": 74.93668299
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Bakalda",
+      "address": "bekalda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16481ec8c688e852",
+      "name": "primary swaasthya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.81499901,
+        "lon": 74.91495506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Jhaknawada",
+      "address": "jhaknawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/905d2c6f3419def8",
+      "name": "primary swaasthya kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.05094682,
+        "lon": 74.90863429
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Sarangi",
+      "address": "sarangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa97ee2503bd6a78",
+      "name": "primary swasth kendar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.95717096,
+        "lon": 74.82813504
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Raipuriya",
+      "address": "raipuriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5134a0fb18113ba4",
+      "name": "psc hopital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.78764067,
+        "lon": 74.45995802
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Jhabua",
+      "habitation": "Pitol kalan",
+      "address": "pitol khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f21dfe9cb7323b91",
+      "name": "samodayak swasth kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.00975026,
+        "lon": 74.81554564
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "petlawad",
+      "address": "petlawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3926ea617e07012a",
+      "name": "samudaik sawast Kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.641481666666,
+        "lon": 74.668418333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Rama",
+      "habitation": "Para",
+      "address": "para",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c6eb25124f76b51",
+      "name": "samudaik sawast Kendra rama",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.772773333333,
+        "lon": 74.69617
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Rama",
+      "habitation": "Rama",
+      "address": "rama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cc640aeb85c6e97",
+      "name": "samudayak swasht kendrA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.00886942,
+        "lon": 74.79530245
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "petlawad",
+      "address": "petlawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd3ab53644f87fab",
+      "name": "upswasth kendar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.00068179,
+        "lon": 74.73471258
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Jhabua",
+      "block": "Petlawad",
+      "habitation": "Kodli",
+      "address": "kodli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

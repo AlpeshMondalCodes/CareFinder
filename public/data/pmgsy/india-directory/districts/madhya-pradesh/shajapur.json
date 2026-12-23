@@ -1,0 +1,626 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Shajapur",
+  "records": [
+    {
+      "id": "pmgsy/619620e684b77988",
+      "name": "arogya kendra naharkheda",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.91732857,
+        "lon": 76.06296166
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Nahar kheda",
+      "address": "village naherkheda susner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61638b44df004754",
+      "name": "ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.24909051,
+        "lon": 76.16620579
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Dongar Gaon",
+      "address": "dongargaon soyat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4aacef4ef589371e",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.27089214,
+        "lon": 76.44785329
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Shajapur",
+      "habitation": "Sundersi",
+      "address": "sundersi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f20f1ba69a918c9f",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.17134878,
+        "lon": 76.18554344
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Kheriya Soyat",
+      "address": "village kheriya soyat, susner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c63f521842532a6d",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.604169729622,
+        "lon": 76.342705344299
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Moman Barodiya",
+      "habitation": "Moman Barodiya",
+      "address": "Moman Badodiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83a3b79f5f45ec17",
+      "name": "govt Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.59921913,
+        "lon": 76.18660702
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Agar",
+      "habitation": "Chandan Gaon",
+      "address": "chandangaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3deda9ae9e99248",
+      "name": "Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.14229931,
+        "lon": 76.58482286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Shujalpur",
+      "habitation": "Awantipur Barodiya",
+      "address": "Awantipur Badodiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a1728558f226530",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.68916953,
+        "lon": 76.37201072
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Moman Barodiya",
+      "habitation": "Mohana",
+      "address": "Mohana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d8df4037d0d47df",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.731912532821,
+        "lon": 76.179818809032
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Nalkheda",
+      "habitation": "Pachlana",
+      "address": "pachlana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd3d30b50006b8df",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.24097371,
+        "lon": 76.17715672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Shajapur",
+      "habitation": "Jhonkar",
+      "address": "jhonkar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c04210d28ab5f647",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.31637658,
+        "lon": 76.45797961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Shajapur",
+      "habitation": "Semli Chacha",
+      "address": "semlichacha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c25c168e1c95ced9",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.28221845,
+        "lon": 76.51345908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Shajapur",
+      "habitation": "Makodi",
+      "address": "makodi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c65d0be09e1c60af",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.28383185,
+        "lon": 76.32447858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Shajapur",
+      "habitation": "Berchha",
+      "address": "berchha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cb538998376f6b0",
+      "name": "Praimary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.856514133512,
+        "lon": 75.92548739165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Barod",
+      "habitation": "Beeja Nagri",
+      "address": "Beejanagri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d692b70dd44e66c",
+      "name": "Prathamik swastika kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.54009767,
+        "lon": 76.20351683
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Moman Barodiya",
+      "habitation": "Dupada",
+      "address": "Dupada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6882b659b683d92d",
+      "name": "prathamik swath kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3233974,
+        "lon": 76.9608854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Kalapipal",
+      "habitation": "Khokara Kalan",
+      "address": "khokharakala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b2cae0bbefc8a04",
+      "name": "primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.829064825549,
+        "lon": 76.300310343503
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Nalkheda",
+      "habitation": "Bhandawad",
+      "address": "Bhandawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/041e24d9b5fbc9b0",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.803372867405,
+        "lon": 76.191247785463
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Nalkheda",
+      "habitation": "Pilwas",
+      "address": "pilwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2be41d5094fb4e97",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.207635595463,
+        "lon": 76.706412043422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Kalapipal",
+      "habitation": "Tilawad",
+      "address": "tilawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89e98a4eb3ae1efd",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.15840490628,
+        "lon": 76.812070459127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Kalapipal",
+      "habitation": "Pochaner",
+      "address": "pochaner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1af71b02133ff11",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.231700793839,
+        "lon": 76.739619635045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Kalapipal",
+      "habitation": "Arania kala",
+      "address": "arniya kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04aff85401608c98",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.430534136656,
+        "lon": 76.473131918199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Moman Barodiya",
+      "habitation": "Gulana",
+      "address": "Gulana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a7fa838e042a3fc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.377833125759,
+        "lon": 76.475583893515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Moman Barodiya",
+      "habitation": "Bolai",
+      "address": "Bolai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44e4a24432b5252b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.307597636731,
+        "lon": 76.565818255772
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Shajapur",
+      "block": "Moman Barodiya",
+      "habitation": "Polay khurd",
+      "address": "Polaykhurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/051e9645cd8778f5",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.14842426,
+        "lon": 76.20341701
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Kanwra khedi",
+      "address": "village kanwara khedi soyat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/075231fac6becdb0",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.03174993,
+        "lon": 76.16257519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Ganeshpura",
+      "address": "village ganeshpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/251384011c660beb",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.91268168,
+        "lon": 76.1373882
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Chapriya",
+      "address": "village chapriya susner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a968d39815aa878",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.93862839,
+        "lon": 76.00949864
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Padla",
+      "address": "palda susner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/870e167e5fe15507",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.99881582,
+        "lon": 76.20231607
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Modi",
+      "address": "modi susner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b698e5f6041b48d5",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.29293308,
+        "lon": 76.19185071
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Susner",
+      "habitation": "Barai",
+      "address": "barai soyat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ed974a39d3f100f",
+      "name": "Upsawasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.7172604,
+        "lon": 76.36169648
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Agar",
+      "block": "Nalkheda",
+      "habitation": "Tikon",
+      "address": "Tikon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "state": "West Bengal",
+  "district": "Koch Bihar",
+  "records": [
+    {
+      "id": "pmgsy/d23a65658157d365",
+      "name": "AK Parudubi Prathomik Shasto Kendro",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.394461666667,
+        "lon": 89.22589
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mathabhanga-II",
+      "habitation": "Hospital Para",
+      "address": "Hospital Para Angerkata Parudubi Mathabhanga II",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c56f218fe7983a7",
+      "name": "Asokbari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.391138333333,
+        "lon": 89.10008
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mathabhanga-I",
+      "habitation": "Paschim Jamirdanga",
+      "address": "Asokbari Bairagihat Mathabhanga I Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/57d864a9b598e1f1",
+      "name": "Bamanhat Block Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.07439927,
+        "lon": 89.58367212
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Dinhata-II",
+      "habitation": "Digdhayaleu Payasti",
+      "address": "Bousmari Bamanhat Bamanhat I Dinhata II Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abc769c940f6fbbd",
+      "name": "Bhanukumari Bokshirhat primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.34191968,
+        "lon": 89.76554606
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Tufanganj-II",
+      "habitation": "West Bhanukumari Ward No III",
+      "address": "Bhanukumari Bokshirhat Tufanganj 2 Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8b802ffeb88074b",
+      "name": "Bokalir Math Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.42531684,
+        "lon": 89.51172742
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-II",
+      "habitation": "Bokalirmoth",
+      "address": "Bokalir Math Ambari CoochBehar II CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/052bc3815f4b4f87",
+      "name": "Changrabandha Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.41782473,
+        "lon": 88.91920371
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mekhliganj",
+      "habitation": "Nagar Changrabandha",
+      "address": "Changrabandha Mekhliganj Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/519d434eca006047",
+      "name": "Chilkirhat New P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.246726666667,
+        "lon": 89.372985
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-I",
+      "habitation": "Chilkirhat",
+      "address": "Chilkirhat Coochbehar I Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15107aa59849c5da",
+      "name": "Choto Salbari Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.18061872,
+        "lon": 89.27387645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Sitalkuchi",
+      "habitation": "Jumbar Tari",
+      "address": "Jumbar Tari Choto Salbari Sitalkuchi CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5419cd601758d19e",
+      "name": "Coochbehar Mission Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.33752847,
+        "lon": 89.47776271
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-II",
+      "habitation": "Tati Para",
+      "address": "Tatipara Chakchaka Coochbehar II Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a75a88b0dd6b59b",
+      "name": "Deocharai Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.2590926,
+        "lon": 89.61749902
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Tufanganj-I",
+      "habitation": "Deocharai",
+      "address": "Deocharai Tufangang 1 Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79c244ac4f51a503",
+      "name": "Dewanhat Block Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.23341233,
+        "lon": 89.48463875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-I",
+      "habitation": "Dewanhat",
+      "address": "Dewanhat Coochbehar I Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85fb038d56c79941",
+      "name": "Ghoksadanga Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.431425,
+        "lon": 89.27098
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mathabhanga-II",
+      "habitation": "Mangalerdanga",
+      "address": "Ghoksadanga Simul Guri Mathabhanga II",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4feebd7d98a2b96",
+      "name": "Ghoksadanga Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.431543333333,
+        "lon": 89.271735
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mathabhanga-II",
+      "habitation": "Mangalerdanga",
+      "address": "Ghoksadanga Simul Guri Mathabhanga II Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e7848289a302ca7",
+      "name": "Gopalpur Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.43129168,
+        "lon": 89.45107194
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-II",
+      "habitation": "Middle Gopalpur",
+      "address": "Gopalpur CoochBehar 2 CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e734ba98c4eb1adc",
+      "name": "Gosanimari Block Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.14053561,
+        "lon": 89.36181908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Dinhata-I",
+      "habitation": "North East Khalisha Gossanimari",
+      "address": "Gosanimari Dinhata I CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76a5fd555a9464ab",
+      "name": "Jamaldaha Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.43151927,
+        "lon": 89.02871171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mekhliganj",
+      "habitation": "Jamaldaha",
+      "address": "Jamaldaha Mekhliganj CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c7ffeec60991455",
+      "name": "Jatamari Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.26764371,
+        "lon": 89.20259035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Sitalkuchi",
+      "habitation": "Hospital Para",
+      "address": "Jatamari Sitalkuchi CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a84b554d9c6bc862",
+      "name": "Ksheti Fulbari primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.496373333333,
+        "lon": 89.127825
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mathabhanga-II",
+      "habitation": "Tarkary Bazar",
+      "address": "Fulbari Mathabhanga II Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d38bc9a30fb6724e",
+      "name": "Mahisbathan JD Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.34686,
+        "lon": 89.438528333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-II",
+      "habitation": "West Khagrabari",
+      "address": "Mahisbathan Khagrabari Coochbehar 2 Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb7b4eb6b3129671",
+      "name": "Mekhliganj Mahakuma Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.36034639,
+        "lon": 88.90686823
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mekhliganj",
+      "habitation": "Mekliganj",
+      "address": "Mekhliganj CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b83a7aa40a51668f",
+      "name": "Moradanga Prathamik Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.30821269,
+        "lon": 89.56388438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Tufanganj-I",
+      "habitation": "Maradanga South",
+      "address": "Maradanga Tufangang 1 CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c919e6ff399cbc49",
+      "name": "Natabari Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.39046447,
+        "lon": 89.59320612
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Tufanganj-I",
+      "habitation": "Matsajibi para",
+      "address": "Matsajibi para Dwarikamari Natabari Tufangang 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dd3fb89bcf216ef",
+      "name": "Okrabari Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06782687,
+        "lon": 89.46674033
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Dinhata-I",
+      "habitation": "East Gokunda",
+      "address": "Gokunda Okrabari Dinhata 1 CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc775a9642122d2b",
+      "name": "Panaguri PHC Shibpuri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.26051036,
+        "lon": 89.25717904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Mathabhanga-I",
+      "habitation": "Shibpur",
+      "address": "Shibpuri Jorpatki Mathabhanga I Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97266b1de8adcecb",
+      "name": "Patlakhawa Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.47989981,
+        "lon": 89.35710232
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-II",
+      "habitation": "Patlakhawa GPO",
+      "address": "Patlakahawa CoochBehar 2 CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a06373c9c7b0ab1",
+      "name": "Premnivas Centre For Leprosy Treatment",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.33923832,
+        "lon": 89.48235241
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-II",
+      "habitation": "Pesterjhar Bazar",
+      "address": "Chakchaka Coochbehar II Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a053b2a1866dc4c",
+      "name": "PundiBari Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.411776666667,
+        "lon": 89.381888333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Coochbehar-II",
+      "habitation": "Bara Rangrash",
+      "address": "PundiBari Coochbehar II Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b75a37b27d6e16c2",
+      "name": "Salbari Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.37052033,
+        "lon": 89.68482503
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Tufanganj-II",
+      "habitation": "West Shilghagri",
+      "address": "Salbari Tufanganj 2 Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c4441a4fffa42e1",
+      "name": "Sitai Block Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06385954,
+        "lon": 89.30069389
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Sitai",
+      "habitation": "Nagar Sitai",
+      "address": "Nagar Sitai Sitai Coochbehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12404ed258fd6e22",
+      "name": "Sitalkuchi Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.16812277,
+        "lon": 89.18150024
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Sitalkuchi",
+      "habitation": "Thanapara",
+      "address": "Thanapara Sitalkuchi CoochBehar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a11c3314094d0bb",
+      "name": "Tharaikhana Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97973064,
+        "lon": 89.55321765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Cooch-Behar",
+      "block": "Dinhata-II",
+      "habitation": "Nagarkhursha",
+      "address": "Nagarkhursha Tharaikhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

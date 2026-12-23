@@ -1,0 +1,1706 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "West Nimar",
+  "records": [
+    {
+      "id": "pmgsy/14f5b7d68e199087",
+      "name": "ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.85497766,
+        "lon": 75.41087742
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Segaon",
+      "habitation": "Satawad",
+      "address": "satawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee752379bafc38b5",
+      "name": "ayush hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.86833652,
+        "lon": 75.38738534
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Segaon",
+      "habitation": "Dasnawal",
+      "address": "dasnawal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3bfb5e79663d131",
+      "name": "Ayush hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.880681802103,
+        "lon": 75.684972743031
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Thibgaon Bujurg",
+      "address": "Thibgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47a479b0230be271",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.91612103,
+        "lon": 75.74200436
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Gogawa",
+      "address": "gogawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3d14d8d04cf49f9",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.8612193,
+        "lon": 75.31944225
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Segaon",
+      "habitation": "Segaon",
+      "address": "segaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b7e7867df759ac4",
+      "name": "CHC BARWAHA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.25786586,
+        "lon": 76.03474192
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Barwah",
+      "address": "Indore Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ad6ed766e26ab5b",
+      "name": "community",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.620671343989,
+        "lon": 75.590364485979
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Bhagwanpura",
+      "address": "bhagwanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b9bee4bae956b3c",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.126480769366,
+        "lon": 75.573054431006
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Bhilgaon",
+      "address": "bhilgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77911324400c559c",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.01910426,
+        "lon": 76.13801686
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Dhoudwa",
+      "address": "dhoudwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f53ba1934d4bea92",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.86378457,
+        "lon": 75.96734572
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Bhikangaon",
+      "address": "bhikangaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff0691e40f8de7e6",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.939874291419,
+        "lon": 76.003122925758
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Kanjhar",
+      "address": "kanjhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c181d21b804ebfd2",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.124522463418,
+        "lon": 75.608279965817
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Kasrawad",
+      "address": "kasrwad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db5503659266f68a",
+      "name": "Government hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.174626,
+        "lon": 76.06965675
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Sanawad",
+      "address": "Sanawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/091a09a64a1f4c65",
+      "name": "Govt Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.32210199,
+        "lon": 75.87618627
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Bagod",
+      "address": "Bagod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1beb8c943b90c059",
+      "name": "Govt Community Health Centre Maheshwar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.17997505,
+        "lon": 75.58370332
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Maheshwar",
+      "address": "Maheshwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4009c83ae05b3117",
+      "name": "Govt Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.39088347,
+        "lon": 75.97505247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Balwara",
+      "address": "Balwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f62aacfa1a1ae0d5",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.32189047,
+        "lon": 75.87491794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Bagod",
+      "address": "Bagod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a704c69103dab4f",
+      "name": "Govt primary health centre ashapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.28590204,
+        "lon": 75.560129
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Ashapur",
+      "address": "ashapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ad3d633c1868196",
+      "name": "Govt primary health centre bardiya surta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.23372067,
+        "lon": 75.94574227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Badadiya Surta",
+      "address": "bardadiya surta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6afe26389b0d27f",
+      "name": "Govt primary health centre karahi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.27435248,
+        "lon": 75.79817938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Karahi",
+      "address": "karahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a571776ad2ad71f",
+      "name": "Govt primary health centre Nandra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.20956833,
+        "lon": 75.76540387
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Nandra",
+      "address": "Nandra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/018870eb48fff856",
+      "name": "Govt primary health centre pipliya bujurg",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.23315852,
+        "lon": 75.86564388
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Pipliya Bujurg",
+      "address": "pipliya bujurg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14d3985ac4d03f84",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.01400374,
+        "lon": 75.74868401
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Multhan",
+      "address": "multhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5984563ebfbcda7e",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.034794148057,
+        "lon": 75.663089482113
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Borawa",
+      "address": "borawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e1c192789040167",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.12441279,
+        "lon": 75.54624155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Balsamund",
+      "address": "Balsamud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ba28d42ed4d92f5",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.96163139,
+        "lon": 75.49389253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Singun",
+      "address": "singun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85d1f9e8c2c91294",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.06403225,
+        "lon": 75.54331124
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Bamndi",
+      "address": "bamandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a592229e0accec50",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.04346322,
+        "lon": 75.73452415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Khamkheda",
+      "address": "khamkheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a10156714121d38",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.23164151,
+        "lon": 76.04586764
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Nanwghat Khedi",
+      "address": "Navghat khedi near narmada river",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed7ec9205f1ad7b4",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.998464465141,
+        "lon": 75.528033971786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Balakwada",
+      "address": "Balakwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1dfc45b99af67704",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.6614834,
+        "lon": 75.99541192
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Zirniya",
+      "habitation": "Jhirniya",
+      "address": "jhirniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58cf6c5fe4ec9723",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.46900099,
+        "lon": 75.79106195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Zirniya",
+      "habitation": "Raverbeda",
+      "address": "Raverbeda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69de3f84b0805bce",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.55235549,
+        "lon": 75.90562342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Zirniya",
+      "habitation": "Chopali",
+      "address": "Chopali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2f6f89a47a4b003",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.63149856,
+        "lon": 76.02771315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Zirniya",
+      "habitation": "Ratanpur",
+      "address": "Ratanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c43f56d6d6023ebc",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.77171528,
+        "lon": 76.03445585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Zirniya",
+      "habitation": "Shivna",
+      "address": "shivna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6e53cbb0f9b51a1",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.77425536,
+        "lon": 75.98337852
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Goradiya Jagir",
+      "address": "Goradiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8cf8fcefca35358",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.969952583312,
+        "lon": 75.971977114677
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Anjangaon",
+      "address": "anjangaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a27adfc3353946e7",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.695276666666,
+        "lon": 75.664183333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Bistan",
+      "address": "bistan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d69ae73c617d7caa",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.724775,
+        "lon": 75.591001666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Umarkhali",
+      "address": "umarkhali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28d6be7ab7002f76",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.12192835,
+        "lon": 75.84252596
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Kanapur",
+      "address": "Kanapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b8044e93815af05",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.87853502,
+        "lon": 75.56296291
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Temala",
+      "address": "Temla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46cfb580109a4835",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.17544257,
+        "lon": 75.81997666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Mardana",
+      "address": "Mardana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d874639f9ecef1a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.71957129,
+        "lon": 75.5515412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Kotha Khurd",
+      "address": "ko tha khud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5277cb3d9df23e8",
+      "name": "phc center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.15610313,
+        "lon": 75.45179874
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dhar",
+      "block": "Dharampuri",
+      "habitation": "Khalbujurg",
+      "address": "khalghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b49e86ee49ca6bb",
+      "name": "phc centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.15737,
+        "lon": 75.445173333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dhar",
+      "block": "Dharampuri",
+      "habitation": "Khalbujurg",
+      "address": "khalghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c184810a02f26fa",
+      "name": "phc centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.160999999999,
+        "lon": 75.46999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dhar",
+      "block": "Dharampuri",
+      "habitation": "Morgdi",
+      "address": "morgadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/917df5154f654076",
+      "name": "phccentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.149464202762,
+        "lon": 75.409921058593
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Dhar",
+      "block": "Dharampuri",
+      "habitation": "Pipldagadi",
+      "address": "pipldagadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a2b8166a7ed3b96",
+      "name": "Prathmik swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.42856,
+        "lon": 76.114791666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Katkut",
+      "address": "Katkut",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73e751ba2382b64f",
+      "name": "Prathmik swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.099703333333,
+        "lon": 75.949675
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Bediya",
+      "address": "Bediya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39da21f987d389be",
+      "name": "Prathmik swasth Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.288746666666,
+        "lon": 75.942704999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Jethway",
+      "address": "Jethway",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67bc7c8c7fffd41d",
+      "name": "primary health care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.7740323,
+        "lon": 75.4655862
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Raibidpura",
+      "address": "raibidpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a6ac8682d7f97db",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.86593304,
+        "lon": 76.01046523
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Piprad",
+      "address": "piprad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a539dbca21204d2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.998142851516,
+        "lon": 75.527968509122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Balakwada",
+      "address": "balakwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41bce7d4dfb03e2d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.92534863,
+        "lon": 76.13120769
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Banjhar",
+      "address": "banjhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5012ba7eefd38a63",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.01226952,
+        "lon": 75.91383133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Rodiya",
+      "address": "rodiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/619a45a48f42560f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.09769946,
+        "lon": 75.53758595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Satkur",
+      "address": "satkur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69c12221b08b3d9d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.744448333333,
+        "lon": 75.458676666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Segaon",
+      "habitation": "Shrikhandi",
+      "address": "primary health center shrikhandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84cf5907ade1ce8c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.746363333333,
+        "lon": 75.351218333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Segaon",
+      "habitation": "Keli",
+      "address": "primary health center keli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95e2c3b787e1f1d5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.29684402,
+        "lon": 75.79850088
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Padlya Khurd",
+      "address": "padlya khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bf588067654d1a5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.81798527,
+        "lon": 75.86802602
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Bamnala",
+      "address": "bamnala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b07d82e2283f0b52",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.85025729,
+        "lon": 75.91025116
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Saikhedi",
+      "address": "saikhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d72117653b79e199",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.98505538,
+        "lon": 76.05306371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Kaldha",
+      "address": "kaldha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edd8a668c2d3c728",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.24860773,
+        "lon": 75.72404724
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Maheshwar",
+      "habitation": "Kawdiya",
+      "address": "kawdiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11c9ad35a23c5b14",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.8156908854,
+        "lon": 75.68348127794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Badgaon Nagjhiri",
+      "address": "Badgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/710b1885c13e7955",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.785502336068,
+        "lon": 75.681353958105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Naghzhiri",
+      "address": "Nahhzhiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89fabe7154aaa2f9",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.84995728042,
+        "lon": 75.81561031806
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Gogawa",
+      "habitation": "Behrampura",
+      "address": "Behrampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20068a780ed42d12",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.599275069311,
+        "lon": 75.613547656685
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Dewada",
+      "address": "dewada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/355519a656a1c5b7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.61322498694,
+        "lon": 75.55402809754
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Dhulkot",
+      "address": "dhulkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f3abc6ee4a6aad6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.683755307458,
+        "lon": 75.593507867306
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Bahadarpura",
+      "address": "bahadarpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53a01d7dc2d9830a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.90084167,
+        "lon": 75.49254753
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Nandgaon Bagud",
+      "address": "nandgaonbagud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75644452f5d597b9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.757858333333,
+        "lon": 75.532573333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Barud",
+      "address": "barud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7bcdbf5818f14c9f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.629839176312,
+        "lon": 75.756445862352
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Mohanpura",
+      "address": "mohanoura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/922486dfa2ab3090",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.697799999999,
+        "lon": 75.826045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Mongargaon",
+      "address": "mongargaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd4c5f299f0ab479",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.819308333333,
+        "lon": 75.456848333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Unbujurg",
+      "address": "oon bujurg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2cd4f7d97c18b7e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.941476666666,
+        "lon": 75.413583333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Dongargaon",
+      "address": "dongargaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da17deec6e39fa3f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.559870694763,
+        "lon": 75.693287132307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Pipalzopa",
+      "address": "pipalzopa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c539aba294d25e24",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.1311564,
+        "lon": 76.06622752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Dhakalgaon",
+      "address": "Dhakalgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b75f9f43a9b00aac",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.654149796813,
+        "lon": 75.627670828253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Bhagyapur",
+      "address": "Bhagya Pur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be9288ecfafecec6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.67263155803,
+        "lon": 75.732265664264
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhagwanpura",
+      "habitation": "Mandavkheda",
+      "address": "Mandav Kheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/703c0ae86ca155a0",
+      "name": "primary health centres",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.93797504,
+        "lon": 75.35421066
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Ghegaon",
+      "address": "ghegaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b54a16fadf65dbbb",
+      "name": "primary health centres",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.89393268,
+        "lon": 75.60092808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Mangaon",
+      "address": "mengaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71257dc66b5eb094",
+      "name": "promary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.944729089736,
+        "lon": 75.828087329864
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Bhikangaon",
+      "habitation": "Andhad",
+      "address": "andhad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2384c955863a5e75",
+      "name": "Shaskiy Ayurveda Oshdhalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.416514999999,
+        "lon": 76.113451666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Barwaha",
+      "habitation": "Katkut",
+      "address": "Katkut",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f1d5c17533f7fbe",
+      "name": "shaskiy ayurvedic aushadhalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.92526338,
+        "lon": 75.45450492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Khargone",
+      "habitation": "Likkhi",
+      "address": "likkhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bce6652781776a63",
+      "name": "up swasthya kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.013603020459,
+        "lon": 75.669667012989
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khargone",
+      "block": "Kasrawad",
+      "habitation": "Utawad",
+      "address": "utawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

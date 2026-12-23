@@ -1,0 +1,1426 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Ujjain",
+  "records": [
+    {
+      "id": "pmgsy/7d9c1b4e32b154fd",
+      "name": "aarogya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.14426262,
+        "lon": 75.60428371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Cheekali",
+      "address": "cheekli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20d5532801e5f580",
+      "name": "aayurvadik hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.20982825,
+        "lon": 75.51853588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Jahangirpur",
+      "address": "jahagirpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3977cf9f467867d",
+      "name": "Ayurveda hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.547214999999,
+        "lon": 75.82735
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Kason",
+      "address": "kason",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8aa29457e51c6606",
+      "name": "Ayurvedic hospital jagoti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.39924275875,
+        "lon": 75.804446339607
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Jagoti",
+      "address": "jagoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3784e15b0de916cf",
+      "name": "Ayurvedik oshdhalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.48890959,
+        "lon": 75.2856156
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Ghinoda",
+      "address": "ghinoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e92d640af4eb4102",
+      "name": "Chapa kheda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.57794276,
+        "lon": 75.28739343
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Chanpa Kheda",
+      "address": "Chapa kheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b29f4bb45084ec6",
+      "name": "charitable hospital palwa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.40895817,
+        "lon": 75.86904232
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Palwa",
+      "address": "palwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c544960379ce7643",
+      "name": "community health center ghtiya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.38034313,
+        "lon": 75.86204728
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Ghatiya",
+      "address": "ghtiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85b887f041edd646",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.14537414,
+        "lon": 75.55484568
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Ingoriya",
+      "address": "ingoriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bb9179036145f7c",
+      "name": "Govt A Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.445433333333,
+        "lon": 76.196003333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Karedi",
+      "address": "Karedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db4259666c970ed1",
+      "name": "govt aayurvedic health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.25806779,
+        "lon": 75.56701363
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Suwasa",
+      "address": "suwasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed207cb32d79087c",
+      "name": "gram aarogya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.424178753048,
+        "lon": 75.832097735255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Jaliya Khedi",
+      "address": "jaliya khedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/418b3c5d494b5633",
+      "name": "gram aarogya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.600896666666,
+        "lon": 75.81284
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Kundi Kheda",
+      "address": "kundi kheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e98c308e5708fd34",
+      "name": "gram aarogya Kendra nipaniya raju",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.526108333333,
+        "lon": 75.761373333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Nipaniya Raju",
+      "address": "nipaniya raju",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9badfeec4380f05",
+      "name": "health center paanbihar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.31779499,
+        "lon": 75.76675629
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Panbihar",
+      "address": "paanbihar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9f5763f42c0e027",
+      "name": "Health centre narayana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.4047085,
+        "lon": 75.66912715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Narana",
+      "address": "near substation narayana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41f925d1de23d231",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.34656661,
+        "lon": 75.90570187
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Malikhedi",
+      "address": "malikhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6eaad19ecddb121e",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21889211,
+        "lon": 75.69076092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Badodiya Kazi",
+      "address": "paanbdodiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74b5ac7723184a81",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.60414923,
+        "lon": 75.72649192
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Zarda",
+      "address": "zarda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/756099ffc3b96c31",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.28356659,
+        "lon": 75.64941062
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Rui",
+      "address": "rui",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb05f935dcccce21",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.2980849,
+        "lon": 75.86075137
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Ujjjainia",
+      "address": "ujjania",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de382428cdafd002",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.42581576,
+        "lon": 75.90493559
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Ralayata Haibat",
+      "address": "ralayta haibat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4968c28a90ba30d",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.46344428,
+        "lon": 75.79210631
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Kheda Khajuriya",
+      "address": "main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff9350af18a23186",
+      "name": "Nirmala Hospital and Materniyt home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.12522465,
+        "lon": 75.83816841
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ujjain",
+      "habitation": "Chandesari",
+      "address": "Ujjain Dewas Road pram nagar Chandesari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a26fb972d45208e",
+      "name": "nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.60304817,
+        "lon": 75.72071281
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Zarda",
+      "address": "zarda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59415e4d16a1992a",
+      "name": "palkhanda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.041219,
+        "lon": 75.94624516
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ujjain",
+      "habitation": "Palkhanda",
+      "address": "phc",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f88c260fe2b97c7d",
+      "name": "phc center bhatpachlana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.251016135328,
+        "lon": 75.290899453685
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Bhatpachlana",
+      "address": "near panchyat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db3d2e64d0a12a03",
+      "name": "PHC jhutawad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.63366554,
+        "lon": 75.57443439
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Jhutawad",
+      "address": "jhutawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93363d2f09b5355d",
+      "name": "priamarysubhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.300268333333,
+        "lon": 75.512613333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Paslod",
+      "address": "paslod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbdafd5c387b188a",
+      "name": "primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.29666689,
+        "lon": 75.86019636
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Ujjjainia",
+      "address": "ujjania",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5769e0f1a284ce39",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35879748,
+        "lon": 75.27092468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Madawada",
+      "address": "madawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b97426bc19b2097a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35720112,
+        "lon": 75.80318141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Tulaheda",
+      "address": "tulaheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f76a6466b165a6e9",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.351038098335,
+        "lon": 75.387373566627
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Badagaon",
+      "address": "Badagoan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44eafab797cfcdb7",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.545519709587,
+        "lon": 75.389460325241
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Berchha",
+      "address": "Berchha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a7692a49c698f07",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.544258333333,
+        "lon": 76.056015
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Godadi",
+      "address": "Godadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8ead642efce608f",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.49858217,
+        "lon": 75.89615599
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Dhabla Hardu",
+      "address": "Dhabla hardu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59a3a50d0fb50349",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.3145796,
+        "lon": 75.39685554
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Sandla",
+      "address": "Sandla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d799e22377dd7a3f",
+      "name": "primary health center bichhrod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.36420784,
+        "lon": 75.96586926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Ghatiya",
+      "habitation": "Bichhrod",
+      "address": "bichhrod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cdfc13e43e6d6a3",
+      "name": "primary health center bolkhedha now",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.673495,
+        "lon": 75.803325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Bokheda Now",
+      "address": "bokheda now",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d8f253314805b61",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.46494875,
+        "lon": 76.03767662
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Nanded",
+      "address": "Nanded",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/315049b04e5e90cb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.16433737,
+        "lon": 75.3146918
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Balodalakha",
+      "address": "jhanda chok",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/543876741fabc2b5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.47792813,
+        "lon": 75.97222876
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Rupa Khedi",
+      "address": "Rupakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a7516d0f87bc2eb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.52207863,
+        "lon": 75.97398369
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Khajukhedi",
+      "address": "khajjukhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/933e8be5a26f902c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.91377817,
+        "lon": 75.36637937
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Lohana",
+      "address": "lohana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93b6a4df77b0742b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.1907318,
+        "lon": 76.10602967
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Jawasiya Kumar",
+      "address": "javasia kumar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b00bb669a9328f21",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.29902818,
+        "lon": 76.14272021
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Kanasiya",
+      "address": "kanasiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce97a4b8b9dfa945",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.22435738,
+        "lon": 75.38481225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Kharsodkalan",
+      "address": "unhel chambal road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f35b3f92dbefd6e4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35591925,
+        "lon": 76.18305092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Samgi",
+      "address": "samgi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff1e181988d2ce31",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.12975604,
+        "lon": 76.05571494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Kathabadoda",
+      "address": "kathbadoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3827885ca8e0884c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.62533397,
+        "lon": 75.62265462
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Goga Kheda",
+      "address": "Gogakheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6519a0e950a90d57",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.44580894,
+        "lon": 76.06497869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Limbadit",
+      "address": "Limbadit",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f3fe336f44a16c5",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.37016669,
+        "lon": 76.15259871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Kanardi",
+      "address": "Kanardi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e58379d71c568ef",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.55767892,
+        "lon": 75.63111544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Semliya",
+      "address": "semliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac87806fdb101ebf",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.08953755,
+        "lon": 76.06920736
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Bhatuni",
+      "address": "Bhatuni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8982c1cdcf57dec",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.50369434,
+        "lon": 76.07264469
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Makdon",
+      "address": "Makdon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/baeec98c5f2b8c76",
+      "name": "Primary health centre Ranayarapeer",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.66011826,
+        "lon": 75.65339861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Ranayara Peer",
+      "address": "Ranayarapeer",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e7ff34a6228994f",
+      "name": "primary sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.518622517585,
+        "lon": 75.297009944915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Barkheda Jaora",
+      "address": "Bakheda jaora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6319e1f232021e9b",
+      "name": "primary sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.12530946,
+        "lon": 75.54398907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Baledi",
+      "address": "baledi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/207cf5ca8d470736",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.360288333333,
+        "lon": 75.429671666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Piploda Sagotimata",
+      "address": "piplodasagotimata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/235282aafa1c1fbf",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.381401666666,
+        "lon": 75.608565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Karnawad",
+      "address": "karnawad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38d654e3bcda514f",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.401843333333,
+        "lon": 75.606753333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Alot Jagir",
+      "address": "alotjagir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87b9428c6d2efd0e",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.424736666666,
+        "lon": 75.632043333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Guradiya Sanga",
+      "address": "guradiyasanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8df74c87eb1feeb",
+      "name": "primaryhealthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.37893,
+        "lon": 75.551915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Bedawan",
+      "address": "bedawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d7c2367cd7d49c3",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.197607570327,
+        "lon": 75.285016195848
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Khedawada",
+      "address": "near panchayt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ad692c38423079b",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.59196983,
+        "lon": 75.3190989
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Khachrod",
+      "habitation": "Chanpaner",
+      "address": "chapaner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9070beeaac1fd54a",
+      "name": "sub health center sumrakheda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.617785,
+        "lon": 75.705891666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Sumara Kheda",
+      "address": "sumrakheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d947e83f1c573ac",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.440718217752,
+        "lon": 75.87014503777
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Ghonsla",
+      "address": "ghinsla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fbbb6a95ce081c52",
+      "name": "sub primary health cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.11865614,
+        "lon": 75.45220869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Badnagar",
+      "habitation": "Kharsodkhurd",
+      "address": "kharsoudkhurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4918935fdd7c9aee",
+      "name": "SubHealth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.491646666667,
+        "lon": 76.091068333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Delchi",
+      "address": "Delchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b38b80bd3f522f6e",
+      "name": "SubHealth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.446978333333,
+        "lon": 76.114883333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Tarana",
+      "habitation": "Kapeli",
+      "address": "Kapeli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72f28c3fe2edf842",
+      "name": "upswasth kendra delchibuzurg",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.53089286,
+        "lon": 75.5730623
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ujjain",
+      "block": "Mahidpur",
+      "habitation": "Delchi Bujurg",
+      "address": "dzlchibuzurg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

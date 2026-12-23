@@ -3,6 +3,8 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   formatIndianPhoneNumber,
+  verifyPhoneNumber,
+  healthFacilityLevel,
   mergeHealthcarePlaces,
   normalizeOverpassResults,
   placeMatchesSelection,
@@ -29,6 +31,29 @@ import {
   isDirectoryLayerEligible,
 } from "../src/lib/adapters/dataGovStatic.ts";
 import {
+  displayPmgsyFacilityName,
+  fetchPmgsyRural,
+  pmgsyLayerIntersectsRadius,
+} from "../src/lib/adapters/pmgsyRural.ts";
+import { isNonHealthFacilityName } from "../scripts/lib/facility-names.mjs";
+import {
+  addressConflictsWithCoordinates,
+  districtsIntersectingRadius,
+  districtForPoint,
+  type DistrictReferenceRecord,
+} from "../src/lib/districtReference.ts";
+import { zoneIntersectsRadius, type PincodeZone } from "../src/lib/pincodeZones.ts";
+import {
+  buildDirectoryRecords,
+  districtForCoordinates,
+  stateForCoordinates,
+} from "../scripts/build-osm-india-directory.mjs";
+import {
+  buildHospitalDirectory,
+  cleanText,
+  validateCoordinateAgainstStateDistrict,
+} from "../scripts/build-hospital-directory.mjs";
+import {
   fetchOpenCityLayer,
   isOpenCityLayerEligible,
 } from "../src/lib/adapters/openCityStatic.ts";
@@ -36,11 +61,20 @@ import { sanitizeElements } from "../scripts/build-delhi-osm-cache.mjs";
 import { CACHE_MAX_AGE_MS, isDelhiCacheExpired } from "../scripts/check-delhi-osm-cache-expiry.mjs";
 import {
   queryRadiusForSelection,
+  scrollBehaviorForMotion,
   shouldRetrySourceSearch,
   sourceSearchRetryDelay,
   sourceSearchQueryKey,
   summarizeSourceProgress,
 } from "../src/lib/searchProgress.ts";
+import {
+  clusterMapPlaces,
+  clusterMarkerAccessibleLabel,
+  clusterTapAction,
+  layoutMapPins,
+  nextClusterZoom,
+  placeMarkerAccessibleLabel,
+} from "../src/lib/mapClusters.ts";
 import { fetchHealthcareSource, geocodePlace } from "../src/lib/sources.ts";
 import {
   isSourceApprovedForQuery,
@@ -66,6 +100,28 @@ test("phone numbers include India's country code when they are local", () => {
     display: "+442079460958",
     dial: "+442079460958",
   });
+});
+
+test("phone verifier keeps the first 10 digits and a 91-prefixed alternate", () => {
+  const multi = formatIndianPhoneNumber("+91 98765 43210 91 87654 32109");
+  assert.equal(multi.display, "+91 98765 43210");
+  assert.equal(multi.dial, "+919876543210");
+  assert.deepEqual(multi.alternate, {
+    display: "+91 87654 32109",
+    dial: "+918765432109",
+  });
+  assert.match(multi.info ?? "", /Numbers are processed/);
+  assert.match(multi.info ?? "", /\{\+91 98765 43210 91 87654 32109\}/);
+
+  const countryCodeOnly = verifyPhoneNumber("919876543210");
+  assert.equal(countryCodeOnly.primary, "9876543210");
+  assert.equal(countryCodeOnly.alternate, undefined);
+  assert.equal(countryCodeOnly.info, undefined);
+
+  const truncated = formatIndianPhoneNumber("98765432109");
+  assert.equal(truncated.display, "+91 98765 43210");
+  assert.equal(truncated.alternate, undefined);
+  assert.match(truncated.info ?? "", /Dataset shows \{98765432109\}/);
 });
 
 test("Overpass normalization excludes non-medical and unknown healthcare tags", () => {
@@ -479,6 +535,110 @@ test("heuristically merges a close same-name government facility and OSM place",
   assert.equal(merged.phone, "080-987654");
 });
 
+test("merges health-name abbreviations at the same level but keeps distinct levels apart", () => {
+  const mdBazar = { lat: 23.9821, lon: 87.5901 };
+  const osm = place({
+    id: "node/9001",
+    sourceId: "osm",
+    recordId: "node/9001",
+    name: "MD Bazar BPHC",
+    category: "other",
+    coordinates: { lat: 23.98217, lon: 87.59027 },
+    osmType: "node",
+    osmId: 9001,
+  });
+  const pmgsy = place({
+    id: "pmgsy/md-bazar",
+    sourceId: "pmgsy",
+    recordId: "pmgsy/md-bazar",
+    name: "MD BAZAR BLOCK PRIMARY HEALTH CENTRE",
+    category: "hospital",
+    coordinates: { lat: 23.98205775, lon: 87.58991669 },
+  });
+
+  assert.equal(healthFacilityLevel("MD Bazar BPHC"), "bphc");
+  assert.equal(healthFacilityLevel("MD BAZAR BLOCK PRIMARY HEALTH CENTRE"), "bphc");
+  const merged = mergeHealthcarePlaces(mdBazar, [osm], [pmgsy]);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].sources.length, 2);
+
+  const chc = place({
+    id: "pmgsy/md-bazar-chc",
+    sourceId: "pmgsy",
+    recordId: "pmgsy/md-bazar-chc",
+    name: "MD Bazar CHC",
+    category: "hospital",
+    coordinates: { lat: 23.98205775, lon: 87.58991669 },
+  });
+  assert.equal(mergeHealthcarePlaces(mdBazar, [osm], [chc]).length, 2);
+
+  const subCentre = place({
+    id: "pmgsy/md-bazar-sc",
+    sourceId: "pmgsy",
+    recordId: "pmgsy/md-bazar-sc",
+    name: "MD Bazar SC",
+    category: "clinic",
+    coordinates: { lat: 23.98205775, lon: 87.58991669 },
+  });
+  assert.equal(mergeHealthcarePlaces(mdBazar, [osm], [subCentre]).length, 2);
+  assert.equal(healthFacilityLevel("PHC Sub Centre"), "mixed");
+});
+
+test("PMGSY type-only names are displayed with their habitation", () => {
+  assert.equal(
+    displayPmgsyFacilityName({
+      name: "PHC",
+      facilityType: "Primary Health Centre",
+      habitation: "Subuk",
+      reportedDistrict: "South",
+    }),
+    "Primary Health Centre, Subuk",
+  );
+  assert.equal(
+    displayPmgsyFacilityName({
+      name: "Hospital",
+      facilityType: "Bedded Hospital",
+      block: "Ravongla",
+      reportedDistrict: "South",
+    }),
+    "Bedded Hospital, Ravongla",
+  );
+  assert.equal(
+    displayPmgsyFacilityName({
+      name: "MD Bazar BPHC",
+      facilityType: "Primary Health Centre",
+      habitation: "MD Bazar",
+      reportedDistrict: "Birbhum",
+    }),
+    "MD Bazar BPHC",
+  );
+});
+
+test("PMGSY name filter removes non-health rows without dropping medical colleges or mixed names", () => {
+  for (const name of [
+    "Veterinary Hospital",
+    "Primary School",
+    "BOB BANK",
+    "Panchayat Headquarter",
+    "Vegetable Market",
+    "Animal husbandry",
+    "State Animal Hospital",
+    "Govt fisheries dispensary",
+  ]) {
+    assert.equal(isNonHealthFacilityName(name), true, name);
+  }
+  for (const name of [
+    "Assam Medical College and Hospital",
+    "PES Medical College Hospital",
+    "Wandoor Grama panchayat Ayurveda Dispensary",
+    "PHC at Pithadara High School Faliya",
+    "Fakiragram Railway Hospital",
+    "Homeo college aathurashramam",
+  ]) {
+    assert.equal(isNonHealthFacilityName(name), false, name);
+  }
+});
+
 test("does not merge nearby, distinct facilities on one campus", () => {
   const east = place({
     id: "node/30",
@@ -672,31 +832,98 @@ test("every approved source has verified rights, attribution, policy, and CORS e
   }
   assert.equal(sourceRegistry.dataGovHospitals.status, "approved");
   assert.ok(queryableSourceIds().includes("dataGovHospitals"));
+  assert.equal(sourceRegistry.pmgsy.status, "approved");
+  assert.ok(queryableSourceIds().includes("pmgsy"));
 });
 
 test("hospital directory state layers contain only sanitized, authorized fields", () => {
   const manifest = JSON.parse(readFileSync("public/data/hospital-directory/index.json", "utf8")) as {
-    layers: Array<Record<string, unknown> & { id: string; file: string; count: number }>;
+    license: string;
+    permissionNote: string;
+    rightsEvidenceUrl: string;
+    policyUrl: string;
+    diagnostics: Record<string, number>;
+    layers: Array<
+      Record<string, unknown> & {
+        id: string;
+        state: string;
+        file: string;
+        count: number;
+        confirmedCount: number;
+        unconfirmedCount: number;
+        bbox: Record<string, number> | null;
+      }
+    >;
   };
-  assert.ok(manifest.layers.length > 0);
-  const allowedKeys = new Set(["id", "name", "category", "coordinates", "address"]);
+  assert.equal(manifest.license, "GODL-India");
+  assert.equal(manifest.rightsEvidenceUrl, "https://www.data.gov.in/terms-of-use");
+  assert.equal(manifest.policyUrl, "https://www.data.gov.in/terms-of-use");
+  assert.match(manifest.permissionNote, /Government Open Data License - India/i);
+  assert.equal(manifest.layers.length, 35);
+  assert.equal(manifest.diagnostics.sharedPlaceholderCoordinates > 0, true);
+  const allowedKeys = new Set([
+    "id",
+    "name",
+    "category",
+    "coordinates",
+    "locationConfirmed",
+    "address",
+    "district",
+    "village",
+    "phone",
+  ]);
+  let confirmedTotal = 0;
+  let unconfirmedTotal = 0;
   for (const layer of manifest.layers) {
     assert.equal(isDirectoryLayerEligible(layer), true, `${layer.id} lacks required metadata`);
+    assert.equal(layer.license, "GODL-India");
+    assert.equal(layer.rightsEvidenceUrl, "https://www.data.gov.in/terms-of-use");
     const data = JSON.parse(
       readFileSync(`public/data/hospital-directory/${layer.file}`, "utf8"),
     ) as { records: Array<Record<string, unknown>> };
     assert.equal(data.records.length, layer.count);
+    let confirmed = 0;
     for (const record of data.records) {
       assert.ok(Object.keys(record).every((key) => allowedKeys.has(key)));
       assert.equal(typeof record.name, "string");
       assert.ok(/^(practice|clinic|hospital|other)$/.test(String(record.category)));
       assert.ok(
-        [record.name, record.address]
+        [record.name, record.address, record.district, record.village]
           .filter((value): value is string => typeof value === "string")
-          .every((value) => !/@|https?:\/\/|(?:\+?\d[\d\s().-]{7,}\d)/i.test(value)),
+          .every(
+            (value) =>
+              !/@|https?:\/\/|(?:\+?\d[\d\s().-]{7,}\d)|\\[nrt]/i.test(value),
+          ),
       );
+      if (record.locationConfirmed === false) {
+        assert.equal(record.coordinates, undefined, `${layer.id}/${record.id} has unconfirmed coordinates`);
+        assert.ok(
+          typeof record.district === "string" ||
+            typeof record.village === "string" ||
+            typeof record.address === "string",
+          `${layer.id}/${record.id} lacks district/village/address`,
+        );
+        unconfirmedTotal += 1;
+      } else {
+        const coordinates = record.coordinates as { lat: number; lon: number };
+        assert.ok(coordinates.lat >= 6 && coordinates.lat <= 37.2);
+        assert.ok(coordinates.lon >= 68 && coordinates.lon <= 97.5);
+        assert.ok(layer.bbox, `${layer.id} has confirmed points but no bbox`);
+        const bbox = layer.bbox as { minLat: number; minLon: number; maxLat: number; maxLon: number };
+        assert.ok(coordinates.lat >= bbox.minLat && coordinates.lat <= bbox.maxLat);
+        assert.ok(coordinates.lon >= bbox.minLon && coordinates.lon <= bbox.maxLon);
+        confirmed += 1;
+        confirmedTotal += 1;
+      }
     }
+    assert.equal(confirmed, layer.confirmedCount, `${layer.id} confirmed count mismatch`);
+    assert.equal(layer.count - confirmed, layer.unconfirmedCount, `${layer.id} unconfirmed count mismatch`);
+    assert.equal(layer.bbox === null, confirmed === 0, `${layer.id} bbox presence mismatch`);
   }
+  assert.equal(confirmedTotal, manifest.diagnostics.confirmedRecords);
+  assert.equal(unconfirmedTotal, manifest.diagnostics.unconfirmedRecords);
+  assert.ok(confirmedTotal > 0);
+  assert.ok(unconfirmedTotal > 0);
 });
 
 test("hospital directory loads nearby state files and filters results by the requested radius", async () => {
@@ -704,17 +931,19 @@ test("hospital directory loads nearby state files and filters results by the req
     readFileSync("public/data/hospital-directory/index.json", "utf8"),
   ) as {
     layers: Array<{
-      bbox: { minLat: number; minLon: number; maxLat: number; maxLon: number };
+      bbox: { minLat: number; minLon: number; maxLat: number; maxLon: number } | null;
       file: string;
     }>;
   };
-  const point = { lat: 23.87, lon: 86.89 };
+  const point = { lat: 23.3441, lon: 85.3096 };
   const expectedFiles = manifest.layers
-    .filter((layer) =>
-      point.lat >= layer.bbox.minLat &&
-      point.lat <= layer.bbox.maxLat &&
-      point.lon >= layer.bbox.minLon &&
-      point.lon <= layer.bbox.maxLon,
+    .filter(
+      (layer) =>
+        layer.bbox !== null &&
+        point.lat >= layer.bbox.minLat &&
+        point.lat <= layer.bbox.maxLat &&
+        point.lon >= layer.bbox.minLon &&
+        point.lon <= layer.bbox.maxLon,
     )
     .map((layer) => layer.file)
     .sort();
@@ -756,6 +985,14 @@ test("hospital directory loads nearby state files and filters results by the req
       ),
     );
     assert.ok(results.every((result) => result.sources[0].sourceId === "dataGovHospitals"));
+    assert.ok(
+      results.every(
+        (result) =>
+          result.coordinates &&
+          Number.isFinite(result.distanceKm) &&
+          result.distanceKm <= 30,
+      ),
+    );
     const defaultRadiusResults = await fetchHospitalDirectory({
       sourceId: "dataGovHospitals",
       origin: point,
@@ -772,6 +1009,468 @@ test("hospital directory loads nearby state files and filters results by the req
     globalThis.fetch = previousFetch;
     globalThis.window = previousWindow;
   }
+});
+
+test("hospital directory builder flags shared placeholder coordinates and cleans literal newlines", () => {
+  const base = {
+    hospital_name: "Test Facility",
+    hospital_care_type: "Hospital",
+    state: "Haryana",
+    district: "Faridabad",
+    address_original_first_line: "Sector 1",
+    pincode: "121001",
+    location_coordinates: "28.4268543, 77.2970239",
+  };
+  const rows = [
+    { ...base, hospital_name: "Confirmed Faridabad Hospital", telephone: "0129 1234567" },
+    {
+      ...base,
+      hospital_name: "Literal Newline Hospital",
+      address_original_first_line: "Line one\\nLine two",
+      location_coordinates: "28.4278533, 77.2980239",
+    },
+    ...[
+      "Shared Placeholder One",
+      "Shared Placeholder Two",
+      "Shared Placeholder Three",
+    ].map((name) => ({
+      ...base,
+      hospital_name: name,
+      address_original_first_line: name,
+      location_coordinates: "28.6139, 77.2090",
+    })),
+    {
+      ...base,
+      hospital_name: "Wrong State Point Hospital",
+      address_original_first_line: "Mumbai address",
+      location_coordinates: "19.0759837, 72.8776559",
+    },
+  ];
+  const { recordsByState, diagnostics } = buildHospitalDirectory(rows);
+  const haryana = recordsByState.get("Haryana") ?? [];
+  const shared = haryana.filter((record) => record.name.startsWith("Shared Placeholder"));
+  const wrongState = haryana.find((record) => record.name === "Wrong State Point Hospital");
+  const newline = haryana.find((record) => record.name === "Literal Newline Hospital");
+  const confirmed = haryana.find((record) => record.name === "Confirmed Faridabad Hospital");
+
+  assert.equal(diagnostics.sharedPlaceholderCoordinates, 3);
+  assert.equal(diagnostics.stateMismatch, 1);
+  assert.equal(diagnostics.literalNewlinesCleaned, 1);
+  assert.equal(shared.length, 3);
+  for (const record of shared) {
+    assert.equal(record.locationConfirmed, false);
+    assert.equal(record.coordinates, undefined);
+    assert.equal(record.district, "Faridabad");
+  }
+  assert.equal(wrongState?.locationConfirmed, false);
+  assert.equal(wrongState?.coordinates, undefined);
+  assert.equal(newline?.address, "Line one, Line two, Faridabad, Haryana, 121001");
+  assert.equal(confirmed?.phone, "0129 1234567");
+  assert.ok(confirmed?.coordinates);
+  assert.equal(cleanText("A\\nB"), "A, B");
+  assert.deepEqual(
+    validateCoordinateAgainstStateDistrict(
+      { lat: 28.4268543, lon: 77.2970239 },
+      "Haryana",
+      "Faridabad",
+    ),
+    { confirmed: true, validation: "district" },
+  );
+});
+
+test("hospital directory skips state layers without confirmed coordinates", async () => {
+  const manifest = JSON.parse(
+    readFileSync("public/data/hospital-directory/index.json", "utf8"),
+  ) as { layers: Array<{ state: string; bbox: unknown; file: string }> };
+  assert.equal(manifest.layers.find((layer) => layer.state === "West Bengal")?.bbox, null);
+  const previousWindow = globalThis.window;
+  const previousFetch = globalThis.fetch;
+  const requestedFiles: string[] = [];
+  globalThis.window = {
+    location: { href: "https://carefinder.test/", origin: "https://carefinder.test" },
+    setTimeout: globalThis.setTimeout.bind(globalThis),
+    clearTimeout: globalThis.clearTimeout.bind(globalThis),
+  };
+  globalThis.fetch = async (input) => {
+    const url = new URL(String(input));
+    assert.equal(url.origin, "https://carefinder.test");
+    const relativeFile = url.pathname.split("/data/hospital-directory/")[1];
+    assert.ok(relativeFile);
+    if (relativeFile.startsWith("layers/")) requestedFiles.push(relativeFile);
+    return new Response(
+      readFileSync(`public/data/hospital-directory/${relativeFile}`, "utf8"),
+      { status: 200 },
+    );
+  };
+  try {
+    const results = await fetchHospitalDirectory({
+      sourceId: "dataGovHospitals",
+      origin: { lat: 22.5726, lon: 88.3639 },
+      radiusKm: 30,
+      signal: new AbortController().signal,
+    });
+    assert.deepEqual(requestedFiles, []);
+    assert.deepEqual(results, []);
+  } finally {
+    globalThis.fetch = previousFetch;
+    globalThis.window = previousWindow;
+  }
+});
+
+test("PMGSY directory keeps only Medical PHC/CHC/Bedded Hospital rows and separates unconfirmed records", () => {
+  const manifest = JSON.parse(readFileSync("public/data/pmgsy/india-directory/index.json", "utf8"));
+  const unconfirmed = JSON.parse(readFileSync("public/data/pmgsy/india-directory/unconfirmed.json", "utf8"));
+  assert.equal(manifest.version, 1);
+  assert.equal(manifest.license, "GODL-India");
+  assert.match(manifest.sourceUrl, /rural-facilities-pmgsy/);
+  assert.match(manifest.sourceCsvBase, /raw\.githubusercontent\.com/);
+  assert.deepEqual(manifest.medicalFilter.includedSubcategories, [
+    "Primary Health Centre",
+    "Community Health Centre",
+    "Bedded Hospital",
+  ]);
+  assert.deepEqual(manifest.medicalFilter.excludedSubcategories, ["Veterinary Hospital"]);
+  assert.equal(manifest.diagnostics.keptMedicalRows, 59706);
+  assert.equal(manifest.diagnostics.subcategoryCounts["Primary Health Centre"], 45939);
+  assert.equal(manifest.diagnostics.subcategoryCounts["Community Health Centre"], 6429);
+  assert.equal(manifest.diagnostics.subcategoryCounts["Bedded Hospital"], 7338);
+  assert.ok(manifest.diagnostics.subcategoryCounts["Veterinary Hospital"] > 0, "veterinary rows should be present in the raw Medical category");
+  assert.equal(
+    manifest.layers.reduce((total: number, layer: { count: number }) => total + layer.count, 0),
+    manifest.diagnostics.confirmedRecords,
+  );
+  assert.equal(unconfirmed.recordCount, manifest.diagnostics.unconfirmedRecords);
+  assert.equal(unconfirmed.records.length, unconfirmed.recordCount);
+  assert.ok(unconfirmed.records.every((record: Record<string, unknown>) => record.coordinates === undefined));
+  assert.ok(unconfirmed.records.every((record: Record<string, unknown>) => record.reportedState && record.reportedDistrict));
+  assert.ok(unconfirmed.records.every((record: Record<string, unknown>) => record.facilityType !== "Veterinary Hospital"));
+  assert.ok(manifest.diagnostics.duplicatesAgainstOsm > 0);
+});
+
+test("PMGSY adapter loads only intersecting district files and returns confirmed places", async () => {
+  const manifest = JSON.parse(
+    readFileSync("public/data/pmgsy/india-directory/index.json", "utf8"),
+  ) as { layers: Array<{ state: string; district: string; count: number; file: string; bbox: { minLat: number; minLon: number; maxLat: number; maxLon: number } }> };
+  const layer = manifest.layers.find((item) => item.state === "West Bengal" && item.count > 0);
+  assert.ok(layer);
+  const point = {
+    lat: Math.round(((layer.bbox.minLat + layer.bbox.maxLat) / 2) * 1e5) / 1e5,
+    lon: Math.round(((layer.bbox.minLon + layer.bbox.maxLon) / 2) * 1e5) / 1e5,
+  };
+  const expectedFiles = manifest.layers
+    .filter((item) => pmgsyLayerIntersectsRadius(item.bbox, point, 30))
+    .map((item) => item.file)
+    .sort();
+  assert.ok(expectedFiles.length > 0);
+
+  const previousWindow = globalThis.window;
+  const previousFetch = globalThis.fetch;
+  const requestedFiles: string[] = [];
+  globalThis.window = {
+    location: { href: "https://carefinder.test/", origin: "https://carefinder.test" },
+    setTimeout: globalThis.setTimeout.bind(globalThis),
+    clearTimeout: globalThis.clearTimeout.bind(globalThis),
+  };
+  globalThis.fetch = async (input) => {
+    const url = new URL(String(input));
+    assert.equal(url.origin, "https://carefinder.test");
+    const relativeFile = url.pathname.split("/data/pmgsy/india-directory/")[1];
+    assert.ok(relativeFile);
+    if (relativeFile.startsWith("districts/")) requestedFiles.push(relativeFile);
+    return new Response(readFileSync(`public/data/pmgsy/india-directory/${relativeFile}`, "utf8"), {
+      status: 200,
+    });
+  };
+  try {
+    const results = await fetchPmgsyRural({
+      sourceId: "pmgsy",
+      origin: point,
+      radiusKm: 30,
+      signal: new AbortController().signal,
+    });
+    assert.deepEqual(requestedFiles.sort(), expectedFiles);
+    assert.ok(results.length > 0);
+    assert.ok(results.every((result) => result.distanceKm <= 30));
+    assert.ok(results.every((result) => result.sources[0].sourceId === "pmgsy"));
+    assert.ok(results.every((result) => result.approximate === false));
+    assert.ok(results.every((result) => !result.osmId));
+    const distances = results.map((result) => result.distanceKm);
+    assert.deepEqual(distances, [...distances].sort((a, b) => a - b));
+    const nearbyOnly = await fetchPmgsyRural({
+      sourceId: "pmgsy",
+      origin: point,
+      radiusKm: 1,
+      signal: new AbortController().signal,
+    });
+    assert.deepEqual(nearbyOnly, results.filter((result) => result.distanceKm <= 1));
+  } finally {
+    globalThis.fetch = previousFetch;
+    globalThis.window = previousWindow;
+  }
+});
+
+test("India directory builder sanitizes elements, dedupes, and assigns state shards", () => {
+  const { records, diagnostics } = buildDirectoryRecords([
+    {
+      type: "node", id: 1, lat: 23.67735, lon: 86.974685,
+      tags: {
+        name: "Asansol District Hospital", healthcare: "hospital",
+        "addr:city": "Asansol", "addr:district": "Paschim Bardhaman", "addr:postcode": "713301",
+        phone: "+91 341 228 0000", website: "not a url", wikidata: "Q12345",
+        "operator:type": "public", "contact:email": "hidden@example.org",
+      },
+    },
+    {
+      type: "way", id: 2, center: { lat: 23.5258936, lon: 87.3419303 },
+      tags: { "name:en": "Durgapur Sub Divisional Hospital", amenity: "hospital" },
+    },
+    { type: "node", id: 1, lat: 23.67735, lon: 86.974685, tags: { name: "Duplicate", healthcare: "hospital" } },
+    { type: "node", id: 3, lat: 28.6139, lon: 77.209, tags: { name: "Delhi Clinic", healthcare: "clinic", "healthcare:speciality": "general_practitioner;paediatrics" } },
+    { type: "node", id: 4, lat: 22.5726, lon: 88.3639, tags: { healthcare: "hospital" } },
+    { type: "node", id: 5, lat: 22.5726, lon: 88.3639, tags: { name: "Salon", healthcare: "hairdresser" } },
+    { type: "node", id: 6, lat: 0, lon: 0, tags: { name: "Nowhere", healthcare: "hospital" } },
+  ]);
+  assert.equal(records.length, 3);
+  assert.equal(diagnostics.duplicates, 1);
+  assert.equal(diagnostics.droppedMissingName, 1);
+  assert.equal(diagnostics.droppedUnsupported, 1);
+  assert.equal(diagnostics.droppedInvalidCoordinates, 1);
+  const [hospital, wayHospital, clinic] = records;
+  assert.equal(hospital.category, "hospital");
+  assert.equal(hospital.address, "Asansol, Paschim Bardhaman, 713301");
+  assert.equal(hospital.phone, "+91 341 228 0000");
+  assert.equal(hospital.website, undefined);
+  assert.equal(hospital.wikidataId, "Q12345");
+  assert.equal(wayHospital.name, "Durgapur Sub Divisional Hospital");
+  assert.deepEqual(clinic.specialties, ["general_practitioner", "paediatrics"]);
+
+  // Districts are assigned by Census 2011 polygons, so border points resolve
+  // to the same state as their containing district rather than a rectangular
+  // search window. Kolkata, Delhi, Lucknow, Chennai and Leh are unambiguous.
+  assert.equal(stateForCoordinates({ lat: 22.5726, lon: 88.3639 }), "West Bengal");
+  assert.equal(stateForCoordinates({ lat: 28.6139, lon: 77.209 }), "Delhi");
+  assert.equal(stateForCoordinates({ lat: 26.9124, lon: 80.9431 }), "Uttar Pradesh");
+  assert.equal(stateForCoordinates({ lat: 13.0827, lon: 80.2707 }), "Tamil Nadu");
+  assert.equal(stateForCoordinates({ lat: 35.0833, lon: 77.5833 }), "Ladakh");
+  assert.equal(stateForCoordinates({ lat: 17.385, lon: 78.4867 }), "Telangana");
+  assert.equal(
+    districtForCoordinates({ lat: 23.67735, lon: 86.974685 })?.district,
+    "Barddhaman",
+  );
+  assert.equal(
+    districtForCoordinates({ lat: 11.73222, lon: 75.54189 })?.state,
+    "Puducherry",
+  );
+});
+
+test("confirmed-location autoscroll respects reduced-motion preference", () => {
+  assert.equal(scrollBehaviorForMotion(true), "auto");
+  assert.equal(scrollBehaviorForMotion(false), "smooth");
+});
+
+test("map marker clustering de-clutters overlapping places without losing any record", () => {
+  const source: SourceRecord = {
+    sourceId: "osm",
+    recordId: "node/1",
+    url: "https://www.openstreetmap.org/node/1",
+    retrievedAt: "2026-12-22T08:09:19.829Z",
+  };
+  const places: HealthcarePlace[] = Array.from({ length: 203 }, (_, index) => {
+    const offset = (index - 101) * 0.00022;
+    return {
+      id: `osm/node/${index + 1}`,
+      name: `Clinic ${index + 1}`,
+      category: "clinic",
+      categoryLabel: "Clinic",
+      coordinates: { lat: 28.6139 + offset, lon: 77.209 + offset * 0.6 },
+      distanceKm: (index / 203) * 5,
+      specialties: [],
+      sources: [source],
+      fieldProvenance: { name: source, category: source, coordinates: source },
+    };
+  });
+  const zoomedOut = clusterMapPlaces(places, 12);
+  const clustered = zoomedOut.filter((cluster) => cluster.count > 1);
+  assert.ok(clustered.length > 0, "expected markers to cluster at city zoom");
+  assert.ok(zoomedOut.length < 60, `expected far fewer markers than 203, got ${zoomedOut.length}`);
+  const flattened = zoomedOut.flatMap((cluster) => cluster.places.map((place) => place.id)).sort();
+  assert.deepEqual(flattened, places.map((place) => place.id).sort());
+  assert.equal(
+    zoomedOut.reduce((total, cluster) => total + cluster.count, 0),
+    203,
+  );
+  for (const cluster of zoomedOut) {
+    assert.ok(cluster.coordinates.lat >= 28.3 && cluster.coordinates.lat <= 28.9);
+    assert.ok(cluster.coordinates.lon >= 76.9 && cluster.coordinates.lon <= 77.5);
+  }
+
+  const separated = places[50];
+  const withSeparated = clusterMapPlaces(places, 12, { separatedPlace: separated });
+  const separatedCluster = withSeparated.find(
+    (cluster) => cluster.places.length === 1 && cluster.places[0].id === separated.id,
+  );
+  assert.ok(separatedCluster, "selected place must stay an individual marker");
+  assert.equal(withSeparated.reduce((total, cluster) => total + cluster.count, 0), 203);
+
+  const markerLabel = placeMarkerAccessibleLabel(places[0]);
+  assert.match(markerLabel, /Clinic 1/);
+  assert.match(markerLabel, /Clinic/);
+  assert.match(markerLabel, /km away/);
+  assert.match(clusterMarkerAccessibleLabel(12), /12 healthcare places/);
+});
+
+test("cluster taps always make progress for identical or very close points", () => {
+  const identical = [0, 1, 2].map((index) =>
+    place({
+      id: `node/90${index}`,
+      sourceId: "osm",
+      recordId: `node/90${index}`,
+      name: "MD Bazar BPHC",
+      coordinates: { lat: 23.9821, lon: 87.5901 },
+    }),
+  );
+  assert.equal(clusterTapAction(identical, 12), "all-pins");
+  assert.equal(clusterTapAction(identical, 16), "all-pins");
+  assert.equal(nextClusterZoom(identical, 12), undefined);
+
+  const veryClose = [0, 1, 2].map((index) =>
+    place({
+      id: `node/91${index}`,
+      sourceId: "osm",
+      recordId: `node/91${index}`,
+      name: "MD Bazar BPHC",
+      coordinates: { lat: 23.9821 + index * 0.00005, lon: 87.5901 },
+    }),
+  );
+  assert.equal(clusterTapAction(veryClose, 16), "all-pins");
+
+  const spreadApart = [0, 1, 2].map((index) =>
+    place({
+      id: `node/92${index}`,
+      sourceId: "osm",
+      recordId: `node/92${index}`,
+      name: "MD Bazar BPHC",
+      coordinates: { lat: 23.9821 + index * 0.01, lon: 87.5901 },
+    }),
+  );
+  assert.equal(clusterTapAction(spreadApart, 12), "zoom");
+  assert.ok((nextClusterZoom(spreadApart, 12) ?? 0) > 12);
+});
+
+test("all-pins layout spreads coincident places without losing any", () => {
+  const first = place({
+    id: "node/930",
+    sourceId: "osm",
+    recordId: "node/930",
+    name: "First",
+    coordinates: { lat: 23.9821, lon: 87.5901 },
+  });
+  const second = place({
+    id: "node/931",
+    sourceId: "osm",
+    recordId: "node/931",
+    name: "Second",
+    coordinates: { lat: 23.9821, lon: 87.5901 },
+  });
+  const elsewhere = place({
+    id: "node/932",
+    sourceId: "osm",
+    recordId: "node/932",
+    name: "Elsewhere",
+    coordinates: { lat: 23.99, lon: 87.6 },
+  });
+  const layout = layoutMapPins([first, second, elsewhere]);
+  assert.equal(layout.length, 3);
+  assert.deepEqual(
+    layout.map((entry) => entry.place.id).sort(),
+    ["node/930", "node/931", "node/932"],
+  );
+  assert.notDeepEqual(layout[0].offset, layout[1].offset);
+  assert.deepEqual(layout[2].offset, [0, 0]);
+});
+
+test("address conflicts with coordinates are flagged and nearby districts use polygons", () => {
+  const reference = JSON.parse(
+    readFileSync("public/data/reference/india-districts-2011.json", "utf8"),
+  ) as DistrictReferenceRecord[];
+  assert.equal(
+    addressConflictsWithCoordinates(
+      {
+        address: "B-202 sanjay Namr, ghaziabd, 201002",
+        coordinates: { lat: 28.6095, lon: 77.2117 },
+      },
+      reference,
+      new Map([["201002", "Uttar Pradesh|Ghaziabad"]]),
+    ),
+    true,
+  );
+  assert.equal(
+    addressConflictsWithCoordinates(
+      {
+        address: "B-202 sanjay Namr, ghaziabd, Ghaziabad, 201002",
+        coordinates: { lat: 28.6095, lon: 77.2117 },
+      },
+      reference,
+    ),
+    true,
+  );
+  assert.equal(
+    addressConflictsWithCoordinates(
+      {
+        address: "New Delhi, Delhi",
+        coordinates: { lat: 28.6095, lon: 77.2117 },
+      },
+      reference,
+    ),
+    false,
+  );
+  const delhi = districtForPoint(reference, { lat: 28.6139, lon: 77.209 });
+  assert.ok(delhi);
+  assert.match(delhi.state, /Delhi/);
+  const nearby = districtsIntersectingRadius(reference, { lat: 28.6139, lon: 77.209 }, 30);
+  assert.ok(nearby.some((row) => row.district === "Ghaziabad"));
+  assert.ok(!nearby.some((row) => row.state === "Kerala"));
+});
+
+test("approximate pincode zones intersect the radius and map pincodes to districts", () => {
+  const manifest = JSON.parse(readFileSync("public/data/pincode/index.json", "utf8")) as {
+    license: string;
+    pincodeDistricts: Record<string, string>;
+    layers: Array<{ pincodeCount: number }>;
+  };
+  assert.equal(manifest.license, "GODL-India");
+  assert.equal(manifest.pincodeDistricts["201002"], "Uttar Pradesh|Ghaziabad");
+  assert.ok(manifest.layers.reduce((total, layer) => total + layer.pincodeCount, 0) > 4000);
+  const zone: PincodeZone = {
+    pincode: "110001",
+    count: 3,
+    geometry: {
+      type: "MultiPolygon",
+      coordinates: [
+        [
+          [
+            [77.2, 28.6],
+            [77.22, 28.6],
+            [77.22, 28.62],
+            [77.2, 28.62],
+            [77.2, 28.6],
+          ],
+        ],
+      ],
+    },
+  };
+  assert.equal(zoneIntersectsRadius(zone, { lat: 28.61, lon: 77.21 }, 1), true);
+  assert.equal(zoneIntersectsRadius(zone, { lat: 28.61, lon: 77.23 }, 3), true);
+  assert.equal(zoneIntersectsRadius(zone, { lat: 28.9, lon: 77.9 }, 3), false);
+});
+
+test("approved user-facing source descriptions avoid developer diagnostics", () => {
+  const approved = Object.values(sourceRegistry).filter((source) => source.status === "approved");
+  for (const source of approved) {
+    const copy = `${source.role} ${source.accessNote} ${source.restrictions}`;
+    assert.doesNotMatch(copy, /HTTP \d|CORS|same-origin|bbox|sanitized|Self-hosted/i, source.id);
+  }
+  assert.equal(sourceRegistry.osm.creditText, "© OpenStreetMap contributors");
 });
 
 test("Overpass retries verified mirrors sequentially only for gateway errors", async () => {
@@ -1199,3 +1898,5 @@ test("fast source result is available while another source is artificially delay
   assert.ok(firstResultAt - startedAt < delayMs);
   await delayed;
 });
+
+

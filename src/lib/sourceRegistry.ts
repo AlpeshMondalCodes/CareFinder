@@ -2,6 +2,7 @@ import type { SourceAdapter } from "./adapters/types";
 
 export type SourceId =
   | "osm"
+  | "pmgsy"
   | "nominatim"
   | "wikidata"
   | "osmTiles"
@@ -68,6 +69,13 @@ function dataGovAdapter() {
   };
 }
 
+function pmgsyAdapter() {
+  return async () => {
+    const { fetchPmgsyRural } = await import("./adapters/pmgsyRural");
+    return fetchPmgsyRural;
+  };
+}
+
 export const sourceRegistry = {
   osm: {
     id: "osm",
@@ -84,7 +92,7 @@ export const sourceRegistry = {
     attributionUrl: "https://www.openstreetmap.org/copyright",
     policyUrl: "https://dev.overpass-api.de/overpass-doc/en/preface/commons.html",
     accessNote:
-      "The primary endpoint is browser-readable. VK Maps and Private.coffee were policy/CORS-tested but returned HTTP 504 after 53.1 and 126.4 seconds, respectively, so they are excluded from active failover until successful use is demonstrated.",
+      "Nearby places are loaded live from the public map-data service. If it is unavailable, another supported public service is tried.",
     restrictions:
       "Shared service is best-effort and capacity-limited. Follow public-instance usage guidance; no service-level guarantee.",
     status: "approved",
@@ -102,10 +110,36 @@ export const sourceRegistry = {
       },
     ],
   },
+  pmgsy: {
+    id: "pmgsy",
+    name: "PMGSY Rural Facilities",
+    role: "Rural health centres and hospitals surveyed by PMGSY",
+    license: "GODL-India",
+    evidenceUrl: "https://github.com/pratapvardhan/rural-facilities-pmgsy",
+    rightsEvidenceUrl: "https://www.data.gov.in/terms-of-use",
+    rightsVerifiedAt: "2026-12-23",
+    corsVerifiedAt: "2026-12-23",
+    retrievedAt: "2020-12-21",
+    creditText: "PMGSY Rural Facilities Dataset, Ministry of Rural Development 2020",
+    attribution: "PMGSY Rural Facilities Dataset, Ministry of Rural Development 2020",
+    attributionUrl: "https://github.com/pratapvardhan/rural-facilities-pmgsy",
+    policyUrl: "https://www.data.gov.in/terms-of-use",
+    accessNote:
+      "Included with the app: 54,910 confirmed rural health facilities in 613 district files, from a 2020 PMGSY survey. Only districts near your search are loaded.",
+    restrictions:
+      "A 2020 facility survey, not a live register. It covers 30 states/UTs; Goa, Delhi, Chandigarh, Dadra and Nagar Haveli and Daman and Diu, Lakshadweep and Andaman and Nicobar Islands have no PMGSY file. 1,147 records with unconfirmed locations are listed separately and never shown as nearby results.",
+    status: "approved",
+    priority: 1.3,
+    coverageBbox: null,
+    queryable: true,
+    timeoutMs: 15_000,
+    staleTimeMs: 30 * 60 * 1000,
+    adapter: pmgsyAdapter(),
+  },
   nominatim: {
     id: "nominatim",
     name: "Nominatim",
-    role: "Submitted place-name search only",
+    role: "Place-name search",
     license: "OSM / ODbL",
     evidenceUrl: "https://operations.osmfoundation.org/policies/nominatim/",
     rightsEvidenceUrl: "https://www.openstreetmap.org/copyright",
@@ -116,7 +150,7 @@ export const sourceRegistry = {
     attribution: "© OpenStreetMap contributors",
     attributionUrl: "https://www.openstreetmap.org/copyright",
     policyUrl: "https://operations.osmfoundation.org/policies/nominatim/",
-    accessNote: "Public Nominatim service, called only after form submission; no autocomplete.",
+    accessNote: "Used only when you submit a place-name search; there is no autocomplete.",
     restrictions:
       "Maximum 1 request/second per application; application-wide traffic must remain moderate. A static browser client cannot enforce a shared multi-user rate limit; public deployment needs a compliant traffic plan and switchable service.",
     status: "approved",
@@ -165,7 +199,7 @@ export const sourceRegistry = {
     attribution: "© OpenStreetMap contributors",
     attributionUrl: "https://www.openstreetmap.org/copyright",
     policyUrl: "https://operations.osmfoundation.org/policies/tiles/",
-    accessNote: "Standard OSM tile endpoint; attribution is kept visible on the map.",
+    accessNote: "Standard OpenStreetMap map tiles; attribution is kept visible on the map.",
     restrictions:
       "Donation-funded, capacity-limited, and best-effort. Honor caching; do not bulk-download, prefetch, or use as an unlimited production tile host.",
     status: "approved",
@@ -204,7 +238,7 @@ export const sourceRegistry = {
   opencity: {
     id: "opencity",
     name: "OpenCity",
-    role: "Self-hosted, attributed healthcare facility layers",
+    role: "Attributed OpenCity healthcare facility layers",
     license: "Per-layer terms; see OpenCity NOTICE",
     evidenceUrl: "https://opencity.in/faqs/",
     rightsEvidenceUrl: "https://opencity.in/faqs/",
@@ -215,8 +249,8 @@ export const sourceRegistry = {
     attribution: "sourced from OpenCity.in where relevant",
     attributionUrl: "https://opencity.in/faqs/",
     policyUrl: "https://opencity.in/faqs/",
-    accessNote: "Sanitized, self-hosted layers are loaded only when the search point is inside a layer's bounding box.",
-    restrictions: "Non-commercial permission. Re-confirm with OpenCity before commercial use; layer-specific licences and credits are in public/data/opencity/NOTICE.md.",
+    accessNote: "Included with the app and loaded only when your search is inside a covered city.",
+    restrictions: "Non-commercial permission. Confirm terms with OpenCity before commercial use; layer-specific licences are listed with the data credits.",
     status: "approved",
     priority: 2,
     coverageBbox: null,
@@ -239,7 +273,7 @@ export const sourceRegistry = {
     attribution: "Healthsites.io",
     attributionUrl: "https://healthsites.io/",
     policyUrl: "https://healthsites.io/api/docs/",
-    accessNote: "Documented endpoint requires an API key; no-key request returned HTTP 403.",
+    accessNote: "Requires an API key; not enabled.",
     restrictions:
       "Disabled: a client-side API key would be exposed, and browser-key permission, quota, attribution, and API reuse terms are not documented.",
     status: "disabled",
@@ -253,24 +287,22 @@ export const sourceRegistry = {
   dataGovHospitals: {
     id: "dataGovHospitals",
     name: "data.gov.in National Hospital Directory",
-    role: "Self-hosted sanitized facility directory",
-    license: "Self-hosting permission confirmed",
-    evidenceUrl:
-      "https://www.data.gov.in/resource/national-hospital-directory-geo-code-and-additional-parameters-updated-till-last-month",
-    rightsEvidenceUrl:
-      "https://www.data.gov.in/resource/national-hospital-directory-geo-code-and-additional-parameters-updated-till-last-month",
-    rightsVerifiedAt: "2026-12-06",
+    role: "Built-in directory of hospitals and other facilities",
+    license: "GODL-India",
+    evidenceUrl: "https://www.data.gov.in/terms-of-use",
+    rightsEvidenceUrl: "https://www.data.gov.in/terms-of-use",
+    rightsVerifiedAt: "2026-12-23",
     corsVerifiedAt: "2026-12-06",
-    retrievedAt: "2026-12-06",
+    retrievedAt: "2026-12-23",
     creditText: "Source: data.gov.in National Hospital Directory",
     attribution: "Source: data.gov.in National Hospital Directory",
     attributionUrl:
       "https://www.data.gov.in/resource/national-hospital-directory-geo-code-and-additional-parameters-updated-till-last-month",
     policyUrl: "https://www.data.gov.in/terms-of-use",
     accessNote:
-      "Sanitized state files are self-hosted and loaded only when their padded bounding box contains the search point.",
+      "Included with the app and loaded only for states with verified coordinates near your search. Rows without a confirmed location are kept out of nearby results.",
     restrictions:
-      "Contact details and other non-facility fields are excluded from the published dataset.",
+      "Covers 35 states/UTs (no Delhi or Ladakh rows) and reflects a 2011-era directory. Locations are checked against Census 2011 districts; rows without a confirmed point are marked location unconfirmed and cannot appear in nearby results. Contact emails, websites, named contacts and nodal-person numbers are excluded.",
     status: "approved",
     priority: 4,
     coverageBbox: null,

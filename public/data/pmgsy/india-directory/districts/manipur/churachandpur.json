@@ -1,0 +1,786 @@
+{
+  "state": "Manipur",
+  "district": "Churachandpur",
+  "records": [
+    {
+      "id": "pmgsy/44021515184780ed",
+      "name": "Ayush hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.34579123,
+        "lon": 93.71511488
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Mualvaphei",
+      "address": "mualvaiphei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/467b79c28f179532",
+      "name": "Bungpilon PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.09020063,
+        "lon": 93.18757467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Thanlon T.D.Block",
+      "habitation": "Bungpilon",
+      "address": "Bungpilon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41f482f952238d55",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.08670591,
+        "lon": 93.48195375
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Suangdoh",
+      "address": "Suangdoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3a87b0bb48726c6",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.14883946,
+        "lon": 93.59486751
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Singhat",
+      "address": "singhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2cdc512cd25c230",
+      "name": "Community Health Centre Parbung",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.257363333333,
+        "lon": 93.10703
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Parbung T.D.Block",
+      "habitation": "Parbung",
+      "address": "Parbung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a39cd24a9edab3e0",
+      "name": "Health And Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.3302854,
+        "lon": 93.65354994
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Mission Compound Ccp",
+      "address": "Mission Compound",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf43ec5e653bdc95",
+      "name": "Leimatak Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.591946666667,
+        "lon": 93.66684
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "SILEN",
+      "address": "Silen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b068be99124b447",
+      "name": "Mualnuam Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.192184881051,
+        "lon": 93.385046461821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Thanlon T.D.Block",
+      "habitation": "Mualnuam",
+      "address": "Mualnuam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac8faca0461e6cf0",
+      "name": "NHM",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.08660053,
+        "lon": 93.48195746
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Suangdoh",
+      "address": "Suangdoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12da41997512b4f7",
+      "name": "Nungsai Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.445782,
+        "lon": 93.43901947
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "NUNGSAI",
+      "address": "Nungsai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e8615d33e3a47fa",
+      "name": "Nursing College",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.34723325,
+        "lon": 93.71746917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Mualvaphei",
+      "address": "Muaovaiphei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c86c5c61932cde6",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.2089127,
+        "lon": 93.64980877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Zezaw",
+      "address": "Zezaw",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb69df15799069d3",
+      "name": "P H S C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.18523794,
+        "lon": 93.45773738
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Sialbu",
+      "address": "Sialbu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d04d683cbcaa3c8d",
+      "name": "P H S C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.07111493,
+        "lon": 93.45563982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Lungthul E",
+      "address": "Lungthul E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5acfb81d0847b4a3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.20994871,
+        "lon": 93.23908761
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Thanlon T.D.Block",
+      "habitation": "Bukpi",
+      "address": "Bukpi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03f66f5da932aff4",
+      "name": "PHSC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.50117733,
+        "lon": 93.72611891
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "NALON",
+      "address": "bunglon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccde5b8c2abd582b",
+      "name": "PHSC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.30613225,
+        "lon": 93.82230575
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Tuining",
+      "address": "Tuining",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82271ac768fdaee5",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.08741871,
+        "lon": 93.29880625
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Thanlon T.D.Block",
+      "habitation": "Sinzawl",
+      "address": "Sinzawl",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ef605bbe6ea6c77",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.51598661443,
+        "lon": 93.727807185028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Samulamlan T.D.Block",
+      "habitation": "Khoirentak Khoman",
+      "address": "Khoirentak khoman",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69ec85d7255e979c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.32331366,
+        "lon": 93.72890822
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Saikot",
+      "address": "Saikot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/032f616e791bbbf8",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.36551,
+        "lon": 93.07289
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Parbung T.D.Block",
+      "habitation": "Patpuihmun",
+      "address": "Patpuihmun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3bde4dcec35c5741",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.26232711,
+        "lon": 93.28340493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Thanlon T.D.Block",
+      "habitation": "Thanlon",
+      "address": "Thanlon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ddcc6fa6bc44bda0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48207601,
+        "lon": 93.52423267
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "HENGLEP",
+      "address": "Henglep",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f977b33da6135e9c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.564,
+        "lon": 93.078686666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Parbung T.D.Block",
+      "habitation": "Ankhasuo",
+      "address": "Ankhasuo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eea66dff756856b7",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.23753763,
+        "lon": 93.85780123
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "New Khuakual",
+      "address": "New Khuakual",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca36947ef3873381",
+      "name": "Primary Health Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.493636465631,
+        "lon": 93.534851744771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "CHOTHE MUNPI",
+      "address": "Chothe Munpi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0598cd053257314b",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.33331758,
+        "lon": 93.64508655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Mata Lambulane",
+      "address": "Matalambulane",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12b3dcbc6259ac9a",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.33154636,
+        "lon": 93.70501089
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "New Lamka",
+      "address": "New Lamk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49943e9b456628ec",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.05885111,
+        "lon": 93.61835937
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Hiangtam K",
+      "address": "Hiangtam K",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59833a0ff68de771",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.34269795,
+        "lon": 93.58694641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "Tulaphai",
+      "address": "Tuilaphai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/764c3eccfb8dec76",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.32872995,
+        "lon": 93.53182235
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "Thingkew",
+      "address": "Thingkeu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e6e6cb15be5ff96",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.39608163,
+        "lon": 93.43542163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "SANTING L",
+      "address": "Santing L",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad2c607550a7eb81",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.583565,
+        "lon": 93.6662
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "L KHENGJANG",
+      "address": "L Khengjang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9afea5445b009fc",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.16075302,
+        "lon": 93.61512521
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Sumchinvum",
+      "address": "Sumchinvum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3704e4caa011955",
+      "name": "Primary Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.02703909,
+        "lon": 93.46083189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Tuikui Muallum",
+      "address": "Tuikuimuallum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4dd350cb18008b66",
+      "name": "Primary Health Subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43968696,
+        "lon": 93.49591365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Henglep T.D.Block",
+      "habitation": "KOLHEN",
+      "address": "Kolhen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd7baba1d4e08a5b",
+      "name": "PT Sports Complex",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.32937453,
+        "lon": 93.70535917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "New Lamka",
+      "address": "New Lamka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48b1e53bcbea0c76",
+      "name": "Public Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.05454678,
+        "lon": 93.50412968
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Singhat T.D.Block",
+      "habitation": "Lungchin",
+      "address": "Lungchin",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2f13b244cdd9735",
+      "name": "Public Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.29442361,
+        "lon": 93.69300636
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Churachandpur",
+      "block": "Churachandpur T.D.Block",
+      "habitation": "Saipum",
+      "address": "Saipum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

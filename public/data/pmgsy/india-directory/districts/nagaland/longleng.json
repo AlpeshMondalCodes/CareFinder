@@ -1,0 +1,126 @@
+{
+  "state": "Nagaland",
+  "district": "Longleng",
+  "records": [
+    {
+      "id": "pmgsy/0f91a57242f9cdb2",
+      "name": "District Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.492779422551,
+        "lon": 94.804504970088
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Longleng",
+      "block": "Longleng",
+      "habitation": "Longleng Hq",
+      "address": "Longleng hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/528ad65d0028d70a",
+      "name": "PHC Sakshi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.414235709235,
+        "lon": 94.880484659224
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Longleng",
+      "block": "Longleng",
+      "habitation": "Sakshi Hq",
+      "address": "Sakshi Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da3e1b444a1bde21",
+      "name": "PHC Yongnyah",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.59202735871,
+        "lon": 94.805372664704
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Longleng",
+      "block": "Tamlu",
+      "habitation": "Yongnyah Hq",
+      "address": "Yongnyah hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01a53d134aefbef8",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.76947165,
+        "lon": 94.74223103
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Longleng",
+      "block": "Tamlu",
+      "habitation": "Bura Namsang",
+      "address": "Bura Namsang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/241e3afeb0d60518",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.66777638,
+        "lon": 94.73166468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Longleng",
+      "block": "Tamlu",
+      "habitation": "Tamlu Hq",
+      "address": "Tamlu Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/857ed5bfbd85c8f6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.52748322,
+        "lon": 94.72626094
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Longleng",
+      "block": "Longleng",
+      "habitation": "Yachem",
+      "address": "Yachem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "state": "Assam",
+  "district": "Kokrajhar",
+  "records": [
+    {
+      "id": "pmgsy/77b40a5a2a1944d9",
+      "name": "ANGTHIHARA STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.445221666666,
+        "lon": 90.111376666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Angthihara",
+      "address": "ANGTHIHARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/736bb7721b15e040",
+      "name": "Ballimari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.466275,
+        "lon": 89.955188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kachugaon",
+      "habitation": "Ballimri",
+      "address": "Ballimari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa36bda248a6af74",
+      "name": "BHALUKMARI MINI PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.491778333333,
+        "lon": 90.191628333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Bhalukhmari",
+      "address": "BHALUKMARI FV",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d45001f16fa9e8c",
+      "name": "BHUMKA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.381328333333,
+        "lon": 90.020491666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Gossaigaon",
+      "habitation": "Bhumka",
+      "address": "BHUMKA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/972aec3f23982b59",
+      "name": "BLOCK PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.437501666667,
+        "lon": 89.983938333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Gossaigaon",
+      "habitation": "Gossaigaon",
+      "address": "GOSSAIGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56a245b1b094c618",
+      "name": "Bonorgaon STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.466155,
+        "lon": 90.220183333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Bonorgaon",
+      "address": "Bonorgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67e7a0a26d53c82c",
+      "name": "CITHILA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.41247,
+        "lon": 90.132485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "chithilagram",
+      "address": "CITHILA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cdb652b9826cbda",
+      "name": "DALOABARI BEDDED HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.41400707,
+        "lon": 90.21514192
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Dalowabari Bagicha",
+      "address": "DALOABARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eba281d04386a239",
+      "name": "Dhauliguri SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.44052043,
+        "lon": 90.22405321
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Dhauliguri",
+      "address": "Dhauliguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/905e074572331531",
+      "name": "DISPENSARY CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.3654568,
+        "lon": 90.37431253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Nayekgaon Pt II",
+      "address": "NAYEKGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f56d71b3baeee37",
+      "name": "DOTMA BPHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.46661,
+        "lon": 90.151593333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Dotma Pt II",
+      "address": "Dotma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0071f21f2009aa6",
+      "name": "DUMURIGURI STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.482173333333,
+        "lon": 90.109575
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Dumuriguri",
+      "address": "DUMURIGURI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39058c61b30562dc",
+      "name": "Fakiragram Railway Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.36465663,
+        "lon": 90.18389303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Fakiragram",
+      "address": "Fakiragram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3053b78fc24a5b06",
+      "name": "FAKIRAGRAM SUBSIDIARY HEALTH CENTRE 6 BEDDED",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.36962694,
+        "lon": 90.17601099
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Fakiragram",
+      "address": "FAKIRAGRAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bdbe71c96d21534",
+      "name": "GHORAMARA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.46438802,
+        "lon": 90.18829422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Ghoramara",
+      "address": "GHORAMARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0241d79466891115",
+      "name": "Gurufella SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.514144977554,
+        "lon": 90.035460311919
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kachugaon",
+      "habitation": "Gurufella FV",
+      "address": "Gurufella",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67a9ae18e342a449",
+      "name": "jaraguri SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.476658333333,
+        "lon": 89.87776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kachugaon",
+      "habitation": "Jaraguri Block",
+      "address": "Jaraguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4cefe48d2a0796a",
+      "name": "JHARBARI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.62277385,
+        "lon": 90.24463568
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Jharbari",
+      "address": "JHARBARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc1a1c9c68812439",
+      "name": "Joymaguri SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.465455,
+        "lon": 90.034738333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kachugaon",
+      "habitation": "Joymagaon F.V.",
+      "address": "Joymaguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e30aacf11222dc3",
+      "name": "KALIPUKURI PHC HOSPITAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.47797015,
+        "lon": 90.36780626
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Harigaon",
+      "address": "KALIPUKURI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f590ab7f15840d2",
+      "name": "LAKHANABARI STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.56813002,
+        "lon": 90.18838499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Lakhnabari",
+      "address": "LAKHANABARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be8e4a3b87aa6a45",
+      "name": "MODEL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.54881449,
+        "lon": 90.33879209
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Karigaon",
+      "address": "KARIGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f5506e56b8c901e",
+      "name": "Patakata SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.524448963736,
+        "lon": 90.090172306875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kachugaon",
+      "habitation": "Patakata",
+      "address": "Patakata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4202bbb42d874198",
+      "name": "PHC HOSPITAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.36686425,
+        "lon": 90.30755017
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Harinaguri II",
+      "address": "HARINAGURI 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c0a507f8e69d496",
+      "name": "PRATAPHKATA STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.385158333333,
+        "lon": 90.129595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Prataphkata Pt I",
+      "address": "PRATAPKHATA 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aad2dc161e6e8c0e",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.52751812,
+        "lon": 90.18388372
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Aflagaon",
+      "address": "AFLAGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b55a0341b21a5b48",
+      "name": "RNB CIVIL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.446938333333,
+        "lon": 89.981911666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Gossaigaon",
+      "habitation": "Habrubil",
+      "address": "HABRUBIL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3dc25c866c42974",
+      "name": "RUPNATH BRAHMA CIVIL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.40210363,
+        "lon": 90.27440261
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Habrubari",
+      "address": "BAGANSALI KOKRAJHAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3232480282a11424",
+      "name": "Salakati Civil Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.44061729,
+        "lon": 90.34811783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Salakati CT",
+      "address": "Salakti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e6dbfb7a3ae4ebd",
+      "name": "Saraibil PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.591690573841,
+        "lon": 89.97009630315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kachugaon",
+      "habitation": "Boshgaon Saraibil",
+      "address": "Bosgaon Saraibil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/360416bd1161f123",
+      "name": "Serfanguri Model Hospital 30 Bedded",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.55700703,
+        "lon": 90.15050696
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Sherfanguri",
+      "address": "Serfanguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47c795353614f47a",
+      "name": "Shaktiashram Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.4102161,
+        "lon": 90.17119572
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Dotoma",
+      "habitation": "Mukhigaon",
+      "address": "Shaktiashram MUKHIGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33c27c2baadca82e",
+      "name": "STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.48552101,
+        "lon": 90.25987475
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Simbargaon",
+      "address": "SIMBARGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c282c6b34e273d4",
+      "name": "STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.54718605,
+        "lon": 90.23389566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Dakhin Patgaon",
+      "address": "PATGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/821d643cf9becd73",
+      "name": "SUKANJHARA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.39379363,
+        "lon": 90.2018984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Kokrajhar",
+      "habitation": "Sukanjhora",
+      "address": "SUKANJHARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec6a93cb5603eb9f",
+      "name": "TULSHIBIL PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.39071,
+        "lon": 90.076426666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Kokrajhar",
+      "block": "Gossaigaon",
+      "habitation": "Tulsibil",
+      "address": "TULSHIBIL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

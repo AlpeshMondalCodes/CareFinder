@@ -1,0 +1,1986 @@
+{
+  "state": "Maharashtra",
+  "district": "Bhandara",
+  "records": [
+    {
+      "id": "pmgsy/0becb27769b93dcb",
+      "name": "Arogya Kendra subdivision amgaon",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.74253516,
+        "lon": 79.55826933
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Amgaon",
+      "address": "amgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94f43c29171d75c8",
+      "name": "ayurvedic dava khana bhojpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.75385447,
+        "lon": 79.68689118
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Bhojapur",
+      "address": "bhojapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0338c90d3658208",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.48003524635,
+        "lon": 79.871629150584
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Chulhad",
+      "address": "chulhad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dd2ce3dd8634f9f",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.070908643305,
+        "lon": 79.823586344719
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Lakhani",
+      "address": "Lakhani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fef5d188d5cb5e2",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.109336666667,
+        "lon": 79.54448
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Sawari J.N",
+      "address": "Sawari J N",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e071c85bd996e819",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.912301577628,
+        "lon": 79.856254057959
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Palandur",
+      "address": "Palandur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a2502e0bb7da0c7",
+      "name": "Bedded Hospital Mohadi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.303833643905,
+        "lon": 79.676472796127
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Mohadi",
+      "address": "At Mohadi Tah Mohadi Dist Bhandara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df731901298c8fb3",
+      "name": "Community heakth center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.911175049841,
+        "lon": 79.894264899194
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Kharashi",
+      "address": "Kharasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29d98412b8f2910f",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.950927441008,
+        "lon": 79.855283433571
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Jeonala",
+      "address": "Jeonala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0fa81cd0f7da740",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.900817993097,
+        "lon": 79.842855585739
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Marhegaon",
+      "address": "Marhegaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6422d397f2ff1bc",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.997903440148,
+        "lon": 79.849461950362
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Kaneri",
+      "address": "Kaneri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3bf71d69aea49500",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.25517623499,
+        "lon": 79.728118982166
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Betala",
+      "address": "Betala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71521eae912dd783",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.947331981733,
+        "lon": 79.933373434469
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Mendha Bhugaon",
+      "address": "Mendha Bhugaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a50ec2fc3c63642a",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.227866988629,
+        "lon": 79.767214860767
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Dhiwarwada",
+      "address": "Dhiwarwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/deb5438098597048",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.267407611012,
+        "lon": 79.657310508192
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Mohgaon Devi",
+      "address": "mohgaon devi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4db9cfc8898331a",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.980778750964,
+        "lon": 79.890374774113
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Dighori",
+      "address": "Dighori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17b0f89108ea88a9",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.999072170816,
+        "lon": 79.937737556174
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Miregaon",
+      "address": "Miregaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17bfcf285b775c2d",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.968768950552,
+        "lon": 79.859216809273
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Guradha",
+      "address": "Gurdha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54688ed9e0ac7355",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.095043746755,
+        "lon": 79.817547351122
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Somalwada",
+      "address": "Somalwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6787c9d4372d621d",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.950529468246,
+        "lon": 79.834672920406
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Macharna",
+      "address": "Macharna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78f16f324332f754",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.938133639283,
+        "lon": 79.911008672789
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Kolari",
+      "address": "Kolari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/887bddbc21945396",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.044713645242,
+        "lon": 79.80549425818
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Garada",
+      "address": "Garada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c369d382b20e6b9",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.056631579995,
+        "lon": 79.797382252291
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Kesalwada Wagh",
+      "address": "Kesalwada wagh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e18953b67b06e46",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.928199742921,
+        "lon": 79.790795920417
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Kitadi",
+      "address": "Kitadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfcc9eeb0402d505",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.242686486803,
+        "lon": 79.800059515983
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Palora",
+      "address": "palora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/756cf1185c914dbb",
+      "name": "community health centet",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.27757728,
+        "lon": 79.76252483
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Mundhari Bj",
+      "address": "mundhari bj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8a8c686dd4b95b3",
+      "name": "government ayurvedic dawa khana",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.69237567,
+        "lon": 79.66786434
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Kanhalgaon",
+      "address": "kanhalgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/652d64b8ac122615",
+      "name": "government dawakhana",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.83808454,
+        "lon": 79.56761787
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Khapri Rehpade",
+      "address": "khapri parsodi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/117c7e27965c4580",
+      "name": "government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.7099268,
+        "lon": 79.57792878
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Bhuyar",
+      "address": "bhuyar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f143b06b8070fc31",
+      "name": "government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.70494012,
+        "lon": 79.73136056
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Sawarla",
+      "address": "sawarla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40a8ec50f9149630",
+      "name": "Hospital Mandvi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.22493304,
+        "lon": 79.71637514
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Mandwi",
+      "address": "Mandvi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db3885bdc7781dc9",
+      "name": "matruchaya child hospital sendurwafa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.08503777,
+        "lon": 80.01113702
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Sendurwafa",
+      "address": "sendurwafa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f142d6efef96866",
+      "name": "parvati nurshing home and bedded hospital sendurwafa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.08592275,
+        "lon": 80.00784738
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Sendurwafa",
+      "address": "sendurwafa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/28451c09de57d725",
+      "name": "PHc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.30613225,
+        "lon": 79.59598041
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Hardoli",
+      "address": "hardoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a6010b661651eb0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.80722047012,
+        "lon": 79.805761357668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhandur",
+      "habitation": "Sarandi Bk",
+      "address": "Sarandibk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/285e56c7746445b1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.28793862,
+        "lon": 79.61911908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Mandesar",
+      "address": "mandesar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b241dc320abef59",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.059314082376,
+        "lon": 79.877763530239
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Pimpalgaon",
+      "address": "Pimpalgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35eacd96c97c9e8f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.161353333333,
+        "lon": 79.621755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Bela",
+      "address": "Bela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7477b0334a5a787b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.387516666667,
+        "lon": 79.609623333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Dhop",
+      "address": "Dhop",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fc7235ca9d18262",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.22132766,
+        "lon": 79.60232231
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Satona",
+      "address": "satona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85323ec84e2bf426",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.73436694037,
+        "lon": 79.840618703671
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhandur",
+      "habitation": "Kudegaon",
+      "address": "kudegaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c28c93e01b17a7e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.343226666667,
+        "lon": 79.658216666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Dongargaon",
+      "address": "Dongargaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc353d4df0cd7f7b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.399615,
+        "lon": 79.670018333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Ussarra",
+      "address": "ussarra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5ee5514d3cb4f25",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.852046292051,
+        "lon": 79.858317872429
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhandur",
+      "habitation": "Barwah",
+      "address": "barwah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cdbe4b0cee168a28",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.24400915,
+        "lon": 79.60174554
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Neri",
+      "address": "neri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0ba4ab45d2b73cd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.034280606545,
+        "lon": 79.826454380527
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Channa",
+      "address": "Channa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbf876e9197b6ab2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.038523651659,
+        "lon": 79.848142219707
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Pohara",
+      "address": "Pohara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f04c8ab094891f4b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.970405600965,
+        "lon": 79.900768753141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhani",
+      "habitation": "Murmadi Tupkar",
+      "address": "Murmadi Tupkar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7fbd4c8338fb069",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.33144688,
+        "lon": 79.61308259
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Wadegaon Kanhalgaon",
+      "address": "wadegaon kanhalgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/feaa805dd7022465",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.3175866,
+        "lon": 79.63169844
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Kanhalgaon Sirsoli",
+      "address": "kanhalgaon Sirsoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54a77f4e7d82776d",
+      "name": "PHC Dighori",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.084688582276,
+        "lon": 80.007373736984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhandur",
+      "habitation": "Dighori Mothi",
+      "address": "Dighori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6607f112c2a6e647",
+      "name": "phc ekodi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.15395253,
+        "lon": 79.93263104
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Ekodi",
+      "address": "ekodi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4c067d97ecb402b",
+      "name": "phc Khamba",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.1709584,
+        "lon": 80.03996529
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Khamba",
+      "address": "Khamba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b204547397c37023",
+      "name": "phc kinhi mokhe",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.1354215,
+        "lon": 80.05462229
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Kinhi Mokhe",
+      "address": "kihni mokhe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1519496b6cacd28d",
+      "name": "PHC Koka",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.20215375,
+        "lon": 79.79088976
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Koka",
+      "address": "Koka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30202cae740e16d3",
+      "name": "phc subcentre bampewada",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.17178738,
+        "lon": 79.92897507
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Bampewada",
+      "address": "bampewada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07dc84a9524b39da",
+      "name": "Phc subcentre bodra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.11293117,
+        "lon": 79.96944069
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Bodra",
+      "address": "bodra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c6bf20b0a5c6bcf",
+      "name": "phc subcentre chandori",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.18481078,
+        "lon": 79.89313345
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Chandori",
+      "address": "chandori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f945c957e601f506",
+      "name": "phc subcentre kumbhali",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.04733917,
+        "lon": 79.98299528
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Kumbhali",
+      "address": "kumbhali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd43c02d98a4af47",
+      "name": "phc subcentre mahalgaon",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.019253333333,
+        "lon": 80.042081666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Mahalgaon",
+      "address": "mahalgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9c6fa6ef7e6846e",
+      "name": "phc subcentre Vihirgaon",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.947601795197,
+        "lon": 79.94763314724
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Vihirgaon",
+      "address": "Vihirgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e1d2f0db81fdf21",
+      "name": "phc subcentre wadad",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.034526666667,
+        "lon": 80.002273333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Wadad",
+      "address": "wadad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23fb7e12cbb009e8",
+      "name": "phc subcetre sawarbandh",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.04077351,
+        "lon": 79.9832557
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Sawarbandh",
+      "address": "sawarbandh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90a29724f72782ab",
+      "name": "phc wirshi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.10992473,
+        "lon": 80.05030913
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Wirshi",
+      "address": "wirshi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7b62d9b34f775b4",
+      "name": "Priamary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.154241666667,
+        "lon": 79.562051666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Shahapur",
+      "address": "Shahapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/950329eb598a2aaf",
+      "name": "Primary Health Centar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.104998333333,
+        "lon": 79.534576666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Kondhi",
+      "address": "kondhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bafb578744e20d7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.501078349538,
+        "lon": 79.84622888267
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Mohadi Khapa",
+      "address": "mohadi khapa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f3a2ba45a8915a1",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.418272857554,
+        "lon": 79.760551583022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Yerli",
+      "address": "yerli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/391be32e4a76276f",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.020371666667,
+        "lon": 79.682068333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Pahela",
+      "address": "Pahela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02cbf2435daf95f5",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.139676666667,
+        "lon": 79.54042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Parsodi",
+      "address": "Parsodi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48cc07656f324d63",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.34069718,
+        "lon": 79.74304863
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Dewhadi",
+      "address": "Dewhadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e3fce1933b325cf",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.231983333333,
+        "lon": 79.699786666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Kothurna",
+      "address": "Kothurna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f641597380cdee9",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.48649754,
+        "lon": 79.57797329
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Lendezari",
+      "address": "Lendezari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c5210289b4805d3",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.201271666667,
+        "lon": 79.59143
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Mohadura",
+      "address": "Mohadura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a194b479ea1bd19e",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.272534276358,
+        "lon": 79.805537173524
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Karadi",
+      "address": "Karadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7b0c6d0edab56ab",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.218288333333,
+        "lon": 79.652326666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Sirasi",
+      "address": "Sirasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc177b76ff94787a",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.52416001,
+        "lon": 79.72708623
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Gobarwahi",
+      "address": "Goberwahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dacd65ec2d386a76",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.151506666667,
+        "lon": 79.64355
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Bhandara.",
+      "habitation": "Ganeshpur",
+      "address": "Ganeshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffb7987bbda3dd0b",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.57361596,
+        "lon": 79.74468967
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Nakadongri",
+      "address": "Nakadongri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/080f7c43945589f9",
+      "name": "Primary Health center Adyal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.94917909,
+        "lon": 79.6960295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Adyal",
+      "address": "Adyal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e85b70190ad5b1e",
+      "name": "primary health center asgaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.80770417,
+        "lon": 79.72550285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "Asgaon",
+      "address": "asgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b80178f0fa0691a",
+      "name": "primary health center kondha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.86956121,
+        "lon": 79.69941118
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Pauni",
+      "habitation": "kondha",
+      "address": "kondha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0decf30398380e24",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.398,
+        "lon": 79.50648
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Hiwara",
+      "address": "Hiwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11ac0c76f1a5dc48",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.351141666666,
+        "lon": 79.554913333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Dhusala",
+      "address": "Dhusala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69b6b05e37cfb81c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.38805,
+        "lon": 79.546518333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Kandri",
+      "address": "kandri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73d2192737d674ce",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.52859873604,
+        "lon": 79.746931325644
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Sitasawangi",
+      "address": "sitasawangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/853be1654fa65a1e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.480519301258,
+        "lon": 79.87209786661
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Chulhad",
+      "address": "chulhad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5a1a7d0d1999f61",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.336600095965,
+        "lon": 79.781555961818
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Madgi",
+      "address": "madgi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c847b9850b6ddba4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.23970765,
+        "lon": 79.64684872
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Mohadi",
+      "habitation": "Warathi",
+      "address": "warthi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25e72e98906ca505",
+      "name": "primary healthcare",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.447697738186,
+        "lon": 79.861564999446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Wahani",
+      "address": "wahani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f7e83909e475dca",
+      "name": "primary healthcare",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.357816327363,
+        "lon": 79.785038726404
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Bamhani",
+      "address": "bamhani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dca271f452ff9d1c",
+      "name": "primary healthcare",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.430679415353,
+        "lon": 79.853060301393
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Tumsar",
+      "habitation": "Paraswada Silegaon",
+      "address": "paraswada silegaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf9030ea2cf00714",
+      "name": "Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.760632627984,
+        "lon": 79.88295388632
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Lakhandur",
+      "habitation": "Lakhandur",
+      "address": "Lakhandur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43e964a04fd6fd02",
+      "name": "sub center phc kinhi mokhe",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.1355249,
+        "lon": 80.05464608
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Kinhi Mokhe",
+      "address": "kinhi mokhe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5039b657fcbceec",
+      "name": "sub center phc mundipar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.0624683,
+        "lon": 79.90485301
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Mundipar",
+      "address": "mundipar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a34a0df22fb176b",
+      "name": "sub center phc sendurwafa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.08812318,
+        "lon": 80.01913784
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Sendurwafa",
+      "address": "sendurwafa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bed7d8837e986524",
+      "name": "subcentre phc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.16418247,
+        "lon": 79.96742787
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Ghanod",
+      "address": "ghanod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6cacbb810ee33e3",
+      "name": "subcentre phc parsodi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.05600587,
+        "lon": 80.06594558
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Parsodi",
+      "address": "parsodi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7aff6870e1885ab",
+      "name": "upjilha rugnalay sakoli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.0861392,
+        "lon": 79.98842639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Maharashtra",
+      "reportedDistrict": "Bhandara",
+      "block": "Sakoli",
+      "habitation": "Sakoli",
+      "address": "sakoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

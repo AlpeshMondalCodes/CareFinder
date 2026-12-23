@@ -1,0 +1,946 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "East Nimar",
+  "records": [
+    {
+      "id": "pmgsy/30a72786979f40cf",
+      "name": "Ayurved hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.70813867,
+        "lon": 76.69494476
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Dawli Kala",
+      "address": "Dawli kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/404cde0169b8d169",
+      "name": "Ayurvedik hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.333972544481,
+        "lon": 76.593393754443
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Baldi",
+      "habitation": "Pamakhedi",
+      "address": "Pamakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76a9df4c9f94a895",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.638764436356,
+        "lon": 76.144041242077
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Pandhana",
+      "habitation": "Deewal",
+      "address": "deewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/003614ed403b8d28",
+      "name": "community hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.83639978,
+        "lon": 76.21690873
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Chhegon Makhan",
+      "habitation": "Chhaigaon Makhan",
+      "address": "chhigaon makhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/239a70a3b78400d2",
+      "name": "Health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.684535704553,
+        "lon": 76.974556250497
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Gulai",
+      "address": "gulai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c58064f5ea99334",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.072781226597,
+        "lon": 76.256640041247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khandwa",
+      "habitation": "Kalmukhi",
+      "address": "kalmukhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2279e6f2fa133ca2",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.15109063,
+        "lon": 76.28560087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Mohana",
+      "address": "mohana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02212648caf3b708",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.031127450755,
+        "lon": 76.80059257147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Harsud",
+      "habitation": "Bothya Khurd",
+      "address": "Bothiya khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/27d0573bbb22cf5b",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.098498781426,
+        "lon": 76.567814820491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Baldi",
+      "habitation": "Bhagwanpura",
+      "address": "Bhagwanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/576129f0bcb377e8",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.222837801513,
+        "lon": 76.811489318491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Baldi",
+      "habitation": "Semrud Ryt",
+      "address": "Semrud ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a0173132c15736a",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.052351200029,
+        "lon": 76.812262357161
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Harsud",
+      "habitation": "Palani Mal",
+      "address": "Palani mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80041e81b7161dd8",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.937309621734,
+        "lon": 76.56837854447
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Harsud",
+      "habitation": "Undel Ryt",
+      "address": "Undel ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ea7a03d12381914",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.885738051496,
+        "lon": 76.928175827488
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Rosani",
+      "address": "Rosani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c1b35e88c57be1c",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.204969236251,
+        "lon": 76.781597445125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Baldi",
+      "habitation": "Billod",
+      "address": "Billod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1638f05b4f3fe9f",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.179363440653,
+        "lon": 76.813957265324
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Baldi",
+      "habitation": "Gambhir Circular",
+      "address": "Gambhir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/caa855c347d82a9b",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.186740044882,
+        "lon": 76.781129691192
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Baldi",
+      "habitation": "Killod Mal",
+      "address": "Killood",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d047aefb30ef21dc",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.795491273515,
+        "lon": 76.756916195154
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Sawli Kheda",
+      "address": "Sawalikheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d99f6db4d7a54cb2",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.800168207847,
+        "lon": 76.73847139813
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Khalwa PA",
+      "address": "khalwa PA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36f5431515112a58",
+      "name": "Hospital swassth",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.333931041225,
+        "lon": 76.593408230255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Baldi",
+      "habitation": "Pamakhedi",
+      "address": "Pamakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01fe05173af2a90d",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.08304325,
+        "lon": 76.11193009
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Chhegon Makhan",
+      "habitation": "Dhangaon",
+      "address": "dhangaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6048dfa436495609",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.98252088,
+        "lon": 76.2059812
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Chhegon Makhan",
+      "habitation": "Chichgohan",
+      "address": "chichgohan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6553a186f9822185",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.98463902,
+        "lon": 76.29824217
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Chhegon Makhan",
+      "habitation": "Salai Ryt",
+      "address": "Sakai ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a45389d714c52cfb",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.85168125,
+        "lon": 76.166204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Chhegon Makhan",
+      "habitation": "Barud",
+      "address": "barud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f50c6700c10deb59",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.0027561,
+        "lon": 76.20487743
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Chhegon Makhan",
+      "habitation": "Attar",
+      "address": "attar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1077c7d334252a71",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.76818923559,
+        "lon": 76.783969458192
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Kumbhar Kheda",
+      "address": "kumbharkheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53dcd74966a48d96",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.766428365372,
+        "lon": 76.752206739038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Kotha Ryt",
+      "address": "both ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/838753fa20eba264",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.78081116639,
+        "lon": 76.793837053701
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Dhakochi",
+      "address": "Dhakochi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86cfdfd7affc4891",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.778691885992,
+        "lon": 76.8227029033
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Chunakhal",
+      "address": "chunakhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5dc700bbceac5c3",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.795717040077,
+        "lon": 76.756831873208
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Saliya Kheda",
+      "address": "Saliyakheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e31c2f30d3cc6bc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.7683712,
+        "lon": 76.6154574
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Khar Kala",
+      "address": "Khar kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5efee788e8f14e80",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.924281730317,
+        "lon": 76.723552700132
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Jamniya Ashapur",
+      "address": "jamniya Ashapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63e335d6b2f38254",
+      "name": "primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.77823850885,
+        "lon": 76.56866309233
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Pandhana",
+      "habitation": "Bhagwanpura Bhamgarh",
+      "address": "bhagwanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/213fdc3cf5e79f0c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.635021455585,
+        "lon": 76.579453786835
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Pandhana",
+      "habitation": "Golkheda Ryt",
+      "address": "gudikheda ryt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f55c8402b0006fb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.74324393738,
+        "lon": 76.518678450956
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Pandhana",
+      "habitation": "Jalkuwa Bhamgarh",
+      "address": "jalkuwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79bf1aecea396b9c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.739476481452,
+        "lon": 76.288490016013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Chhegon Makhan",
+      "habitation": "Saiyadpur",
+      "address": "saiyadpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a358c1680786bc00",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.928918138146,
+        "lon": 76.442565657198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khandwa",
+      "habitation": "Jawar",
+      "address": "jawar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbd347a18b6d701a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.620885878801,
+        "lon": 76.324017802253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Pandhana",
+      "habitation": "Bargaon Bujurg",
+      "address": "borgaon bujurg",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f228525e52f651ca",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.628782679326,
+        "lon": 76.260109646245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Pandhana",
+      "habitation": "Arud",
+      "address": "arud",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07c30049e4ce96d5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.2752243,
+        "lon": 76.46486047
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Narmada Nagar FV",
+      "address": "narmada nagar fv",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8500a0f6aa222eb9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.14694232,
+        "lon": 76.23137212
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Gaul Sailani",
+      "address": "Gaul sailani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90c9f98beea6b511",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.14761039,
+        "lon": 76.13772302
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Sulgaon",
+      "address": "sulgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9795649ba7d77df2",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.19346971,
+        "lon": 76.29677928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Reechhfal",
+      "address": "reechhafal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c85befaef692957f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.0904703,
+        "lon": 76.23776313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Boradi Mal",
+      "address": "boradi mal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de2ef9a51953dce9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.23621975,
+        "lon": 76.38721266
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Punasa",
+      "address": "punasa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3839cd23bcbf44f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.13712396,
+        "lon": 76.55755207
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Purni",
+      "address": "purni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a10c16e702e139a",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.9030489,
+        "lon": 76.6764633
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Khalwa",
+      "habitation": "Ashapur",
+      "address": "Ashapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9245b0381103e8f6",
+      "name": "primary health centre khutla kalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.13997132,
+        "lon": 76.33665428
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Khandwa",
+      "block": "Punasa",
+      "habitation": "Khutla Kalan",
+      "address": "khutla kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "state": "West Bengal",
+  "district": "Nadia",
+  "records": [
+    {
+      "id": "pmgsy/dde61cba6fd87c3e",
+      "name": "Anti Basic Clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.17186836,
+        "lon": 88.55808069
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Ranaghat-I",
+      "habitation": "RANAGHAT MUNICIPALITY",
+      "address": "Habibpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25745d129b0451d9",
+      "name": "ARBANDI PRIMARY HELTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.29621,
+        "lon": 88.488423333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Santipur",
+      "habitation": "CHANDRA MATH PARA",
+      "address": "CHANDRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdb58537324b47ec",
+      "name": "BADKULLA PUBLIC HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.30473878,
+        "lon": 88.53175856
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Hanskhali",
+      "habitation": "BADKULLA",
+      "address": "BADKULLA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6cfe0990f5de80a",
+      "name": "BANPUR PRATHAMIK SASTHA KENDRO",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.455106666667,
+        "lon": 88.767681666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnaganj",
+      "habitation": "MATIARY PURBA",
+      "address": "MATIYARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c646134790d7fcbd",
+      "name": "BARNIA PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.722169995308,
+        "lon": 88.421251773834
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Tehatta-II",
+      "habitation": "BARNIA BAZAR SOUTH",
+      "address": "BARNIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69be324379234738",
+      "name": "BELPUKUR PRIMARY HEALTH CENTRR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.48265838,
+        "lon": 88.40155207
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnagar-II",
+      "habitation": "BELPUKUR",
+      "address": "Belpukur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a4916f951ea5c88",
+      "name": "Bhabasundari Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.16448229,
+        "lon": 88.48567068
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Ranaghat-I",
+      "habitation": "PASCHIM NOAPARA",
+      "address": "Paschim Nawpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35609dae5c672745",
+      "name": "BHAJANGHAT PRATHAMIK HELTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.386475,
+        "lon": 88.736811666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnaganj",
+      "habitation": "BHAJANGHAT UTTAR PARA",
+      "address": "BHAJANGHAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3abab1ff434c133",
+      "name": "BHALUKA PRIMARY HELTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.35086728,
+        "lon": 88.40325715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnagar-I",
+      "habitation": "MADHYAPARA",
+      "address": "BHALUKA NATUN BAZAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56b3869a95ba4517",
+      "name": "BIROHI PUBLIC HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.99683628,
+        "lon": 88.5418107
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Haringhata",
+      "habitation": "BIROHI UTTAR",
+      "address": "BIROHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fc4c90f91ade2be",
+      "name": "CHABITA NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.73821,
+        "lon": 88.5434276
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Tehatta-I",
+      "habitation": "GARIBPUR SONATALA",
+      "address": "GARIBPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7564607fae40b526",
+      "name": "CHAK GHURNI PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.67889208,
+        "lon": 88.35668111
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Nakashipara",
+      "habitation": "CHAK GHURNI",
+      "address": "CHAK GHURNI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/beaa1fde3d3f0d26",
+      "name": "CHAPRA GAMIN HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.51765257,
+        "lon": 88.54565461
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Chapra",
+      "habitation": "BANGALJHI MADHYA",
+      "address": "BANGALJHI, HOSPITAL RODE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e765f86a6dc89e7",
+      "name": "CHHOTO NALDA PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.78949551,
+        "lon": 88.36165275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Tehatta-II",
+      "habitation": "JANGALITALA",
+      "address": "CHHOTO NALDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/710c011368bf103c",
+      "name": "DHAWAPARA PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.7343224,
+        "lon": 88.3601015
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Tehatta-II",
+      "habitation": "PURBA DHWAPARA",
+      "address": "DHAWAPARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd64b4b3d01541d0",
+      "name": "DHUBULIA GRAMIN HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.48935653,
+        "lon": 88.44919925
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnagar-II",
+      "habitation": "DHUBULIA",
+      "address": "KATHALBAGAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/927e2ca81a789ac7",
+      "name": "FULIA BLOCK PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.23848232,
+        "lon": 88.5025155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Santipur",
+      "habitation": "FULIA HOSPITAL PARA",
+      "address": "FULIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/241388c652c8e4c7",
+      "name": "INDIAN NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.6218344,
+        "lon": 88.36887929
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Nakashipara",
+      "habitation": "BAMAN DANGA",
+      "address": "BAMAN DANGA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90d7c5eaf3b8a648",
+      "name": "KALIGANJ GRAMIN HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.72468869,
+        "lon": 88.23453586
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Kaliganj",
+      "habitation": "KALIGANJ DAS PARA",
+      "address": "HARINATHPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06f3e38983d929eb",
+      "name": "KALYANI AIIMS",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.96871506,
+        "lon": 88.52651111
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Chakdaha",
+      "habitation": "KATA BELIA",
+      "address": "AIIMS Kalyani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1866276b6caaaa5c",
+      "name": "Kamalpur Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.209578692237,
+        "lon": 88.656160095047
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Ranaghat-II",
+      "habitation": "PURBANOA PARA",
+      "address": "Purba Noapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/527846dcc4a2f2a3",
+      "name": "KRISHNAGANJ GRAMIN HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.417023333333,
+        "lon": 88.698048333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnaganj",
+      "habitation": "KRISHNAGANJ",
+      "address": "KRISHNAGANJ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3dadbb8bf6180a7e",
+      "name": "MAHESHGANJ RUAL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.41568262,
+        "lon": 88.39954391
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Nabadwip",
+      "habitation": "MAHESHGANJ",
+      "address": "MAHESHGANJ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/502782007615a22a",
+      "name": "MAJHERGRAM PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.62174921,
+        "lon": 88.28345611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Nakashipara",
+      "habitation": "MAJHERGRAM",
+      "address": "MAJHERGRAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2021bb1e26c8f796",
+      "name": "MANAS MENTAL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.01370809,
+        "lon": 88.50303717
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Chakdaha",
+      "habitation": "TEGHRA",
+      "address": "Teghara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edb98821d403b3d3",
+      "name": "MARY IMMACULATE HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.151979952441,
+        "lon": 88.564335997457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Ranaghat-II",
+      "habitation": "DAYABARI",
+      "address": "Begopara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c99bcd9014f7723",
+      "name": "MARY IMMACULATE HOSPITAL CHAPRA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.52096958,
+        "lon": 88.54909558
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Chapra",
+      "habitation": "BANGALJHI UTTAR",
+      "address": "SRI NAGAR BANGALJHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2d73cb5fa5c7029",
+      "name": "Minarva BSA Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.38598517,
+        "lon": 88.49017446
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnagar-I",
+      "habitation": "ANGANA",
+      "address": "Kalinagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95dca47be0ad1580",
+      "name": "MIRA PRIMARY HELTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.77931558,
+        "lon": 88.28173173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Kaliganj",
+      "habitation": "KADAMTALA PARA",
+      "address": "MIRA HOSPITAL PARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea336e4148433bbf",
+      "name": "NAKASHIPARA DADUPUR PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.56379035,
+        "lon": 88.32347811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Nakashipara",
+      "habitation": "PATULI",
+      "address": "DADUPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5cb749745fc1116",
+      "name": "NAZIRPUR B.P.H.C BLOCK MEDICAL OF HEALTH",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.8642599,
+        "lon": 88.5380219
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Tehatta-I",
+      "habitation": "NAZIRPUR",
+      "address": "NAZIRPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22a3c322f062edd4",
+      "name": "Paharpur Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.21213784,
+        "lon": 88.57266005
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Ranaghat-I",
+      "habitation": "KALINARAYANPUR",
+      "address": "Kalinarayan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60da87e9dbc93a5c",
+      "name": "PANIGHATA PRIMARY HELTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.72866502,
+        "lon": 88.3000943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Kaliganj",
+      "habitation": "PAGLA CHANDI",
+      "address": "JAMALPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b230881e38d5c5ee",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.91746976,
+        "lon": 88.51412155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Karimpur-II",
+      "habitation": "NARAYANPUR BAZAR PARA",
+      "address": "NARAYANPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df3d49f7a86fdf71",
+      "name": "PIPULBARIA PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.93276825,
+        "lon": 88.67580227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Karimpur-I",
+      "habitation": "PIPULBARIA",
+      "address": "PIPULBARIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f96ace818fc6863f",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.0405487,
+        "lon": 88.51553025
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Chakdaha",
+      "habitation": "SUTARGACHHI",
+      "address": "Sutargachhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c24fd245bfd33545",
+      "name": "PRITIMOYEE GRAMIN HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.7923884,
+        "lon": 88.44708693
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Tehatta-II",
+      "habitation": "HASPATAL PARA",
+      "address": "PALASHIPARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cab2ab1e542293d",
+      "name": "Ranaghat Mahakuma Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.16682142,
+        "lon": 88.55359208
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Ranaghat-I",
+      "habitation": "RANAGHAT MUNICIPALITY",
+      "address": "Satigacha Bihari Lal Pally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e5d16b279d5d128",
+      "name": "SRI MAYAPUR HEALTH CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.43009338,
+        "lon": 88.38795307
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Nabadwip",
+      "habitation": "MAYAPUR",
+      "address": "Mayapur Gournagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6c4b381d3838da1",
+      "name": "SRIMAYAPUR PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.43614484,
+        "lon": 88.39228451
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Nabadwip",
+      "habitation": "BHARUIDANGA",
+      "address": "Mayapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bc3380163690528",
+      "name": "Subhendu Eye Care Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.42315238,
+        "lon": 88.54531604
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Krishnagar-I",
+      "habitation": "GOBRAPOTA PURBAPARA",
+      "address": "Gobrapota Khapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6296761dd954fb1",
+      "name": "SUBODH CH. HANSDA MEMORIAL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.96629369,
+        "lon": 88.54566182
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Haringhata",
+      "habitation": "GANGURIA",
+      "address": "Ganguria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea8c60405a8076ec",
+      "name": "Tenjo Beauty Nursing Home and Polyclinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.725378333333,
+        "lon": 88.532356666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Nadia",
+      "block": "Tehatta-I",
+      "habitation": "TEHATTA CHATAR PARA",
+      "address": "Tehatta Krishnagar Karimpur Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

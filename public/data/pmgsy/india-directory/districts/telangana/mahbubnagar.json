@@ -1,0 +1,2746 @@
+{
+  "state": "Telangana",
+  "district": "Mahbubnagar",
+  "records": [
+    {
+      "id": "pmgsy/61fe98f9857f3a36",
+      "name": "30 Beds hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.116278506815,
+        "lon": 78.128848420456
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Weepangandla",
+      "habitation": "Weepanagandla",
+      "address": "Near Primary health centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d85c409d94a9a1c",
+      "name": "Community Health Center Ghanpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.57739310991,
+        "lon": 78.051109956577
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Ghanpur",
+      "habitation": "Ghanpur",
+      "address": "Ghanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d615302a158f28a5",
+      "name": "Government primary health center MADDUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.856645,
+        "lon": 77.61186
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Maddur",
+      "habitation": "Maddur",
+      "address": "maddur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6461a318c3f8d34c",
+      "name": "Govt Bedded Hospital maddur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.856648333333,
+        "lon": 77.611844999999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Maddur",
+      "habitation": "Maddur",
+      "address": "maddur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da15913b27f1b94a",
+      "name": "govt hospital doulthabad",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 17.00974838,
+        "lon": 77.56202641
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Doulatabad",
+      "habitation": "Doulthabad",
+      "address": "doulthabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b444b9abaeb5f685",
+      "name": "Govt phc karni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.43990362,
+        "lon": 77.53766407
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Makthal",
+      "habitation": "Karni",
+      "address": "Karni village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0736848cc21222ce",
+      "name": "Govt Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.65113777,
+        "lon": 77.51797995
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Utkoor",
+      "habitation": "Utkoor",
+      "address": "Utkoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6551cc82e1790b5f",
+      "name": "GOVT PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.74211734,
+        "lon": 78.31670127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Midjil",
+      "habitation": "Midjil",
+      "address": "GOVT PRIMARY HEALTH CENTER MIDJIL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdb369b5a7e85dcb",
+      "name": "GOVT PRIMARY HEALTH CENTER MIRASIPALLY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.27848619,
+        "lon": 77.94306932
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Miraspally",
+      "address": "MIRASIPALLY",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fac21a3129bc71ef",
+      "name": "govt primary health center pamapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.25324371,
+        "lon": 77.9252282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Pamapur",
+      "address": "pamapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4be0ba223426ce8",
+      "name": "GOVT PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.77175296,
+        "lon": 78.19281698
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Jadcherla",
+      "habitation": "Gangapur",
+      "address": "GOVT PRIMARY HEALTH CENTRE GANGAPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55f873a60f48c60c",
+      "name": "Govt Primary Health Centre Aiza",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.02481512,
+        "lon": 77.66832508
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Aiza",
+      "habitation": "Aiza",
+      "address": "Durga nagar opposite of substation",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67bae2d8ba404ed5",
+      "name": "Govt Primary Health Centre Koilkonda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.75998083,
+        "lon": 77.78824871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Koilkonda",
+      "habitation": "Koilkonda",
+      "address": "Koilkonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/360e5e5454eceb33",
+      "name": "Govt Primary Health Centre Parpally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.77354394,
+        "lon": 77.82418044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Koilkonda",
+      "habitation": "Parpally",
+      "address": "Parpally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bf1a42ff426bdcf",
+      "name": "Govt Primary Helath Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.09676,
+        "lon": 78.039968333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pebbair",
+      "habitation": "Gummadam",
+      "address": "Gummadam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3feec4dde8c62a14",
+      "name": "Govt primary sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.811750200577,
+        "lon": 77.917097741737
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Sallonipally",
+      "address": "primary sub center Hunwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bb446a645ff6bbe",
+      "name": "Govt unani Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.698361666666,
+        "lon": 77.779591666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Devarkadara",
+      "habitation": "Bollaram",
+      "address": "Government Unani Hospital Bollaram Devarkadra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fc575e3927e49a4",
+      "name": "health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.33916333,
+        "lon": 78.28737807
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Revally",
+      "habitation": "Bandaraipakula",
+      "address": "bandaravipakula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/183c29dcefb7fe11",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.34536263,
+        "lon": 78.12803956
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Gopalpeta",
+      "habitation": "Jain Thirumalapur",
+      "address": "Jayanna thirumalapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7385f39783fcd758",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.35768124,
+        "lon": 78.17528113
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Gopalpeta",
+      "habitation": "Yedutla",
+      "address": "Yedutla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7eb3f738ab8e457e",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.38640253,
+        "lon": 78.11257622
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Gopalpeta",
+      "habitation": "Thadiparthy",
+      "address": "tadiparthy",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8910d1da0d2b22aa",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.40644979,
+        "lon": 78.24284147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Revally",
+      "habitation": "Thalpunur",
+      "address": "thalpnur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/955bfe26a8ba31c6",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.44003903,
+        "lon": 78.14304188
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Gopalpeta",
+      "habitation": "Buddharam",
+      "address": "buddaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9857b49ae25433f1",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.35984671,
+        "lon": 78.19516418
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Revally",
+      "habitation": "Keshampeta",
+      "address": "keshampet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3e7548454ec9404",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.34055237,
+        "lon": 78.2019899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Revally",
+      "habitation": "Chennaram",
+      "address": "chennaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf558ddd14e6bfcd",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.31852997,
+        "lon": 78.23404196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Gopalpeta",
+      "habitation": "Yedula",
+      "address": "yedula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df16ae25e0842e0c",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.124373333333,
+        "lon": 78.032578333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pebbair",
+      "habitation": "Ayyawaripally",
+      "address": "Ayyawaripally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e076826e71bb1187",
+      "name": "Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.23612,
+        "lon": 78.000885
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pebbair",
+      "habitation": "Kanchuraopally",
+      "address": "Kanchiraopally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e0603e8bba2e510",
+      "name": "health sub center Pamireddypally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.455791098996,
+        "lon": 78.075553849339
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Peddamandadi",
+      "habitation": "Pamireddypally",
+      "address": "Pamireddypally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/123d7c9c9d111e5d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.83762228582,
+        "lon": 77.961780074983
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Gudimalkapur",
+      "address": "Primary Health Center Gudimalkapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25ec83839850762c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.819973476231,
+        "lon": 77.9503971152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Tankara",
+      "address": "Primary Health Sub Center Tankara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75f63913fea11e4e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.796118579804,
+        "lon": 77.96200194396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Kothapet",
+      "address": "Primary Health Center Kothapet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8611956c88652162",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.805373835377,
+        "lon": 77.926481617614
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Hanwada",
+      "address": "Primary Health Center Hunwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a69d91488706e522",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.50800499,
+        "lon": 77.93066947
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Addakal",
+      "habitation": "Addakal",
+      "address": "Opp MPP Office",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f515fe8da845aec6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.838664868846,
+        "lon": 77.785825235769
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Vepur",
+      "address": "Primary Health Sub Center Vepur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae3c3c1ce5ae6f3b",
+      "name": "PHC Balampet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.95704537,
+        "lon": 77.57371965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Doulatabad",
+      "habitation": "Balampeta",
+      "address": "balampet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b844b9595b17900b",
+      "name": "PHC Bhuranpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.18953125,
+        "lon": 77.75586884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Burhanpur",
+      "address": "Bhuranpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b262f797193c30a5",
+      "name": "PHC Building Nandimalla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.35165661,
+        "lon": 77.72348421
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Amarchintha",
+      "habitation": "Nandimalla",
+      "address": "Nandimalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc46e53395c8a9a3",
+      "name": "PHC Chilmulmailwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.096671741595,
+        "lon": 77.682944289696
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Chilmul Mailwar",
+      "address": "Chlmulmailwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff104f8be79985b4",
+      "name": "PHC Choudarypally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.114631832651,
+        "lon": 77.723205286189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Chowderpally",
+      "address": "chouwdarypally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b8dcc96f448e90a",
+      "name": "PHC Dudyala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.052001544865,
+        "lon": 77.696683074802
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Dudyal",
+      "address": "Dudyala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2f552410c9d739a",
+      "name": "PHC Erupumalla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.11726318222,
+        "lon": 77.759147921771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Erupmalla",
+      "address": "Eruumalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66b22f9952798d55",
+      "name": "PHC gopalpeta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.39257616,
+        "lon": 78.14317419
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Gopalpeta",
+      "habitation": "Gopalpeta",
+      "address": "Gopalpeta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97b312f4fd378ea5",
+      "name": "PHC Gouraram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.092091096468,
+        "lon": 77.728328264821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Gouraram",
+      "address": "Gouraram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6254bb3bf888293d",
+      "name": "PHC Jadcherla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.77360046,
+        "lon": 78.13713989
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Jadcherla",
+      "habitation": "Jadcherla",
+      "address": "Govt PHC near Gandhi statue Jadcherla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00d7a683c9dfa29e",
+      "name": "PHC kethepally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.203342550434,
+        "lon": 78.151516187936
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pangal",
+      "habitation": "Kethepally",
+      "address": "kethepally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d36bc2fc5a701f1c",
+      "name": "PHC Kothur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.15157122,
+        "lon": 77.69183998
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Kothur",
+      "address": "Kothur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b358ac0f4240ae4f",
+      "name": "PHC Maganoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.45690545,
+        "lon": 77.43023535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Maganoor",
+      "habitation": "Manganoor",
+      "address": "maganoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35b799c64b554d31",
+      "name": "PHC Marikal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.60301733,
+        "lon": 77.7147097
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Marikal",
+      "habitation": "Marikal",
+      "address": "Marikal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7080afe1bd3cce76",
+      "name": "PHC Peddamandadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.424940875731,
+        "lon": 78.0216483213
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Peddamandadi",
+      "habitation": "Peddamandadi",
+      "address": "Peddamandadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b402f7f2c569d82c",
+      "name": "PHC Rechinthala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.2270477,
+        "lon": 77.91357822
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Atmakur",
+      "habitation": "Rechinthala",
+      "address": "Rechinthala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f06a7584482efa0",
+      "name": "PHC Regadimailwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.12434853,
+        "lon": 77.66717052
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Regadimailwar",
+      "address": "Regadimailwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7470e7a4eef41889",
+      "name": "PHC srirangapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.185203333333,
+        "lon": 78.043271666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Srirangapur",
+      "habitation": "Srirangapur",
+      "address": "Srirangapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b8456af1941d101",
+      "name": "PHC Sub center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.8738221,
+        "lon": 78.26167274
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Balanagar",
+      "habitation": "Thirumalagiri",
+      "address": "PHC Sub Center Thirmalagiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ded5586cde9cfe2a",
+      "name": "PHC Sub center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.95214253,
+        "lon": 78.16659014
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Balanagar",
+      "habitation": "Gunded",
+      "address": "PHC Sub center at Gunded",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f420c77e7ca961ad",
+      "name": "PHC Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.90959626,
+        "lon": 78.2625854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Balanagar",
+      "habitation": "Peddarevally",
+      "address": "PHC Sub center at Peddarevally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/671b94bf7cd486f2",
+      "name": "PHC Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.99145146,
+        "lon": 78.16703436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Balanagar",
+      "habitation": "Mothighanapur",
+      "address": "PHC Sub Center at Mothighanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a925b59e98f3b290",
+      "name": "PHC Sub center at Udithyal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.97203337,
+        "lon": 78.11494207
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Balanagar",
+      "habitation": "Udithyal",
+      "address": "PHC Sub center building at Udithyal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d4840176ea8893b",
+      "name": "PHC Thunkimetla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.14825456,
+        "lon": 77.73466907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Thunkimetla",
+      "address": "Thunkimetla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/362394058ecc85d3",
+      "name": "PHC UPPERU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.320002046413,
+        "lon": 77.666120594367
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Dharur",
+      "habitation": "Upperu",
+      "address": "PHC UPPERU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e1f56dbb7eef799",
+      "name": "primarily health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.158703090623,
+        "lon": 78.123466568068
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Weepangandla",
+      "habitation": "Kalvarala",
+      "address": "kalwarala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb6f99c0fc28a794",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.937889741837,
+        "lon": 77.839413578645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Waddepalle",
+      "habitation": "Waddepally",
+      "address": "primary health center at waddeaplle village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e72c479f64b15203",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.152379577876,
+        "lon": 77.826981174154
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Gadwal",
+      "habitation": "Pudur",
+      "address": "primary health center at pudur village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e6892a6b0f2a42e",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.623307524698,
+        "lon": 77.841602258115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Devarkadara",
+      "habitation": "Deverakadra",
+      "address": "Main road Right side Deverakadra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10919adcc09c4242",
+      "name": "Primary Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.95276761,
+        "lon": 78.18450724
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Balanagar",
+      "habitation": "Balanagar",
+      "address": "Primary Health Center at Balanagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3efd546d65cd6bba",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.449401666666,
+        "lon": 77.808485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Chinna Chinta Kunta",
+      "habitation": "Chinnachintakunta",
+      "address": "Opp High school Chinna Chinthakunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f15e0e2295bdc06",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.484631666666,
+        "lon": 77.871906666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Devarkadara",
+      "habitation": "Perur",
+      "address": "Near Venkampally road Perur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2c513d9161af2c8",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.172311739064,
+        "lon": 77.606656942516
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Ghattu",
+      "habitation": "Aloor",
+      "address": "Primary Health Center Aloor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef5221d4c92712e3",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.116101145744,
+        "lon": 77.570594055578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Ghattu",
+      "habitation": "Gattu",
+      "address": "Primary Health Center Gattu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6567411211cb957",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.26795858,
+        "lon": 78.06669014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Wanaparthy",
+      "habitation": "Chandapur",
+      "address": "Chandapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c8d1c1291698f54",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.29254687,
+        "lon": 77.87597038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Atmakur",
+      "habitation": "Thippadampally",
+      "address": "THIPPADAMPALLY",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b5e5d7f68f12fcf",
+      "name": "PRIMARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.40984375,
+        "lon": 77.7212771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Amarchintha",
+      "habitation": "Nagalkadmur",
+      "address": "NAGALKADMUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43cbe6f32683916d",
+      "name": "Primary Health Center Ajjakole",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.32541279,
+        "lon": 77.87263467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Madanapur",
+      "habitation": "Ajjakollu",
+      "address": "Ajjakole",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd19b58f907ebc2f",
+      "name": "PRIMARY HEALTH CENTER AMADABAKULA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.34576707,
+        "lon": 77.93904871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Amdabakula",
+      "address": "AMADABAKULA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29fd337885acfcac",
+      "name": "PRIMARY HEALTH CENTER APPARALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.29680987,
+        "lon": 77.89949548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Apparala",
+      "address": "APPARALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7a5aae90f15f4c8",
+      "name": "Primary Health center at gundmal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.8930806,
+        "lon": 77.7165112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Kosgi",
+      "habitation": "Gundmala",
+      "address": "Primary Health center at gundmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d83b5516a6870ca",
+      "name": "Primary health center bhoothpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.70017883,
+        "lon": 78.04470425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Bhoothpur",
+      "habitation": "Bhoothpur",
+      "address": "Primary health center building bhoothpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ec7afca1cee84d1",
+      "name": "Primary Health Center Dupally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.39947655,
+        "lon": 77.84452379
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Madanapur",
+      "habitation": "Duppally",
+      "address": "Dupally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c34c4f04d97ea98",
+      "name": "PRIMARY HEALTH CENTER KANIMETTA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.43382431,
+        "lon": 77.93717593
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Kanimetta",
+      "address": "KANIMETTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb7fdf45fc6e10ba",
+      "name": "Primary Health Center Madanapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.38175111,
+        "lon": 77.88999306
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Madanapur",
+      "habitation": "Madanapur",
+      "address": "Madanapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d27e489909a8afd0",
+      "name": "primary health center palem",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.40407127,
+        "lon": 77.94351019
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Palem",
+      "address": "Palem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe13b6be0bc39d27",
+      "name": "Primary Health Center Pulimamidi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.532171666666,
+        "lon": 77.565228333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Utkoor",
+      "habitation": "Pulmamidi",
+      "address": "Pulimamidi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6531c8cbf8a801df",
+      "name": "primary health center waddewata",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.3501216,
+        "lon": 77.91289247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Waddawata",
+      "address": "waddewata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfa8514b9b72cf37",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.2755039474,
+        "lon": 78.105656448752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pangal",
+      "habitation": "Annaram",
+      "address": "Annaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/323aa9fc26e6e4ca",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.75935639,
+        "lon": 77.93406829
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Venkatapur",
+      "address": "Primary health centre NTR colony venkatapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5243536e07748b8",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.31345432,
+        "lon": 77.97509308
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Wanaparthy",
+      "habitation": "Kadukuntla",
+      "address": "Kadukuntla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3fdafaa861a60c8",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.820483333333,
+        "lon": 77.508691666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Damaragidda",
+      "habitation": "Damaragidda",
+      "address": "Primary health centre at Damaragidda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20b595d300b7e781",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.908441722348,
+        "lon": 77.833679251519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Rajoli",
+      "habitation": "Rajoli",
+      "address": "Primary Health centre at Rajoli Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b27223da46fc7b9e",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.605734881013,
+        "lon": 78.024383587762
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Ghanpur",
+      "habitation": "Kamaluddinpur",
+      "address": "kamaluddinpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6214ab43def49af",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.63948743,
+        "lon": 77.65867196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Dhanwada",
+      "habitation": "Dhanwada",
+      "address": "Dhanwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a3b2ef89a778062",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.71608057,
+        "lon": 77.88874299
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Manikonda",
+      "address": "Primary Health Centre Manikonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e543ea1a19ff6b5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.66958449,
+        "lon": 77.8848411
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Oblaipally",
+      "address": "Primary Health Centre Oblaipally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76c2ac6397860de1",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.66067497,
+        "lon": 77.97727334
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Gajulapet",
+      "address": "Primary Health Centre Gajulapet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92b48046b72b1c92",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.259385463781,
+        "lon": 78.126228153705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pangal",
+      "habitation": "Pangal",
+      "address": "Primary Health Center Pangal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1cd45039aefc43f",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.577829304151,
+        "lon": 78.050856404006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Ghanpur",
+      "habitation": "Ghanpur",
+      "address": "GHANPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da8de67cc43e1c19",
+      "name": "Primary Health Centre angadi raichur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.08628582,
+        "lon": 77.53656202
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Kodangal",
+      "habitation": "Angadiraichur",
+      "address": "Dharmapur Road Angadiraichur Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76b61b0465c750a4",
+      "name": "primary health centre at tellarallapally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.190078272484,
+        "lon": 78.175729745998
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pangal",
+      "habitation": "Tellarallapally",
+      "address": "Tellarallapally village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b004ad49de79eb84",
+      "name": "Primary Health centre Bomraseta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 17.16052737,
+        "lon": 77.73967302
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Vikarabad",
+      "block": "Bomraspeta",
+      "habitation": "Bomraspet",
+      "address": "bomraspeta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18de974dd58089be",
+      "name": "Primary Health Centre Itikyal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.08194704,
+        "lon": 77.85097558
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Itikyal",
+      "habitation": "Itikyal",
+      "address": "PHC Behind ZPHS Itikyal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a7b5bbcd9f21724",
+      "name": "primary health centre kyatur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.972648333333,
+        "lon": 78.089188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Alampur",
+      "habitation": "Kyatur",
+      "address": "primary health centre kyatur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7870009e253cca65",
+      "name": "primary Health Centre mahammadapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.239412055574,
+        "lon": 78.082721740055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pangal",
+      "habitation": "Mahammadapur",
+      "address": "Mahammadapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb7decb83c4c03c1",
+      "name": "Primary health centre narva",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.47485848,
+        "lon": 77.6816283
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Narva",
+      "habitation": "Narva",
+      "address": "Narva",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcd9d0d98b3856df",
+      "name": "Primary health centre Remuddula",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.320695942267,
+        "lon": 78.165565598756
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pangal",
+      "habitation": "Remuddula",
+      "address": "remuddula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/841792b5afbf5021",
+      "name": "Primary Health Centre toomkunta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.126676634885,
+        "lon": 78.186429915949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Weepangandla",
+      "habitation": "Toomkunta",
+      "address": "near GP Building toomkunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb3c766882d3a45b",
+      "name": "Primary Health centre weepangandla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.115055629052,
+        "lon": 78.129464574158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Weepangandla",
+      "habitation": "Weepanagandla",
+      "address": "near Veternary hospital weepangandla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62f22e6eb1ecfa01",
+      "name": "Primary health cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 15.96755542,
+        "lon": 77.94129583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Manopadu",
+      "habitation": "Manopadu",
+      "address": "Mandal complex area",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/946f02efe295ff67",
+      "name": "Primary Health Ramakrishnapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.2782392,
+        "lon": 77.91010981
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Kothakota",
+      "habitation": "Ramakrishnapur",
+      "address": "Ramakrishnapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ece73b7f235782b0",
+      "name": "primary health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.849137595854,
+        "lon": 77.901258124038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Ibrahimbad",
+      "address": "primary health sub center Ibrahimbad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0045bd5875a97069",
+      "name": "Primary health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.03893969208,
+        "lon": 77.579096155241
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Ghattu",
+      "habitation": "Chagadona",
+      "address": "Primary health Sub Center Chagadona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5eb79789ba45f391",
+      "name": "Primary Health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.36777535,
+        "lon": 78.10577131
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Wanaparthy",
+      "habitation": "Appaiapally",
+      "address": "Appaipally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d58e98a399eb1f1",
+      "name": "Primary Health sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.142516666666,
+        "lon": 77.986818333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pebbair",
+      "habitation": "Sugur",
+      "address": "Sugur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/076f52d752c8324c",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.209341666666,
+        "lon": 78.025034999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Srirangapur",
+      "habitation": "Kamballapur",
+      "address": "Kambalapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81670b4f3619c7f6",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.053766666666,
+        "lon": 78.066965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pebbair",
+      "habitation": "Yaparla",
+      "address": "Yaparla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84d69d181e012c77",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.845847950316,
+        "lon": 77.852562032639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Munimoksham",
+      "address": "Primary Health Sub Center Munimoksham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fae575d95b9f58f",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.159818333333,
+        "lon": 78.021886666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Srirangapur",
+      "habitation": "Venkatapur S",
+      "address": "Venkatapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd16272decde7b25",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.178002129308,
+        "lon": 77.527988841757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Kaloor Thimmandoddi",
+      "habitation": "Kuchinerla",
+      "address": "Primary health Sub center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d742903b7188e0ce",
+      "name": "Primary Health Sub Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.000035633333,
+        "lon": 77.525220466777
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Ghattu",
+      "habitation": "Boyalagudem",
+      "address": "Primary Health Sub Center Boyalagudem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e113b639f85cf93d",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.273352354764,
+        "lon": 77.608176749199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Kaloor Thimmandoddi",
+      "habitation": "Pathapalem",
+      "address": "Primary Health Sub Center Pathapalem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f95e35380b35e0b2",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.24822047539,
+        "lon": 77.568115191534
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Kaloor Thimmandoddi",
+      "habitation": "Kondapur",
+      "address": "Primary Health Sub Center Kondapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a61815cff1d91466",
+      "name": "Primary Health Sub Center Damganpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.890008333333,
+        "lon": 77.579238333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Narayanpet",
+      "block": "Maddur",
+      "habitation": "Damagnapur",
+      "address": "Damganpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/878b12de1814266d",
+      "name": "Primary health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.39439406,
+        "lon": 78.07328278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Wanaparthy",
+      "habitation": "Chityala",
+      "address": "Chityala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f9a7c2d47feca19",
+      "name": "Primary health sub centre Bijjwaram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.189425447956,
+        "lon": 77.719898801297
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Jogulamba Gadwal",
+      "block": "Maldakal",
+      "habitation": "Bijjawaram",
+      "address": "Near Shiva temple",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b842ff9a0ed7456",
+      "name": "Primary health sub centre chimanguntapally",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.42094676,
+        "lon": 78.0945046
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Wanaparthy",
+      "habitation": "Chimanguntapally",
+      "address": "chimanguntapally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42aa830db8761662",
+      "name": "Primary Helath Centre Chintakunta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.25206429,
+        "lon": 78.07041472
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pangal",
+      "habitation": "Chintakunta",
+      "address": "Chintakunta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ce8aa93aa97a128",
+      "name": "Primary helth Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.16999,
+        "lon": 77.963974999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Pebbair",
+      "habitation": "Rangapur",
+      "address": "Rangapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02f064f9a73c5b6e",
+      "name": "Primary Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.69793586,
+        "lon": 77.90166361
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Ramachandrapur",
+      "address": "Primary Sub Centre Ramchandrapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/485fd297228b7af5",
+      "name": "Primary Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.66701004,
+        "lon": 77.87138747
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Kotakadira",
+      "address": "Primary Sub Centre Kotakadira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6580453d4fc2015a",
+      "name": "Primary Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.6962531,
+        "lon": 77.88973152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Machanpally",
+      "address": "Primary Sub Centre Machanpally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65ce6d889d06cf07",
+      "name": "Primary Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.70199304,
+        "lon": 77.94966345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Dharmapur",
+      "address": "Primary Health Centre Dharmapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfb111a050757fd5",
+      "name": "Primary Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.68870846,
+        "lon": 77.94793126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Zamistapur",
+      "address": "Primary Sub Centre Zamistapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee1e27675cd32db0",
+      "name": "Primary Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.67885331,
+        "lon": 77.92355611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Mahabubnagar Rural",
+      "habitation": "Kodur",
+      "address": "Primary Sub Centre Kodur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c69dbae10ecb6980",
+      "name": "PRIMARY SUB CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.81588791,
+        "lon": 78.22148857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Jadcherla",
+      "habitation": "Lingampet",
+      "address": "PRIMARY HEALTH SUB CENTRE, LINGAMPET",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb4037db40c8aafc",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.840409603901,
+        "lon": 77.817880650982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Gundyal",
+      "address": "Health Sub Center Gundyala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d0395e5e145e409",
+      "name": "Sub center Chinnamandadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.44743647892,
+        "lon": 78.017987022176
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Wanaparthy",
+      "block": "Peddamandadi",
+      "habitation": "Chinnamandadi",
+      "address": "Chinnamandadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bba2496e6bbe9c15",
+      "name": "Sub center Chinnarevally",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 16.89304511,
+        "lon": 78.27275643
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Balanagar",
+      "habitation": "Chinnarevally",
+      "address": "Sub center Chinnarevally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8a36f8de6b73a0d",
+      "name": "veternary sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.839248710311,
+        "lon": 77.787887603044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Hanwada",
+      "habitation": "Vepur",
+      "address": "veternary sub center Vepur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f0b8cba868877a4",
+      "name": "VETERNNARY POLY CLINIC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 16.73967975,
+        "lon": 78.34804994
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Telangana",
+      "reportedDistrict": "Mahaboobnagar",
+      "block": "Midjil",
+      "habitation": "Boinpally",
+      "address": "GOVT VETERNNARY POLY CLINIC BOINPALLY",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_telangana.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "state": "Delhi",
+  "district": "North East",
+  "records": [
+    {
+      "id": "pmgsy/4d1f4b00f14f4e6c",
+      "name": "urban primary health centre bed vihar milak",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.741826727055,
+        "lon": 77.263656305149
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Ghaziabad",
+      "block": "Loni",
+      "habitation": "Milak",
+      "address": "milak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

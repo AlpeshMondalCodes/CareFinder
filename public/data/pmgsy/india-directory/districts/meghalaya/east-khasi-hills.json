@@ -1,0 +1,646 @@
+{
+  "state": "Meghalaya",
+  "district": "East Khasi Hills",
+  "records": [
+    {
+      "id": "pmgsy/6cbc1b18a3d66586",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.30873358,
+        "lon": 91.91200069
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Pynursla",
+      "habitation": "Pynursla",
+      "address": "pynursla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17349fb68c9adc47",
+      "name": "Community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.50976,
+        "lon": 91.717311666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawphlang",
+      "habitation": "Mawthwan",
+      "address": "Mawthwan Sohiong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2dfa6b32e263fc3",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.168855,
+        "lon": 91.690473333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Shella Bholaganj",
+      "habitation": "Ichamati",
+      "address": "Ichamati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de2e026f0703871b",
+      "name": "dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.504355,
+        "lon": 91.615803333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawphlang",
+      "habitation": "Khliehlyngkhoi",
+      "address": "khlieh lyngkhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/238315620a7e544b",
+      "name": "Extensiob of Robert Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.484505,
+        "lon": 91.91646
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawkynrew",
+      "habitation": "Thangsning",
+      "address": "Thangsning",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45c343d1c6971c3f",
+      "name": "Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.162735,
+        "lon": 91.745188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Shella Bholaganj",
+      "habitation": "Bholaganj Bazar",
+      "address": "Majai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79c33e53f8c70ca7",
+      "name": "Health subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.173355,
+        "lon": 91.639628333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Shella Bholaganj",
+      "habitation": "Sohlap",
+      "address": "Sohlab",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d192de17f684fc24",
+      "name": "Jatah P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.40406422,
+        "lon": 92.05250892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawkynrew",
+      "habitation": "Jatah Lakadong",
+      "address": "Jatah Lakadong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/256f2ee3da33ed86",
+      "name": "Johns Herbal Nursing Home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.483846666667,
+        "lon": 91.91901
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawkynrew",
+      "habitation": "Thangsning",
+      "address": "Thangsning",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d221b7eb2b0f775b",
+      "name": "Khadarshnong Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.32125647,
+        "lon": 91.79025943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Laitkroh-Khadar Shnong",
+      "habitation": "Khrang",
+      "address": "Khrang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4dac41d7b4317135",
+      "name": "Kong Barr Memorial Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.467961666667,
+        "lon": 92.01412
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawkynrew",
+      "habitation": "Kharang",
+      "address": "Kharang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/840e771b24af579c",
+      "name": "LAITKYNSEW PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.217685,
+        "lon": 91.65342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Shella Bholaganj",
+      "habitation": "Laitkynsew",
+      "address": "LAITKYNSEW",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8f07eadb3fde3f3",
+      "name": "Laitlyngkot Primary Health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.44509088,
+        "lon": 91.84204078
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Laitkroh-Khadar Shnong",
+      "habitation": "Iewshillong",
+      "address": "Laitlyngkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c70eb1c0f872d020",
+      "name": "Laitnongkseh Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.472345,
+        "lon": 91.689063333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawphlang",
+      "habitation": "Lait Nongkseh",
+      "address": "Laitnongkseh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/645fec1ea896a71a",
+      "name": "Laitryngew P.H.C.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.32905417,
+        "lon": 91.73387112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Shella Bholaganj",
+      "habitation": "Laitryngew",
+      "address": "Laitryngew",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b38b5d80036b0e49",
+      "name": "Lyngiong PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.418068687432,
+        "lon": 91.694418573752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawphlang",
+      "habitation": "Umkaber",
+      "address": "Lyngiong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76e11fda939f887f",
+      "name": "Mawphlang P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.46002978,
+        "lon": 91.76351118
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawphlang",
+      "habitation": "Ladumrisain",
+      "address": "Ladumrisain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/850f8c9d586d2b4c",
+      "name": "NEIGRIHMS Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.59236746,
+        "lon": 91.93924184
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mylliem",
+      "habitation": "Mawdiang Diang",
+      "address": "Mawdiang diang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d612d20439ba2e6c",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.249855,
+        "lon": 91.949736666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Pynursla",
+      "habitation": "Pongtung",
+      "address": "pongtung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb44505be46f8942",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.195126666667,
+        "lon": 91.636535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Shella Bholaganj",
+      "habitation": "Disong",
+      "address": "Disong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9d5bc7c780879a3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.208353333333,
+        "lon": 91.744756666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Shella Bholaganj",
+      "habitation": "Sohbar",
+      "address": "Sohbar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fde7b1b19bd2489b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.440565,
+        "lon": 91.99136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawkynrew",
+      "habitation": "Mawkynrew",
+      "address": "Mawkynrew",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e202dc4dabfe5cb0",
+      "name": "PHC nongur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.522592905589,
+        "lon": 91.745611949641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawphlang",
+      "habitation": "Nong-Ur",
+      "address": "nongur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08c42beeb278e3b6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.528872376308,
+        "lon": 91.812717402354
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mylliem",
+      "habitation": "Pomlum",
+      "address": "pomlum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d60cb1e83d476fd4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.206486666667,
+        "lon": 91.861143333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Pynursla",
+      "habitation": "Wahsherkhmut",
+      "address": "wahsherkhmut",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e55042cc3be9717",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.190998333333,
+        "lon": 91.973665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Pynursla",
+      "habitation": "Nongthymmai",
+      "address": "Nongthymmai Raid Mawshun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d060ea54e96327a",
+      "name": "Rural health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.391144840978,
+        "lon": 91.603986974806
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawsynram",
+      "habitation": "Laitmawsiang",
+      "address": "Laitmawsiang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb2238262c4b3a8c",
+      "name": "St Francis Holistic centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.59698791,
+        "lon": 91.96961275
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mylliem",
+      "habitation": "Mawkasiang",
+      "address": "Mawkasiang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd2b0fd0e7607a25",
+      "name": "st vincent de paul health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.5058,
+        "lon": 91.616105
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawphlang",
+      "habitation": "Khliehlyngkhoi",
+      "address": "khliehlyngkhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cecbc92bd1a7b76a",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.419953609817,
+        "lon": 91.639408227056
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawsynram",
+      "habitation": "Mawsadang",
+      "address": "Mawsadang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fc665c3b37e50a7",
+      "name": "Sub Centre, Pynter",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.2621563,
+        "lon": 91.96326049
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Pynursla",
+      "habitation": "Pynter",
+      "address": "Pynter",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff37d76a7431dee7",
+      "name": "Tyrsad Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.410000225529,
+        "lon": 91.6639247071
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "East Khasi Hills",
+      "block": "Mawsynram",
+      "habitation": "Tyrsad",
+      "address": "Tyrsad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

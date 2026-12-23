@@ -1,0 +1,866 @@
+{
+  "state": "Jharkhand",
+  "district": "Kodarma",
+  "records": [
+    {
+      "id": "pmgsy/98a1cc1a8dc18f9b",
+      "name": "Community Health Center Angar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.67886691,
+        "lon": 85.79809827
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Angar",
+      "address": "Angar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec2b61c95c70fed1",
+      "name": "Community Health Center Baiddih",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.74901915,
+        "lon": 85.76801032
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Baiddih",
+      "address": "Baiddih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2677b9049707b25d",
+      "name": "Community Health Center Basodih",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.73200049,
+        "lon": 85.79521417
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Basodih",
+      "address": "Basodih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcfe9a6e11107183",
+      "name": "Community Health Center Bhutahia",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.72476009,
+        "lon": 85.78871208
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Bhutahia",
+      "address": "Bhutahia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8e0248425470390",
+      "name": "Community Health Center Lariyadih",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.42045929,
+        "lon": 85.60995885
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Lariyadih",
+      "address": "Lariyadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0e0513a706ff51c",
+      "name": "Community Health Center Maheshpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.4630514,
+        "lon": 85.70497008
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Maheshpur",
+      "address": "Maheshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23df7040f1608c25",
+      "name": "Community Health Center Markacho",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.32126315,
+        "lon": 85.8310931
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Markacho",
+      "habitation": "Kanhari",
+      "address": "Markacho",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35a2d0f4c204e2a5",
+      "name": "Community Health Center Nasarganj",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.74528588,
+        "lon": 85.76883781
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Nasarganj",
+      "address": "Nasarganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef7f7600127d1e1d",
+      "name": "Community Health Center Telaiya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.45616514,
+        "lon": 85.52043143
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Sarheta",
+      "address": "Telaiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e74cc1030ebf8fca",
+      "name": "Primary Health Center Ambabad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.69647196,
+        "lon": 85.82069751
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Ambabad",
+      "address": "Ambabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ca89af7857a276b",
+      "name": "Primary Health Center Banga khalar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.54896349,
+        "lon": 85.78727237
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Kundai",
+      "address": "Banga khalar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cf43a116c59cc4d",
+      "name": "Primary Health Center Bekobar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42144608,
+        "lon": 85.59183723
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Bekobar",
+      "address": "Bekobar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c98291f830220db3",
+      "name": "Primary Health Center Bhagadih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.72126749,
+        "lon": 85.81010581
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Bhagadih",
+      "address": "Bhagadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0303735e4ab62be9",
+      "name": "Primary Health Center Chandrodih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44606041,
+        "lon": 85.60150268
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Chandrodih",
+      "address": "Chandrodih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/beb407628b402cd7",
+      "name": "Primary Health Center Charadih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45221009,
+        "lon": 85.56253646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Charadih",
+      "address": "Charadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7eac5d4f6da9b4e2",
+      "name": "Primary Health Center Chiglabar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.40190953,
+        "lon": 85.58184277
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Baheradih",
+      "address": "Chiglabar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66dc0618155b1cf9",
+      "name": "Primary Health Center Dumardiha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42886492,
+        "lon": 85.6931602
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Dumardiha",
+      "address": "Dumardiha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf2cedc48d8ddb87",
+      "name": "Primary Health Center Gharbariabar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.49285696,
+        "lon": 85.70685427
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Gharbariabar",
+      "address": "Gharbariabar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f6872580c51d0ad",
+      "name": "Primary Health Center Jarga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48741071,
+        "lon": 85.48896257
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Jarga",
+      "address": "Jarga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6258bfed3951a9b1",
+      "name": "Primary Health Center Jhumri",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45247478,
+        "lon": 85.55953855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Jhumri",
+      "address": "Jhumri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d519bcc2e5713ef",
+      "name": "Primary Health Center Karakhunt",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44820801,
+        "lon": 85.67392258
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Karakhunt",
+      "address": "Karakhunt",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0d304c106f42224",
+      "name": "Primary Health Center Kharkota",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43948828,
+        "lon": 85.6532385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Kharkota",
+      "address": "Kharkota",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c06b5ea5d995f9c",
+      "name": "Primary Health Center Koabar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48742586,
+        "lon": 85.48888207
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Koabar",
+      "address": "Koabar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d3c407c6afe398e",
+      "name": "Primary Health Center Kolgarma",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42485803,
+        "lon": 85.64899639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Kolgarma",
+      "address": "Kolgarma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d0c67b9c28888ea",
+      "name": "Primary Health Center Lokai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.47300199,
+        "lon": 85.61747556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Lokai",
+      "address": "Lokai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3eb7e0b095bab503",
+      "name": "Primary Health Center Madhuban",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48990249,
+        "lon": 85.69566869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Madhuban",
+      "address": "Madhuban",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e583fcae1c0b8b3b",
+      "name": "Primary Health Center Mahthadih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.47450664,
+        "lon": 85.68695817
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Mahthadih",
+      "address": "Mahthadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0a23a5d56e8c946",
+      "name": "Primary Health Center Nasarganj",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.74506375,
+        "lon": 85.76809434
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Nasarganj",
+      "address": "Nasarganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15c9206a4a60bb0f",
+      "name": "Primary Health Center Nawadih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48827614,
+        "lon": 85.69763957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Nawadih",
+      "address": "Nawadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8b7bfbb771521c7",
+      "name": "Primary Health Center Panchgaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48325344,
+        "lon": 85.73057268
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Panchgaon",
+      "address": "Panchgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0be795c34c3a8ea1",
+      "name": "Primary Health Center Pandedih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.4512444,
+        "lon": 85.60230031
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Pandedih",
+      "address": "Pandedih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89750f6180b5e6d5",
+      "name": "Primary Health Center Parho",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.58369026,
+        "lon": 85.67278305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Parho",
+      "address": "Parho",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3c9cd27c1652f55",
+      "name": "Primary Health Center Pathaldiha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.40868951,
+        "lon": 85.61739673
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Pathaldiha",
+      "address": "Pathaldiha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a6fc8567cdcdc67",
+      "name": "Primary Health Center Phulwaria",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.46554328,
+        "lon": 85.73146586
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Markacho",
+      "habitation": "Paharpur",
+      "address": "Phulwaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c31a0a618490e6d2",
+      "name": "Primary Health Center Pipradih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42466326,
+        "lon": 85.55952994
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Pipradih",
+      "address": "Pipradih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84c516d2a1348a11",
+      "name": "Primary Health Center Purnanagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45358989,
+        "lon": 85.59847337
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Purnanagar",
+      "address": "Purnanagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b2c55619fc7347a",
+      "name": "Primary Health Center Salaia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.39391847,
+        "lon": 85.59856771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Salaia",
+      "address": "Salaia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd90d9e25c44743a",
+      "name": "Primary Health Center Salaidih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.47256157,
+        "lon": 85.64247165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Salaidih",
+      "address": "Salaidih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/78dcd2397ad156ed",
+      "name": "Primary Health Center Sangramdih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43203608,
+        "lon": 85.56017751
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Sangramdih",
+      "address": "Sangramdih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a052fffa703efa83",
+      "name": "Primary Health Center Shivpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.75205188,
+        "lon": 85.77400842
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Satgawn",
+      "habitation": "Shivpur",
+      "address": "Shivpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df29570462e538fe",
+      "name": "Primary Health Center Simaria",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.339952468872,
+        "lon": 85.517835617065
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Chandwara",
+      "habitation": "Simaria",
+      "address": "Simaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dab7d017113b8b96",
+      "name": "Primary Health Center Tetariadih",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.38689604,
+        "lon": 85.60089243
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Koderma Sadar",
+      "habitation": "Tetariyadih",
+      "address": "Tetariadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1d0fa179d0e17a4",
+      "name": "Sub Health Center Ambadih",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.30325695,
+        "lon": 85.86171103
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Koderma",
+      "block": "Markacho",
+      "habitation": "Ambadih",
+      "address": "Ambadih",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

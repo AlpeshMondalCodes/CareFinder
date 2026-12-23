@@ -1,0 +1,666 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Ashoknagar",
+  "records": [
+    {
+      "id": "pmgsy/32bb9ef1e28b0059",
+      "name": "arogya centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.773558378219,
+        "lon": 78.163728117942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Sakwara",
+      "address": "sakwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48c073522b0e7c7b",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.58443953,
+        "lon": 77.74574986
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ashok Nagar",
+      "habitation": "Anawari",
+      "address": "Anwari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1f2ae8798d102bf",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.831417524255,
+        "lon": 77.860650317743
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ishagarh",
+      "habitation": "Baheriya Alias Roopnagar",
+      "address": "Sukhpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/adbb4c5f7cdf123d",
+      "name": "Chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.62087183,
+        "lon": 77.59548357
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ashok Nagar",
+      "habitation": "Shadora",
+      "address": "Shadora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec866a9035f48c7d",
+      "name": "govt Homopathec",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.5864353,
+        "lon": 78.08980405
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Arron",
+      "address": "Arron",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/569e5316cd0f56fa",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.52143255,
+        "lon": 77.93349661
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Sigon",
+      "address": "sigon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66891ed94e635550",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.37292772,
+        "lon": 77.68919032
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ashok Nagar",
+      "habitation": "Rajpur",
+      "address": "Rajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05e34a39af872fc4",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43420288,
+        "lon": 77.62824928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ashok Nagar",
+      "habitation": "Kachnar",
+      "address": "kachnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fda1ba64ddb4365",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.811265207827,
+        "lon": 77.597228139638
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ishagarh",
+      "habitation": "Amkheda Nai Saray",
+      "address": "Nao Sarai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a342bfe09688e92",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.889045204035,
+        "lon": 77.776778982952
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ishagarh",
+      "habitation": "Parsol",
+      "address": "Parsol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cb7384a21d0073b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44293312,
+        "lon": 77.81313946
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Mungawali",
+      "habitation": "Athai Kheda",
+      "address": "Athai kheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a75f91581986cadd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.59934043,
+        "lon": 78.1795861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Sonter",
+      "address": "Sonter",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df01ab82df7a17d6",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.86098116,
+        "lon": 77.60451824
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Ishagarh",
+      "habitation": "Kala Bag",
+      "address": "kalabag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2a2325b60a88dd5",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.50647344,
+        "lon": 77.96991678
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Mungawali",
+      "habitation": "Piprai",
+      "address": "piprai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cd7e7a6ba5a6b1b",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.34019264,
+        "lon": 77.96296096
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Mungawali",
+      "habitation": "Bahadurpur",
+      "address": "Bahadurpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b03186c8edaeea87",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.54726468,
+        "lon": 78.09383424
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Mungawali",
+      "habitation": "Sehrai",
+      "address": "Sehrai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc796e877b66cd68",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.27712824,
+        "lon": 78.06857586
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Mungawali",
+      "habitation": "Malhargarh",
+      "address": "malhargarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0210d379eee22ae7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.74892642,
+        "lon": 77.9949328
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Maholi",
+      "address": "Maholi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05ef4bf750be0aea",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.82444309,
+        "lon": 78.18280592
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Gora Kalan",
+      "address": "Gora kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/350d95782aade6af",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7310795,
+        "lon": 78.06569977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Bankalpur",
+      "address": "bankalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4540290ce462467a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.580128192901,
+        "lon": 77.966462373733
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Garenthi",
+      "address": "Garenthi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/586464a041712764",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.79183199,
+        "lon": 78.12605681
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Nidanpur",
+      "address": "Nidanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/600038e31a78edca",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.65384769,
+        "lon": 78.05920368
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Naoni",
+      "address": "Naoni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61185866c647474e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.66227994,
+        "lon": 77.99470133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Thobon",
+      "address": "Thoban",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64708da197555301",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.71867214,
+        "lon": 78.15995134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Pranpur",
+      "address": "near Jain mainder pranpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ec6a4194c537729",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.65680523,
+        "lon": 78.14878138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Vikrampur",
+      "address": "Vikrampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9775440b98b600ea",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.6082885,
+        "lon": 78.02039874
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Nanon",
+      "address": "Nanon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a02c69f2990a9729",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.66429447,
+        "lon": 77.93340612
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Khirka Tanka",
+      "address": "khirka tanka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b793cd23ff843f5c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.78226495,
+        "lon": 78.1697957
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Hirawal",
+      "address": "hirawal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b966c386d447b5ca",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.82405944,
+        "lon": 78.12170636
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Mohanpur Chanderi",
+      "address": "Mohanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f34f9a3c522a4ddb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.709432125091,
+        "lon": 78.03541123867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Chanderi",
+      "habitation": "Naya Kheda",
+      "address": "Nayakheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c5f91a35ae93f24",
+      "name": "Primary Health Centre shaskiye Ayuived Oshdhalaya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.302068948745,
+        "lon": 77.927436232566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Mungawali",
+      "habitation": "Onder",
+      "address": "onder",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29ff3df7b5f36f74",
+      "name": "shree taran taran hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.28575273,
+        "lon": 78.06957414
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Ashok Nagar",
+      "block": "Mungawali",
+      "habitation": "Malhargarh",
+      "address": "marhargarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

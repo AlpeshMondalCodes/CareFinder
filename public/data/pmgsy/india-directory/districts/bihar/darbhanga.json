@@ -1,0 +1,966 @@
+{
+  "state": "Bihar",
+  "district": "Darbhanga",
+  "records": [
+    {
+      "id": "pmgsy/ff27b920beff8235",
+      "name": "Aatirik prathamik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.292516666667,
+        "lon": 85.757666666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Jale",
+      "habitation": "BRAHAMPUR NORTH",
+      "address": "Brahampur prkhand jale Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1af448962e971d41",
+      "name": "Additional primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.24332855,
+        "lon": 85.99386465
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Keoti",
+      "habitation": "CHHATWAN",
+      "address": "Chhatwan, Keoti, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/218029eae7eeadb8",
+      "name": "Additional primary health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.04040799,
+        "lon": 86.25307698
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Alinagar",
+      "habitation": "Narma",
+      "address": "Narma, Alinagar, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55c3507ddb059ce5",
+      "name": "Additional primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.98475573,
+        "lon": 86.18980963
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Biraul",
+      "habitation": "KAHUA",
+      "address": "Kahua, Biraul, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83a505db20483696",
+      "name": "Additional Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.17888779,
+        "lon": 86.16848966
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Manigachhi",
+      "habitation": "BAGHANT",
+      "address": "Baghant, Manigachhi, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c429de994cbf96f9",
+      "name": "Additional Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.14466861,
+        "lon": 86.20522612
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Tard Dih",
+      "habitation": "Putai",
+      "address": "Putai, Tardih, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a036561fbe8a73ad",
+      "name": "Atirikat prathamik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94169,
+        "lon": 86.086658333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Biraul",
+      "habitation": "ARGA USARI",
+      "address": "Usari prakhand Biraul Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f28aed5777568f16",
+      "name": "Atirikat prathamik health center Jamalpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.958218333333,
+        "lon": 86.366166666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Kiratpur",
+      "habitation": "JAMALPUR",
+      "address": "Jamalpur prakhand Kiratpur Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d1affdce7304e44",
+      "name": "chaudhari Laxman ray prathamik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.017113333333,
+        "lon": 86.077411666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Baheri",
+      "habitation": "BITHOULI",
+      "address": "Bithouli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e05ebf3b6c6cedcc",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.04746537,
+        "lon": 85.97541949
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Bahadurpur",
+      "habitation": "BALBHADRAPUR TOL",
+      "address": "Siram Pipra, Balbhadrapur, Bahadurpur, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e055c58e9c0c5c3b",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.294607804157,
+        "lon": 85.946417078376
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Keoti",
+      "habitation": "KEOTI RANWAY",
+      "address": "Keoti, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2bb8349706735f6",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.94461166,
+        "lon": 86.25343032
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Biraul",
+      "habitation": "RAMNAGAR",
+      "address": "Biraul Hospital Chowk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4174f24e7e25aec4",
+      "name": "community health centre 1",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.294607804157,
+        "lon": 85.946417078376
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Keoti",
+      "habitation": "KEOTI RANWAY",
+      "address": "Keoti, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1162260951e65196",
+      "name": "Health &Development centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08272309,
+        "lon": 86.22221481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Alinagar",
+      "habitation": "Milki",
+      "address": "Milki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4c8293b55662392",
+      "name": "Health &wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.00125412,
+        "lon": 86.22128573
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Biraul",
+      "habitation": "MAHMUDA",
+      "address": "Mahmuda, Biraul, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2890682ea5af8c1a",
+      "name": "Health and velnes center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06333,
+        "lon": 85.919645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Hayaghat",
+      "habitation": "MAJHOULIA",
+      "address": "majhoulia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2ec5984719fb83f",
+      "name": "health and velnes center panchobh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.126046666667,
+        "lon": 85.829536666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Hanuman Nagar",
+      "habitation": "PANCHOBH",
+      "address": "panchobh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a87464432cf1149",
+      "name": "health and velnesh center ghordaur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.237791666667,
+        "lon": 85.735155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Singwara",
+      "habitation": "NISTA",
+      "address": "Ghordaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8376ff4e236788ba",
+      "name": "Health and velnesh center Hariharpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.256388333333,
+        "lon": 85.834388333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Singwara",
+      "habitation": "HARIHAR PUR",
+      "address": "Hariharpur prakhand singwara Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2d92a8934141e1d",
+      "name": "Health and wellness Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.12800507,
+        "lon": 86.00511393
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Darbhanga",
+      "habitation": "SONKI",
+      "address": "Sonki, Block Darbhanga, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a02288a6fd1c67dc",
+      "name": "Health and Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.20577213,
+        "lon": 85.93145376
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Darbhanga",
+      "habitation": "SONHAN",
+      "address": "Sonhan, Basudeopur, Block Darbhanga Sadar, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52a55ac786d06d5d",
+      "name": "Health center nimaithi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.034111666667,
+        "lon": 85.967628333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Baheri",
+      "habitation": "NIMAITHI",
+      "address": "nimaithi baheri darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41dda6221630f863",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.12602334,
+        "lon": 86.28760336
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Tard Dih",
+      "habitation": "Kursho",
+      "address": "Kurso Nadiyami Tardih Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1edf1b01fb7f2a91",
+      "name": "Prathamik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93538,
+        "lon": 86.172925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Biraul",
+      "habitation": "Patania",
+      "address": "Patania Prakhand Biraul Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a556b0fe73526d1",
+      "name": "Prathamik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.971081666667,
+        "lon": 86.306666666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Gaura Bauram",
+      "habitation": "BOURAM",
+      "address": "Bouram prakhand Gaura bauram Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e70a10bef949fbe6",
+      "name": "Prathamik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.941683333333,
+        "lon": 86.048158333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Baheri",
+      "habitation": "BAHERI EAST",
+      "address": "Prakhand Baheri Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/118fbf3118119d1d",
+      "name": "Prathamik health center Garoul",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.115445,
+        "lon": 86.254233333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Alinagar",
+      "habitation": "Garoul",
+      "address": "Garoul prakhand Alinagar Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2147a7632ddf9e6a",
+      "name": "Prathamik health center kiratpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.018825,
+        "lon": 86.370795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Kiratpur",
+      "habitation": "KIRATPUR",
+      "address": "Kiratpur Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b795265d59b1b429",
+      "name": "prathmik health center sah health and velnesh center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.243615,
+        "lon": 85.76923
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Singwara",
+      "habitation": "SINGHWARA",
+      "address": "kaligaeo singwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5945aaf812ff05c4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.294466485269,
+        "lon": 85.946404086426
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Keoti",
+      "habitation": "KEOTI RANWAY",
+      "address": "keoti, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4d0e246a9d8168e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.253637564369,
+        "lon": 85.910041546449
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Keoti",
+      "habitation": "KHIRMA",
+      "address": "Khirma, Pathra, keoti, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89e013e74d7b68c1",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.178783774376,
+        "lon": 85.867059230804
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Darbhanga",
+      "habitation": "MABBI BELAUNA",
+      "address": "Bazar samiti, Mabbi, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98c7696006b50e7e",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.21265662,
+        "lon": 86.14799695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Manigachhi",
+      "habitation": "HARIJAN TOLA",
+      "address": "Raje, Manigachhi, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/999c37c13b81ba44",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.14984754,
+        "lon": 86.15273735
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Manigachhi",
+      "habitation": "BAZIT PUR",
+      "address": "Bazitpur, M manigachhi, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4ba36cd46716174",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.1372606,
+        "lon": 85.8989657
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Manigachhi",
+      "habitation": "BELOUR S TOLA",
+      "address": "Manigachhi, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7365acddb9592ab",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.17266699,
+        "lon": 85.81333352
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Darbhanga",
+      "habitation": "KANSI",
+      "address": "Kansi, Sadar Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbd79f534c6a31f4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.17660766,
+        "lon": 86.09496152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Manigachhi",
+      "habitation": "RAGHOPUR",
+      "address": "Raghopur south, Manigachhi, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf9e2f5cfa604385",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.18116737,
+        "lon": 85.91229107
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Darbhanga",
+      "habitation": "RANIPUR",
+      "address": "Ranipur, Sadar Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a68623c248654a29",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93864928,
+        "lon": 86.20149245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Biraul",
+      "habitation": "Pokhram",
+      "address": "Pokhram north, Biraul, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4c4b87569d11f07",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.04830385,
+        "lon": 86.21866277
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Alinagar",
+      "habitation": "Harsing pur",
+      "address": "Harsingpur, Alinagar, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e6a8346cf1461e5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.14975256,
+        "lon": 85.91467167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Darbhanga",
+      "habitation": "KABIR CHACK",
+      "address": "Kabir Chack, Darbhanga Sadar, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f9038a9ec624884",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.14655241,
+        "lon": 86.25033438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Tard Dih",
+      "habitation": "Baika",
+      "address": "Baika, Tardih, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c030fe46dfea869e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.16369485,
+        "lon": 86.25867396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Tard Dih",
+      "habitation": "Kaithwar",
+      "address": "Kaithwar, Tardih, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2dd1863ac822812d",
+      "name": "Refral Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.19905833,
+        "lon": 86.15083393
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Manigachhi",
+      "habitation": "CHANAUR",
+      "address": "Chanaur, Manigachhi, Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1814e823f9919a72",
+      "name": "Samudaik health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.07402444,
+        "lon": 86.25573968
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Alinagar",
+      "habitation": "Alinagar",
+      "address": "Alinagar Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f19b68ab5f38992b",
+      "name": "Samudayik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.066325,
+        "lon": 86.32281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Ghanshyampur",
+      "habitation": "Ghanshyampur",
+      "address": "Ghanshyampur Darbhanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4a86b8258242af9",
+      "name": "samudayik health center singhwara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.188528333333,
+        "lon": 85.731976666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Singwara",
+      "habitation": "SINGHWARA",
+      "address": "singhwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b878eb4e9b6a5d84",
+      "name": "samudayik health prathmik center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.01965,
+        "lon": 85.880486666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Darbhanga",
+      "block": "Hayaghat",
+      "habitation": "HAYAGHAT",
+      "address": "Hayaghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

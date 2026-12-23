@@ -1,0 +1,306 @@
+{
+  "state": "Nagaland",
+  "district": "Wokha",
+  "records": [
+    {
+      "id": "pmgsy/362a37230e59892a",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.29225959,
+        "lon": 94.11502069
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Bhandari",
+      "habitation": "Bhandari HQ",
+      "address": "Bhandari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21a017261cd3bf8d",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.271826666666,
+        "lon": 94.336216666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Sanis",
+      "habitation": "Sungro",
+      "address": "Sungro HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72b3b1c08cd961d2",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.205824999999,
+        "lon": 94.200718333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Sanis",
+      "habitation": "Sanis HQ",
+      "address": "Sanis HQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12b2b54c962801f6",
+      "name": "Christian Medical Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.112976666666,
+        "lon": 94.245894999999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Wokha",
+      "habitation": "Vankhosung",
+      "address": "Vankosung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c9bbe16cfd20c3a1",
+      "name": "Doyang Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.226123333333,
+        "lon": 94.249906666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Sanis",
+      "habitation": "Doyang",
+      "address": "Doyang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4398ac8ebae3af50",
+      "name": "Dr Motsuo Memorial Govt Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.079576666666,
+        "lon": 94.259256666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Wokha",
+      "habitation": "Wokha Hq",
+      "address": "Wokha Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b13e60bef34d84f",
+      "name": "Gov PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.067733333333,
+        "lon": 94.286425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Chukidong",
+      "habitation": "Yanthamo",
+      "address": "Yanthamo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87970c181157fd02",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.088006666666,
+        "lon": 94.19998
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Wokha",
+      "habitation": "Humtso",
+      "address": "Humtso",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d5f011508e00984",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.176245,
+        "lon": 94.253866666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Wokha",
+      "habitation": "Englan",
+      "address": "Englan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6a91ce512ca8733",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.006653333333,
+        "lon": 94.18014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Wozhuro/Ralang",
+      "habitation": "Wozhuro",
+      "address": "Wozhuro",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b31a4ea2998afc31",
+      "name": "Liphi Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.09233,
+        "lon": 94.26028
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Bhandari",
+      "habitation": "Liphi",
+      "address": "Liphi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae992da98daebdc8",
+      "name": "Moilan PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.064358333333,
+        "lon": 94.067775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Sanis",
+      "habitation": "Moilan",
+      "address": "Moilan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6d1e9571feb3519",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.114273333333,
+        "lon": 94.319908333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Chukidong",
+      "habitation": "Chukitong",
+      "address": "Chukitong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba88b71a05102875",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.30239,
+        "lon": 94.253346666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Sanis",
+      "habitation": "Lakhuti",
+      "address": "Lakhuti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08041ef781756afc",
+      "name": "PHC Baghty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.240651666667,
+        "lon": 94.194051666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Wokha",
+      "block": "Sanis",
+      "habitation": "Baghty",
+      "address": "Baghty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

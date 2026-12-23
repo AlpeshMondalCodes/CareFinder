@@ -1,0 +1,426 @@
+{
+  "state": "Sikkim",
+  "district": "South",
+  "records": [
+    {
+      "id": "pmgsy/ab673be2eb938941",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.11358574,
+        "lon": 88.42708884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "U Sadam",
+      "address": "sadam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f934755085fdaf74",
+      "name": "District Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.16600515,
+        "lon": 88.36034214
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Alley",
+      "address": "Alley",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0807647a74a178e",
+      "name": "health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.228388333333,
+        "lon": 88.467671666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Bermiok",
+      "address": "bermiok",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b03f9cc668f6f74b",
+      "name": "health and wellness center temi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.240151666667,
+        "lon": 88.424721666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "L Temi",
+      "address": "lower temi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d35f36704894daf1",
+      "name": "Namchi district hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.165976666667,
+        "lon": 88.36031
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Gangyap",
+      "address": "gangyap",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3d7e60dd0410908",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.11387026,
+        "lon": 88.37746278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Sumbuk",
+      "address": "Sumbuk south Sikkim",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/093adb4d0658c888",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.228203333333,
+        "lon": 88.467883333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Tokdey.",
+      "address": "todey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79179a70dc3555b5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.2282,
+        "lon": 88.386145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Punjitar",
+      "address": "Damtang punjitar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2c23c062b8c2de5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.218586666667,
+        "lon": 88.370525
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Chemchey Manghim",
+      "address": "chemchey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/236ab6014e952476",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.16394703,
+        "lon": 88.31156204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "NANDUGAON",
+      "address": "nandugoan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2617cac9e858fb6a",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.18301208,
+        "lon": 88.47662056
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "U Kabrey",
+      "address": "upper kabrey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc9b335f761e7a73",
+      "name": "Primary health center office",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.38313284,
+        "lon": 88.36224343
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Ravongla",
+      "habitation": "phamtam",
+      "address": "Phamtam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a55057448fa7c0a",
+      "name": "Primary Health Center Office",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.32372725,
+        "lon": 88.32163783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Ravongla",
+      "habitation": "L Ralong",
+      "address": "Lower Ralong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cc85142e800dbbb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.09836055,
+        "lon": 88.42797382
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Mellidara",
+      "address": "mellidara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a704bf3d3f28eed6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.253322261386,
+        "lon": 88.343831822276
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Ravongla",
+      "habitation": "Rayong Pipalay",
+      "address": "rayong pipalay",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/769f9c3cb2b674f4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.17683164,
+        "lon": 88.41190382
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Upper Perbing",
+      "address": "Upper Perbing",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b818415913962177",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.16760464,
+        "lon": 88.47983018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "U Maneydara",
+      "address": "Upper Maneydara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49cc4f517e1cf78a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.30862568,
+        "lon": 88.36486753
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Ravongla",
+      "habitation": "Khop",
+      "address": "Khop, Ravangla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84e5a0ae7c5c8ed4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.33803073,
+        "lon": 88.46821436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Ravongla",
+      "habitation": "M Kolthang",
+      "address": "M Kolthang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce3d57512a3c25e0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.19582311,
+        "lon": 88.43650272
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Namchi",
+      "habitation": "Rameng",
+      "address": "Rameng",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bad924996332f3a3",
+      "name": "Primary Health Centre, Yangang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.29251,
+        "lon": 88.417541666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Sikkim",
+      "reportedDistrict": "South",
+      "block": "Ravongla",
+      "habitation": "U Gaygong",
+      "address": "Upper Gaygong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_sikkim.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

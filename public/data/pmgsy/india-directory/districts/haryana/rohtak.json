@@ -1,0 +1,806 @@
+{
+  "state": "Haryana",
+  "district": "Rohtak",
+  "records": [
+    {
+      "id": "pmgsy/0865b8a7281ae2a0",
+      "name": "ayushman bharat health wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.79642173,
+        "lon": 76.57745906
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Baland",
+      "address": "baland",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68f21a48feec2d17",
+      "name": "civil hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.827923333333,
+        "lon": 76.402615
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Kalanaur Kalan",
+      "address": "kalanaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9917b169cd467b5c",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.75811,
+        "lon": 76.48782
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Kahnaur",
+      "address": "kahnaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2973df44510136fd",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.07281559,
+        "lon": 76.55684844
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Lakhan Majra",
+      "habitation": "chiri",
+      "address": "chiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ba8d150e00c25cc",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.04801168,
+        "lon": 76.47852355
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Lakhan Majra",
+      "habitation": "Lakhan Majra",
+      "address": "lakhan majra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc4f7aa45f23a34e",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.94360434,
+        "lon": 76.71784965
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Kiloi Khas",
+      "address": "kiloi khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d01463291c6e6a8",
+      "name": "community health centre madina",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.94106051,
+        "lon": 76.43041013
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "Madina Kaursan",
+      "address": "madina kaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea98596b5c1f69e0",
+      "name": "Dharmarth hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.04073611,
+        "lon": 76.28138171
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "seman",
+      "address": "seman",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae24eef6fbfc6f22",
+      "name": "govt ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.80344914,
+        "lon": 76.54571575
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Kakrana",
+      "address": "kakrana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40fd74c14f35c0dc",
+      "name": "nagrik hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.82821162,
+        "lon": 76.40272617
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Kalanaur Kalan",
+      "address": "kalanaur kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a5ca58b27942b5d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.832663333333,
+        "lon": 76.52197
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Maroudi Rangran",
+      "address": "marudhi rangpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82039e57ed368b92",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.804763333333,
+        "lon": 76.402395
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Gudhan",
+      "address": "gughain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cad751735902dec4",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.771583333333,
+        "lon": 76.411301666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Katesra",
+      "address": "katesra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd94a6f61acaa1e7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.792517711408,
+        "lon": 76.742155998945
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Sampla",
+      "habitation": "Ismaila 11B",
+      "address": "ismaila 11B",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/076b1afae92d68e4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.79251546,
+        "lon": 76.74238186
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Sampla",
+      "habitation": "Ismaila 9B",
+      "address": "ismila 9 b",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f0a172d5f616e53",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.98397335,
+        "lon": 76.46236715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Lakhan Majra",
+      "habitation": "Girawar",
+      "address": "girawar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30a4c68dabd5b1c9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.875291666667,
+        "lon": 76.739226666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Sampla",
+      "habitation": "Pakasma",
+      "address": "paksma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52506abc6eb40a41",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.96647549,
+        "lon": 76.50649396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Samar Gopalpur",
+      "address": "samargopalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68744de6feceefc6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.92274022,
+        "lon": 76.26445984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "Sisar Khas",
+      "address": "sisar khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72217d98d08c30eb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.00708361,
+        "lon": 76.36652202
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "nindana",
+      "address": "Nindana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79b0f3071185e095",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.02831246,
+        "lon": 76.61002588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Sanghi",
+      "address": "sanghi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c754fa4522018d7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.04914879,
+        "lon": 76.35587457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "Farmana Badshahpur",
+      "address": "farmana badshahpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/892c043af8d3ca82",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.90512773,
+        "lon": 76.71003963
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Bhalot",
+      "address": "bhalot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c24800e22e90f9ec",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.80152921,
+        "lon": 76.614239
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Karountha",
+      "address": "karauntha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9edd0ad2bb3e73e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.93646677,
+        "lon": 76.32854079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "Bahelba",
+      "address": "behlmbha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edcb525b0dcd06c0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.00803114,
+        "lon": 76.5842733
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Khadwali",
+      "address": "khidwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fb26becef75f569",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.83350395,
+        "lon": 76.84382518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Sampla",
+      "habitation": "Hassangarh",
+      "address": "hassangarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/625cce6b5682cd52",
+      "name": "shaheed chandershekhar azad hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.97180808,
+        "lon": 76.62959418
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Bahmanwas",
+      "address": "brahamwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/064122d824c40bfd",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.97613614,
+        "lon": 76.31016767
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "Kheri Maham",
+      "address": "kheri meham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/068ae1bc651cc570",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.82534321,
+        "lon": 76.38640022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Kalanaur Kalan",
+      "address": "kalanaur kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3032430bae718d29",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.78418189,
+        "lon": 76.52740552
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Kalanaur",
+      "habitation": "Sundana",
+      "address": "sundana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/383fa17b294fa3d0",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.89221679,
+        "lon": 76.51923059
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Taja Majra",
+      "address": "taja mazra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75ca85f4f10c9e97",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.9857606,
+        "lon": 76.51917673
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Bhagotipur",
+      "address": "bhagwatipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e3a3d99ff2c14b1",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.04082901,
+        "lon": 76.28556819
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "seman",
+      "address": "seman",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bd267e6cbd2e893",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.76143598,
+        "lon": 76.56807597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Kabulpur",
+      "address": "kabulpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7ac59af0aa07cc3",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.98865532,
+        "lon": 76.25094622
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "Bhaini Maharajpur",
+      "address": "bhaini maharajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aac2c71efaca6728",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.86351014,
+        "lon": 76.57192923
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Rohtak",
+      "habitation": "Sunari Kalan",
+      "address": "sunaria kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6f2472fcb00c312",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.96624179,
+        "lon": 76.38791613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "Bharan",
+      "address": "bharan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe984a89b6458c91",
+      "name": "sub centre phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.97917852,
+        "lon": 76.41952216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Meham",
+      "habitation": "ajaib",
+      "address": "ajaib",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14d940130389b532",
+      "name": "Surya hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.77160814,
+        "lon": 76.77441998
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Rohtak",
+      "block": "Sampla",
+      "habitation": "sampala",
+      "address": "sampla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

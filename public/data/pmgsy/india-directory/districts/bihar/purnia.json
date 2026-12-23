@@ -1,0 +1,4086 @@
+{
+  "state": "Bihar",
+  "district": "Purnia",
+  "records": [
+    {
+      "id": "pmgsy/30e3143ad7250af5",
+      "name": "Additional Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97590206,
+        "lon": 87.80436303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Sirsi",
+      "address": "Sirsi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/467d68ed3cef193a",
+      "name": "Additional Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94561296,
+        "lon": 87.79708171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Hafania",
+      "address": "Hafania",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2994df214d224f52",
+      "name": "anumandaliy hospital Dhamdaha middle Dhamdaha",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.729562044144,
+        "lon": 87.182258963585
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Dhamdaha Middle",
+      "address": "Dhamdaha middle Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fdeeb647ea5a3ef",
+      "name": "Atirikt Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.79883458,
+        "lon": 87.73672928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "MINAPUR",
+      "address": "Bariya Minapur Panchayat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4f8942c19255926",
+      "name": "atirikt primary health centre Bishanpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.70455118,
+        "lon": 87.14900288
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Bishnupur",
+      "address": "Bishanpur Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8635ce7d1123b3e0",
+      "name": "ayurvedic health centre kuwari kothi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.67848888,
+        "lon": 87.23547349
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Kuwari",
+      "address": "kuwari kothi Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/817d9e91ce2adf73",
+      "name": "Based Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.82092249,
+        "lon": 87.3939957
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "BITHNAULI GURHI TOLA",
+      "address": "Bithnauli k nagar NH 107",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/051ce0abdb6e751e",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.96256249,
+        "lon": 87.74201999
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "NITENDRA",
+      "address": "belgachi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3267cacbd9bc09e8",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.01573768,
+        "lon": 87.72265242
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Talbari",
+      "address": "Dahuwa Bari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b57589f81aadbb5",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.96334355,
+        "lon": 87.55002466
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "KATAILI",
+      "address": "Kathley jalalgadh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/808cbf6955e3df93",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.94567319,
+        "lon": 87.79700765
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "HAFANIYA",
+      "address": "Hafaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c02dbc27975b126c",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.00766504,
+        "lon": 87.62690814
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "tarouna",
+      "address": "Tarouna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de7c1a7ad3815d10",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.95008642,
+        "lon": 87.69428863
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "MACHCHHATTA",
+      "address": "Machchhatta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce645a0b0e8573a6",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.97001869,
+        "lon": 87.71897951
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Amour",
+      "address": "Amour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/188b628b1f37fad1",
+      "name": "Bedded hospitals",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.99696001,
+        "lon": 87.74380769
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Talbari",
+      "address": "Talbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fe1547cbf87a7d2",
+      "name": "Bishanpur Hospital Bishanpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.70583776,
+        "lon": 87.14933878
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Bishnupur",
+      "address": "Bishanpur Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1409184e4992c3f0",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.86428009,
+        "lon": 87.53691917
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "RADHA NAGAR",
+      "address": "Kasba purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfa59c3ef9318981",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.96049285,
+        "lon": 87.6135813
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "JHOWARI",
+      "address": "Jhowari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/291818f5bb13e2df",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.02577566,
+        "lon": 87.70657506
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Routa",
+      "address": "Routa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/430c390e98d2f028",
+      "name": "Health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.51654883,
+        "lon": 87.21620137
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Dhusar Tikapatti",
+      "address": "Tikkapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a475d67d9e34de19",
+      "name": "Health and wellness center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.61175744,
+        "lon": 87.04832692
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Akbarpur",
+      "address": "Akbarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16530243ba06dc4f",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.75090368,
+        "lon": 87.59521828
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "Bisrupar Ghat",
+      "address": "kushwaha tola, mahrajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/116b25bac1668c91",
+      "name": "Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.88754627,
+        "lon": 87.39454877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "KHUTI HASELI",
+      "address": "Khuti Haseli purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/115b39935e65ed05",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.79030423,
+        "lon": 87.32957913
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "KAJHA BANIA PATTI",
+      "address": "kajha Baniya patti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8098e6ae3c883a2d",
+      "name": "health subcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.742399096489,
+        "lon": 87.273448705673
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Rupaspur Khagha",
+      "address": "Rupaspur khagha, Dhamdha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8191d467826e818a",
+      "name": "Jai Krishna primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.724868178368,
+        "lon": 87.311401963234
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Rangpura Pat",
+      "address": "Rangpura south Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eee97b49d78aeeb2",
+      "name": "Mental Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.849075913429,
+        "lon": 87.408562302589
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "DANGRAHA",
+      "address": "Dangraha Purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1eaa111dee56d5ae",
+      "name": "mini health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.894976053387,
+        "lon": 87.660261802375
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Champabhareli",
+      "address": "Champabhareli panchayat Tooli block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c35dada0a1926e6",
+      "name": "Prarthamic up swasth kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.6238834,
+        "lon": 87.1925769
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Sondip",
+      "address": "Sondip",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1892a5f7d6a20c1e",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.88495897,
+        "lon": 87.76177856
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "Chopara",
+      "address": "Chopra Panchayat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/275d6938bc6abae3",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.87513076,
+        "lon": 87.71821499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "HARINTOR",
+      "address": "Harintor Gram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/574614dea66789a8",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.88822607,
+        "lon": 87.7609953
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "GURIHAL",
+      "address": "Guriyal Gram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7631c8c23335331a",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.86801187,
+        "lon": 87.69651052
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "MALHARIYA",
+      "address": "Malhariya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bccb77d5fa97b2d3",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.91653367,
+        "lon": 87.74438155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "ASJA",
+      "address": "Asja Mawaiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dce5ac11376c1d33",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.79761812,
+        "lon": 87.80457383
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "SUGABA MAHANADPUR",
+      "address": "Sugba Mahanandpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd576345550d30e3",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.86746839,
+        "lon": 87.74901338
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "Baisi",
+      "address": "Baisi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb22c6201a0a3815",
+      "name": "Prathmik Swastha Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90412313,
+        "lon": 87.71271319
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "KHAPRA",
+      "address": "Khapra Gram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a98b22a3c955146f",
+      "name": "Primarily health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.51626214,
+        "lon": 87.10968441
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Navtolia",
+      "address": "Navtolia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/034b1d0d704df6aa",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.683766007423,
+        "lon": 87.517932057381
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "SINGHIA",
+      "address": "dimia chtrajan diwanganj, purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/158e058e955ab2d2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90740943,
+        "lon": 87.04633639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "Sahoria Subhai Milik",
+      "address": "vill-sahuriya sohai milik Block-banmankhi purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1685b76945920fd3",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.88255791,
+        "lon": 87.05416914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "RUPAULI Beltari",
+      "address": "vill-Rupauli beltari Block-banmankhi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21da27c8d6f1a83b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.86054463,
+        "lon": 87.26121872
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "Jianganj South",
+      "address": "vill-jianganj Block-banmankhi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b5480f7245d1862",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.905241370201,
+        "lon": 87.240312695503
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "Devottar",
+      "address": "vill-devottar Block-banmankhi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c7cb77ef2851422",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.86219727993,
+        "lon": 87.099105119705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "RAMPUR TILAK",
+      "address": "vill-Rampur tilak block-Banmanki Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/432a4c2b2ce68438",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.881332159042,
+        "lon": 87.12201654911
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "RAM NAGAR FARSAHI",
+      "address": "vill-ramnagar parsahi Block-banmankhi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43c56b5360988d99",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.95994478,
+        "lon": 87.4180236
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "FARYANI",
+      "address": "faryani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/450b6ee1b39bf37e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.86688116,
+        "lon": 87.43775082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "GARHIA",
+      "address": "garhia balua, purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4adccc5516825cbf",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.91016322,
+        "lon": 87.03832746
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "CHANDPUR BHANGHA",
+      "address": "vill-chandpur bhangha block-Banmanki Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/529e339128825018",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.83463588,
+        "lon": 87.10715983
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "LADUGARH",
+      "address": "vill-ladugarh block-Banmanki Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8175f176954a581f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.86300224,
+        "lon": 87.06656657
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "RUPAULI SOUTH",
+      "address": "vill-rupauli south block- Banmanki purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d18a90faa49a4796",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.91256916523,
+        "lon": 87.05574452877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "MIRCHAIBADI-3",
+      "address": "vill-mirchaibadi Panchayat -gangapur block-Banmanki Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daba1a5035564da4",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.92514221,
+        "lon": 87.28240407
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "BAHORA",
+      "address": "vill-bahora block-Banmanki Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea1377cbe2a9bc66",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.73176605,
+        "lon": 87.58176521
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "RANI BARI",
+      "address": "manjheli old, purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5b5f55ebfa0ad39",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.69824978,
+        "lon": 87.46625344
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "KABAIYA TOLA",
+      "address": "kabaiya ward no 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f864b58cb04735b3",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.954347252846,
+        "lon": 87.070705890656
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "Chakmaka Bazar",
+      "address": "vill-chakmaka bazaar block-Banmanki Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ac57192d18597a9",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96315922,
+        "lon": 87.54972412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Dansar",
+      "address": "Dansar jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20728bc161eb4497",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.6846721,
+        "lon": 87.07201374
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Deori",
+      "address": "Deori Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b759441a9903539",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.71394854,
+        "lon": 87.08297428
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Maldiha",
+      "address": "Maldiha Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3536aa7bfc5fcb86",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.74195731,
+        "lon": 87.09330385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Aurlaha Purab",
+      "address": "Aurlaha Barhara kothi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35d88c3af41ed655",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.76886606,
+        "lon": 87.12914351
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Harrahi",
+      "address": "Harrahi Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e70dd4a8c9ae28b",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.9673346,
+        "lon": 87.56979013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Akamma",
+      "address": "Akamma jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3eece5491668ea5b",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96760229,
+        "lon": 87.53022219
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Gehuma",
+      "address": "Gehuma jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b8e69b55f3de811",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93775131,
+        "lon": 87.01543034
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "Borarahi",
+      "address": "vill-borarahi block-Banmanki Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cee78e3be8feccb",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.92940531,
+        "lon": 87.55562674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Saupa",
+      "address": "Saupa rahika jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/544cb82e784a1ab6",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.73076838,
+        "lon": 87.06930973
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Nathpur",
+      "address": "Baruneswar sthan Barhara kothi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bcc97b16646f8bf",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.95376176,
+        "lon": 87.46912821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "SARSAUNI",
+      "address": "Sarsauni jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/616afba98d878fd6",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.95420728,
+        "lon": 87.53533585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "JALALGARH",
+      "address": "Jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66e36eab92dff8c4",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97606444,
+        "lon": 87.55014729
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Bhathaily",
+      "address": "Bhathailey jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72677e8067c5dfb2",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96264853,
+        "lon": 87.45384416
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Bharaili",
+      "address": "Bharaili jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74fc2c7c5d6beacf",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.82309598,
+        "lon": 87.04700809
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Dhibra",
+      "address": "Dhibra Bazar Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e0cfdd8653133ca",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93803158,
+        "lon": 87.57657341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Begam Pur",
+      "address": "Begampur jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bb542396d9890e9",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94336113,
+        "lon": 87.5252663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Chak",
+      "address": "Chak jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d5ce520ef7af916",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94613641,
+        "lon": 87.53754783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Gareri Tola",
+      "address": "Gareri tola jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a12872e5e56f3876",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.77019596,
+        "lon": 87.10210415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Barhara Kothi",
+      "address": "Barhara kothi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abbb6f03c1fd2e06",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.95344525,
+        "lon": 87.589234
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Pora",
+      "address": "Pora jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b19734885c9f6a2b",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.8091415,
+        "lon": 87.06121388
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Bithaili Dhanpat",
+      "address": "Bithaili Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4576181d9a4e899",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.7593543,
+        "lon": 87.3371694
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Patraha",
+      "address": "Patraha Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcf7d13e5d857e0c",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.79598308,
+        "lon": 87.04566215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Murbala",
+      "address": "Murballa Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be78a4e0da915c31",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.84190668,
+        "lon": 87.1752958
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Magur Jan",
+      "address": "Magurjan Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7f24d2f4c847caf",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.8182118,
+        "lon": 87.1033282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Kailu Tola",
+      "address": "Kailu tola sukhsena Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d27b8537d00ff6a2",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.91337762,
+        "lon": 87.5048418
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Southa",
+      "address": "Southa jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d289932ec7b497a4",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93384141,
+        "lon": 87.59087978
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "GIRDA",
+      "address": "Girda jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d531c4b317e7b755",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.7503398,
+        "lon": 87.02701888
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Raj Ghat",
+      "address": "Rajghat Matihani Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7946a79b042b5e3",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.71391922,
+        "lon": 87.05118904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Laxmipur",
+      "address": "Laxmipur Barhara kothi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec44b086bd299890",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.82349294,
+        "lon": 87.13271155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Aurahi",
+      "address": "Aurahi Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f12c37abaf95185f",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.76290757,
+        "lon": 87.03626212
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Barhara Kothi",
+      "habitation": "Mojampatti",
+      "address": "Mojampatti Barhara kothi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe00bfaa4f8d577f",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97502469,
+        "lon": 87.50959447
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Jalalgarh",
+      "habitation": "Nizgehuma",
+      "address": "Nizgehuma jalalgarh Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0bbb85c65ba60e5",
+      "name": "primary health center sarshi bazar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.85355554,
+        "lon": 87.29092617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "SARSI BAZAR",
+      "address": "at-sarsi bazaar Block-banmankhi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06b56124152a147c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93619027,
+        "lon": 87.41127761
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "KHUTI DHUNAILI",
+      "address": "khutti dhunaili",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1672d08a8e3df958",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96001205,
+        "lon": 87.41793992
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "FARYANI",
+      "address": "south khokha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37e6f15b694a6fab",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.8233136,
+        "lon": 87.44515078
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "JHOONI ISTAMRAR",
+      "address": "Jhooni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/469212d6113fa8e3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.61174976,
+        "lon": 87.04830499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Akbarpur",
+      "address": "Akbarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4961abcd82b837c0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96820319,
+        "lon": 87.72024095
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Amour",
+      "address": "Amour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/558cbbff97e177db",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.87177169,
+        "lon": 87.31710993
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "SAURAHA",
+      "address": "Sauraha jagani purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cff0c8960b490b1",
+      "name": "primary health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.9296269,
+        "lon": 87.32762672
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "Kovara Ayodhia Nagar",
+      "address": "Kobara Ramnagar purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dba5762bf61c85e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.79573235,
+        "lon": 87.69298774
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Katari",
+      "address": "village -Katari, panchyat -Thatol, Block-Dagarua, District-Purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84bb3923d87225fb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.84394926,
+        "lon": 87.355816
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "BANIA PATTI",
+      "address": "Bania patti Bithnauli purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f014539d8407718",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90933533,
+        "lon": 87.40961256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "JAGELI",
+      "address": "jangeli chowk srinagar purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9089d8ffe77a52c3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.77460922,
+        "lon": 87.39657786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "ADAMPUR MUGAL TOLY",
+      "address": "Adampur mugal toly ganeshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d1e3d90547d892c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.73104047,
+        "lon": 87.37285452
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "RAHUWA",
+      "address": "Rahuwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2fd294378c96cb7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.76542179,
+        "lon": 87.39328574
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "SAUSA",
+      "address": "dausa gowashi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4905753f5bfede3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.84957011,
+        "lon": 87.32703014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "ALI NAGAR",
+      "address": "Ali nagar gokulpur purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7e8074671f889f5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.98010738,
+        "lon": 87.41529402
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "KHOKHA",
+      "address": "bansar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3f04b24f28cc969",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.78740678,
+        "lon": 87.41891584
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "CHUNAPUR",
+      "address": "Banbhag Chunapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c982468a528c49e5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90498419,
+        "lon": 87.32808175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "CHAMPA NAGAR",
+      "address": "Champa nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d71a98e77a444822",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.7065339,
+        "lon": 87.37579325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "KAMAKHIYA SHAJI",
+      "address": "kamakhiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7f7b3c2c2c60ca2",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.74361506,
+        "lon": 87.33544652
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "BEGNA",
+      "address": "Begna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2feca225e267e54",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.79946855,
+        "lon": 87.40293982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "PARORA",
+      "address": "parora Balwa tola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3204fd96a1445ed",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.69148765,
+        "lon": 87.41923809
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kritya Nand Nagar",
+      "habitation": "GANGAILY",
+      "address": "gangaily",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6288621f9c43773",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94618781,
+        "lon": 87.37003309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "CHANKA MUSHARI",
+      "address": "chanka santhali tola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0b47710f1a3bc6f",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.702172960155,
+        "lon": 87.567325439304
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "Dhobi Tola",
+      "address": "dhobi tola rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de17edcfae1de9d3",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.827691708691,
+        "lon": 87.616730974987
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Musahari",
+      "address": "Musahari Panchayat Mahthor Block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1adf950a48e5370",
+      "name": "primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.09226556,
+        "lon": 87.85445021
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Pipaltola",
+      "address": "Pipaltola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13ea72e8e9f508a1",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.61688714,
+        "lon": 87.14772382
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Babhan chakka",
+      "address": "Babhan Chakka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15fd8bb2777cdc8b",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.99723335,
+        "lon": 87.74383255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Kaparia Bangawn",
+      "address": "Kaparia bangawn",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16a52393df8c3448",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.48914861,
+        "lon": 87.17874055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Bairia",
+      "address": "Bairia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2927353b5d1eb2ff",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.92215125,
+        "lon": 87.63128102
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "BARA IDGAH",
+      "address": "Bara idgah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30a0245896857dd2",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.60779714,
+        "lon": 87.20255501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Bhandsar tola",
+      "address": "Bhandsar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31178d0cfdee90dc",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96270623,
+        "lon": 87.74177741
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Ban bhag",
+      "address": "Banbhag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/366ebff8d3372d9f",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.48604325,
+        "lon": 87.12957519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Tintanga",
+      "address": "Tentangabaliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d78c3fc9be19899",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.57704615,
+        "lon": 87.08191344
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Lathi",
+      "address": "Lathi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/402fbc799766b2df",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.55988938,
+        "lon": 87.16881909
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Ajhokopa Rupauli",
+      "address": "Ajhokopa rupauli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40bd10126566a3c3",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96256249,
+        "lon": 87.74201999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "NITENDRA",
+      "address": "belgachi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4175afeb6e58072b",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.00132369,
+        "lon": 87.67763133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "HARIZAN TOLA",
+      "address": "kharaiyat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/454cbe8d6fde1c4c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.05774263,
+        "lon": 87.65451112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "DALMAL PUR",
+      "address": "Dalmalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b405d19eb33b2e1",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.95112815,
+        "lon": 87.78515493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "HAFANIYA",
+      "address": "Hafaniya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ba10c8d7f8b5386",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.00829965,
+        "lon": 87.72661542
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Rangamati",
+      "address": "Dahuwa Bari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ba839d703049b7f",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.48271283,
+        "lon": 87.10780227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Mohanpur",
+      "address": "Mohanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e686e903705bac0",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0339979,
+        "lon": 87.65646807
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Madhuakola",
+      "address": "Dhurpaily",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/608fde6fff244802",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.61236876,
+        "lon": 87.23253349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Sripur",
+      "address": "Sripur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b3a00b68cc252fc",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.98703886,
+        "lon": 87.66120049
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Bishanpur",
+      "address": "Bishanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89a763c3b5b841f8",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.53204435,
+        "lon": 87.15324808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Chharapati",
+      "address": "Chharapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9160d6e23a5f3ce2",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90001183,
+        "lon": 87.64999183
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "SARVELI",
+      "address": "Sarwaily",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/936e1649abdd939f",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.55553126,
+        "lon": 87.21648005
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Goriar East",
+      "address": "Goriar East",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98d92ce9495e3672",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.47881742,
+        "lon": 87.19140072
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Sapaha",
+      "address": "Sapaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bb3ac5b409207c7",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.52411507,
+        "lon": 87.17008764
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Dhusar",
+      "address": "Dhusar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d814027a2328c04",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.97441514,
+        "lon": 87.64273114
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "BARBATTA",
+      "address": "Barbatta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a19c54193a7ab8ec",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.56262296,
+        "lon": 87.25708693
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Gaddi",
+      "address": "Gaddi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a89a00073ed20367",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.99574622,
+        "lon": 87.59910867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "TIYAR PARA",
+      "address": "Shadipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa5d33c47e1f1e69",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.00767485,
+        "lon": 87.62692771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "tarouna",
+      "address": "Tarouna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8a876c6919be0a7",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96938227,
+        "lon": 87.61237763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "adhanga",
+      "address": "Adhang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9e993187c0e9adb",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.58188127,
+        "lon": 87.17849121
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Rampur Parhat",
+      "address": "Rampur parihat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb20f5e682360ac9",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.92278479,
+        "lon": 87.6555644
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "EKRA",
+      "address": "Aamgachhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcdbc1f8b326ebfa",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.85271331,
+        "lon": 87.44902473
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "JHUNI CHOWK",
+      "address": "Jhuuni kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd7358de43593aea",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94402954,
+        "lon": 87.64480017
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "BANKORA",
+      "address": "Bankora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf929a2dfc5429d0",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.55382896,
+        "lon": 87.19650633
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Taranagar",
+      "address": "Tintanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8f05643ed826fcf",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94204566,
+        "lon": 87.61594169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "Ram nagar",
+      "address": "Ram Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e031068a95c0140c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94971602,
+        "lon": 87.69443127
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Amaur",
+      "habitation": "MACHCHHATTA",
+      "address": "Machchhatta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecdbbefabe04d8d4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.53664501,
+        "lon": 87.13614157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Dobha Milik",
+      "address": "Dobha milik",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10dc2e6bbfc31db8",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.84601924289,
+        "lon": 87.607120117173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Harrahi",
+      "address": "Harrahi kalam chowk Panchayt Echalo block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13f3702d01ff5511",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.836572796106,
+        "lon": 87.674941197038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Gandibas",
+      "address": "Gandibas Panchayat Belgachhi Block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18a6aeb70a1a41b6",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.868385471404,
+        "lon": 87.687263013795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Saura",
+      "address": "Saura hat panchayat Teghara block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50ef5171dbe49603",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.836327038705,
+        "lon": 87.675179746002
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Belgachhi",
+      "address": "Belgachhi Chowk Panchayat Belgachhi block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73b19c14597692be",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.868480312638,
+        "lon": 87.687328141183
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Jabar",
+      "address": "Jabar Panchayat Teghara block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93bb8ec7f7916c42",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.842418377288,
+        "lon": 87.671880125999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Kamat Tola",
+      "address": "Kamat tola Panchayat Belgachhi Block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac387bbb8c7a47cd",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.771411671303,
+        "lon": 87.579205362126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "MADARPUR",
+      "address": "Madarpur, Barhari, Sikandarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af9bb29f30769f60",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.80886582844,
+        "lon": 87.579057253897
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Chikni",
+      "address": "kadwa tola mahammadpur block Dagarua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/742518ea80ec5e41",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.01702753,
+        "lon": 87.78470364
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Durgapur",
+      "address": "Durgapur Piyaji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a42d8389518d4d1f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.05809672,
+        "lon": 87.7595255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "NANDANIA",
+      "address": "Nadania",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4e70994256f4070",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.81554034,
+        "lon": 87.63965966
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dagarua",
+      "habitation": "Buari",
+      "address": "Buari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c45e2723699f2303",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0490879,
+        "lon": 87.76014502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "MANGALPUR",
+      "address": "Mangalpur, Panchayat- Majhok, Block - Baisa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60249f3c65168716",
+      "name": "primary health centre Barahkona",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.771531130402,
+        "lon": 87.468872532948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Barahkona",
+      "address": "Barahkona Rupaspur khagha Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/316aa6d1d3f9bc21",
+      "name": "primary health centre Bhawanipur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.64555613,
+        "lon": 87.13708584
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Bhawanipur",
+      "address": "Bhawanipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98d013a4818ecedf",
+      "name": "primary health centre ku",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.67724775,
+        "lon": 87.17891382
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "KUKRAOUN",
+      "address": "pokhar tol kukraun Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd2b92fd4c519ed6",
+      "name": "primary health subcenter chandrahi thari rajo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.74792648,
+        "lon": 87.16167986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Chandrahi",
+      "address": "chandrahi thari rajo Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c92a514d95107fbc",
+      "name": "primary health subcentre amari kukraoun east",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.768539905548,
+        "lon": 87.19035923481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Amari Kukaroun",
+      "address": "amari kukraoun east Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb34a15ab2515523",
+      "name": "primary health subcentre barrdela",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.67373399,
+        "lon": 87.20850449
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Barrdela",
+      "address": "barrdela Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c48ef9792fd0f083",
+      "name": "primary health subcentre Damgaraha botia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.793387889862,
+        "lon": 87.153505682945
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Damgaraha",
+      "address": "Damgaraha botia Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be8d8bd2cb64d19c",
+      "name": "primary health subcentre Damili",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.77686548233,
+        "lon": 87.270471453667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Damili",
+      "address": "Damili Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db971bd4d87f31c0",
+      "name": "primary health subcentre dumaria chakla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.783168673515,
+        "lon": 87.301687002182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Dumaria Chakla",
+      "address": "Dumaria chakla Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98d306b1d819b2a6",
+      "name": "primary health subcentre Mehta tola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.79125564,
+        "lon": 87.1702711
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Mehta Tola",
+      "address": "Mehta tola Damgaraha Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae937de1afb7eb2c",
+      "name": "primary health subcentre mongalia purandaha west",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.795726776123,
+        "lon": 87.19792842865
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Mogalia Purandaha west",
+      "address": "mongalia purandaha west Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c3b385629809ba0",
+      "name": "primary health subcentre Teliyari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.63224011,
+        "lon": 87.24045872
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Dhamdaha",
+      "habitation": "Teliyari",
+      "address": "Teliyari Mali Dhamdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/057be9fc49689846",
+      "name": "primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.89792488,
+        "lon": 87.44272556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "SADHUBELI",
+      "address": "Sadhubeli kasba Purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14872139d45b7b39",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.96488516,
+        "lon": 87.36140468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "SIGHIA BHATKA",
+      "address": "Singhia bhatka singhia purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25266d6d89591e82",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93625026,
+        "lon": 87.41102513
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "KHUTI DHUNAILI",
+      "address": "Srinagar purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5af96a805546b210",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.85581338,
+        "lon": 87.48106555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "BETAUNA",
+      "address": "Betauna Mohini purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67dc95524c5457e2",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.89754832,
+        "lon": 87.52276765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "SIROCHIA",
+      "address": "Sirochia kasba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/718d00e68aef7178",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.86175969,
+        "lon": 87.61391617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "SANJHELI",
+      "address": "Sanjheli Kasba purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/890c4ba4c79bcbe1",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.93067169,
+        "lon": 87.3852715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Sri Nagar",
+      "habitation": "UDAY NAGAR MUSHARI",
+      "address": "Udaynagar Srinagar purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2f88a8fbf0700bc",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.76598498,
+        "lon": 87.5148411
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "ANUP MANDAL TOLA",
+      "address": "Anupnagar Belauri Chowk purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bccfea3ba93cedee",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94069464,
+        "lon": 87.60212931
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "LAKSHMANPUR",
+      "address": "Lachanpur Bouch gaon purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccd60d9f98e10eed",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.72367837,
+        "lon": 87.51304454
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "Ranipatra",
+      "address": "Ranipatra purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e626be78470c9a77",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.83233394,
+        "lon": 87.56683169
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "SABDALPUR",
+      "address": "Sabdalpur Kasba purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3b22673000c851b",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.7151817,
+        "lon": 87.61267959
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Purnia East",
+      "habitation": "MAHENDRAPUR",
+      "address": "Mahendrapur Vikrampur purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4f40087ee5b1c44",
+      "name": "Primary helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90608463,
+        "lon": 87.47510558
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "PIPARA",
+      "address": "Pipara Tola Gurihi kasba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/281bdb1b887d1dcc",
+      "name": "Primary Helath center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.90863248,
+        "lon": 87.51894732
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "GHOR DAUR",
+      "address": "Ghor Daur kasba Purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbc462489f175c94",
+      "name": "Primary helath center New",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.83146457,
+        "lon": 87.56844349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Kasba",
+      "habitation": "SABDALPUR",
+      "address": "Sabdalpur Kasba purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a8995340c3be738",
+      "name": "primary hospital burhia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.89753608,
+        "lon": 87.28535161
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Banmankhi",
+      "habitation": "BURHIA DHANGHATTA",
+      "address": "vill-burhia Block-banmankhi Purnea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06c8871f7134759a",
+      "name": "Referral hospital rupauli purnia",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.57877341,
+        "lon": 87.15050408
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Rupauli",
+      "habitation": "Rampur Parhat",
+      "address": "SH 65 rampur parihat rupauli purnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16f9a79aa21608e5",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.02736664,
+        "lon": 87.82258714
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Khagjana",
+      "address": "Khagjana Dhushmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/317e9b5fe3edb64f",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.09355439,
+        "lon": 87.8116046
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "SONAPUR",
+      "address": "Sonapur Kanjiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4354c675736f90bd",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.05115724,
+        "lon": 87.70748374
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "AAMVARI",
+      "address": "Aamvari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ab64ead757090ac",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.06904047,
+        "lon": 87.7384756
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "KARBOLA TOLA",
+      "address": "Karbola tola Sisabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b2d82dd03518ba0",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08116722,
+        "lon": 87.68635902
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Malopara",
+      "address": "Malopara Hat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/863883f97f774a06",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08454022,
+        "lon": 87.77426389
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "MUNI DEGA",
+      "address": "Muni tola Baluagoshtara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8799113d052ddb0d",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10334095,
+        "lon": 87.70734305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "KHATA TOLI MUSALMAN TOLA",
+      "address": "Khata toli musalman tola Asiyani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90d5332cfb200c08",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.07649798,
+        "lon": 87.80096718
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Chilhani",
+      "address": "Chilhani Majgama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9736b59fb6ff58e",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.98534561,
+        "lon": 87.78515298
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Patu Gaon",
+      "address": "Patu Gaon Khapra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd92c3ef66703963",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.00916821,
+        "lon": 87.80718996
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisa",
+      "habitation": "Palasbari",
+      "address": "Palasbari Kanphaliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ea46a3594fd29a8",
+      "name": "Swasth upkendra clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.60121573,
+        "lon": 87.10172094
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Barhari",
+      "address": "Bharhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c185206b62af5ba",
+      "name": "Swasthya Upkendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.860909819603,
+        "lon": 87.789666652679
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Baisi",
+      "habitation": "CHIRAIA",
+      "address": "Charaiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dca718fae3da0420",
+      "name": "Up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.66121382,
+        "lon": 87.11501479
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Bhangra",
+      "address": "Sahidgunj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7817c07b90ce895",
+      "name": "Up swasth kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.64158683,
+        "lon": 87.0659052
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Bihar",
+      "reportedDistrict": "Purnia",
+      "block": "Bhawanipur",
+      "habitation": "Balia ghat",
+      "address": "Baliya ghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_bihar.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,3106 @@
+{
+  "state": "Gujarat",
+  "district": "Vadodara",
+  "records": [
+    {
+      "id": "pmgsy/af5e0eacc00b29cd",
+      "name": "Aayushyman bharat health and wellness center karachiya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.52377883,
+        "lon": 73.25266137
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Karachiya",
+      "address": "At po karachiya ta savli dist vdodara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0a765cee0a8bc96",
+      "name": "aayushyman bharat vadiya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.55157331,
+        "lon": 73.34705216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Vadiya",
+      "address": "at po vadiya ta savli dist vadodara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eac92af01193bc7d",
+      "name": "Ajod PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.40179795,
+        "lon": 73.15400371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Ajod",
+      "address": "Ajod Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f9a3ae1432ec960",
+      "name": "ASOJ PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.46363,
+        "lon": 73.3951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Asoj",
+      "address": "ASOJ, TA WAGHODIA, VADODARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb36f87a0bdca16c",
+      "name": "Bhadarwa primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.51469662,
+        "lon": 73.12708509
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Bhadarwa",
+      "address": "at po Bhadarawa primary helth centre ta savli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b14bad8a47a01828",
+      "name": "bodeli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.27634673,
+        "lon": 73.71672423
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Sankheda",
+      "habitation": "Bodeli",
+      "address": "CHC at bodeli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f2cd6c04b41947b",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.21889472,
+        "lon": 73.87055985
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Kalarani",
+      "address": "BODELI KAWANT SH 56",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/395b99fcf4ece5f6",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.13694656,
+        "lon": 73.93544867
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Rangpur K",
+      "address": "PANVAD CHALAMLI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8515675073dc11aa",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.20861834,
+        "lon": 74.03563755
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Panvad",
+      "address": "SH 162",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/973c9bea9651f5f4",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.15148953,
+        "lon": 73.9751268
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Khantiyavant",
+      "address": "NH 156",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7daaf8fed291dbb",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.487782537937,
+        "lon": 73.761838311329
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Kadval",
+      "address": "JETPURPAVI KADVAL ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/052b75cc3f8ae4df",
+      "name": "CHC Jabugam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.29503966,
+        "lon": 73.77939193
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Jaugam",
+      "address": "Community Health Center At Village Jabugam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/213967d330573c92",
+      "name": "CHC TEJGHAD",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.347652693862,
+        "lon": 73.899077879135
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Tejgadh",
+      "address": "NH 56",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6a9d6176447e002",
+      "name": "CHC ZOZ",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.444671542786,
+        "lon": 73.961449272879
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Zoz",
+      "address": "SH 62",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5eaba0c3355a7fbf",
+      "name": "Chhotubhai A Patel Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.957360743544,
+        "lon": 73.368240483105
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Sinor",
+      "habitation": "Mota Fofaliya",
+      "address": "Segva Sinor Road At Po Mota Fofaliya Ta Sinor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10ae10aae1bf4805",
+      "name": "Common Health Center Sankheda",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.17186109,
+        "lon": 73.5824177
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Sankheda",
+      "habitation": "Sankheda",
+      "address": "Sankheda Mankani Modasar Road State",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80aa856b65445a9b",
+      "name": "Community health center savli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.55776652,
+        "lon": 73.22624917
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Savli",
+      "address": "At po savli ta savli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42f0293e4a996191",
+      "name": "Dhaniyavi Hansjipura Maternity Ward",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.21256419,
+        "lon": 73.2291906
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Hansjipura",
+      "address": "Dhaniyavi Karwan Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c93ff5a9d5e46820",
+      "name": "gangadiya phc health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.49382005,
+        "lon": 73.31993125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Gangadia",
+      "address": "At po gangadiya phc centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d81969b8b355a50",
+      "name": "GORAJ PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.3367729,
+        "lon": 73.4755595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Goraj",
+      "address": "GORAJ, TA WAGHODIA, VADODARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a53ec667ff52a1d8",
+      "name": "Health a Clinic Segva",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.007834217511,
+        "lon": 73.37065950036
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Sinor",
+      "habitation": "Segva",
+      "address": "Segva Sinor SH At Po Segva Ta Sinor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b043efba07bfb620",
+      "name": "Health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.33100992,
+        "lon": 73.06586764
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sindhrot",
+      "address": "Sindhrot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/599fb0bbbf8ebe0a",
+      "name": "Health And Wellness Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.19651597,
+        "lon": 73.21130688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sundarpura",
+      "address": "Sundarpura salad Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0f0d9cde955e72a",
+      "name": "Health and Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.3050044,
+        "lon": 73.08234536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Ampad",
+      "address": "Ampad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ba318efe69272e4",
+      "name": "Health Service",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.43200019,
+        "lon": 73.12333137
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sakarda",
+      "address": "Sankarda old NH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc4332f46f658689",
+      "name": "Health Service",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.41994385,
+        "lon": 73.16459586
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sokhda",
+      "address": "Chhani Sokhada road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30bce459099d2090",
+      "name": "Health Sub Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.40887719,
+        "lon": 73.08445879
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Nandesari",
+      "address": "Nandesari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d9b9c4d2bf663ce",
+      "name": "JAROD CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.431738333333,
+        "lon": 73.326431666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Jarod",
+      "address": "JAROD, TA WAGHODIA, VADODARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ab38ef29e76518f",
+      "name": "kanoda phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.582038333333,
+        "lon": 73.188038333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Kanoda",
+      "address": "at po kanoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74d1d700b2b5d553",
+      "name": "Kelanpur Health and Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.23847599,
+        "lon": 73.26957596
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Kelanpur",
+      "address": "Vadodara Dabhoi Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7fb7e902849a571",
+      "name": "Kelanpur Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.24339415,
+        "lon": 73.27184919
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Kelanpur",
+      "address": "Vadodara Dabhoi Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/424cefd093c4a79b",
+      "name": "Koyali PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.36136985,
+        "lon": 73.11394807
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Koyali",
+      "address": "Koyali Ankodia Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/582b5f4d174c254c",
+      "name": "Maternity Ward",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.14362666,
+        "lon": 73.2423502
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Salad",
+      "address": "Tarsali Karwan Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4d138488cd9de8e",
+      "name": "Maternity Ward",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.11298071,
+        "lon": 73.15887503
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Kashipura",
+      "address": "Por Kashipura Sarar Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82c667d62d1de892",
+      "name": "Medical Health Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.14360053,
+        "lon": 73.14474826
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Itola",
+      "address": "Varsada Intola Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce1666d011930f95",
+      "name": "MUNISEVA ASHRAM CANCER HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.33529314,
+        "lon": 73.46501526
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Muniseva Ashram",
+      "address": "MUNISEVA ASHRAM, TA WAGHODIA, VADODARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d21b5e02ad4fe12",
+      "name": "Nariya Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.143565434962,
+        "lon": 73.301561940461
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Nariya",
+      "address": "At Po Nariya Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/116e727d8bc02c02",
+      "name": "pandu primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.67344942,
+        "lon": 73.37445538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Pandu",
+      "address": "At po pandu primary helth center Ta Desar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8dd4d2c73d02455b",
+      "name": "PARUL AYURVED HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.28743629,
+        "lon": 73.36466488
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Limda",
+      "address": "630",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2b78a09dbc5adc7",
+      "name": "PARUL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.28745531,
+        "lon": 73.36543824
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Limda",
+      "address": "LIMDA, TA WAGHODIA, VADODARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59c25e1bdd9fbbdc",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.6359506,
+        "lon": 73.3572726
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Sandhasal",
+      "address": "at po sandhashal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bb62707a2942690",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.19106264,
+        "lon": 74.06868373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Kanalva",
+      "address": "PANVAD KANALAVA APP ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79ce26b46961d6fd",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.422301140614,
+        "lon": 74.04284295626
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Antroli",
+      "address": "koli ghoghadev road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94661c2ebaf81f35",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.13212686,
+        "lon": 74.08987267
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Pipaladi",
+      "address": "pipldi app road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/079c1c6bdd126b8c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.099315524101,
+        "lon": 73.97370994091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Athadungari",
+      "address": "NASVADI KAVANT ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c8acc0605e69d08",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.01236632,
+        "lon": 74.09148811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Kadipani",
+      "address": "KAVANT KADIPANI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fdec74d2b7bb9da",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.438268959522,
+        "lon": 73.870642539113
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Dungerwant",
+      "address": "JETPURPAVI KADVAL ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1191a078ffffb329",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.36657561,
+        "lon": 73.25188841
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Amaliyara",
+      "address": "Amaliyara approach road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1da15bb3493c0c52",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.38572884351,
+        "lon": 74.239366566762
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Bhorda",
+      "address": "BHORDA APP ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2523af18a17c9ee5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.28207396,
+        "lon": 73.12841204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Bhayli",
+      "address": "Bhayli Jaspur Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e893c37a4d57199",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.08492885,
+        "lon": 74.09398795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Navalja",
+      "address": "KAVANT RENDHA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fef1e233b0fb573",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.136984467506,
+        "lon": 73.935418725013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Rangpur K",
+      "address": "PANVAD RANGPUR CHALAMLI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31102be2c7bcca7f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.334771272726,
+        "lon": 73.914089128375
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Raysingpura",
+      "address": "Tejgadh harvest road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a9b8fadc30e228d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.32032538,
+        "lon": 73.87810462
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Moti Amroli",
+      "address": "RATANPUR MOTIAMROL RAOD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c8ef30644100b14",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.11960115,
+        "lon": 73.9137925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Mandvada",
+      "address": "BHEKHADIYA UCHHEDA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ecb965f637c5cf5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.303562304005,
+        "lon": 73.960324209183
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Padharvant",
+      "address": "padharvant app road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a5219d829d098a8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.391403769142,
+        "lon": 74.095342000946
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Dehvant",
+      "address": "NH 56",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b643131a480ffb1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.246913333333,
+        "lon": 72.958205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Dabka",
+      "address": "village Dabka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c107598d4fd54aa",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.525054933503,
+        "lon": 73.814457468688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Muvada",
+      "address": "BHIKHAPURA MUVADA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cfabc0c24402220",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.28204934,
+        "lon": 73.7951579
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Gaidiya",
+      "address": "at village gaidia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64f35fe77dc1bc72",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.20274561,
+        "lon": 73.96682748
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Sadhali",
+      "address": "BODELI KAWANT ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6504ed298f751062",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.247493333333,
+        "lon": 72.993726666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Mujpur",
+      "address": "village Mujpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fbf53c123521beb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.29095104,
+        "lon": 73.84536968
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Chudel",
+      "address": "CHUDEL TAMBOLIYA VAVADI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71a63042ca04f882",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.052237391471,
+        "lon": 74.01370704174
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Saidivasan",
+      "address": "KAVANT SAIDIVASAN ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77d9b773410abab1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.385499221272,
+        "lon": 73.886841153725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Palsanda",
+      "address": "TEJAGHAD PALSANDA KIKAVADA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/791a77545da1ac64",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.18858022,
+        "lon": 73.84762271
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Karali",
+      "address": "JETPURPAVI CHALAMALI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79d21a5f2b31a534",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.44021574,
+        "lon": 73.15607633
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Vasna Kotariya",
+      "address": "Sokhda Vasnakotariya road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b7531eb4c899e6f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.309174533002,
+        "lon": 73.805276015773
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Suskal",
+      "address": "NH 56",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90315a1beb6058b3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.350416163549,
+        "lon": 73.985936901677
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Malaja",
+      "address": "SH 62",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0326d51f48c132e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.18169658,
+        "lon": 73.17697678
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Varnama",
+      "address": "Varnama Approach road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a49552452216a330",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.20675367,
+        "lon": 73.13347594
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Chansad",
+      "address": "Village Chnasad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab228d3b97e080c9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.465260028839,
+        "lon": 73.932949416339
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Vachalibhint",
+      "address": "vachali bit bandibhit app road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae5e24ea48bcb02b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.25782808,
+        "lon": 73.16354549
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Kalali",
+      "address": "Kalali Talsat road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3a4aec327ca70d6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.508416897617,
+        "lon": 73.787752557545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Khatas",
+      "address": "CHULI BHIKHAPURA PANIMINS ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b548fd5764ab2a9d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.36052847,
+        "lon": 73.0606455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Kotana",
+      "address": "Kotna Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5e7dc5b6e0db5cf",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.288531200642,
+        "lon": 74.033621535465
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Gabadiya",
+      "address": "GABADIYA APROCH ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7a7ff3d84df89a1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.207811666667,
+        "lon": 72.904351666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Karkhadi",
+      "address": "village karkhadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b868187cf18a5f0e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.223401666667,
+        "lon": 72.933836666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Chokari",
+      "address": "village Chokari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b897199305376742",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.54152701,
+        "lon": 73.17593103
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Wankaner",
+      "address": "at pool wakarer savli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/badb5aace40cdf87",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.18040368,
+        "lon": 73.0543674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Sadhi",
+      "address": "At Po Sadhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c17787b62ad15a7d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.165319323539,
+        "lon": 74.04586136341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Kawant",
+      "habitation": "Karajavant",
+      "address": "SH 162",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6d4b898da531137",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.3969857,
+        "lon": 73.17956845
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sisva",
+      "address": "Asoj Sisva Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c82b6520c27e8281",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.33860784,
+        "lon": 73.11430569
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Ankodia",
+      "address": "Sevasi Ankodia Koyali Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf8a552b90bbae72",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.32152125,
+        "lon": 73.75424136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Gadoth",
+      "address": "at village gadoth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e13dc1ee45d7104a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.41054773,
+        "lon": 73.19459366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Asoj",
+      "address": "Asoj Pilol Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9938d5bbb845952",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.476704533324,
+        "lon": 73.994209993562
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Dolariya",
+      "address": "ALSIPUR DOLARIYA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eaf8bc2359333e26",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.467140508816,
+        "lon": 73.821805715561
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Bar",
+      "address": "jetpur kadwal road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef1b971f0f2ee584",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.494095579114,
+        "lon": 73.93110255591
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Dungarbhint",
+      "address": "VACHALIBHIT DUNGARBHIT ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef54605f7f3afbed",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.105203333333,
+        "lon": 72.89553
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Kanzat",
+      "address": "village kanzat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f00e3dcb5812fb84",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.42989877,
+        "lon": 73.12075776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sakarda",
+      "address": "Sankarda old NH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff03c5d240cdad44",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.16383,
+        "lon": 72.944076666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Gavasad",
+      "address": "Village Gavasad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd13399944eacd65",
+      "name": "PHC beded hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.4199619,
+        "lon": 73.16466223
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sokhda",
+      "address": "Chhani Sokhda road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f0352df4298e6a0",
+      "name": "PHC CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.375869546085,
+        "lon": 74.168225582689
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Rangpur Zoz",
+      "address": "NH 56",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e36777afa2af519",
+      "name": "PHC Chalamli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.13900691,
+        "lon": 73.82767018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Chalamali",
+      "address": "Primary Health Center at village Chalamli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3aaf543f90b85116",
+      "name": "PHC Dodka",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.45402079,
+        "lon": 73.1072303
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Dodka",
+      "address": "Dodka road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a653dd7280622fdc",
+      "name": "PHC Kadachala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.17182063,
+        "lon": 73.77522636
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Kada Chhala",
+      "address": "Primary Health Center at village Kadachala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8370cf58d05fbf3b",
+      "name": "PHC Makni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.22639495,
+        "lon": 73.66787823
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Sankheda",
+      "habitation": "Makni",
+      "address": "Primary Health Center at village Makni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c8ef4ae79df5858",
+      "name": "PHC MITHIBOR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.541233240558,
+        "lon": 74.019929751049
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Chhotaudepur",
+      "habitation": "Mithibor",
+      "address": "SINGALAJA MITHIBOR ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8ad1adc53b87707",
+      "name": "PHC Moti Bumdi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.33289151,
+        "lon": 73.76164688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Moti Bumdi",
+      "address": "Primary Health Center at village Moti Bumdi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c39e850ff5b001c0",
+      "name": "PHC Padmla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.41736176,
+        "lon": 73.12330739
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Padamla",
+      "address": "Old NH 8",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f7cd98c8a27c3d1",
+      "name": "PHC Pandhara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.31609705,
+        "lon": 73.73836042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Pandhara",
+      "address": "Primary Health Center at village Pandhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/224760e28dbf0754",
+      "name": "PHC Sab Sentar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.645531967282,
+        "lon": 73.307743510231
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Nhara",
+      "address": "Nhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29040d06cc6743ca",
+      "name": "PHC Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.215703333333,
+        "lon": 72.878278333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Tithor",
+      "address": "village Tithor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7eb252020b22456e",
+      "name": "PHC Suryaghoda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.25955319,
+        "lon": 73.63255412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Sankheda",
+      "habitation": "SuryaGhoda",
+      "address": "Primary Health Center at village Suryaghoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef7c7788be5baf67",
+      "name": "PHC Tadkachala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.2548625,
+        "lon": 73.75768868
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Tad Kachhala",
+      "address": "Primary Health Center at village Tadkachala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe11423e57e70da4",
+      "name": "PHC Uchapan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.395973373204,
+        "lon": 73.789993124082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Unchapan",
+      "address": "Primary Health Center at village Uchapan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13dd0b8338244864",
+      "name": "Prathmik Arogya Kendra Bhilodiya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.07165046595,
+        "lon": 73.502627704292
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Bhilodiya",
+      "address": "At Po Bhilodiya Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36d6870b41f59034",
+      "name": "Prathmik Arogya Kendra Karmal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.060781945474,
+        "lon": 73.302721828222
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Karmal",
+      "address": "At Po Karmal Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05caed7c04052ad4",
+      "name": "Prathmik Arogya Kendra Kayavarohan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.079065474681,
+        "lon": 73.250096216797
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Kayavarohan",
+      "address": "At Po Kayavarohan Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b059a602ebbe7ab",
+      "name": "Prathmik Arogya Kendra Kundhela",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.196868471801,
+        "lon": 73.286803755909
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Kundhela",
+      "address": "At Po Kundhela Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1eee06088a6d015",
+      "name": "Prathmik Arogya Kendra Mandala",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.086375625804,
+        "lon": 73.325980016961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Mandala",
+      "address": "At Po Mandala Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f3f6bfa2a3145c7",
+      "name": "Prathmik Arogya Kendra Sadhli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.984514002688,
+        "lon": 73.292211508378
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Sinor",
+      "habitation": "Sadhali",
+      "address": "At Po Sadhli Ta Sinor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20739125e3b9ce41",
+      "name": "Prathmik Arogya Kendra Simaliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.186577632091,
+        "lon": 73.473145868629
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Simaliya",
+      "address": "At Po Simaliya Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/269c5262a45aab0c",
+      "name": "Prathmik Arogya Kendra Simli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.987292896956,
+        "lon": 73.36621357128
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Sinor",
+      "habitation": "Simli",
+      "address": "At zoo Simli Ta Sinor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bfc4cde3a6515ab",
+      "name": "Prathmik Arogya Kendra Sinor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.914121438749,
+        "lon": 73.339356528595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Sinor",
+      "habitation": "Sinor",
+      "address": "At Po Sinor Ta sinor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1fa4deff3a97bd4",
+      "name": "Prathmik Arogya Kendra Thuvavi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.167311282828,
+        "lon": 73.342493539676
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Tuvavi",
+      "address": "At Po Thuvavi Ta Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c541c753d3044f7",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.36050403,
+        "lon": 73.0606115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Kotana",
+      "address": "Kotana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b76d1e92a22ac8a",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.087213648483,
+        "lon": 73.384250253439
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Sathod",
+      "address": "At Po Sathod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9abfdec78859734a",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.3848697,
+        "lon": 73.08165984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Angadh",
+      "address": "Anagadh IOCL Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/345c8895aae0b4ee",
+      "name": "PRIMARY HEALTH CENTER BAHADARPUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.176668,
+        "lon": 73.56109899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Sankheda",
+      "habitation": "Bahadarpur",
+      "address": "LOTIYA BAHADARPUR SANKHEDA VASANA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e64d135c4801bdd",
+      "name": "Primary Health Center Bhatpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.10400628,
+        "lon": 73.64573916
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Sankheda",
+      "habitation": "Bhatpur",
+      "address": "Sankheda Bhatpur Vasna Road State",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3028211479c37e01",
+      "name": "PRIMARY HEALTH CENTER GUNDICHA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.17617253,
+        "lon": 73.5608075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Sankheda",
+      "habitation": "Gundicha",
+      "address": "PIPALSAT GUNDICHA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f67c3e2fc078d120",
+      "name": "PRIMARY HEALTH CENTRE AMROLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.014722297899,
+        "lon": 73.76182867214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Naswadi",
+      "habitation": "Amroli",
+      "address": "AMROLI BHARAVADA CHHATHTHIAMLI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a883543ddaa2fdf2",
+      "name": "PRIMARY HEALTH CENTRE BHEEL BORIYAD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.056550467386,
+        "lon": 73.831331245601
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Naswadi",
+      "habitation": "BheelBoriyad",
+      "address": "VADIYA BORIYAD ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91bfacdce492fdf3",
+      "name": "Primary Health Centre Chandod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.991082020103,
+        "lon": 73.452318515628
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Dabhoi",
+      "habitation": "Chandod",
+      "address": "Opp Chandod railway station at post Chandod Dabhoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5157b1415d56d325",
+      "name": "Primary Health Centre Choranda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.98916988,
+        "lon": 73.17048056
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Karjan",
+      "habitation": "Choranda",
+      "address": "Primary Health Centre at village Choranda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/665f4aaef2adc99f",
+      "name": "PRIMARY HEALTH CENTRE DUGDHA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.991912331432,
+        "lon": 73.925653388723
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Naswadi",
+      "habitation": "Dugdha",
+      "address": "TANAKHALA GOYAVANT DUGDHA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a955b471ae2747da",
+      "name": "Primary Health Centre Handod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.07177232,
+        "lon": 73.04541937
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Karjan",
+      "habitation": "Handod",
+      "address": "Primary Health Centre At Po Handod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88ead272ae0f3e31",
+      "name": "PRIMARY HEALTH CENTRE KHAREDA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.085049315355,
+        "lon": 73.836269192397
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Naswadi",
+      "habitation": "Khareda",
+      "address": "KHAREDA KHADAKIYA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1209bdcff99b94dd",
+      "name": "Primary Health Centre Methi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.97380934,
+        "lon": 73.21819864
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Karjan",
+      "habitation": "Methi",
+      "address": "Primary Health Centre At Po Methi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa5df0151b4503dd",
+      "name": "PRIMARY HEALTH CENTRE PALASANI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.063625589944,
+        "lon": 73.79503911361
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Naswadi",
+      "habitation": "Palasni",
+      "address": "PALASANI KALIDOLI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4eee4a8cc250bb5b",
+      "name": "Primary Health Centre Rarod",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.86772066,
+        "lon": 73.19003231
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Karjan",
+      "habitation": "Rarod",
+      "address": "Primary Health Centre At Po Rarod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/029c9f0cb57d50e4",
+      "name": "PRIMARY HEALTH CENTRE TANAKHALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.971380482427,
+        "lon": 73.774855574592
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Naswadi",
+      "habitation": "Tanakhla",
+      "address": "NASWADI TANAKHALA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89ade112e4b7317d",
+      "name": "primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.48684382,
+        "lon": 73.30190137
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Samalaya Stn",
+      "address": "At po Pratapnagar primary helth center TA Savli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e3b0a167e87fb07",
+      "name": "Public Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.36708851,
+        "lon": 73.25214691
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Amaliyara",
+      "address": "Amliyara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db7e8a4cc4f13967",
+      "name": "Raktpit Trust Shrammandir Trust",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.31750356,
+        "lon": 73.07031833
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Sindhrot Shrammandir",
+      "address": "Sindhrot Shram mnadir road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e12df6d40fa5c978",
+      "name": "ranoli PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.39766512,
+        "lon": 73.12782649
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Ranoli",
+      "address": "Ranoli Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0dc508e44aa2430",
+      "name": "Refral Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.219191666667,
+        "lon": 72.98265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Vadu",
+      "address": "village Vadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3114c9d4b570f2f9",
+      "name": "RUSTAMPURA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.28142934,
+        "lon": 73.53546135
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Rustampura",
+      "address": "RUSTAMPURA, TA WAGHODIA, VADODARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9fe85570b5c361fb",
+      "name": "sakhandra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.248828,
+        "lon": 73.81187206
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Chhotaudepur",
+      "block": "Jetpur Pavi",
+      "habitation": "Sakhandra",
+      "address": "at village Sakhandra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37a7cd0a9eece9ea",
+      "name": "Sarvodaya Aarogya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.20225564,
+        "lon": 73.0694705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Sejakuva",
+      "address": "At Po Sejakuva",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18e862613498d417",
+      "name": "shihora phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.657931,
+        "lon": 73.2774068
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Shihora",
+      "address": "At po Shihora phc center Ta Savli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7febfecabd426069",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.2082679,
+        "lon": 73.02574382
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Ranu",
+      "address": "At Po Ranu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acef2ccf19f0e91a",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.19878272,
+        "lon": 73.07113822
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Sejakuva",
+      "address": "At Po Sejakuva",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4be53ee1356b935",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.28268453,
+        "lon": 73.09074253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Raypura",
+      "address": "Raypura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf7cedb6b594bac6",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.06791848,
+        "lon": 72.97894787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Sokhada Raghu",
+      "address": "At Po Sokhda Raghu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7afd7b474ee13dc",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.24325444,
+        "lon": 73.16731596
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Talsat",
+      "address": "Talsat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fcffe3defc77d48d",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.17288522,
+        "lon": 73.09459583
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Sarasvani",
+      "address": "At Po Sarasvani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/453a719b60315524",
+      "name": "sub Center Nabard",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.16536445,
+        "lon": 72.99135453
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Jalalpura",
+      "address": "At Po Jalalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75f435b4c028df2a",
+      "name": "sub center PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.24158184,
+        "lon": 73.0066949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Mahuvad",
+      "address": "village Mahuvad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84481ac40a2241d2",
+      "name": "Sub Center Umaraya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.26831678,
+        "lon": 73.02748269
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Padra",
+      "habitation": "Umaraya",
+      "address": "Village Umaraya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86ace82c1f22658e",
+      "name": "Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.1861413,
+        "lon": 73.2522984
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Vadodara",
+      "habitation": "Raghavpura",
+      "address": "Dhaniyavi Karwan Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5fbbeb5e427ff188",
+      "name": "SUMANDEEP HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.29265734,
+        "lon": 73.32386891
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Waghodia",
+      "habitation": "Piparia",
+      "address": "SUMANDEEP HOSPITAL, PIPALIYA, TA WAGHODIA, VADODARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3cedc41e7906507",
+      "name": "Tundav phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.48414016,
+        "lon": 73.19335219
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Tundav",
+      "address": "At Po Tundav phc Ta Savli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd3750cf14f86e65",
+      "name": "Vejpur primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.7429898,
+        "lon": 73.3544459
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Vadodara",
+      "block": "Savli",
+      "habitation": "Vejpur",
+      "address": "At po Vejpur primary helth center Ta Desar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

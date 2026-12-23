@@ -1,0 +1,426 @@
+{
+  "state": "Odisha",
+  "district": "Nuapada",
+  "records": [
+    {
+      "id": "pmgsy/12532ff9e0fbb9aa",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.50328481,
+        "lon": 82.67182174
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Komna",
+      "habitation": "Komna",
+      "address": "komna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f3940253b757cc5",
+      "name": "community health center at Bhella",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.528297424316,
+        "lon": 82.640340328217
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Komna",
+      "habitation": "Bhella",
+      "address": "Bhella",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fa54729e295814c",
+      "name": "Community Health Center Sinapali",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.10014928,
+        "lon": 82.67446557
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Sinpalli",
+      "habitation": "Kapsi",
+      "address": "Sinapali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f15490a3277160d7",
+      "name": "Evangelical Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.30988104,
+        "lon": 82.74223228
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Khariar",
+      "habitation": "Khariar",
+      "address": "Khariar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b38b5dbe0674f873",
+      "name": "Health Centre Boden",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.24857083,
+        "lon": 82.56631647
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Boden",
+      "habitation": "Boden",
+      "address": "Boden",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a82f582f8563ba4e",
+      "name": "PHC at Budhikomna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.59385646,
+        "lon": 82.67454323
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Komna",
+      "habitation": "Budhikomna",
+      "address": "budhikomna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b28e4d7b89094f09",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.23455017,
+        "lon": 82.75529884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Khariar",
+      "habitation": "Duajhar",
+      "address": "Duajhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d894d2cb030ec51",
+      "name": "Primary Health Center Boden",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.24139662,
+        "lon": 82.56275836
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Boden",
+      "habitation": "Kusumkhunta",
+      "address": "Kushumkhunta Boden",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22271ba545b743fe",
+      "name": "Primary health center Liad",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.11574619,
+        "lon": 82.79898321
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Sinpalli",
+      "habitation": "Liad",
+      "address": "Liad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0583a5f52068a826",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.510405,
+        "lon": 82.460291666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Komna",
+      "habitation": "Sunabeda",
+      "address": "Sunabeda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6027eaf9255a3b2d",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.640811666667,
+        "lon": 82.61707
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Komna",
+      "habitation": "Tarbod",
+      "address": "Tarbod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a8b43861ce7531b",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.61709,
+        "lon": 82.564928333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Komna",
+      "habitation": "Darlipada",
+      "address": "Darlipada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e10baa8f9bf83c39",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.727253333333,
+        "lon": 82.419293333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Nuapara",
+      "habitation": "Dharambandha",
+      "address": "Dharambanha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08c121db7769a68b",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.82098402757,
+        "lon": 82.629295826597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Nuapara",
+      "habitation": "Darlimunda",
+      "address": "DARLIMUNDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da7d6228896afa06",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.902841537319,
+        "lon": 82.603272751422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Nuapara",
+      "habitation": "Biromal",
+      "address": "BIROMAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/332954d598d1046d",
+      "name": "primary health centre Bhaisadani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.289418213069,
+        "lon": 82.514086822048
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Boden",
+      "habitation": "Bhaisadani",
+      "address": "Bhaisadani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7698581bc8bab8ec",
+      "name": "Primary Health Centre Damjhar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.32736497,
+        "lon": 82.67040877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Boden",
+      "habitation": "Damjhar",
+      "address": "Damjhar Boden",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59ea5487a45d2296",
+      "name": "primary Health Centre Hatibandha",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.09653744,
+        "lon": 82.74885861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Sinpalli",
+      "habitation": "Hatibandha",
+      "address": "Hatibandha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7884e473dfec1853",
+      "name": "Primary Health Centre Karangamal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.15664635,
+        "lon": 82.62690101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Boden",
+      "habitation": "Karangamal",
+      "address": "Karangamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be803c3e586f39fd",
+      "name": "Primary health centre Timanpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.133208036423,
+        "lon": 82.577877044678
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Sinpalli",
+      "habitation": "Timanpur",
+      "address": "Timanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be17e136af061bf1",
+      "name": "PRIMARY HELATH CENTRE BELTUKRI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.025833709949,
+        "lon": 82.646258795346
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Nuapara",
+      "block": "Nuapara",
+      "habitation": "Beltukri",
+      "address": "BELTUKRI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

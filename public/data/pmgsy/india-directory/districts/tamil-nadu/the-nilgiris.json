@@ -1,0 +1,826 @@
+{
+  "state": "Tamil Nadu",
+  "district": "The Nilgiris",
+  "records": [
+    {
+      "id": "pmgsy/ab8073f5d776a22c",
+      "name": "AMBALAVAYAL PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.56882258,
+        "lon": 76.30258377
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Ambalavaya",
+      "address": "AMBALAVAYAL PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23e220091191c6a9",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.55293971,
+        "lon": 76.41884009
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Nellakottai",
+      "address": "NELLAKOTA COMMUNITY HEALTH CENTER",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08ec4d04f7baac97",
+      "name": "EACHEMVAYAL PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.53526814,
+        "lon": 76.50595548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Vadavayal",
+      "address": "EACHEMVAYAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7315b92696de8bfe",
+      "name": "Health centre Getticombai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.4397201,
+        "lon": 76.83215551
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Kotagiri",
+      "habitation": "Getticombai",
+      "address": "Health centre Getticombai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ede9b1eb4dab3337",
+      "name": "Health centre Naduhatty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.40395033,
+        "lon": 76.81651119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Kotagiri",
+      "habitation": "Naduhatty",
+      "address": "Health centre Naduhatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/182cb11fa40558fd",
+      "name": "KAKUNDI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.58890708,
+        "lon": 76.27705006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Kakkundi",
+      "address": "KAKUNDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d140f7f2c77d9658",
+      "name": "KOTTADU PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.57293864,
+        "lon": 76.35166056
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Kottadu",
+      "address": "KOTTADU PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7bb7df50e5271981",
+      "name": "Melur Hosatty Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.30188,
+        "lon": 76.70253333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Coonoor",
+      "habitation": "Arukutchi",
+      "address": "Melur Hosatty Primary Health Centre Arukutchi Melur Coonoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1293a305223e971",
+      "name": "Nilgiris Adivasi welfare Association Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.45817,
+        "lon": 77.00001833
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Kotagiri",
+      "habitation": "Mallicoppiyur",
+      "address": "Nilgiris Adivasi welfare Association Hospital Maligoppaiyur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15d34492063491ff",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.51732685,
+        "lon": 76.26689161
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Cherambadi Bazar",
+      "address": "CHERAMBADI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2de9f2a2369b70fe",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.56742468,
+        "lon": 76.63820464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Masinagudi",
+      "address": "MASINGUDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/339780cf88837b5a",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.58441216,
+        "lon": 76.3371499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Mullanvaya",
+      "address": "MULLAMVAYAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a28f5ee5438f781",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.32241914,
+        "lon": 76.6276364
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Ithalar",
+      "address": "government hospital emerald",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69f7892556cadc6e",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.36692167,
+        "lon": 76.64609667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Nanjanadu",
+      "address": "Najanadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e20a12b3d3006e5",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.28580167,
+        "lon": 76.74149833
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Coonoor",
+      "habitation": "Kolacombai Bazzar",
+      "address": "Kolacombai Primary Health Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d957757fa25e521",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.40485753,
+        "lon": 76.89254214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Kotagiri",
+      "habitation": "Konavakkarai",
+      "address": "Konnavakarai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7db7ae8ac1557b08",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.56822935,
+        "lon": 76.37784597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Bitherkadu",
+      "address": "BITHERKAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82a2f62844bdb7a0",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.31890704,
+        "lon": 76.66506504
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Thangadu",
+      "address": "primary health center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84eeaf4ad27aded9",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.47724278,
+        "lon": 76.75808849
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Neelimund",
+      "address": "Primary health centre, Nellimund",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99df6d8f086e23d2",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.56022371,
+        "lon": 76.49422391
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Manvayal",
+      "address": "Govt primary hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f25cb9759d49741",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.5073445,
+        "lon": 76.49179794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Kargudi",
+      "address": "kargudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a17710eaa99e2455",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.42608727,
+        "lon": 76.78599042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "T manihatty",
+      "address": "T.Manihatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8b735d5ed372973",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.49199808,
+        "lon": 76.76950204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Ebbanadu",
+      "address": "Primary Health Centre, Eabbanad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cff4f53f9f401048",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.46206018,
+        "lon": 76.75466632
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Thuneri",
+      "address": "Primary health centre, Thuneri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d20f684ff664c773",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.47793167,
+        "lon": 76.89123167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Kotagiri",
+      "habitation": "Nedugula",
+      "address": "Primary Health Centre Nedugula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d51023b16600a3bf",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.52634632,
+        "lon": 76.32880018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Kollapalli",
+      "address": "KOLLAPALLI PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0784bbfd4b6cc53",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.34171344,
+        "lon": 76.63590926
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Bembatti",
+      "address": "primary health centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33ab7a21bbfc9cf3",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.56321349,
+        "lon": 76.28285335
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Koolal",
+      "address": "Koolal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a24574d9439e001",
+      "name": "Primary health centre anikorai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.46195459,
+        "lon": 76.75457807
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Anikorai",
+      "address": "Anikorai ebbanad road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/caa8d8bd5b19463c",
+      "name": "Primary health centre anikorai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.58440621,
+        "lon": 76.33719231
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Ayyankolli",
+      "address": "ayyankolli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02b0192a57f27f6f",
+      "name": "Primary Health Centre Aravenu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.40604833,
+        "lon": 76.87775667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Kotagiri",
+      "habitation": "Kallada",
+      "address": "Bettaty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99870edbddc8e0c3",
+      "name": "Primary Health Centre Yedapalli Coonoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.37974167,
+        "lon": 76.80923667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Coonoor",
+      "habitation": "Yedappalli",
+      "address": "Primary Health Centre Yedapalli Coonoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1d898036752bc09",
+      "name": "Primary Health Centre, Kallaty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.46400507,
+        "lon": 76.67997147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Kilkallatty",
+      "address": "Primary Health Centre, Kallaty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef426100149bd02e",
+      "name": "Primary health centre, Kambatty",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.43135128,
+        "lon": 76.7796164
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Kambetty",
+      "address": "Kambatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ea3c7118e106035",
+      "name": "Primary Health Centre, Kookalthorai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.48171952,
+        "lon": 76.82220284
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Kokalthorai shed",
+      "address": "Primary Health Centre, Kookalthorai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0493db95fd3d24c2",
+      "name": "Primary Health Centre, Kudumanai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.4208954,
+        "lon": 76.80470193
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Kodumanai H",
+      "address": "Primary Health Centre, Kudumanai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b029471914fcd4d",
+      "name": "Primary health centre, Madithorai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.41139003,
+        "lon": 76.7715225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Madithorai",
+      "address": "Primary health centre, Madithorai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9302fb6612d7e548",
+      "name": "Primary health centre, Palada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.33293835,
+        "lon": 76.66434478
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "M Palada",
+      "address": "primary health care centre b manihatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8247739e74008cf2",
+      "name": "Primary Health cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.2174973,
+        "lon": 76.66374448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Udhagai",
+      "habitation": "Kinnakorai",
+      "address": "Kinnakorai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a691facb55a72161",
+      "name": "SREEMADURAI COMMUNITY HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.56022212,
+        "lon": 76.49429625
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Gudalur",
+      "habitation": "Manvayal",
+      "address": "SREEMADURAI COMMUNITY HOSPITAL MANVAYAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a49d9523c039ec59",
+      "name": "Tantea Queensholai Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.45079176,
+        "lon": 76.9066703
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "The Nilgiris",
+      "block": "Kotagiri",
+      "habitation": "Quinsholai",
+      "address": "Tantea Queensholai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

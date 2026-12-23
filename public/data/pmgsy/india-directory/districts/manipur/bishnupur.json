@@ -1,0 +1,766 @@
+{
+  "state": "Manipur",
+  "district": "Bishnupur",
+  "records": [
+    {
+      "id": "pmgsy/a98739bd48c33af2",
+      "name": "Bus Stand3",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42852548,
+        "lon": 93.74974595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Saiton",
+      "address": "Saiton",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6135134da968bbbc",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.72024158,
+        "lon": 93.84137902
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Leimapokpam",
+      "address": "Nambol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9bd13153cc9e850",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.49257249,
+        "lon": 93.78476301
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Moirang Ward no.8",
+      "address": "collage gate",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04881ebc00b17ae8",
+      "name": "Health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.533208333333,
+        "lon": 93.756563333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Phubala",
+      "address": "phubala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38979a020a30fc07",
+      "name": "Health and Wellness Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.63696723,
+        "lon": 93.78545066
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Ngaikhong Khullen",
+      "address": "Ngaikhong Khullen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f0659af29bb8601",
+      "name": "Health and Wellness Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.71673963,
+        "lon": 93.78368635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Leimaram",
+      "address": "Mayai Leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fad437a1f7da1f7",
+      "name": "Health and Wellness center .ishok",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.678506666667,
+        "lon": 93.8493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Ishok",
+      "address": "lshok Chingphu Chinglak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/925c4151a40948ed",
+      "name": "Health and Wellness Center Naorem",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.68545692,
+        "lon": 93.82804198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Nambol Ward no.14",
+      "address": "Nambol Naorem Makha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfc65ff5ebafac97",
+      "name": "health and wellness center thinungei",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.54534536,
+        "lon": 93.75829167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Thinungei",
+      "address": "thinungei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb8de46b6f05d5d7",
+      "name": "Irengbam PHSC building",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.69621398,
+        "lon": 93.78901014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Irengbam",
+      "address": "Irengbam Mamang Leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c70c7630970714b2",
+      "name": "Lainingthou Charitable Hospital.Nambol",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.7182189,
+        "lon": 93.83859722
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Nambol Ward no.7",
+      "address": "Nambol makha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6070cf112af5606",
+      "name": "Nachou primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.601251666667,
+        "lon": 93.772586666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Nachou",
+      "address": "nachou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31183bea9303a33d",
+      "name": "National Charitable Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.49927762,
+        "lon": 93.7753277
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Moirang Kiyam leikai",
+      "address": "Pukhram Leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e328dd8813e1b10",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48420756,
+        "lon": 93.81203832
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Kha Thingungei",
+      "address": "Kha Thingungei",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e292e4cff9563963",
+      "name": "PHSC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48413257,
+        "lon": 93.81207732
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Keibul East West",
+      "address": "Keibul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/359104c7749a0b3f",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.57557541,
+        "lon": 93.76428263
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Ningthoukhong Ward no.2",
+      "address": "Ningthoukhong Awang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6c0727043d9eb27",
+      "name": "Primary Health Center Oinam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.69304174,
+        "lon": 93.80308538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Oinam ward no.3",
+      "address": "Oinam Bazaar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21e5cff53bcd6991",
+      "name": "Primary Health Center, Kwakta",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45587572,
+        "lon": 93.73625858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Kwakta ward no.1",
+      "address": "Kwakta, Terakhongsangbi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0dbe697c5888f9ca",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43783562,
+        "lon": 93.80853178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Kumbi Kangjeibung",
+      "address": "kanjeibung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/755458183d8e3257",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42107122,
+        "lon": 93.74437588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Saiton",
+      "address": "saiton",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21a8864b95b44ef3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.38307103,
+        "lon": 93.82888181
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Sagang",
+      "address": "Sagang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/291d245898246d9f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.35176903,
+        "lon": 93.84477588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Chairen",
+      "address": "Chairen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63389d939e38927e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.47113307,
+        "lon": 93.78359964
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Kha Thingungei",
+      "address": "Moirangkhunou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dd801b97dce957e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.5309317,
+        "lon": 93.82371621
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Thanga",
+      "address": "Thanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7458386dd1d6456",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43721329,
+        "lon": 93.72261412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Torbung",
+      "address": "torbung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/adfff5794551a90c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.45724746,
+        "lon": 93.85289779
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Khordak",
+      "address": "Khordak Ichin",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b88d96368d5b6fd5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.41740511,
+        "lon": 93.81456705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Kumbi Setupur",
+      "address": "Setupur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6691dc1a8f4a303",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42799152,
+        "lon": 93.75262306
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Saiton Bazar Awang",
+      "address": "Saiton",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cd884ecc0854f03",
+      "name": "Primary Health Centre 2",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42799305,
+        "lon": 93.75257951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Saiton Bazar Awang",
+      "address": "Saiton",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb5dff7b0ce174e0",
+      "name": "primary health centre keinou",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.67497,
+        "lon": 93.784926666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Keinou",
+      "address": "keinou thongkha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d6763910dc93a1e",
+      "name": "Primary health centre. Pukhrambam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.695336666667,
+        "lon": 93.88438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Pukhrambam",
+      "address": "Pukhrambam mamang leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb9fae89bed786b1",
+      "name": "primary health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.515045,
+        "lon": 93.756768333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Naranseinya",
+      "address": "Naranseina mayai leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f29d533e1863f837",
+      "name": "primary health sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.668358333333,
+        "lon": 93.77677
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Ngaikhong Khunou",
+      "address": "Ngaikhong khunou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84d4025d6abdac5f",
+      "name": "Primary Health Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.719731666667,
+        "lon": 93.804883333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Nambol Ward no.12",
+      "address": "Kabowakching Makha Leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d91924a6d8fda93a",
+      "name": "primary health sub center keinou",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.583648333333,
+        "lon": 93.765385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Keinou",
+      "address": "keinou",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c1935f01f4aa37a",
+      "name": "Primary Health sub center khoijuman",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.616361666667,
+        "lon": 93.787126666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Khoijuman Khullen",
+      "address": "khoijuman mayai leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/902eb2285288f1e4",
+      "name": "Primary Health Sub Center Tronglaobi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.47115769,
+        "lon": 93.74722442
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Moirang C.D.Block",
+      "habitation": "Ngankhalawai",
+      "address": "Tronglaobi Makha Leikai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5fa66acd0c095097",
+      "name": "Primary Health Sub centre Tona kangjeibung",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.713271666667,
+        "lon": 93.875273333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Manipur",
+      "reportedDistrict": "Bishnupur",
+      "block": "Bishnupur C.D. Block",
+      "habitation": "Kakyai",
+      "address": "kakyai Tona Kangjeibung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_manipur.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

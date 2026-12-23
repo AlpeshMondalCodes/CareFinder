@@ -1,0 +1,526 @@
+{
+  "state": "Jharkhand",
+  "district": "Garhwa",
+  "records": [
+    {
+      "id": "pmgsy/ae90bebbe6e71363",
+      "name": "APHC BHAWANATHPUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.38338492,
+        "lon": 83.57074023
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Bhawanathpur",
+      "habitation": "BHAWANATHPUR",
+      "address": "BHAWANATHPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17180b1ed5c418db",
+      "name": "APHC CHATANIYA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.22402264,
+        "lon": 83.78566457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Meral",
+      "habitation": "CHATANIYA",
+      "address": "CHATANIYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a06f03658d2321f",
+      "name": "APHC CHINIYA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.050398701801,
+        "lon": 83.630345268175
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Chinia",
+      "habitation": "BELRI ALIAS CHINIYA",
+      "address": "CHINIYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23761b226dc36209",
+      "name": "APHC DANDA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.15137963,
+        "lon": 83.95608341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Garhwa Sadar",
+      "habitation": "Danda",
+      "address": "DANDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9f734d79811564a",
+      "name": "APHC DANDAI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.11746763,
+        "lon": 83.61979072
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Dandai",
+      "habitation": "DANDAI",
+      "address": "DANDAI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c971717a4a2f675c",
+      "name": "APHC KANDI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.48005067,
+        "lon": 83.76601256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Kandi",
+      "habitation": "KANDI",
+      "address": "KANDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20e74b42f8dbd928",
+      "name": "APHC MEDHNA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.19714767,
+        "lon": 83.88233208
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Garhwa Sadar",
+      "habitation": "Medhna Kalan",
+      "address": "MEDHNA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01222b574fb98432",
+      "name": "APHC MORBEY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.395089999999,
+        "lon": 83.833686666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Majhiaon",
+      "habitation": "MORBEY",
+      "address": "MORBEY",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c5f1c6b215b9e9d",
+      "name": "APHC RAMKANDA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.872178401798,
+        "lon": 83.881371449679
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramkanda",
+      "habitation": "RAMKANDA",
+      "address": "RAMKANDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a62c4f10af2dc236",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.244534999999,
+        "lon": 83.587354999999
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "Gosani Bag",
+      "address": "RAMNA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afa3e27ea5fbf63c",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.864511666666,
+        "lon": 83.874986666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramkanda",
+      "habitation": "RAMKANDA",
+      "address": "RAMKANDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ae1f8c11561bce7",
+      "name": "CHC BHANDARIA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.735642605461,
+        "lon": 83.822173587977
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Bhandaria",
+      "habitation": "BHANDARIA",
+      "address": "BHANDARIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5aeb7f97dcf431c6",
+      "name": "CHC BHAWANATHPUR",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.38316644,
+        "lon": 83.57056855
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Bhawanathpur",
+      "habitation": "BHAWANATHPUR",
+      "address": "BHAWANATHPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e896e3a5e96b7350",
+      "name": "CHC BUILDING",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.251573333333,
+        "lon": 83.582893333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "TANDWA",
+      "address": "TANDWA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/282b27dc6a629d67",
+      "name": "CHC DHURKI",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.139996666666,
+        "lon": 83.448908333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Dhurki",
+      "habitation": "Dhurki",
+      "address": "DHURKI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc91fc2baf916072",
+      "name": "CHC KHARAUNDHI",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.42023516,
+        "lon": 83.44262207
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Kharaundhi",
+      "habitation": "Kharaundhi",
+      "address": "KHARAUNDHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92b1d9d7ddd85a06",
+      "name": "CHC RAMNA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.244576666666,
+        "lon": 83.587411666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "Gosani Bag",
+      "address": "RAMNA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/805077a6a1cf8ac5",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 23.982116666666,
+        "lon": 83.780141666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ranka",
+      "habitation": "Ranka Kalan",
+      "address": "Near Ranka Block",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5aa769456ee46944",
+      "name": "PH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 23.983410866931,
+        "lon": 83.697972223162
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Chinia",
+      "habitation": "Barwadih",
+      "address": "BARWADIH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bec0d1bc4d85d02",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.208463333333,
+        "lon": 83.613098333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "BHAGODIH",
+      "address": "BHAGODIH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e2844b3f8786965",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.09606,
+        "lon": 83.462001666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Dhurki",
+      "habitation": "Kodwa Alias Likhudaura",
+      "address": "AMBAKHOREYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2485c1f072e4f34b",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.225286666666,
+        "lon": 83.639546666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "KABISA",
+      "address": "KABISA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6446ccbccd53bd86",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.265421666666,
+        "lon": 83.59964
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "JOGIRAL KALA",
+      "address": "JOGIRAL KALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d2dbc6aec29acd9",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.257043333333,
+        "lon": 83.638388333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "SIDHI",
+      "address": "SIDHI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95e97de0f5d96b19",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.256285,
+        "lon": 83.630086666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "MAJHIONWAN",
+      "address": "MAJHIGAWAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f32ba2a89cd19996",
+      "name": "PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.219648333333,
+        "lon": 83.59369
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Garhwa",
+      "block": "Ramna",
+      "habitation": "SILIDAG",
+      "address": "SILIDAG",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,986 @@
+{
+  "state": "Madhya Pradesh",
+  "district": "Rewa",
+  "records": [
+    {
+      "id": "pmgsy/ece5777c6bd7f096",
+      "name": "ayurvedik health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.548765,
+        "lon": 81.671948333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Raipur Karchulian",
+      "habitation": "Tamaradesh",
+      "address": "tamradesh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bdb825a4e24f8229",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.548116666666,
+        "lon": 81.362553333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Bhundaha",
+      "address": "bhundah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85aa65237919e962",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.579208333333,
+        "lon": 81.43669
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Raipur Karchulian",
+      "habitation": "Raipur",
+      "address": "near raipur karchuliyan market",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4cc6cf4164f3cce",
+      "name": "community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.964031666666,
+        "lon": 81.491005
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Java",
+      "habitation": "Jawa",
+      "address": "Jawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/203d7bd72767f465",
+      "name": "parimary heath centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.67792689,
+        "lon": 81.51109439
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Tiwani",
+      "address": "tiwani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b56cf1e6666acd0a",
+      "name": "parimary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.6326775,
+        "lon": 81.51400846
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Sura",
+      "address": "sura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/144248a4fa9924bc",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.83725314,
+        "lon": 81.77281367
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Naigarhi",
+      "habitation": "Rampur",
+      "address": "rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3957ed040b2f1dda",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.81369085,
+        "lon": 81.79182204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Naigarhi",
+      "habitation": "Shivrajpur",
+      "address": "Shivrajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/56665afb72b6a611",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.77289923,
+        "lon": 81.68012635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Naigarhi",
+      "habitation": "Kharra 185",
+      "address": "khatta 185",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98b253406c79dae3",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.71456875,
+        "lon": 81.49690907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Mahamudpur",
+      "address": "mahamudpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7ba9bddb187201d",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.72357895,
+        "lon": 81.59938235
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Gangeo No.1",
+      "address": "gangeo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e339dd08a8172e15",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.72520704,
+        "lon": 81.72614043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Naigarhi",
+      "habitation": "Judmaniya",
+      "address": "judmaniya murali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fbb44307be3795f0",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.77838133,
+        "lon": 81.49205508
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Dewas",
+      "address": "dewas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/373247389866a3c5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.65734402,
+        "lon": 81.57010046
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Jaraha",
+      "address": "jaraha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a1e5c0dd5bcbb33",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.594635,
+        "lon": 81.687838333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Mauganj",
+      "habitation": "Malaigawan",
+      "address": "malaigawan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a321009f14f51bc0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.73243794,
+        "lon": 81.4965702
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Dewara",
+      "address": "dewara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9c562e838c8b32d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.689246666666,
+        "lon": 81.714606666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Mauganj",
+      "habitation": "Deotalab",
+      "address": "Deotalab",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e048d44ee5f52927",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.72142688,
+        "lon": 81.53992056
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Joraut",
+      "address": "joraut",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb68b07b8c3df191",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.603793333333,
+        "lon": 81.755891666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Mauganj",
+      "habitation": "Dhera",
+      "address": "dhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65710161b03ab1d1",
+      "name": "praimary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.82471646,
+        "lon": 81.54061684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Lalgaon",
+      "address": "lalgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9865109f94c15e3f",
+      "name": "praimary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.64748337,
+        "lon": 81.43141591
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Gangeva",
+      "habitation": "Jodauri",
+      "address": "jodauri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d3675026991c680",
+      "name": "primari helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.445571238175,
+        "lon": 81.416758485138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Shivpurwa 603",
+      "address": "shivpurwa 603",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fe5d1e3af6d362a",
+      "name": "primari helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.58097665105,
+        "lon": 81.310851713642
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Ajigarha (26)",
+      "address": "ajigarha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72da6c891219c0f9",
+      "name": "primary health centar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.996823333333,
+        "lon": 81.404336666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Java",
+      "habitation": "Chaukhandi",
+      "address": "Chaukhandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0090d01d379f398c",
+      "name": "Primary Health Centar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.11537,
+        "lon": 81.306423333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Java",
+      "habitation": "Dabhaura",
+      "address": "Dabhaura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/012af883fb007188",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.73917918,
+        "lon": 81.29534363
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Sirmour",
+      "habitation": "Baraun",
+      "address": "baraun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/087efd5fb43e923e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.917411666666,
+        "lon": 81.85051
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Teonthar",
+      "habitation": "Raipur",
+      "address": "raipur mod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1310aa3b14571d51",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.84952079,
+        "lon": 81.21932705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Sirmour",
+      "habitation": "Ragauli",
+      "address": "ragauli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72f2c70eeb2a324b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.78158664,
+        "lon": 81.17950023
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Sirmour",
+      "habitation": "Hardua",
+      "address": "hardua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4a30102a37154cd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7800616,
+        "lon": 81.29319015
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Sirmour",
+      "habitation": "Chachai",
+      "address": "chachai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af17c165ba5bb495",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.537283333333,
+        "lon": 81.65218
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Raipur Karchulian",
+      "habitation": "AMILIHA",
+      "address": "amiliha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c13c382c5137b0f5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.627933333333,
+        "lon": 81.36381
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Raipur Karchulian",
+      "habitation": "Louwa Laxmanpur",
+      "address": "laxmanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f21e0e973a3eda75",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.49807,
+        "lon": 81.552196666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Raipur Karchulian",
+      "habitation": "Badwar",
+      "address": "badwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19ab116bb72659ab",
+      "name": "primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.930296666666,
+        "lon": 81.36514
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Java",
+      "habitation": "Konikalan",
+      "address": "konikalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8cc032778bf1b429",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.73698883,
+        "lon": 81.23924986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Sirmour",
+      "habitation": "Beeda",
+      "address": "Beeda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59e6b21f1f5bde7a",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.062556666666,
+        "lon": 81.40913
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Java",
+      "habitation": "Khajha",
+      "address": "khajha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/317748c9effd697f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.68632239,
+        "lon": 82.19926601
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Hanumana",
+      "habitation": "Hata",
+      "address": "village hata Post Hata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93ed701808b6a2c8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.67952914,
+        "lon": 81.34069786
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Sirmour",
+      "habitation": "Majhiyar",
+      "address": "majhiyar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9499e24574e179f6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.67449214,
+        "lon": 82.16569028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Hanumana",
+      "habitation": "Pati Mushran",
+      "address": "village Panti Misharan Post Panti Misharan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5cf90ff17afaf4a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.65260327,
+        "lon": 81.21599
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Rahat",
+      "address": "rahat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8f5cabd5c1fff51",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.74317796,
+        "lon": 81.88711333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Hanumana",
+      "habitation": "Pahadi",
+      "address": "Village Pahadi post Pahadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b70ec53f5b8f8230",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.67219008,
+        "lon": 81.23381538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Sirmour",
+      "habitation": "Beerkham",
+      "address": "Beerkham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b337806b8b606791",
+      "name": "primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.0743,
+        "lon": 81.55237
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Teonthar",
+      "habitation": "Garhi",
+      "address": "at village risada, garhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2116ae189a57d67",
+      "name": "primary helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.475596891716,
+        "lon": 81.328456895426
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Bhatalo",
+      "address": "bhatalo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0670456506f2d95a",
+      "name": "prime health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.54754,
+        "lon": 81.459738333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Raipur Karchulian",
+      "habitation": "Barhadi",
+      "address": "barhadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b486ed43b9e53b33",
+      "name": "private hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.64465,
+        "lon": 81.553076666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Raipur Karchulian",
+      "habitation": "Nadha",
+      "address": "nadha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0890930c81807fb3",
+      "name": "pry health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44702971,
+        "lon": 81.30439611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Dihiya",
+      "address": "dihiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/264d0cbfb0b5f679",
+      "name": "pry health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.41788405,
+        "lon": 81.3774631
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Tikar",
+      "address": "tikar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69e6a952722c781c",
+      "name": "pry health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.52643003,
+        "lon": 81.21219696
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Madhya Pradesh",
+      "reportedDistrict": "Rewa",
+      "block": "Rewa",
+      "habitation": "Bholagadh",
+      "address": "bholgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

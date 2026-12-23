@@ -1,0 +1,866 @@
+{
+  "state": "Tamil Nadu",
+  "district": "Namakkal",
+  "records": [
+    {
+      "id": "pmgsy/ec555e446efc5c1b",
+      "name": "Alankattuvalasu PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.418741666667,
+        "lon": 77.719868333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Pallipalayam",
+      "habitation": "Alangattuvalasu",
+      "address": "Alankattuvalasu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1491b243305d11b3",
+      "name": "Annai Sathya Nagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.43454113,
+        "lon": 77.72439166
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Pallipalayam",
+      "habitation": "Annai Sathiyanagar Ar.st.",
+      "address": "Annai Sathya Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a4c497db29204ac",
+      "name": "Government hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.49052054,
+        "lon": 78.19763403
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Vennandur",
+      "habitation": "Kallankulam",
+      "address": "Government Hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ddcb7a0d7655aa7f",
+      "name": "Government hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.4797523,
+        "lon": 78.10386295
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Vennandur",
+      "habitation": "Sowthapuram Aramathampalayam",
+      "address": "Aramathapalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6262567374e5976e",
+      "name": "Government Hospital Semmedu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.279718333333,
+        "lon": 78.332505
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Semmedu",
+      "address": "Government Hospital Semmedu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29e5224b30ede3b4",
+      "name": "Government Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.274088333333,
+        "lon": 78.28404
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Sendamangalam",
+      "habitation": "Chinnapallamparai",
+      "address": "Primary Health Centre Chinnapallamparai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/479ea10aaf3b38ef",
+      "name": "Government Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.205722833404,
+        "lon": 77.989531340222
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Paramathy",
+      "habitation": "Periasurampalayam",
+      "address": "HSC Vasanthapuram Nadanthai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d74f36610e779bf0",
+      "name": "Govt Chitta hospital sangarai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.374383333333,
+        "lon": 78.35273
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Sengarai",
+      "address": "Main Road Chitta hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3131a4994be5e576",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.489161052741,
+        "lon": 78.368437914178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Namagiripet",
+      "habitation": "Philippakuttai",
+      "address": "philippakuttai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50d4ebcce71d0d75",
+      "name": "Govt Primary Heal centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.316338333333,
+        "lon": 78.186296666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Puduchatram",
+      "habitation": "Minnampalli",
+      "address": "Minnampalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31e5409a8478bb0c",
+      "name": "Govt primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.452731625177,
+        "lon": 78.39998614043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Namagiripet",
+      "habitation": "Mullukurichi",
+      "address": "Govt primary health mullukurichi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51e49ab6847d4e9e",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.2895,
+        "lon": 78.188526666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Sendamangalam",
+      "habitation": "Kalchinayakkanpatti",
+      "address": "Kalchinaickenpatty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61b7f984723f035c",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.45203635,
+        "lon": 78.05808213
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Mallasamudram",
+      "habitation": "Palamedu",
+      "address": "Palamedu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fc916cd12d82bbc",
+      "name": "Govt Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.295201666667,
+        "lon": 78.2552
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Sendamangalam",
+      "habitation": "Periyakulam",
+      "address": "Bommasamudram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5db7b79f12732614",
+      "name": "Govt Primary health cetre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.38045872632,
+        "lon": 78.186276579042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Puduchatram",
+      "habitation": "Kanoorpatty",
+      "address": "kannurpatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/314f3ba0e704bab1",
+      "name": "kandamalai hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.0606855,
+        "lon": 78.14495107
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Mohanur",
+      "habitation": "Komaripalayam",
+      "address": "kandamalai hospital Rasikumaripalayam street mohanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf97dc07fb259b79",
+      "name": "MALAR HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.06353232,
+        "lon": 78.14016146
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Mohanur",
+      "habitation": "Indira Nagar",
+      "address": "mohanur rasipuram main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbb8786bba146cee",
+      "name": "Padasolai PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.350781666667,
+        "lon": 78.366853333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Padasolai",
+      "address": "Padasolai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77cce46e179a0507",
+      "name": "Primary health center Ernapuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.259578333333,
+        "lon": 78.110455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Namakkal",
+      "habitation": "Ernapuram",
+      "address": "Ernapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/293d4b5443c0d715",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.3823262,
+        "lon": 78.01258875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Elacipalayam",
+      "habitation": "Chinna Elachipalayam",
+      "address": "agaram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/379afd9b81a5f506",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.261991666667,
+        "lon": 78.379363333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Asakkattupatti",
+      "address": "Ventalpabi Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6781b12e2c7ca2ec",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.232971666667,
+        "lon": 78.317608333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Sodankulipatty",
+      "address": "Mechlandurai Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72a6f530e67be0ee",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.280478333333,
+        "lon": 78.377035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Melkalingam",
+      "address": "Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/736ac046ab2838ae",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.307226666667,
+        "lon": 78.353385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Solakkadu",
+      "address": "Othaikadai main road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/766300cba9730e67",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.348198299806,
+        "lon": 78.412284461692
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Oorpuram",
+      "address": "Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77aa916f8ceb9e2e",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.374639109708,
+        "lon": 78.331160405651
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Mekkinikadu",
+      "address": "Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79f85d4700efab9b",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.32991735,
+        "lon": 78.01531771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Elacipalayam",
+      "habitation": "Mattupudur",
+      "address": "manikkampalayam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0ff9e8e74c85cd2",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.26424,
+        "lon": 78.317906666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Narieankinaraupatti",
+      "address": "Thinnanur mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6946d7ac54facd9",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.31351843,
+        "lon": 78.40959801
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Nathukulipatty",
+      "address": "Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf65ac370a25c76e",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.37334221974,
+        "lon": 78.346279347315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Powerkadu",
+      "address": "Power Kadu Primary Health Cetre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4e798ef66e82022",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.33097815,
+        "lon": 78.35989499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Kulivalavu",
+      "address": "Sengarai main Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca52b7c34c2936c3",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.220965,
+        "lon": 78.357391666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Seppankulam",
+      "address": "Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d646b70f89103834",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.359941666667,
+        "lon": 78.43298
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Gundunikaspa",
+      "address": "Valaikadu mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6c156454000cbec",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.391808333333,
+        "lon": 78.324538333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Sandangirai",
+      "address": "Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5ccd192fa70ef89",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.234798333333,
+        "lon": 78.38655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Kollihills",
+      "habitation": "Aripalapatty",
+      "address": "Valappur Mani road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2be0243adde47848",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.055461666667,
+        "lon": 78.140146666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Mohanur",
+      "habitation": "Komaripalayam",
+      "address": "GOVT HOSPITAL MOHANUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75b5fd7fcc20f464",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.12121496,
+        "lon": 78.23193711
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Mohanur",
+      "habitation": "Valayapatti",
+      "address": "valayapatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6aa384499fdaeae",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.446866975166,
+        "lon": 78.412763513625
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Namagiripet",
+      "habitation": "Mullukurichi",
+      "address": "Govt Hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf622db24786291c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.335655193363,
+        "lon": 78.171285720244
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Puduchatram",
+      "habitation": "Kalangani",
+      "address": "kalangani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd53525eb626852e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.08064,
+        "lon": 78.22309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Mohanur",
+      "habitation": "Alampatti",
+      "address": "govt hospital alampatti aroor mohanur Tk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68585613bbfca349",
+      "name": "RASIPALAYAM PHC CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 11.07396135,
+        "lon": 78.15285725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Mohanur",
+      "habitation": "Rasipalayam",
+      "address": "GOVT PHC CENTER RASIPALAYAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6122f2f1271c9cd",
+      "name": "Santhosh Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.56485399697,
+        "lon": 78.37594022043
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Namagiripet",
+      "habitation": "Mangalapuram",
+      "address": "Santhosh Hospital Mangalapuarm",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c84fbd1db8a95a6",
+      "name": "Sfs hospital arasapalayam",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 11.44698684,
+        "lon": 78.23414849
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Namakkal",
+      "block": "Rasipuram",
+      "habitation": "Arasapalayam",
+      "address": "Arasapalayam rasipuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "state": "Assam",
+  "district": "Goalpara",
+  "records": [
+    {
+      "id": "pmgsy/c56817c0f3724e62",
+      "name": "200 Beded Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.14276323,
+        "lon": 90.60975145
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Bhalukdubi Pt I",
+      "address": "Bhalukdubi Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b331065c4a411260",
+      "name": "Agia PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08395041,
+        "lon": 90.55792501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Agia Pt I",
+      "address": "Agia Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60bae66c3fb25853",
+      "name": "Ambari MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.01318953,
+        "lon": 91.01831692
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Rangjuli",
+      "habitation": "Ambari Pt II",
+      "address": "Ambari PO Dhanubangha PS Dhupdhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2fb4a60e3689859e",
+      "name": "Amjonga New MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.971888605734,
+        "lon": 90.84847372334
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kushdhuwa",
+      "habitation": "Manupara",
+      "address": "Amjanga PO Amjanga PS Dudhnoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d9f836315e53d52",
+      "name": "Bagdoba MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.00838034,
+        "lon": 91.06994373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Rangjuli",
+      "habitation": "Piplibari",
+      "address": "Bagdoba PO Dhupdhara PS Dhupdhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b17eb5c9cbf7ba4",
+      "name": "Baguan State Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.073977630585,
+        "lon": 90.388232823461
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kharmoja",
+      "habitation": "Chatamari",
+      "address": "Vill Baguan PO Baguan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b37bd68d83fef1e8",
+      "name": "Bahati MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.09142142,
+        "lon": 90.83696602
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Matia",
+      "habitation": "Bahati Part II",
+      "address": "Salmara PO Bahati PS Matia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4aeac92ed40f4d76",
+      "name": "Baida SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0268727,
+        "lon": 90.42100787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Lakhipur",
+      "habitation": "Balachari",
+      "address": "Baida PO Rongsai PS Rongsai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b62c3c9baca895bf",
+      "name": "Barvita Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.17841637,
+        "lon": 90.50296505
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Barvita",
+      "address": "Nunsirbhita PO Barvita PS Goalpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2dd88cc3a42abd1",
+      "name": "Bodahpur SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.0238484,
+        "lon": 90.56926676
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Bodahapur",
+      "address": "Bodahpur Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/357024ee5aa18244",
+      "name": "Bordhamal SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.12730298,
+        "lon": 90.51596657
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Bardamal",
+      "address": "Bordhamal Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c753cd1a78b4d247",
+      "name": "Chaibari Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.985873333333,
+        "lon": 90.223851666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Lakhipur",
+      "habitation": "Chaibari",
+      "address": "Vill Chaibari PO Joyramkuchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b86504bbaf5be40d",
+      "name": "Chunari Char PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.1136136,
+        "lon": 90.3528014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Lakhipur",
+      "habitation": "Jaybhum",
+      "address": "Vill Joybhum PO Chunari PS Chunari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f947907cf8b6a4a",
+      "name": "Chunari State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10038198,
+        "lon": 90.3379918
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Lakhipur",
+      "habitation": "Lejam",
+      "address": "Vill Lejam PO Joybhum PS Lakhipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be3f8bfb070f1557",
+      "name": "Dalgoma SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10728291,
+        "lon": 90.78966579
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Matia",
+      "habitation": "Buduchar",
+      "address": "Buduchar PO Dalgoma PS Matia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a4013d56971579b",
+      "name": "Damra MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.942091709411,
+        "lon": 90.774807668221
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kushdhuwa",
+      "habitation": "Damra Patpara",
+      "address": "Damra PO Damra PS Dudhnoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79656fddbd3241e1",
+      "name": "Darranggiri SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.967235590693,
+        "lon": 90.889202145765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kushdhuwa",
+      "habitation": "Tarapara",
+      "address": "Daranggiri PO Daranggiri PS Daranggiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71a39d1e6c0f2d9d",
+      "name": "Dirmajakhili",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.975928683765,
+        "lon": 90.704599712044
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Krishnai",
+      "habitation": "Hatimura 11",
+      "address": "Hatimura PO Sotomatia PS Krishnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe3776dac28632f4",
+      "name": "Dudhnoi FRU",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.981462875049,
+        "lon": 90.788440801363
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kushdhuwa",
+      "habitation": "Thekashu Pt II",
+      "address": "Dudhnoi PO Dudhnoi PS Dudhnoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e1ba18436e66a4e",
+      "name": "Florance Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.16929026,
+        "lon": 90.62355612
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Boladmari Pt-V",
+      "address": "Pacharatna Road Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8bea0dceb271cf4",
+      "name": "Harimura SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08907907,
+        "lon": 90.66283993
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Matia",
+      "habitation": "Futuripara",
+      "address": "Harimura PO Harimura PS Krishnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f99cf079e8afe87",
+      "name": "Jaleswar Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.048108333333,
+        "lon": 90.194713333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Joleshwar",
+      "habitation": "Dakhain Satvendi",
+      "address": "Vill Jaleswar PO. Jaleswar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b82baf75ccc9907",
+      "name": "Jaleswar SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.048965,
+        "lon": 90.194814999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Joleshwar",
+      "habitation": "Joleswar Bill",
+      "address": "Vill Jaleswar PO Jaleswar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d26be73f3bdd2bd",
+      "name": "Joypur Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.1147837108,
+        "lon": 90.45088998042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kharmoja",
+      "habitation": "Rakhal Dubi",
+      "address": "Vill Rowmari PO Joypur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/000f01fdf08a7fa0",
+      "name": "K N Medhi SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.07209478,
+        "lon": 90.92332556
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Rangjuli",
+      "habitation": "Simlitola",
+      "address": "Simlitola PO Simlitola PS Simlitola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a34a63db9a053c99",
+      "name": "Khardang MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.948387929238,
+        "lon": 90.619278224185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Krishnai",
+      "habitation": "khardang P II",
+      "address": "Khardang PO Khardang PS Krishnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d91fa795d9a8b16a",
+      "name": "Kharmuza MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.143176150508,
+        "lon": 90.480673229321
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kharmoja",
+      "habitation": "KHARMUJA",
+      "address": "Vill Kharmoja PO Kharmoja",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e048cb1a75399a7a",
+      "name": "Khutabari Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.03074676,
+        "lon": 91.06985475
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Rangjuli",
+      "habitation": "Khutabari Pt III",
+      "address": "Khutabari PO Dhupdhara PS Dhupdhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1000ecad34f9b83d",
+      "name": "Krishnai MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.03035198,
+        "lon": 90.6707268
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Krishnai",
+      "habitation": "Salpara Molandubi Pt I",
+      "address": "Jyotinagar Krishnai Krishnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e736f3545c9545eb",
+      "name": "Lakhipur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.03149466,
+        "lon": 90.30504737
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Lakhipur",
+      "habitation": "Nidanpur Part II",
+      "address": "PS Lakhipur PO Lakhipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a91aefdd687db7c",
+      "name": "MAJ JAKHILI STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.033159488409,
+        "lon": 90.748580363331
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kushdhuwa",
+      "habitation": "Dohela",
+      "address": "MAJJAKHILI PO DOHELA PS DUDHNOI GOALPARA ASSAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b271225559ae9351",
+      "name": "Markula New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.072129462845,
+        "lon": 90.435942700132
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kharmoja",
+      "habitation": "Markula",
+      "address": "Vill Markula PO Markula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa856e228c2e5e99",
+      "name": "Maternity and child health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.17652196,
+        "lon": 90.6250205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Agia Pt II",
+      "address": "Agia Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ed95b0c06352715",
+      "name": "Matia BPHC Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.07171312,
+        "lon": 90.79031077
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Matia",
+      "habitation": "Pub Matia",
+      "address": "Pub Matia PO Matia PS Matia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f915880d6b519d7",
+      "name": "Messelkhowa MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.970862535759,
+        "lon": 90.567807471379
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Krishnai",
+      "habitation": "Mechelkhowa",
+      "address": "Messelkhowa PO Kukurkata PS Kukurkata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38232c7102fc6057",
+      "name": "Mornoi BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.10299407,
+        "lon": 90.74822297
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Matia",
+      "habitation": "Mornoi",
+      "address": "Mornoi PO Mornoi PS Mornoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/352a3c360bb0d5ec",
+      "name": "Nirmala Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.13456328,
+        "lon": 90.59978764
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Bhalukdubi Pt I",
+      "address": "Bhalukdubi Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f61e95968e75ab90",
+      "name": "North East Higher Medical Science and Hospital Forest Gate",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.14501211,
+        "lon": 90.64721571
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Matia",
+      "habitation": "Baladmari Char Part III",
+      "address": "Forest Gate PO Baladmari PS Goalpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/889982a238d66390",
+      "name": "Primary health centre Tiapara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.141849504784,
+        "lon": 90.429603131488
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kharmoja",
+      "habitation": "Tiapara",
+      "address": "Tiapara po Joypur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62bd77742be870ef",
+      "name": "Rangjuli Primary Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.96745629,
+        "lon": 90.9338265
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Rangjuli",
+      "habitation": "Mahajan Para",
+      "address": "Rangjuli PO Rangjuli PS Rangjuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a629da25ad193d0",
+      "name": "Rongsai Jurigaon SC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.03220275,
+        "lon": 90.39120637
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Lakhipur",
+      "habitation": "Hatisila Ravapara",
+      "address": "Vill Rongsai PO Rongsai PS Rongsai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/689c4020d750e601",
+      "name": "Senimari MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.958942128345,
+        "lon": 90.675278306007
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Krishnai",
+      "habitation": "Senimari Pt III",
+      "address": "Senimari PO Sotomatia PS Krishnai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c073bea2b368975b",
+      "name": "Seven Sister Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.15094644,
+        "lon": 90.61793998
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Boladmari Pt-IV",
+      "address": "Bapuji Nagar Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b07789fc99223d92",
+      "name": "Simlitola Char PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.08084673,
+        "lon": 90.91120668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Matia",
+      "habitation": "Simlitola Char pt I",
+      "address": "Nabagata Simlitola PO Simlkitola PS Simlitola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7da19dec7afbf970",
+      "name": "Solace Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.16463452,
+        "lon": 90.62515494
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Balijana",
+      "habitation": "Boladmari Pt-III",
+      "address": "BOC point Goalpara Assam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d6efeaee54082e6",
+      "name": "Thabalpara",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.955076150833,
+        "lon": 90.731313733121
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Kushdhuwa",
+      "habitation": "Thabalpara",
+      "address": "Bandarshi PO Bandarshi PS Dudhnoi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33f7d6e09660f988",
+      "name": "Tiplai MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.04784995,
+        "lon": 90.98450716
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Goalpara",
+      "block": "Rangjuli",
+      "habitation": "Doctorpara",
+      "address": "Tiplai PO Dhanubangha PS Dhupdhara Goalpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

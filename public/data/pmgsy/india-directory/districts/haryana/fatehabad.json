@@ -1,0 +1,486 @@
+{
+  "state": "Haryana",
+  "district": "Fatehabad",
+  "records": [
+    {
+      "id": "pmgsy/e06c46fd0e3819ae",
+      "name": "CHC CUM BEDDED HOSPITAL RATIA",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.68421597,
+        "lon": 75.57029642
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Ratia",
+      "habitation": "Ratia",
+      "address": "RATIA BUDHLADA ROAD RATIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74048fcc9556c215",
+      "name": "CHC HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.38760539,
+        "lon": 75.34154245
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Bhattu Kalan",
+      "habitation": "Bhattu Kalan",
+      "address": "VPO BHATTU MANDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59dd387cb7c465b4",
+      "name": "Civil Hospital Tohana",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.704812333674,
+        "lon": 75.90720274479
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Tohana",
+      "habitation": "Tohana",
+      "address": "Civil Hospital Chandigarh Road Tohana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45b0d8460afad023",
+      "name": "GENERAL HOSPTAL FATEHABAD",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.51681874,
+        "lon": 75.44932875
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Fatehabad",
+      "address": "MODEL TOWN FATEHABAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2e56774012e3d7b",
+      "name": "Govt Health Centre Dhani Majra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.492016666666,
+        "lon": 75.537498333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Fatehabad",
+      "address": "Dhani Majra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d82ae88784cdcd8b",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.460458708927,
+        "lon": 75.560267753899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Mohammadpur Rohi",
+      "address": "MP Rohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7f2093979273a41",
+      "name": "Govt PHC Jhalnia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.511663333333,
+        "lon": 75.546871666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Jhalnian",
+      "address": "Village Jhalnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de79c60781ee5161",
+      "name": "Govt PHC Khajuri jatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.478573887608,
+        "lon": 75.606572069227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Khajuri Jati",
+      "address": "Khajuri jatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8607e42da6304a94",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.543462307192,
+        "lon": 75.547504797578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Birdhana",
+      "address": "Birdhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d2d4210eaebb6cc",
+      "name": "PHC PILI MANDORI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.391958443447,
+        "lon": 75.254949051886
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Bhattu Kalan",
+      "habitation": "Pili Mandori",
+      "address": "VPO PILI MANDORI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42ca73e65d2788a3",
+      "name": "PRIMARY HEALTH CENTRE AHERWAN",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.60427343,
+        "lon": 75.5350735
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Ratia",
+      "habitation": "Ahrwan",
+      "address": "VPO AHERWAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1746c30f95762a6",
+      "name": "PRIMARY HEALTH CENTRE BAIJALPUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.493890935555,
+        "lon": 75.704428106546
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Bhuna",
+      "habitation": "Baijalpur",
+      "address": "VILLAGE BAIJALPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12ed15b1b324fd49",
+      "name": "PRIMARY HEALTH CENTRE BANGRAM",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.45021852,
+        "lon": 75.42437253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Bangram",
+      "address": "VPO BANGRAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f54619ec3284a07c",
+      "name": "PRIMARY HEALTH CENTRE BHUTHAN KALAN",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.554208,
+        "lon": 75.59994815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Bhuthan Kalan",
+      "address": "VILLAGE BUTHAN KALAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9369b910e89e99cf",
+      "name": "PRIMARY HEALTH CENTRE BUWAN",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.597524493001,
+        "lon": 75.78290359117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Bhuna",
+      "habitation": "Bawan",
+      "address": "VILLAGE BUWAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2019bf2a6d954efc",
+      "name": "PRIMARY HEALTH CENTRE DHANI BHOJRAJ",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.556755963712,
+        "lon": 75.777636989951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Bhuna",
+      "habitation": "Sanchla",
+      "address": "VILLAGE DHANI BHOJRAJ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/593e16ba5277b34c",
+      "name": "PRIMARY HEALTH CENTRE DHANI DULT",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.567453702911,
+        "lon": 75.732111688703
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Bhuna",
+      "habitation": "Dullat",
+      "address": "VILLAG DHANI DULT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd1f94ce7c4a7708",
+      "name": "PRIMARY HEALTH CENTRE GAJUWALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.573504850268,
+        "lon": 75.882868515327
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Tohana",
+      "habitation": "Gajuwala",
+      "address": "VILLAGE GAJUWALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2729e6b8e3925c1f",
+      "name": "PRIMARY HEALTH CENTRE HASINGA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.59565129,
+        "lon": 75.61469578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Ratia",
+      "habitation": "Hasinga",
+      "address": "VPO HASINGA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4107d0d898c46d85",
+      "name": "PRIMARY HEALTH CENTRE KHARATI KHERA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.497588612139,
+        "lon": 75.36351959221
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Fatehabad",
+      "habitation": "Khariati Khera",
+      "address": "VPO KHARATI KHERA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8a207600e9f7914",
+      "name": "PRIMARY HEALTH CENTRE KULLAN",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.66061588,
+        "lon": 75.72501553
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Tohana",
+      "habitation": "Kullan",
+      "address": "VPO KULLAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e7d61a56a6d6b01",
+      "name": "PRIMARY HEALTH CENTRE MEHMARA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73291147,
+        "lon": 75.63987543
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Ratia",
+      "habitation": "Mehmra",
+      "address": "VPO MEHMARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0932c55eb10225d",
+      "name": "PRIMARY HEALTH CENTRE PARTA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.569747536443,
+        "lon": 75.847388170659
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Tohana",
+      "habitation": "Parta",
+      "address": "VILLAGE PARTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d4df291111c8822",
+      "name": "SUB HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.402369018644,
+        "lon": 75.290158996358
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Fatehabad",
+      "block": "Bhattu Kalan",
+      "habitation": "Banmandore",
+      "address": "VPO BAN MANDORI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

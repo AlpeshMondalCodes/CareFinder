@@ -1,0 +1,686 @@
+{
+  "state": "Jammu and Kashmir",
+  "district": "Kathua",
+  "records": [
+    {
+      "id": "pmgsy/72d2dd076c99fe4e",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.51192307,
+        "lon": 75.80293588
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Basohli",
+      "habitation": "Kudera",
+      "address": "Basohli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d46935cb5a52fcdc",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.609148333333,
+        "lon": 75.597518333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Billawar",
+      "habitation": "Tilla",
+      "address": "Tilla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d15b9941675645a4",
+      "name": "govt Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.51965487,
+        "lon": 75.43689434
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Barnoti",
+      "habitation": "Dhani",
+      "address": "vpo dhanni kathua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bc3614bc2681439",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.44923221,
+        "lon": 75.61902367
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Keerian Gangyal",
+      "habitation": "Hatli",
+      "address": "hatli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a32474d8ed447494",
+      "name": "Health sub centre general",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.637052665272,
+        "lon": 75.793050514701
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Duggan",
+      "habitation": "Kancheer",
+      "address": "Kashir Banjal teh. Bani Distt. Kathua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db451ef00791f87f",
+      "name": "New Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.50477306,
+        "lon": 75.28016481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Hiranagar",
+      "habitation": "Bhayia",
+      "address": "Bhayia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5863ffb36137e49",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.5765192,
+        "lon": 75.76073118
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Dhar Mahanpur",
+      "habitation": "Sananghat",
+      "address": "Basholi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7289c5b6d62771a",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.52017651,
+        "lon": 75.68709755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Mahanpur",
+      "habitation": "Karanwara",
+      "address": "Mahanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3595eb502b1f2723",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.68040982,
+        "lon": 75.78359815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Duggan",
+      "habitation": "Chandiar",
+      "address": "Koti chandiyar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c5cff250b6a49af",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.73241,
+        "lon": 75.70431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Duggan",
+      "habitation": "DHAGGER",
+      "address": "dhaggar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b92a323a2be6a91",
+      "name": "PHC FALOTE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.416118849069,
+        "lon": 75.428300807253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Barnoti",
+      "habitation": "Falote",
+      "address": "Falote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6951bdcc4d28d0b",
+      "name": "PHC Marheen",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.41320158,
+        "lon": 75.32157378
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Marheen",
+      "habitation": "Wand Monhas",
+      "address": "Wand Manhas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a9ee29db2700671",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.651026666667,
+        "lon": 75.590768333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Billawar",
+      "habitation": "Sukralla",
+      "address": "sukrala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d495ffa6228f3497",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.7331719,
+        "lon": 75.63185513
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Lohi Malhar",
+      "habitation": "Badnota",
+      "address": "badnota",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a17ba172917910c",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.71534729,
+        "lon": 75.65193376
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Lohi Malhar",
+      "habitation": "Lohai",
+      "address": "lohai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fb18ef9f5beae38",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.64945746,
+        "lon": 75.44193043
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Nagrota Gujroo",
+      "habitation": "Ucha Pind",
+      "address": "uchapind. tharaklayal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6a374ee1a6a29cc",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.60577263,
+        "lon": 75.89455481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Bhoond",
+      "habitation": "Hutt",
+      "address": "Basholi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf71dc5680891f8b",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.60042405,
+        "lon": 75.81093292
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Bhoond",
+      "habitation": "Jandrayali",
+      "address": "Jandrayali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4dcb4a0214c364a7",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.48581238,
+        "lon": 75.44008606
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Barnoti",
+      "habitation": "Ghatti",
+      "address": "ghatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5dcd08766d63a2b",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.70209541,
+        "lon": 75.60114196
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Lohi Malhar",
+      "habitation": "Machhedi",
+      "address": "machhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70b2a36d16e60732",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.64586895,
+        "lon": 75.52463684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Duggain",
+      "habitation": "Kohag",
+      "address": "Kohag",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77c3988b123d4028",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.581213333333,
+        "lon": 75.52928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Billawar",
+      "habitation": "Bhadhu",
+      "address": "Moh. Gosain",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89725487282e789b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.4188158,
+        "lon": 75.258726
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Marheen",
+      "habitation": "Chakra",
+      "address": "Chakra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ba69d73029f3f1c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.705586666667,
+        "lon": 75.674163333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Lohi Malhar",
+      "habitation": "Malhar",
+      "address": "Malhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a05ab65d1422e0a2",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.54870364,
+        "lon": 75.3584848
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Dinga Amb",
+      "habitation": "Dinga Amb",
+      "address": "Dinga Amb",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5049d05ed47193f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.67351115,
+        "lon": 75.48903356
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Duggain",
+      "habitation": "Falal",
+      "address": "Falal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86bf1fd488c99d86",
+      "name": "primary health Centre haria chak",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.38292712,
+        "lon": 75.36836174
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Marheen",
+      "habitation": "Chak Dhari",
+      "address": "chak dhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf70fbc51cb45492",
+      "name": "PRIMARY HEALTH CENTRE LOWANG",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.77305054,
+        "lon": 75.7974725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Bani",
+      "habitation": "Lowang",
+      "address": "LOWANG SOUTH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e6655d93d335325",
+      "name": "RHTC Budhi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.45102,
+        "lon": 75.44838899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Barnoti",
+      "habitation": "Budhi",
+      "address": "budhi kathua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d77a7954a87dc71",
+      "name": "Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.54083403,
+        "lon": 75.74136542
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Basohli",
+      "habitation": "Preta",
+      "address": "Prehta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64e27f102e091103",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.71242136,
+        "lon": 75.51546446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Duggain",
+      "habitation": "Moar",
+      "address": "Moar (Bhatodi)",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ac72a71557eb7f9",
+      "name": "SUB DISTRICT HOSPITAL BANI",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.71065696,
+        "lon": 75.81448042
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Bani",
+      "habitation": "Bani",
+      "address": "BANI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19817ec81edf2a1c",
+      "name": "Sub District Hospital Hiranagar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.45564401,
+        "lon": 75.26889363
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Hiranagar",
+      "habitation": "Hiranagar",
+      "address": "Hiranagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f0980626274d808",
+      "name": "Sub District Hospital Parole",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.351415376179,
+        "lon": 75.436317007989
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kathua",
+      "block": "Nagri",
+      "habitation": "Mirpur Ram",
+      "address": "Nagri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

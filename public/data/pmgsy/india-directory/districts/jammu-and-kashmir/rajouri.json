@@ -1,0 +1,1306 @@
+{
+  "state": "Jammu and Kashmir",
+  "district": "Rajouri",
+  "records": [
+    {
+      "id": "pmgsy/1a05247382e346f9",
+      "name": "(PHC) Health & Wellness centre Balshama",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.081555040553,
+        "lon": 74.44675186649
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Siot",
+      "habitation": "Balchaman",
+      "address": "Balshama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06f2ea6b883fec1d",
+      "name": "community centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.213888333333,
+        "lon": 74.422123333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Saher",
+      "address": "kalakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5355917d495329c",
+      "name": "community health center Churong",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.52244512,
+        "lon": 74.3650534
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Thana Mandi",
+      "habitation": "Hasploot",
+      "address": "Churong hasplote Thanamandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59a26e53b76309be",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.150456666667,
+        "lon": 74.556971666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Moughla",
+      "habitation": "Keri A",
+      "address": "trayath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cad3a2fc14df6161",
+      "name": "community health centre kalakote",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.213719925843,
+        "lon": 74.422073112801
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Kalakot",
+      "address": "community health centre kalakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4425eb07f226669",
+      "name": "Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.35443444,
+        "lon": 74.23003929
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Doongi",
+      "habitation": "Dara-Sawla",
+      "address": "Dara sawla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/590b7dd650a121d4",
+      "name": "Government Community Health Centre Gurdhan Bala",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.40487816,
+        "lon": 74.29087605
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Rajouri",
+      "habitation": "Goverdhan Bala",
+      "address": "Village Gurdhan Bala, Pyt Gurdhan Bala, Block Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db8e1f973fae4cf6",
+      "name": "Government Medical College and Associated Hospital Rajouri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.38790325,
+        "lon": 74.31530176
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Rajouri",
+      "habitation": "Khyora",
+      "address": "Kheora, Block Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f965052bddc381bb",
+      "name": "Government Primary Health Centre Plulian",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.36123548,
+        "lon": 74.26011218
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Panjgrian",
+      "habitation": "Plulian",
+      "address": "Village Plulian, Block Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c360d35593c5eeb0",
+      "name": "Government Primary Health Centre, Fatehpur Khaas",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.4235587,
+        "lon": 74.3163036
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Rajouri",
+      "habitation": "Fatehpur",
+      "address": "Village Fatehpur, Pyt Fatehpur Khaas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94feed54f318fa0c",
+      "name": "Govt Community Health Centre Teryath",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.150402987376,
+        "lon": 74.557077158242
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Moughla",
+      "habitation": "Keri A",
+      "address": "Teryath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/067197ebbd07757b",
+      "name": "Govt Dispensary Hariban Dobba",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.4974865,
+        "lon": 74.42112385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Darhal",
+      "habitation": "Thanamang",
+      "address": "village Thanamang Teshil Darhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/544fc33d35f7ee1f",
+      "name": "Govt M.A.C Bagnoti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.14433532767,
+        "lon": 74.297494227067
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Lamberi",
+      "habitation": "Bagnoti",
+      "address": "Bagnoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9b710a8098870d1",
+      "name": "govt medical sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.18719,
+        "lon": 74.38251
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Behtra",
+      "address": "bathera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04f61e178ceb8d14",
+      "name": "Govt Sub centre Rani badheter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.22647286579,
+        "lon": 74.24590671435
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Doongi",
+      "habitation": "Rani-Badetar",
+      "address": "Village Rani block rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dad0f00a721b8a0",
+      "name": "Health & Wellness Centre Bathuni",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.33007491,
+        "lon": 74.30660678
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Rajouri",
+      "habitation": "Bathuni",
+      "address": "Village Bathuni, Block Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a752178e02f981ab",
+      "name": "health and wellness",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.230891666667,
+        "lon": 74.440715
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Dali",
+      "address": "dali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fddbd918d43480c",
+      "name": "health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.0840719,
+        "lon": 74.49494826
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Siot",
+      "habitation": "Marchola",
+      "address": "health and wellness center marchola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63a20389b7d5c199",
+      "name": "health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.10078071,
+        "lon": 74.43391416
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Siot",
+      "habitation": "Chehni",
+      "address": "health and wellness center channi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb2b8c5bd9ea2681",
+      "name": "health and wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.39122064,
+        "lon": 74.26222764
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Panjgrian",
+      "habitation": "Thandi-Kassi",
+      "address": "Panchayat Thandi kassi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/493d6dffc28dc00c",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.257308333333,
+        "lon": 74.370733333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Kothian",
+      "address": "kothian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2061d78363542c70",
+      "name": "health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.251056666667,
+        "lon": 74.326206666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Kahdarian",
+      "address": "khadarian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd920adab83018fc",
+      "name": "ICDS CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.50496631,
+        "lon": 74.43406686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Darhal",
+      "habitation": "Bari Darhal",
+      "address": "NEHRIAN DOBA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2e34280608b58e1",
+      "name": "kerimanyalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.3328422,
+        "lon": 74.22861314
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Doongi",
+      "habitation": "Kerimanyalan",
+      "address": "karimanyalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/180a24dd14f446bd",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.129723333333,
+        "lon": 74.33721
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Lamberi",
+      "habitation": "Lamberi",
+      "address": "Lambari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc6268e6426ec27d",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.138621666667,
+        "lon": 74.298098333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Lamberi",
+      "habitation": "Bagnoti",
+      "address": "bagnoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0b6dce12234fc18",
+      "name": "Medical sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.49182428,
+        "lon": 74.24000064
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Manjakote",
+      "habitation": "Mangal-Nar",
+      "address": "Medical sub center Mangalnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbf67a5f2e349c08",
+      "name": "Medical Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.538203333333,
+        "lon": 74.279203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Manjakote",
+      "habitation": "Kotli-Kalaban",
+      "address": "Panchayat Kotli Kalaban Block Manjakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c8ee9de36541190",
+      "name": "NRHM Sub Centre Kewal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.36258154,
+        "lon": 74.64029152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal New",
+      "habitation": "Kewal",
+      "address": "village Kewal Teshil Budhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd08a27c8b76a97f",
+      "name": "NRHM Sub Centre Rehan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.3983553,
+        "lon": 74.43285028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Rehean",
+      "address": "village Demote Rehean Teshil Koteranka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f8ced8ef1ad04f6",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.241227865219,
+        "lon": 74.412717819214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Barmandal",
+      "address": "Tatapani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bace2ae71114a6db",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.276810050011,
+        "lon": 74.461829066277
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Dangot",
+      "address": "Dangot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ba5cbd4cf3c9e62",
+      "name": "PHC NADAYALA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.26314258,
+        "lon": 74.22433294
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Doongi",
+      "habitation": "Nadiala",
+      "address": "Nadayala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f73cb96f0a18318e",
+      "name": "Primary Heallth Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.53215341,
+        "lon": 74.39555062
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Thana Mandi",
+      "habitation": "Dhowk",
+      "address": "Dhowk Thanna Mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64fbfb8f4d7bfabe",
+      "name": "primary health and wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.2865922,
+        "lon": 74.58783177
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Khawas",
+      "habitation": "Khawas",
+      "address": "village khawas block budhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15198c57f863982b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.146348333333,
+        "lon": 74.488495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Kotekabu",
+      "address": "Ranthal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22e05a85ca3a5924",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.39710288,
+        "lon": 74.48736977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Panjnara",
+      "address": "Village Panjnara Teshil koteranka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ab44f14357590c2",
+      "name": "Primary health center Galhuti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.5044396,
+        "lon": 74.27555806
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Manjakote",
+      "habitation": "Galhuti",
+      "address": "Primary health center Galhuti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a6e1fac64026d8f",
+      "name": "Primary health center Gambir Mugla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.53072201,
+        "lon": 74.30619396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Manjakote",
+      "habitation": "Gambir-Mugla",
+      "address": "Primary health center Gambir Mugla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f7945224a6922a2",
+      "name": "Primary Health Center Swari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.37233859,
+        "lon": 74.44891598
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Sawari",
+      "address": "Village Swari Teshil Koteranka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ef14fe00944161d",
+      "name": "primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.43806296,
+        "lon": 74.26696059
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Panjgrian",
+      "habitation": "Kanyal-Gali",
+      "address": "panchayat KanyalGali block Manjakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77f2b157467205d5",
+      "name": "primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.42136642,
+        "lon": 74.22110678
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Panjgrian",
+      "habitation": "Panjgrain",
+      "address": "panchayat Panjgrain block Manjakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4162c6492a8cb6e",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.45683157,
+        "lon": 74.3711565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Darhal",
+      "habitation": "Nadian",
+      "address": "Nadian Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a2e2d08961ca919",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.304568333333,
+        "lon": 74.330145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Doongi",
+      "habitation": "Jatote",
+      "address": "Jatote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/348f9dbd36692ba4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.47317782,
+        "lon": 74.25500379
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Manjakote",
+      "habitation": "Manjakote",
+      "address": "Manjakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d114680815ee555",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.469536666667,
+        "lon": 74.408505
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Darhal",
+      "habitation": "Dudaj",
+      "address": "Village Dodaj, Panchayat Dodaj A Block Darhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbc7005a10ed6f81",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.28850736,
+        "lon": 74.28587209
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Doongi",
+      "habitation": "Kaller",
+      "address": "Kallar Chatyar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be83a015603f3c74",
+      "name": "PRIMARY HEALTH CENTRE ANDROORH",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.245929526165,
+        "lon": 74.1869380977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Qila Darhal",
+      "habitation": "Androth",
+      "address": "Panchayt Androoth block Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61a95c5122e2c159",
+      "name": "Primary Health Centre Dalhori",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.29843606,
+        "lon": 74.43534286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Dalhori",
+      "address": "Dalhori Dhangri Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffbfe0d67fc2e713",
+      "name": "Primary Health Centre Dodasan Pain",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.44484336,
+        "lon": 74.31670695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Planger",
+      "habitation": "Dodasan Pain",
+      "address": "Dodasan Pain Planger",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45b869e01e9fbe5a",
+      "name": "primary health centre jamola",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.33446362,
+        "lon": 74.4299138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Jamola",
+      "address": "jamola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08551afb61edd683",
+      "name": "Primary Health Centre Lah",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.49376731,
+        "lon": 74.35910793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Planger",
+      "habitation": "Laha",
+      "address": "Laha Planger Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ced5c469ed87dbe",
+      "name": "primary health centre moghla",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.210179368034,
+        "lon": 74.486982235685
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Moughla",
+      "habitation": "Jungerial B",
+      "address": "primary health centre moghla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a11b1fcea7c1de7",
+      "name": "Primary Health centre Rajnagar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.37518466,
+        "lon": 74.64789663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal New",
+      "habitation": "Rajnagar",
+      "address": "village Rajnagar Teshil Budhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2dac631aaa7f87c",
+      "name": "Primary Health Centre Thanamandi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.53928175,
+        "lon": 74.36903895
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Thana Mandi",
+      "habitation": "Hasploot",
+      "address": "PHC Thanamandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4725c9219d6b22e2",
+      "name": "Public Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.41397969,
+        "lon": 74.44580899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Gaughroat",
+      "address": "Tehsil Peeri, Distt Rajouri.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a320e843ea3be90",
+      "name": "Public Health centre fatehpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.42694136,
+        "lon": 74.31597137
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Planger",
+      "habitation": "Samsamat",
+      "address": "fatehpur saimsamit Rajouri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf6734850294c075",
+      "name": "sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.09704402,
+        "lon": 74.59762039
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Sunderbani",
+      "habitation": "Sehia",
+      "address": "govt sub center seiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/516cdcb45d5a9460",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.303479421884,
+        "lon": 74.356937007979
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Dhangri",
+      "habitation": "Baljaralan",
+      "address": "Baljaralan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e7bb8ac44708bc8",
+      "name": "Sub center NHM ujhan Leeran",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.44160421,
+        "lon": 74.3912349
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Darhal",
+      "habitation": "Lerian",
+      "address": "village Leeran Tehsil Darhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e991d931cad32506",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.162846666667,
+        "lon": 74.386818333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Kalakote",
+      "habitation": "Panhar",
+      "address": "panhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8777832f05c40cad",
+      "name": "Sub Centre Health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.44363188,
+        "lon": 74.4542814
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Gurasarkari",
+      "address": "Gura Sarkari Budhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89fe9e182188f3f9",
+      "name": "Sub Centre Shahpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.34013985,
+        "lon": 74.22602295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Doongi",
+      "habitation": "Shahpur-Manyala",
+      "address": "Shahpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4be748fb86fd183a",
+      "name": "Sub District Hospital Darhal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.48306288,
+        "lon": 74.4098331
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Darhal",
+      "habitation": "Darhal",
+      "address": "Darhal Malkan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f499789dd890cbc0",
+      "name": "Sub.Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.409161642194,
+        "lon": 74.405003869906
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Budhal",
+      "habitation": "Chambitrar",
+      "address": "Chambitrar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

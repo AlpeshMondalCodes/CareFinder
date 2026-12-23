@@ -1,0 +1,1866 @@
+{
+  "state": "Karnataka",
+  "district": "Bangalore Rural",
+  "records": [
+    {
+      "id": "pmgsy/09730f40a5aecd32",
+      "name": "Adarsha clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.13535186,
+        "lon": 77.74817769
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Budigere",
+      "address": "Budigere",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b67599183f67e69c",
+      "name": "Akash Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.23333523,
+        "lon": 77.70739034
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devenahalli",
+      "address": "Devanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb99b825a4518a46",
+      "name": "Apoorva clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.349724411964,
+        "lon": 77.45897769928
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Tippur",
+      "address": "tippur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2e7d86dbf6a95ad",
+      "name": "AROGHYA BHARATHI HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.224013333333,
+        "lon": 77.243331666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Sompura",
+      "address": "SHIVAGANGE ROAD DABASPET NELAMANGALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bcc7d1f7a26adb3",
+      "name": "BHARGAVA FOUNDATION",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.047051666666,
+        "lon": 77.857183333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Jadigenahalli",
+      "address": "MALUR ROAD JADIGENAHALLI VILLAGE HOSAKOTE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c620be2d9e68c16f",
+      "name": "CHAITHANYA CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.186341666666,
+        "lon": 77.802848333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Sulibele",
+      "address": "NEW BUS STAND SULIBELE HOSAKOTE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dc34039fe18a209",
+      "name": "CHC THAYAMAGONDALU",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.215848333333,
+        "lon": 77.301016666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Thyamagondlu",
+      "address": "THAYAMAGONDALU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed6ced0ece058ef8",
+      "name": "COLUMBIA CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.26879694,
+        "lon": 77.55217084
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "BASHETTIHALLI DODDABALLAPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e30afcb7079a075",
+      "name": "DEVANAHALLI TALUK HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.25759089,
+        "lon": 77.72661337
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devanahalli Town",
+      "address": "DEVANAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/118fd323cd1180ce",
+      "name": "DHANWANTHRI AYURVEDIC CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.18933596,
+        "lon": 77.43070978
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Ramadevanahally",
+      "address": "RAMADEVANAHALLI KANNAMANGALA POST DODDABALLAPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1be3bad5b76d4d4",
+      "name": "DRAKSHAYINI CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.149655,
+        "lon": 77.338093333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "T Beguru",
+      "address": "T BEGUR NELAMANGALA TALUK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/df78d0e231c2384a",
+      "name": "ESHWAR CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.186419999999,
+        "lon": 77.802351666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Sulibele",
+      "address": "OPP VISMAYA BAKERY SULIBELE MAIN ROAD SULIBELE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/718ba04aeed0692f",
+      "name": "Family Dental care",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.24877915,
+        "lon": 77.71558639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devanahalli Town",
+      "address": "Devanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/173ce82e497509bd",
+      "name": "Garuda clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.245105743908,
+        "lon": 77.498993969513
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Gejjagadahalli",
+      "address": "Gejjagadahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1a09002a03a7a13",
+      "name": "Gayathri clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.24595821,
+        "lon": 77.71226857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devanahalli Town",
+      "address": "Devanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2d95008da3c8cc9",
+      "name": "government ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.311513038041,
+        "lon": 77.588215813797
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Kodihally",
+      "address": "kodihalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2be491c932ba1c0",
+      "name": "Govt Ayurvedic hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.326865659442,
+        "lon": 77.465110378314
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Hanabe",
+      "address": "Hanabe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a7284ae76ad5606",
+      "name": "Govt Homeopathy clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.108803333333,
+        "lon": 77.328963333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Byrasandra",
+      "address": "Byrasandra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a53ad07d715ec4be",
+      "name": "HAMPI CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.104578333333,
+        "lon": 77.38511
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Vishveswarapura",
+      "address": "NEAR NEW KRISHNA SAW MILL V V PURA NELAMANGALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c77aa7ffb3443fe5",
+      "name": "Hanuman clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.27751773,
+        "lon": 77.52162381
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Alahally",
+      "address": "alahally",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71420b7ec733e1ca",
+      "name": "J k Speciality hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.229181666667,
+        "lon": 77.239478333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Sompura",
+      "address": "Sompura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c2c5af5470e906af",
+      "name": "jai Maruthi clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.258153419483,
+        "lon": 77.552917382067
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "bashettihalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff141f7069b4dcc9",
+      "name": "MATHRUSHREE CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.215903333333,
+        "lon": 77.300881666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Thyamagondlu",
+      "address": "THYAMAGONDLU NELAMANGALA TALUK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/271889cfdf08923e",
+      "name": "NELAMANGALA TALUK HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.09869,
+        "lon": 77.391743333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Nelamangalatown",
+      "address": "NELAMANGALA TOWN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/614ca5687266281b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.21365391,
+        "lon": 77.71444068
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Anneswara",
+      "address": "Aneswara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ea17a4a9bb60410",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.32646567,
+        "lon": 77.72911494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Venkatagirikote",
+      "address": "Venkatagirikote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca6c620aa580bfe9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.330310583115,
+        "lon": 77.745823860168
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Bijjawara",
+      "address": "Bijkawara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46660ff6f6c4c898",
+      "name": "PHC ANUGONDANAHALLY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.958343333333,
+        "lon": 77.815773333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Anugondahalli",
+      "address": "ANUGONDANAHALLY",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38371db8dece18d3",
+      "name": "PHC ARODI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.483826872726,
+        "lon": 77.404947859305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Arudi",
+      "address": "ARODI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67fd90915f6f2710",
+      "name": "PHC DOBSEPET",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.229778333333,
+        "lon": 77.242156666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Sompura",
+      "address": "DOBSEPET",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4efe29da30ba458",
+      "name": "PHC G HOSAHALLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.3864603,
+        "lon": 77.48629961
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Hosahalli",
+      "address": "G HOSAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1c90f65615c2185",
+      "name": "PHC HALENAHALLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.22560668,
+        "lon": 77.3934768
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Halenahally",
+      "address": "HALENAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d77cef176dfddc7",
+      "name": "PHC HASIRUHALLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.192265,
+        "lon": 77.364016666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Hasurahalli",
+      "address": "HASIRUHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a0ed1de953001f4",
+      "name": "PHC KADANUR",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.24354316,
+        "lon": 77.45303946
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Kadanur",
+      "address": "KADANUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0ee8052bbd98f67",
+      "name": "PHC KAJIHOSAHLLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.007918333333,
+        "lon": 77.868998333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Khajihosahalli",
+      "address": "KAJIHOSAHLLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa8c870399d00189",
+      "name": "PHC KAMMASANDRA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.20942932,
+        "lon": 77.37764775
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Kammasandra",
+      "address": "KAMMASANDRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e837818f59d88d8",
+      "name": "PHC KARAHALLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.32737133,
+        "lon": 77.68948249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Karahalli",
+      "address": "KARAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3d632393b162c9f",
+      "name": "PHC KONAGATTA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.31232419,
+        "lon": 77.60132865
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Konagatta",
+      "address": "KONAGATTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c851878c3fb9030",
+      "name": "PHC KONENAHALLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.333529233932,
+        "lon": 77.394127249717
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Konenahally",
+      "address": "KONENAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc55266cf405b126",
+      "name": "PHC MELEKOTE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.363194744013,
+        "lon": 77.62408965951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Melekote",
+      "address": "MELEKOTE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0975e7a6b40d2261",
+      "name": "PHC melinajugganahalli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.40995975,
+        "lon": 77.53096543
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Melinajuganahally",
+      "address": "melinajugganahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e071b90e3ecacd8",
+      "name": "PHC NALLURU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.19343668,
+        "lon": 77.76431618
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Nallur",
+      "address": "NALLURU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a70fa3dcf2ccd444",
+      "name": "PHC NANDAGUDI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.202715,
+        "lon": 77.902046666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Nandagudi",
+      "address": "NANDAGUDI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcdf7f996079f6a0",
+      "name": "PHC NARSIPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.27438,
+        "lon": 77.243304999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Narasipura",
+      "address": "NARSIPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9561b328f578bb7",
+      "name": "PHC SASULU",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.40021346,
+        "lon": 77.38645962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Sasalu",
+      "address": "SASULU",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3777aedbd440ec64",
+      "name": "PHC SHIVANAPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.154701666666,
+        "lon": 77.896161666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Shivanapura",
+      "address": "SHIVANAPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6210366ca3b9bf6",
+      "name": "PHC SULIBELE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.186288333333,
+        "lon": 77.801445
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Sulibele",
+      "address": "SULIBELE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c98ca5d415da7947",
+      "name": "PHC VISHWANATHAPURA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.27093771,
+        "lon": 77.64375655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Vishwanathapura",
+      "address": "VISHWANATHAPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a2413457ac7afe5",
+      "name": "PHC YELEKYATHANAHALLI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.298123333333,
+        "lon": 77.269113333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Yelekyathanahalli",
+      "address": "YELEKYATHANAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d71d72aab8a1ed8f",
+      "name": "Primary Ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.063226666667,
+        "lon": 77.345608333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Yentiganahalli",
+      "address": "yamrahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5baa1194d3271400",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.022563333333,
+        "lon": 77.836121666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Vagata",
+      "address": "Vagata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17c18f63a756a50b",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.014866666667,
+        "lon": 77.351106666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Soladevanahalli",
+      "address": "Ramapura, Soladevanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/470a7d9d3d09d128",
+      "name": "Primary Heath centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.958251666667,
+        "lon": 77.815713333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Anugondahalli",
+      "address": "Anugondanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/399f41392f84a468",
+      "name": "primary Nursing center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.22223,
+        "lon": 77.339073333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Doddabele",
+      "address": "Doddabele",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efda57301beedfa2",
+      "name": "primary sub health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.28808245,
+        "lon": 77.42067912
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Doddabelavangala",
+      "address": "doddabelavangala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43ac310ed353a254",
+      "name": "RAKSHITHA HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.257832997343,
+        "lon": 77.553342575956
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "ABOVE SBI BASHETTIHALLI DODDABALLAPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b132e66220a6dcd8",
+      "name": "Ramaiah Leena hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.24278428,
+        "lon": 77.71301011
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devanahalli Town",
+      "address": "Devanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6f84c124fe7bb40",
+      "name": "ROB SANJIVINI HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.975375,
+        "lon": 77.822753333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Doddadasarahalli",
+      "address": "Doddadunsandrs",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5362eb20eb19e84d",
+      "name": "SADGURU CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.229266666666,
+        "lon": 77.242131666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Sompura",
+      "address": "MADHUGIRI ROAD DABASPETE NELAMANGALA TQ",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12431013b8184435",
+      "name": "SAPTAGIRI CLINICAL LABORATORY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.18646,
+        "lon": 77.803253333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Sulibele",
+      "address": "NEAR NEW BUS STAND SANTHE MAIDAN SULIBELE HOSAK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f805ffeb784559c1",
+      "name": "SATHYASAI POLY CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.256929372554,
+        "lon": 77.55284064895
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "ANJALI COMPLEX BASHETTIHALLI DODDABALLAPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f04f176fc0972e53",
+      "name": "Shifa Clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.31515166,
+        "lon": 77.53812443
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Palanajogihalli",
+      "address": "Palanajogihalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a586ea77f3c76b1c",
+      "name": "SHIVANANDA CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.28853306,
+        "lon": 77.42282335
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Doddabelavangala",
+      "address": "DODDABELAVANGALA DODDABALLAPURA TALUK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b169c3bef0a3b151",
+      "name": "SHREYAS RETREAT YOGA AND AYURVEDA HEALTH CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.159221666666,
+        "lon": 77.411686666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Gollahalli",
+      "address": "GOLLAHALLI GATE NELAMANAGALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f73cc8a24804c886",
+      "name": "skandashree clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.317424396974,
+        "lon": 77.536818421018
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Palanajogihalli",
+      "address": "palanajogihalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f965ebaf8148b81",
+      "name": "Sneha clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.36420016,
+        "lon": 77.62493871
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Melekote",
+      "address": "Melekote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6a3357cc6653900",
+      "name": "Sneha clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.325640498093,
+        "lon": 77.46518640951
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Hanabe",
+      "address": "Hanabe",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8981168cc14e8d6",
+      "name": "Sneha clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.27355111,
+        "lon": 77.50907085
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Aralumallige",
+      "address": "Aralumallige",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84f04d5a8c8c82d6",
+      "name": "SOUKYA FOUNDATION CHARITABLE TRUST",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 12.993208333333,
+        "lon": 77.796113333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Samethanahalli",
+      "address": "OPP JADIGENAHALLI HOSPITAL SAMETHANAHALLI HOSKOTE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d314a92fbf4f1ab5",
+      "name": "SRI BASAVESHWAR CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.25783098,
+        "lon": 77.55251019
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "BANK CIRCLE BASHETTIHALLI DODDABALLAPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7532b67d2e2658f",
+      "name": "SRI GANESH CLINIC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.229701666666,
+        "lon": 77.242193333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Sompura",
+      "address": "BESIDE VSSSN SOCIETY MADHUGIRI ROAD DABASPET NELA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83ee5d076a35bf03",
+      "name": "Sri Ganesha clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.2891279459,
+        "lon": 77.42341697216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Doddabelavangala",
+      "address": "doddabelavangala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6441e64534ac5436",
+      "name": "Sri guru clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.25990323,
+        "lon": 77.55271933
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "Bashettihalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22465753e950d2b2",
+      "name": "Sri Hanuman clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.349322080612,
+        "lon": 77.455834150314
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Tippur",
+      "address": "Tippur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b14ad2d086604eca",
+      "name": "Sri lakshmi clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.25802721,
+        "lon": 77.55267705
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "Basettihalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87c42cf50550a4e1",
+      "name": "Sri Mallikarjuna clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.13527189,
+        "lon": 77.74758031
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Budigere",
+      "address": "Budigere",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/27260a9467166c29",
+      "name": "Sri maruthi clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.187091666667,
+        "lon": 77.803458333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Sulibele",
+      "address": "sulibele",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13da584b63428e68",
+      "name": "Sri Muthyalamma Devi Clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.23195467,
+        "lon": 77.6559915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Uganavadi",
+      "address": "Uganavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13327d03f2e73d35",
+      "name": "SRI PARIPOORNA SANATHANA AYURVEDA HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.158851666666,
+        "lon": 77.421566666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Gollahalli",
+      "address": "ARJUN BETTAHALLI KASABHA HOBLI RAILWAY GOLLAHALL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9797f8f359150368",
+      "name": "SRI PARIPOORNA SANATHANA CHARITABLE TRUST",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.151268333333,
+        "lon": 77.413711666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Gollahalli",
+      "address": "ARJUNA BETTAHALLI KSABHA HOBLI RAILWAY GOLLAHALLI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9742be14bd5d811d",
+      "name": "Sri ranganatha charitable trust",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 12.935043333333,
+        "lon": 77.841466666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Kalkunte Agrahara",
+      "address": "KalkunteAgrahara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e2e8a5580886b54",
+      "name": "SRI SAI RANGA HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.186374999999,
+        "lon": 77.802543333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Hosakote",
+      "habitation": "Sulibele",
+      "address": "MAIN ROAD SULIBELE HOSAKOTE TALUK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/388df108088e3a2e",
+      "name": "Sri Said clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.24385115,
+        "lon": 77.71713456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devanahalli Town",
+      "address": "Devanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fc6ff5f3cf34451",
+      "name": "Sri Shirdi Sai Poly Clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.23197746,
+        "lon": 77.65571995
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Uganavadi",
+      "address": "Uganavadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d62d9bcba1b3448c",
+      "name": "SRI SIDDHARTHA ISTITUTE OF MEDICAL SCIENCES AND RESEARCH CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.160686666666,
+        "lon": 77.323423333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "T Beguru",
+      "address": "T BEGUR NELAMANGALA TALUK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47efcd9d931d97ba",
+      "name": "Sri vinayaka clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.203275799751,
+        "lon": 77.433276772499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Kanasawadi",
+      "address": "kanasawadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5261442ed628a4da",
+      "name": "Sri vinayaka clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.25955987,
+        "lon": 77.55287828
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Bashettihally",
+      "address": "Bashettihalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9244e0b83aa542c",
+      "name": "Sri vinayaka clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.24876551,
+        "lon": 77.561225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Doddaballapur",
+      "habitation": "Yellupura",
+      "address": "Yellupura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/963cbb61de2bca6f",
+      "name": "V P MAGNUS HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 13.090455,
+        "lon": 77.408728333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Nelamangala",
+      "habitation": "Binnamangala",
+      "address": "VINAYAKANAGARA LAYOUT BINNAMANGALA VILLAGE NELAMAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17954c8d4645eb53",
+      "name": "Vikram clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.24437103,
+        "lon": 77.7113857
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devanahalli Town",
+      "address": "Devanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7e6fc015b0d25fc",
+      "name": "Vinay clinic",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.27316505,
+        "lon": 77.64929665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Vishwanathapura",
+      "address": "Vishwanathapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53595cd5621588ae",
+      "name": "Vinayaka hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.29248614,
+        "lon": 77.80505864
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Vijayapura",
+      "address": "Vijayapura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0c5a8cf1fdf29a5",
+      "name": "Vishwa Piles Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 13.24826143,
+        "lon": 77.71549929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Karnataka",
+      "reportedDistrict": "Bangalore R",
+      "block": "Devanahalli",
+      "habitation": "Devanahalli Town",
+      "address": "Devanahalli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "state": "Assam",
+  "district": "Karimganj",
+  "records": [
+    {
+      "id": "pmgsy/f98e2c07facf7e1e",
+      "name": "Badarpur Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.86742401,
+        "lon": 92.51591341
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Badarpur",
+      "habitation": "Nijmalua",
+      "address": "Malua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2602613c02809e55",
+      "name": "Badarpur Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.86974946,
+        "lon": 92.55560248
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Badarpur",
+      "habitation": "Chapra I",
+      "address": "Badarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e91d8f8028ae546",
+      "name": "BARAIGRAM MG MODEL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.68044311,
+        "lon": 92.34184624
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Patharkandi",
+      "habitation": "Baraigram I",
+      "address": "BAROIGRAM, PO BAROIGRAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f16e5591dd33249",
+      "name": "Bazaricherra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.434571666667,
+        "lon": 92.316471666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "KALACHERRA PART 2",
+      "address": "Bazaricherra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3a7e63cc7e3b80b",
+      "name": "Behairdala PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.538801666666,
+        "lon": 92.417866666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "BEHAIRDALA Pt I",
+      "address": "Behairdala Pt I",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b79c4a991e698bb",
+      "name": "Bethubari CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.559301133267,
+        "lon": 92.391012562438
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Bethubari",
+      "address": "Bethubari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0f5a1b60ba9c9d3",
+      "name": "bidyanagar phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.522688333333,
+        "lon": 92.444726666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Bidyanagar T E pt I",
+      "address": "bidyanagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2b86bb9576ddfa3",
+      "name": "CHERAGINAGAR PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.355841666666,
+        "lon": 92.396863333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Cheraginagar",
+      "address": "CHERAGINAGAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/685c8be2b9b1e9f8",
+      "name": "Chutakuna CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.66161548,
+        "lon": 92.46525276
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Rknagar",
+      "habitation": "Chutakuna",
+      "address": "Chutokona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3660ef99d07f4ef9",
+      "name": "DAKSHIN CHERAGIRBOND PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.361793333333,
+        "lon": 92.384518333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Dakshin cheragirbond",
+      "address": "DAKSHIN CHERAGIRBOND",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc8ff248bf63b034",
+      "name": "Dasgram SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.85151281,
+        "lon": 92.27863622
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "North Karimganj",
+      "habitation": "Rahatpur",
+      "address": "Dasgram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54bea9827d078bb4",
+      "name": "DOLOO MINI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.62692923,
+        "lon": 92.452023
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Rknagar",
+      "habitation": "Daloo Pt II",
+      "address": "Daloo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0066d49be3085269",
+      "name": "DUHALIA STATE DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.62569834,
+        "lon": 92.35705613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Patharkandi",
+      "habitation": "Duhalia pt IV",
+      "address": "DUHALIA, PO DUHALIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59b5a33e4a442044",
+      "name": "Dullavcherra Model CHC Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.476618333333,
+        "lon": 92.434513333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Dullavcherra grant",
+      "address": "DULLAVCHERRA Grant",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7301fc63446c440f",
+      "name": "FATEPUR P. H. C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.744348535314,
+        "lon": 92.42457261309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "South Karimganj",
+      "habitation": "Fatepur pt II",
+      "address": "Vill Fatehpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18ace9bfdf5d0140",
+      "name": "HATIKHIRA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.473102688789,
+        "lon": 92.317117452621
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "Hatikhira TE",
+      "address": "HATHIKHIRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f6148d897e322f4",
+      "name": "Indian Red Cross Society",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.86970791,
+        "lon": 92.35816173
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "North Karimganj",
+      "habitation": "Amberkhana",
+      "address": "Thana Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1490c694417c4189",
+      "name": "ISABHEEL TE COMMUNITY HEALTH CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.40389,
+        "lon": 92.301925
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "ISABHEEL HOSPITAL ROAD",
+      "address": "ISABHEEL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67a1f2182dbfe6da",
+      "name": "ISHABEEL PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.403895,
+        "lon": 92.302143333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "ISABHEEL WEST",
+      "address": "ISHABEEL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11a18c466379c343",
+      "name": "JUNGAL BLOCK PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.464201666666,
+        "lon": 92.464951666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Jungal Block",
+      "address": "JUNGAL BLOCK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c471a4d9c895727f",
+      "name": "Kachuadam Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.82245026,
+        "lon": 92.4322097
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Badarpur",
+      "habitation": "Ghuramara pt I B",
+      "address": "Ghoramara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d95157a3e0ab71bc",
+      "name": "KALACHERRA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.500519999999,
+        "lon": 92.405658333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "KALACHERRA",
+      "address": "KALACHERRA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11954c8f6350cca8",
+      "name": "Kalibari Bazar State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.64129647,
+        "lon": 92.46426136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Rknagar",
+      "habitation": "NABINGRAM",
+      "address": "Nabingram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/449eaa7172a60e1c",
+      "name": "Kaliganj Mini Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.78936343,
+        "lon": 92.41229861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "South Karimganj",
+      "habitation": "Chhaykut",
+      "address": "Kaliganj Bazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef3d298c754dc7fe",
+      "name": "Karimganj Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.86744006,
+        "lon": 92.36274624
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "North Karimganj",
+      "habitation": "Amberkhana",
+      "address": "Hospital Road Karimganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d133842415205063",
+      "name": "LAKHIPUR PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.64249543,
+        "lon": 92.27714201
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Patharkandi",
+      "habitation": "Lakhipur",
+      "address": "LAKHIPUR, PO LAKHIPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4cacc9dc65f10f37",
+      "name": "M G Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.881647001021,
+        "lon": 92.309728637338
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "North Karimganj",
+      "habitation": "Nayagram Pt I",
+      "address": "Vill. Girishganj",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91ec8180d081c850",
+      "name": "Mahatma Gandhi model hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.58423042,
+        "lon": 92.34093353
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Patharkandi",
+      "habitation": "Singaria",
+      "address": "singaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34a43833e46b76db",
+      "name": "Maizgram State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.843297530897,
+        "lon": 92.311035376042
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "North Karimganj",
+      "habitation": "Maizgram",
+      "address": "Vill PO Maizgram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e8d6d8f3214c544",
+      "name": "MAKUNDA CHRISTIAN LEPROSY AND HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.431856666666,
+        "lon": 92.330221666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "CHADRAPUR KHASIAPUNJIAPUNJI",
+      "address": "MAKUNDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0656aae8a8dba7a9",
+      "name": "MANIKBOND ST JOSEPH PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.301721666666,
+        "lon": 92.298546666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "MANIKBOND NOTUNBASTI",
+      "address": "MANIKBOND",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2804dcaca8e1a1f",
+      "name": "Nagendranagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.624607474543,
+        "lon": 92.410936513915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Rknagar",
+      "habitation": "Nagendranagar",
+      "address": "Nagendranagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/987248c152095817",
+      "name": "Nagra Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.33313,
+        "lon": 92.302516666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "HATAIYARBOND PART 2",
+      "address": "Nagra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa29f05cd894d860",
+      "name": "New LifeLine Hospital and Research Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.857307672501,
+        "lon": 92.369311731309
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "South Karimganj",
+      "habitation": "Kanishail pt I A",
+      "address": "vill Kanishail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64b1d4d36f611e73",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.58056633,
+        "lon": 92.35900079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Patharkandi",
+      "habitation": "Narainpur",
+      "address": "narainpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1875db6504d21d3e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.76139282,
+        "lon": 92.52193016
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Badarpur",
+      "habitation": "Adharkuna pt III",
+      "address": "Adharkuna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4b0db5dba14eb3c",
+      "name": "Ramkrishna Nagar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.568578963343,
+        "lon": 92.463555917781
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Rknagar",
+      "habitation": "R K Nagar pt IV",
+      "address": "RK Nagar Pt IV",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ab883962e150037",
+      "name": "RANGAMATI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.285081666666,
+        "lon": 92.292373333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Lowairpoa",
+      "habitation": "Jacobnagar F.V.",
+      "address": "RANGAMATI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d80c7e7d6b09535",
+      "name": "Ranibari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.789197542705,
+        "lon": 92.330481978133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "North Karimganj",
+      "habitation": "Ranibari",
+      "address": "Vill & P. O Ranibari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/436859876f7e00fe",
+      "name": "RUPAGRAM PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.513488333333,
+        "lon": 92.436658333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Rupagram pt I",
+      "address": "RUPAGRAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4740ae406d1f85b4",
+      "name": "TUKAR BAZAR PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.66900101,
+        "lon": 92.30729362
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Patharkandi",
+      "habitation": "Katargool",
+      "address": "ROGURTUK, PO ROGURTUK",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63a26529ef8a9e02",
+      "name": "VETERBOND STATE DISPENSARY",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.463983333333,
+        "lon": 92.465178333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Vetarbond",
+      "address": "Vaterbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07e2bbcb5f720c27",
+      "name": "WANGIRBOND PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.42483,
+        "lon": 92.410923333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Karimganj",
+      "block": "Dullav Cherra",
+      "habitation": "Wangirbond",
+      "address": "wangirbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

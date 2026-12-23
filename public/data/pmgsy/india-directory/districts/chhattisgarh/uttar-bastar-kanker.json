@@ -1,0 +1,846 @@
+{
+  "state": "Chhattisgarh",
+  "district": "Uttar Bastar Kanker",
+  "records": [
+    {
+      "id": "pmgsy/5967f102c72e914b",
+      "name": "Aurved Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.39469678,
+        "lon": 81.4283254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Laghanpuri",
+      "address": "Laghanpuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a7b55e8cc16f803",
+      "name": "Ayurvedic Aushdhaly",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.39335195,
+        "lon": 81.67547188
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Dabena",
+      "address": "dabena",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db63e850d97778f4",
+      "name": "Ayurvedik Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.305505,
+        "lon": 81.035476666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Bhanupratappur",
+      "habitation": "Sambalpur",
+      "address": "Sambalpr",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/145f7f34488c1037",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.45051001,
+        "lon": 81.62765967
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Narharpur",
+      "address": "Narharpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94e5f3c3b11acddf",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.37908628,
+        "lon": 81.57766063
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Amoda",
+      "address": "Amoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3b3ee6872650105",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.49440172,
+        "lon": 81.36894652
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Charama",
+      "address": "Charama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d7f887120aab900",
+      "name": "community heth center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.22902872,
+        "lon": 80.95019131
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Durgukondal",
+      "habitation": "Durgukondal",
+      "address": "sambalpur durgukondal road durgukondal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8783f6e4b772042",
+      "name": "GovtAyurvedHospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.36367266,
+        "lon": 81.31682608
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Parsoda",
+      "address": "Parsoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc0a693604fae1bd",
+      "name": "health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.30151521,
+        "lon": 81.34594672
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Kanker",
+      "habitation": "Dhanelikanhar",
+      "address": "dhanelikanhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d34bdb474933c078",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.32048694,
+        "lon": 81.27195493
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Kanker",
+      "habitation": "Kokanpur",
+      "address": "korar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b2888dd557d11b4",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.3006523,
+        "lon": 81.49202385
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Kanker",
+      "habitation": "bhirawahi",
+      "address": "bhirawahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bcf5d90a328214d",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.08567677,
+        "lon": 81.12530494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Antagarh",
+      "habitation": "Schoolpara Kodokhasgaon",
+      "address": "kodagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3db9deed626ed002",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.15479961,
+        "lon": 81.14512478
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Antagarh",
+      "habitation": "Patelpara Pondgaon",
+      "address": "pondgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dba8de7f8272d67",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.00856822,
+        "lon": 81.16201271
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Antagarh",
+      "habitation": "Bodanar",
+      "address": "bondanar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9812e8b4b7f1de1c",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.34430544,
+        "lon": 80.93997731
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Durgukondal",
+      "habitation": "Damkassa",
+      "address": "damkassa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13c74c025695ec6d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.49451348,
+        "lon": 81.30641511
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Kurrutola",
+      "address": "Kurrutola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19c8cb106e46e82d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.43052648,
+        "lon": 81.2569789
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Puri",
+      "address": "Puri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2822d4e671396482",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.206013889861,
+        "lon": 81.76316737929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Basanwahi",
+      "address": "basanwahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31f5a9afcce43767",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.47945758,
+        "lon": 81.50781466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Halba",
+      "address": "Halba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4fe1dce140ebe39b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.480173420038,
+        "lon": 81.433064592473
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Haradula",
+      "address": "Haradula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/513afd5cb9773053",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.2408312,
+        "lon": 81.26306803
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Bhanupratappur",
+      "habitation": "Haatkarra",
+      "address": "Hatkarra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75fefa24bd413fd0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.281036133217,
+        "lon": 81.651461242152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Sanrona",
+      "address": "sarona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b8e6f194f2062ef",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.3074683,
+        "lon": 81.67364869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Bhaismundi",
+      "address": "bhaismundi G",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8cc3bccd0ce91a1e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.39224725,
+        "lon": 81.4265097
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Laghanpuri",
+      "address": "Laghanpuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dc3615584f41ee6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.341461064751,
+        "lon": 81.4810610402
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Kanker",
+      "habitation": "Bagodar",
+      "address": "Bagodar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b280415eadc1e11f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.38404399,
+        "lon": 81.34080872
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Kottara",
+      "address": "Kottara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7eb2773c3d419e3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.3879043,
+        "lon": 81.68141841
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Dabena",
+      "address": "dabena",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1df87b083e27b66",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.29429865,
+        "lon": 81.72004066
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Narharpur",
+      "habitation": "Sarwandi",
+      "address": "Sarwandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e16a8bcf3b1a43fc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.38478228,
+        "lon": 81.48439606
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Charama",
+      "habitation": "Shahwada",
+      "address": "Shahwada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2142b6e30ccd9da",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.25883961,
+        "lon": 81.29536896
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Kanker",
+      "habitation": "Sureli",
+      "address": "surili",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/084fdeca8af1853c",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.994911666667,
+        "lon": 80.7415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "Patelpara",
+      "address": "Parttapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32f84df4257994fa",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.924036666667,
+        "lon": 80.544011666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "Bande",
+      "address": "Bande",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ef6eb411b586622",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.85731143,
+        "lon": 80.50166587
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "Kurenar",
+      "address": "Kurenar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ae32065128510f3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.208594911726,
+        "lon": 81.363647317224
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Kanker",
+      "habitation": "Pidhapal",
+      "address": "pidhapal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/563fe952311f8784",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.086618065834,
+        "lon": 80.621575713158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "PV 28",
+      "address": "chandipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e365c2665699e753",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 19.92387758,
+        "lon": 80.54421539
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "Bande",
+      "address": "bande",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6456c3ad9b5f03b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.13798726,
+        "lon": 80.77092291
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "Badgaon",
+      "address": "badgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9d3e7db0abdc8f0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.100597990677,
+        "lon": 80.667631924152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "Chhotekapsi",
+      "address": "chhotekapsi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/202fbb2a90c142ff",
+      "name": "psc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.320475461223,
+        "lon": 81.272425099601
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Bhanupratappur",
+      "habitation": "Korar",
+      "address": "korar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2dbaf6415ed03b61",
+      "name": "samudayik swasthya kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.30879432,
+        "lon": 81.07236414
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Bhanupratappur",
+      "habitation": "Bhanupratappur",
+      "address": "Bhanupratappur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42a2defaa4b2f22f",
+      "name": "SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.08680634,
+        "lon": 81.37308242
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Antagarh",
+      "habitation": "Patelpara Teemnar",
+      "address": "Timnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a41fe6e5a5021354",
+      "name": "Sub Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.140691666667,
+        "lon": 80.589588333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Chhattisgarh",
+      "reportedDistrict": "Kanker",
+      "block": "Koelibeda",
+      "habitation": "Gondahoor",
+      "address": "Gondahoor Colony",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

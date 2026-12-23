@@ -1,0 +1,786 @@
+{
+  "state": "Jammu and Kashmir",
+  "district": "Kulgam",
+  "records": [
+    {
+      "id": "pmgsy/977dc44d294d5de4",
+      "name": "ayush health and wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.65051321,
+        "lon": 74.99251402
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Chowalgam",
+      "address": "chowalgam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7124a383ab800ce3",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.66835371,
+        "lon": 75.05097314
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Jadipora Khalsa",
+      "address": "jadipora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/493123acd2c2dbe1",
+      "name": "family welfare sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.66125787,
+        "lon": 75.01243349
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Sangas",
+      "address": "sangas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53827a6287cb6180",
+      "name": "family welfare sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.63681523,
+        "lon": 74.99033381
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Challan",
+      "address": "cehlan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e72b6108387e252",
+      "name": "family welfare sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.62865578,
+        "lon": 74.98444162
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Ashthal",
+      "address": "ashthal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcf06d692f806107",
+      "name": "family welfare sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.64029503,
+        "lon": 75.02094366
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Ardpur",
+      "address": "adpora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dca6c48411ec81a",
+      "name": "Government health and wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.66058582,
+        "lon": 74.9731499
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Okai",
+      "address": "okey",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a19fe595b9985b75",
+      "name": "Government primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.68962268,
+        "lon": 75.02550002
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Bona Bugam",
+      "address": "bugam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebc0f5461fef940e",
+      "name": "Government Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.62748639,
+        "lon": 75.02735728
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Pahloo",
+      "habitation": "Chambgund",
+      "address": "Chambgund",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03ff6df84c89ebf0",
+      "name": "govt ayush dispensery",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.705778333333,
+        "lon": 75.033211666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Qaimoh",
+      "habitation": "Tarigam",
+      "address": "tarigam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/035cc321d1b9f792",
+      "name": "govt new type primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.677516666667,
+        "lon": 75.045915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Qaimoh",
+      "habitation": "Srundoo",
+      "address": "srundoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1085501035820ca",
+      "name": "Govt PHC Nandimarg",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.566611921415,
+        "lon": 74.933939762414
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Damhal Hanji Pora",
+      "habitation": "Nandimarg",
+      "address": "Nandimarg DH Pora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6cf382e636887f4",
+      "name": "govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.719116666667,
+        "lon": 75.083885
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Qaimoh",
+      "habitation": "Qaimoh",
+      "address": "qoimuh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/037286a3bf965d2f",
+      "name": "Govt Subdistrict Hospital DH Pora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.61141,
+        "lon": 74.922603333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Damhal Hanji Pora",
+      "habitation": "Damhal",
+      "address": "DH Pora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c8c5fd5fd6c9769",
+      "name": "health and wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.66235972,
+        "lon": 75.03576764
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Shurath jagir",
+      "address": "shurat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a994b1ab299cc7c",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.65412667,
+        "lon": 75.05717153
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Chakpora",
+      "address": "chakpora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5740d70d759ea2f6",
+      "name": "health sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.66273512,
+        "lon": 75.00999461
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Kahrot Khalsa",
+      "address": "kahrote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77c37a4ca4506d20",
+      "name": "ISM community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.6788028,
+        "lon": 74.96025082
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Arreh",
+      "address": "arreh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c33be8f0e24096da",
+      "name": "medical aid sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.66885056,
+        "lon": 75.03209851
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Kanipora",
+      "address": "kanipora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2924106dc09bc98a",
+      "name": "new type primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.695178333333,
+        "lon": 75.061815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Qaimoh",
+      "habitation": "Tuli now pora",
+      "address": "tuli nowpora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a04e8bfcfaeb82d",
+      "name": "NT Primary Health Centre DK Marg",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.56517,
+        "lon": 74.982765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "D K Marg",
+      "habitation": "Danaw bonpora",
+      "address": "Danaw",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d07956f8b9e1b97",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.62085488,
+        "lon": 75.12226139
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Devsar",
+      "habitation": "Chowgam",
+      "address": "chowgam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8303929af888a444",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.59508643,
+        "lon": 75.14198098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Devsar",
+      "habitation": "Yarkashipora",
+      "address": "yk pora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/245004a3f7f4501b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.621018333333,
+        "lon": 74.859815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Manzgam",
+      "habitation": "Manzgam",
+      "address": "Manzgam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad7a61df78d8e737",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.70135645,
+        "lon": 74.99176865
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Behibag",
+      "habitation": "Kadder",
+      "address": "kadder",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc733ff0e48e1ccb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.638755,
+        "lon": 74.895515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Pombay",
+      "habitation": "Nihama",
+      "address": "nihama",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1955fbd9d9ea21b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.606983333333,
+        "lon": 74.884425
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Manzgam",
+      "habitation": "K Batpora",
+      "address": "KB pora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10e811b3fd8ff8e0",
+      "name": "phc ralzoo kund",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.57376444,
+        "lon": 75.12415474
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kund",
+      "habitation": "Razloo",
+      "address": "ralzoo kund",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b30d9d5f3083c98b",
+      "name": "pramery health center ralzoo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.57428893,
+        "lon": 75.12433807
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kund",
+      "habitation": "Razloo",
+      "address": "RALZOO KUND",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50af7169a3fdafe7",
+      "name": "premiry health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.55621317,
+        "lon": 75.11873525
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kund",
+      "habitation": "Waltengoo",
+      "address": "waltengoo kund",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be4db457216c38d9",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.63254484,
+        "lon": 75.08359832
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Devsar",
+      "habitation": "Bondevsar",
+      "address": "devsar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f36550fee28052a",
+      "name": "PRIMARY HEALTH CENTER WALTINGOO KUND",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.5568489,
+        "lon": 75.1196932
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kund",
+      "habitation": "Waltengoo",
+      "address": "waltingoo kunf",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b97f9b7b61ab6ef",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.67934766,
+        "lon": 74.9771024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Kulgam",
+      "habitation": "Mohd pora",
+      "address": "Mohammad pora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e759d4270ab47847",
+      "name": "primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.581970795058,
+        "lon": 74.955395590514
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "D K Marg",
+      "habitation": "Nagam",
+      "address": "Nagam DH pora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7b12a9e5a911f95",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.63792658,
+        "lon": 75.05030932
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Pahloo",
+      "habitation": "Pahlu",
+      "address": "Pahlu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5e7581f07209a54",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.60364357,
+        "lon": 75.01195544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Pahloo",
+      "habitation": "Banimulla",
+      "address": "Banimulla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e956d4220a2289ac",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.588138333333,
+        "lon": 74.976403333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Damhal Hanji Pora",
+      "habitation": "Khull",
+      "address": "Qasba Khull",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aafd5a6679a3d406",
+      "name": "sub centre redwani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.726658333333,
+        "lon": 75.068466666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Qaimoh",
+      "habitation": "P redwani",
+      "address": "redwani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c03316b94dfff86",
+      "name": "Sub District Hospital Yaripora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.72421,
+        "lon": 75.018205
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Kulgam",
+      "block": "Behibag",
+      "habitation": "Yaripora",
+      "address": "Yaripora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "state": "Arunachal Pradesh",
+  "district": "West Kameng",
+  "records": [
+    {
+      "id": "pmgsy/0e22b83544ddd252",
+      "name": "CHC Bhalukpong",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.01730947,
+        "lon": 92.63610821
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Thrizino",
+      "habitation": "Upper Bhalukpong H.Q.",
+      "address": "Upper Bhalukpong, West Kameng District, AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b44879639fc1f974",
+      "name": "CHC Dirang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.36068658,
+        "lon": 92.24156544
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Dirang",
+      "habitation": "Dirang H.Q",
+      "address": "Dirang West Kameng District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54fd2503167e2ace",
+      "name": "CHC KALAKTANG",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.10823156,
+        "lon": 92.11823807
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Kalaktang",
+      "habitation": "Kalaktang H.Q.",
+      "address": "Kalaktang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae5cfdeb3d8f5bcc",
+      "name": "CHC Rupa",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.20763981,
+        "lon": 92.40310726
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Kalaktang",
+      "habitation": "Rupa H.Q.",
+      "address": "Rupa West Kameng District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1908549801db26f2",
+      "name": "Community Health Center Nafra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.36737004,
+        "lon": 92.55018719
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Nafra",
+      "habitation": "Nafra H.Q.",
+      "address": "Nafra West kameng District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfef0e31575ec5ed",
+      "name": "District General Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.265695,
+        "lon": 92.420355
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Nafra",
+      "habitation": "Bomdila HQ",
+      "address": "Bomdila West kameng District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f136fdc643453436",
+      "name": "Military Hospital Dahung",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.21036653,
+        "lon": 92.50803206
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Thrizino",
+      "habitation": "14 BRTF labour Camp",
+      "address": "Dahung, West Kameng District, AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9baefcc989872eb5",
+      "name": "PHC Thembang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.34597343,
+        "lon": 92.38916502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Dirang",
+      "habitation": "Thembang",
+      "address": "Thembang West Kameng District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c5e11044d124bc2",
+      "name": "PHC Thrizino",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.34253865,
+        "lon": 92.74021664
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Thrizino",
+      "habitation": "Thrizino H.Q.",
+      "address": "Thrizino, West Kameng District, AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51cbc5adba033e3d",
+      "name": "Primary Health Centre Shergaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.13294687,
+        "lon": 92.26331822
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Kalaktang",
+      "habitation": "Shergaon",
+      "address": "Shergaon West, Kameng District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da22254871b5575d",
+      "name": "Primary Health Centre Singchung",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.19077408,
+        "lon": 92.47306141
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Thrizino",
+      "habitation": "Singchung H.Q.",
+      "address": "Singchung, West Kameng District, AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e46a612cd598e534",
+      "name": "TB Hospital Dirang",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.34646402,
+        "lon": 92.26521905
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Arunachal Pradesh",
+      "reportedDistrict": "West Kameng",
+      "block": "Dirang",
+      "habitation": "Dirang H.Q",
+      "address": "Dirang West Kameng District AP",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_arunachal_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

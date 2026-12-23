@@ -1,0 +1,3066 @@
+{
+  "state": "Haryana",
+  "district": "Sirsa",
+  "records": [
+    {
+      "id": "pmgsy/0a0f07254fce1274",
+      "name": "aayush vibhag haryana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.887078333333,
+        "lon": 74.720123333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Masitan",
+      "address": "masitan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ee356020f2cfc25",
+      "name": "aurvedic oshdhalay phulkan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.497781666667,
+        "lon": 75.12859
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Phoolkan",
+      "address": "vpo phulkan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fce5a64751b744d",
+      "name": "Ayurvedic aushadhalay",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.328173585236,
+        "lon": 74.984235959128
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Jamal",
+      "address": "Siraa jamal nethrana road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5a13bacde195507",
+      "name": "ayurvedic Aushdhlya",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.86152144,
+        "lon": 74.6151484
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Abub Shahar",
+      "address": "aboobsahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c038db1681462845",
+      "name": "Ayurvedic HOSPITAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.34567375,
+        "lon": 75.21728065
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Shakar Mandori",
+      "address": "SHAKKAR MANDORI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16a5b8b81fffec09",
+      "name": "bala ji hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83291729,
+        "lon": 74.98163909
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b37d6657845553a5",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.45508572,
+        "lon": 74.99182732
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Chauburja",
+      "address": "choburja to sahidawali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97a6ae5250d77f54",
+      "name": "chanania hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.8323685,
+        "lon": 74.97320036
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "near easer fuel pump",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f674f62ca07284f",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.52776552,
+        "lon": 74.83683456
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Rania",
+      "address": "Rania",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac1b4f0d579d80c7",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.56597288,
+        "lon": 74.81425566
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Mohamad Puria",
+      "address": "Mohamadpuria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/37d8ed5ed622cc84",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.42745294,
+        "lon": 74.92845035
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Madho Singhana",
+      "address": "sirsa ellenabad to Jamal road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92b06cb150daab1f",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.69847505,
+        "lon": 75.01249838
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Bada Gudha",
+      "address": "Near Indian oil pump",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eade2d06edba9ee2",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.82505646,
+        "lon": 74.97560947
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86c3580976bb466d",
+      "name": "COMMUNITY HEALTH CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.37193752,
+        "lon": 75.12657094
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Nathusari Kalan",
+      "address": "NATHUSARI CHOPTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5444eed856a06770",
+      "name": "community hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.60235919,
+        "lon": 74.62053662
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Bani",
+      "address": "bani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b079d42f5042c506",
+      "name": "community hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.62822416,
+        "lon": 74.63220198
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Nathohar",
+      "address": "nathore",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2fe7db026e21696",
+      "name": "community hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.64957564,
+        "lon": 74.59696451
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Bacher",
+      "address": "bacher",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a3698a52ac80b4a",
+      "name": "delhi hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.73712817,
+        "lon": 75.20539248
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Rori",
+      "address": "rori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/43ff924e165145a0",
+      "name": "dhillon hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83238335,
+        "lon": 74.97916269
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e384491daa02adb",
+      "name": "Dispancery",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.83359158,
+        "lon": 74.96664239
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "vpo kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7575ece67116c274",
+      "name": "Dr shashi gupta",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.45272082,
+        "lon": 74.65952909
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Ellenabad",
+      "address": "hanumangarh road ellenabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b64e66692fb9f2f",
+      "name": "garg hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83426435,
+        "lon": 74.98088838
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72205a3b61c938d2",
+      "name": "GOVERNMENT AYURVEDIC DISPENSERY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.2909364,
+        "lon": 75.1586535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Kagdana",
+      "address": "KAGDANA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4254bd5872f4d9b9",
+      "name": "govt ayurveda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.80937705,
+        "lon": 74.89874931
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Jlalana",
+      "address": "odhan road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dd3cb5bd71a404f",
+      "name": "Govt Ayurvedic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.498286666667,
+        "lon": 75.220521666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Jodhkan",
+      "address": "Jodhkan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc3fb2bbef3f4df4",
+      "name": "govt homeopathic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.672819672076,
+        "lon": 74.671429201942
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Mamber Khera",
+      "address": "mammar khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00faacc09df2d77e",
+      "name": "govt sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.610211134372,
+        "lon": 74.724255679254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Dhudian Wali",
+      "address": "dhudian wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/986f023e2db02714",
+      "name": "govt sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.565016794772,
+        "lon": 74.773403113204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Balasar",
+      "address": "balasar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f359d3fe274bc683",
+      "name": "health and wellness center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.71387219,
+        "lon": 74.77003552
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Risaliakhera",
+      "address": "Rosalia khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d2737f26e60b17e",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.643490653409,
+        "lon": 75.145886271211
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Panihari",
+      "address": "panihari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89eb41054f31496e",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.824719166053,
+        "lon": 74.975849516697
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8c55cf5d812ec14",
+      "name": "Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.508181703277,
+        "lon": 75.098960576579
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Bajeka",
+      "address": "Village Bajekan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19fb3e996e47ef61",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.48736093007,
+        "lon": 75.04651106894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Shahpur Begu",
+      "address": "VPO Shahpur Begu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1eb9f6c2b34d6885",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.463476571254,
+        "lon": 75.0846704375
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Nezia Khera",
+      "address": "VPO Neziakhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a661ccd9915a7461",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.520886112005,
+        "lon": 75.056927595288
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Kan Ganpur",
+      "address": "Village Kanganpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ecc4ff1a19955af",
+      "name": "health sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73273729,
+        "lon": 74.73499499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Bijuwali",
+      "address": "bijuwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f11dbbc86e5a3f5b",
+      "name": "health wellness centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.66266135,
+        "lon": 74.78763479
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Chakan",
+      "address": "chakan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3b7fc05736c6c8d",
+      "name": "health welnes centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.89744803,
+        "lon": 75.09833923
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Singhpura",
+      "address": "singhpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ea614a5dd11db9a",
+      "name": "helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.398063333333,
+        "lon": 75.181051666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Kariwali",
+      "address": "Phoolkan Rd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1a536a637ea189c",
+      "name": "helth center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.454758333333,
+        "lon": 75.198943333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Sherpura",
+      "address": "vpo sherpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cde8fba7a866e37",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.547550329007,
+        "lon": 75.094087421894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Baidwala",
+      "address": "baidwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2015c1f6fb2b63f4",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.764408481125,
+        "lon": 74.901700215958
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Odhan",
+      "address": "odhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f09c7ab2ed05dbb",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.834437183711,
+        "lon": 74.841989677729
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tappi",
+      "address": "tappi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4362534af62927b7",
+      "name": "hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83203306,
+        "lon": 74.98268788
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a405eaf8eaf4794",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.542559869587,
+        "lon": 75.113615579903
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Sikanderpur",
+      "address": "sikanderpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af37897e4ef82f4d",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.611572205804,
+        "lon": 75.115269932101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Farwain",
+      "address": "farwai kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5e15047e4b5636a",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.643241846341,
+        "lon": 75.145800123976
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Panihari",
+      "address": "panihari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fbe446fa8f5ae8f9",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.542981018312,
+        "lon": 75.214564036578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Bhavdin",
+      "address": "bhaudin",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/118ef3cb2debf7b0",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.529646541923,
+        "lon": 75.146443052217
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Moriwala",
+      "address": "moriwla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f848b5122e4957b3",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.575267815962,
+        "lon": 75.158481979743
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Darbi",
+      "address": "Darbi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0440ee1aa9eae0ba",
+      "name": "Jain hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.45268975,
+        "lon": 74.66018228
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Ellenabad",
+      "address": "Hanumangarh road ellenabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cd537668019ff34",
+      "name": "Mata Sundar Devi and garnal hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83183683,
+        "lon": 74.97801838
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "near Punjab bus stand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06b69bf4983ee4f3",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.54594472,
+        "lon": 74.93362785
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Jhorar Nali",
+      "address": "jhornali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2196e9efdc9c7641",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.53854812,
+        "lon": 74.97734216
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Kelnian",
+      "address": "kelnia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24bdbe72adb44c21",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.686366234121,
+        "lon": 75.187944889982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Lahenge Wala",
+      "address": "lehangewala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/335cd88748fa05f5",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.60684058,
+        "lon": 74.78671138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Kussar",
+      "address": "kussar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4eda9cb6ccf00c3d",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.694036107127,
+        "lon": 75.190340608168
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Mattar",
+      "address": "matar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c063e9d70605f19",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.63655011,
+        "lon": 74.78584098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Ghoran Wali",
+      "address": "ghoranwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a339d9457b5edade",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62036834,
+        "lon": 74.90739256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Jodhpuria",
+      "address": "jodhpuria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8721bb4172eb11f",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62105038,
+        "lon": 74.85635015
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Kharian",
+      "address": "kharia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3402e39fb1ab703",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.58562722,
+        "lon": 74.9599394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Chamal",
+      "address": "chamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da233b43d2614393",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5750361,
+        "lon": 74.89364322
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Dhottar",
+      "address": "dhottar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e265a4e09e628e85",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.59568715,
+        "lon": 74.97873971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Ban Sudhar",
+      "address": "bansudhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e705f97cb043a99a",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62263239,
+        "lon": 74.94572205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Sekhupuria",
+      "address": "shekupuria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efebf6fee819b26c",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.725677409113,
+        "lon": 75.161209086695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Malari",
+      "address": "malri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b77bdce073d1fac",
+      "name": "minakshi hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.8306574,
+        "lon": 74.97647348
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "near modal town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33152e7f410d5b04",
+      "name": "nandenpuri hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.833112701426,
+        "lon": 74.974950709643
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/474a76e20b522af8",
+      "name": "P H center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.55498376,
+        "lon": 74.85703145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Nanuana",
+      "address": "Nanuana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efa1b469ca2bfa52",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.51012,
+        "lon": 74.753541666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Nakora",
+      "address": "nakora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75a9f5ad618daebf",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.660434470917,
+        "lon": 75.057131896707
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Bupp",
+      "address": "bupp",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a9b768037a455a1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.70321686,
+        "lon": 74.9080582
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Panniwala Mota",
+      "address": "Panniwala mota",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d00d873f2c5c617f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.404287552461,
+        "lon": 75.114797260612
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Darban Kalan",
+      "address": "sirsa chaupta road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd90779f671dd885",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.326008539647,
+        "lon": 74.986498737708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Jamal",
+      "address": "Sirsa jamal nethrana road, RD 24 km",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53234470868feda5",
+      "name": "primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.77583891,
+        "lon": 75.11858456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Fagu",
+      "address": "faggu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cdbc16507cd787e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.71132468,
+        "lon": 74.62940349
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Kaluana",
+      "address": "kaluana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/664154de329bed54",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.89733,
+        "lon": 74.571228333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Lohgarh",
+      "address": "lohgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e778abdb9ee6be41",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.953708333333,
+        "lon": 74.836343333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Desu Jodha",
+      "address": "Desujodha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2d510d16d909d051",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5008803,
+        "lon": 74.88969082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Ottu",
+      "address": "ottu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0802456b9cb1fc56",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.521183333333,
+        "lon": 75.278461666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Patli Dabar",
+      "address": "Patli Dabar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22cda4cb2f24ebf5",
+      "name": "primary health center jotanwali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.926875,
+        "lon": 74.528925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Jottanwali",
+      "address": "jotanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0dc1605ef46c2671",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.86009283,
+        "lon": 74.72787436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Maujgarh",
+      "address": "moujgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/146e0121e132ad36",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.663492569586,
+        "lon": 74.703719268491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Keharwala",
+      "address": "keharwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d7a646d71190bfb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.693876229728,
+        "lon": 75.190141717255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Nattar",
+      "address": "mattar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47d713347e988b8d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.79762572,
+        "lon": 74.82697153
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Jandwal Jattan",
+      "address": "jandwala jatan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5022fd1724641388",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.92651815,
+        "lon": 74.67605519
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Shergarh",
+      "address": "shergarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d46e6053ca4d389",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.88036766,
+        "lon": 74.83071387
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Panniwala Ruldu",
+      "address": "panniwala ruldu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75743f9b354caf87",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.87676368,
+        "lon": 74.85874708
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Pana",
+      "address": "panna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cf05beff7809fcb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73649092,
+        "lon": 75.20575489
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Rori",
+      "address": "rori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83689294e275ab70",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.60159397,
+        "lon": 74.61929444
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Bani",
+      "address": "bani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c69016c3ff843cc9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.92382008,
+        "lon": 74.7939152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Mangiana",
+      "address": "mageana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52c43949101dd372",
+      "name": "Primary health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83703048,
+        "lon": 75.04739386
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Dadu",
+      "address": "dadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6dd82304de521bab",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.64358988218,
+        "lon": 75.145416101441
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Panihari",
+      "address": "panihari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae5a3b436e5c84e4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.76313784,
+        "lon": 74.94082219
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kheowali",
+      "address": "Odhan road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0db4f3d7576c9a1",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62499796,
+        "lon": 75.0396098
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Nezadela Khurd",
+      "address": "Near bus stand nejadela khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af1b7d47ceb386fc",
+      "name": "Primary Health Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.48404,
+        "lon": 75.166115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Kanwarpura",
+      "address": "Village Kanwarpura Post Office Kusumbhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21881fa59a89c97d",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.543991666667,
+        "lon": 74.882096666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Sultanpuria",
+      "address": "sultanpuria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/591de985e40be147",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.565808333333,
+        "lon": 74.814093333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Fatehpuria",
+      "address": "mohmadpuriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d23a3c53312c6729",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.482338333333,
+        "lon": 74.854823333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Ferozabad",
+      "address": "firojabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9f2d563f467c849",
+      "name": "Primary Hospital center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5162,
+        "lon": 75.18136
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Sirsa",
+      "habitation": "Suchan",
+      "address": "Suchan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e584b2d353142189",
+      "name": "primary sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.538918526046,
+        "lon": 74.77186565643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Bharolanwali",
+      "address": "bharoliyan wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d66f9090af231e0",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.82854896,
+        "lon": 74.625302
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Sukheranwala",
+      "address": "sukherawala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2752f246b043d67d",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.78780832,
+        "lon": 74.61067765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Jandwala Bishnoian",
+      "address": "jandwalabishnoion",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38c3c277af111651",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.956138730049,
+        "lon": 74.766147136688
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Joge Wala",
+      "address": "jogewala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f20e2cb7f254b2f",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.9824228,
+        "lon": 74.81199813
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Panniwala Moreka",
+      "address": "panniwala morika",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44b2f2a7c4d8faba",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.84667997,
+        "lon": 74.82686184
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Mithri",
+      "address": "mithri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/525dac8ff19e9693",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.78592186,
+        "lon": 74.52467749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Chautala",
+      "address": "chautala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5698ef68757a8d69",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.863961935043,
+        "lon": 74.780089259148
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Khuyan Malkhana",
+      "address": "khuyian malkana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60812b8347e577db",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.89682515,
+        "lon": 74.63675316
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Sakta Khera",
+      "address": "sakrakhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/667ae81131730621",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.92787181,
+        "lon": 74.71842865
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Alika",
+      "address": "alikan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71b1bf9d5b552c8c",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.88725652,
+        "lon": 74.71572575
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Masitan",
+      "address": "masitan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d54d45ebba1dbc24",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.94723379612,
+        "lon": 74.740081429482
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Dabwali",
+      "address": "dabwali village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9ad328515f3cd51",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.78368883,
+        "lon": 74.67179764
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Ganga",
+      "address": "ganga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fb5ae94c2736e14",
+      "name": "public hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83293561,
+        "lon": 74.98155986
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c17e79360b9a51ca",
+      "name": "pvt Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.69528517,
+        "lon": 75.00820848
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Baragudha",
+      "habitation": "Bada Gudha",
+      "address": "Rori road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61e02fe46f283734",
+      "name": "Pvt garg hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83404866,
+        "lon": 74.98065094
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "near railway station",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7f05e72867144a4",
+      "name": "Pvt goyal hoapital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83201852,
+        "lon": 74.97935734
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "doctor markit",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9fa55f5b48ae468",
+      "name": "Pvt public hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83287869,
+        "lon": 74.98156564
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "sbji mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c603e7126f16c364",
+      "name": "Pvt Shri bala ji hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83291189,
+        "lon": 74.98150748
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "sbji mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccda64de28d4c3f8",
+      "name": "Rohtak bawasir hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.8318266,
+        "lon": 74.97476751
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "near Purana Sahara club",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e8505caa6bd3e07",
+      "name": "sarbjit hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.8321702,
+        "lon": 74.97907686
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6502d86f67b1b429",
+      "name": "sbko memorial janta hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83312141,
+        "lon": 74.97494632
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0067a09c2e169749",
+      "name": "SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.43593982,
+        "lon": 74.57111502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Dhol Palia",
+      "address": "Dholpalia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6ee46967e498183",
+      "name": "SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.41834038,
+        "lon": 74.59346461
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Neemla",
+      "address": "neemla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6c83301a16c57a7",
+      "name": "shri shyam hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83080554,
+        "lon": 74.97656409
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Tilokewala",
+      "address": "mandi kalanwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e043237a79ea9397",
+      "name": "sidhu hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.83219879,
+        "lon": 74.97914226
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Kalanwali Rural",
+      "address": "doctor markit",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7da1bb0dc31c627f",
+      "name": "sub center delivery hut",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.76991141,
+        "lon": 74.78626709
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Rampura Bishnoian",
+      "address": "Rampura Bishnoian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5dfba7e6fcaf7c2c",
+      "name": "sub center Nuhianwali",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.74676088,
+        "lon": 74.8498851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Nuhiyan Wali",
+      "address": "Nuhianwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a01011428ba378ca",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5103671,
+        "lon": 74.75343341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Nakora",
+      "address": "nakora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a32a8bc49ed9fa65",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.56473308,
+        "lon": 74.69938079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Rania",
+      "habitation": "Haripura",
+      "address": "haripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e48b31f0d7184e3e",
+      "name": "sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.71940929,
+        "lon": 74.70066431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Dabwali",
+      "habitation": "Ahmadpur Darewala",
+      "address": "aumadpur derewala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/032d4a8bd8d2f5ab",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.49291674,
+        "lon": 74.63087481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Talwara Khurd-1",
+      "address": "Talwara khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05295e4b5c49d2dd",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.46669239,
+        "lon": 74.7074163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Mamera",
+      "address": "mamera kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29bf61c000386c9a",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.449694752693,
+        "lon": 74.856339097023
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Keshopura",
+      "address": "kesupura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c077d3ae98a2464",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.50524075,
+        "lon": 74.70440728
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Amritsar",
+      "address": "amritsar khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c067d7b2bb346c9",
+      "name": "Sub health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.42541966,
+        "lon": 74.73943654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Phorka",
+      "address": "porkha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c856f41832e6f82",
+      "name": "SUB HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.3816555,
+        "lon": 75.205506
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Nahrana",
+      "address": "NEHRANA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58a010b5cab6298b",
+      "name": "SUB HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.2910545,
+        "lon": 75.2145116
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Chaharwala",
+      "address": "CHAHARWALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2d2b4cf2b54877b",
+      "name": "SUB HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.292138,
+        "lon": 75.1553104
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Kagdana",
+      "address": "KAGDANA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/586d52e687e9ed00",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.8685227,
+        "lon": 74.95430138
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Desu Malkana",
+      "address": "desumalkana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c1794e835fbdf2f",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.93006353,
+        "lon": 74.91934496
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Odhan",
+      "habitation": "Naurang",
+      "address": "norang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef2cbca3dd59db51",
+      "name": "sub health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.56218463,
+        "lon": 74.63294777
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Kariwali",
+      "address": "kariwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3599ff5866f92639",
+      "name": "Sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.415366207249,
+        "lon": 75.213386965916
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Narain Khera",
+      "address": "Village Nariankhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b21eeef84837f6f5",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.421375319362,
+        "lon": 75.072300508618
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Randhawa",
+      "address": "near veterinary hospital",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7c2876dc5439060",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.440216666667,
+        "lon": 75.169216666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Sahuwala-Ii",
+      "address": "VPO Sahuwala 2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6a36268c1fd840c",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.40405023,
+        "lon": 74.68819666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Khari Surera",
+      "address": "Khari surera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4f0816c92ed783d",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.457783333333,
+        "lon": 75.261105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Ding",
+      "address": "Ding",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/526cab259f79e77f",
+      "name": "SUB HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.33346343,
+        "lon": 75.19042101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Shahpuria",
+      "address": "SHAHPURIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e747955eb61ddd0",
+      "name": "subdivision govt hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.44575344,
+        "lon": 74.65932225
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Ellenabad",
+      "habitation": "Ellenabad",
+      "address": "ellenabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c386f80024277e05",
+      "name": "up swaathaya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.25990035,
+        "lon": 75.1444861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Kumharia",
+      "address": "kumharia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b44c705d9ed31b9",
+      "name": "Up Swasthay kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.363748687319,
+        "lon": 74.997483640909
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Dhookara",
+      "address": "Jamal sirsa road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/152678d1a90ba95d",
+      "name": "up swasthaya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.25319368,
+        "lon": 75.09004938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Gusaiana",
+      "address": "Ghusaina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8829cde934bda4ed",
+      "name": "up swasthaya kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.29564744,
+        "lon": 75.07990514
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Rampura Dhilanwala",
+      "address": "Rampura Dhillon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e464a2046c564ed7",
+      "name": "UP SWASTHYA KENDRA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.3779358,
+        "lon": 75.17164278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Haryana",
+      "reportedDistrict": "Sirsa",
+      "block": "Nathusari Chopta",
+      "habitation": "Makho Soran",
+      "address": "MAKHOSARANI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

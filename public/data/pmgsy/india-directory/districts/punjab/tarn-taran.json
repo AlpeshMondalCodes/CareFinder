@@ -1,0 +1,1566 @@
+{
+  "state": "Punjab",
+  "district": "Tarn Taran",
+  "records": [
+    {
+      "id": "pmgsy/0827db54da743e35",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.186346666667,
+        "lon": 74.604731666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Valtoha",
+      "habitation": "Asal Uttar",
+      "address": "Assal uttar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c900e797023f63b8",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.27460975,
+        "lon": 74.85341707
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Patti",
+      "habitation": "Patti Rural",
+      "address": "Patti rural",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/391b935f22a2bc04",
+      "name": "Bedded Hospital Multispecialty",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.33440996,
+        "lon": 74.95929764
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Naushera Pannuan",
+      "habitation": "Choudariwala",
+      "address": "Choudariwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38c87c64280caea1",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.27849849,
+        "lon": 74.9443172
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Chohla Sahib",
+      "habitation": "Sarhali Kalan",
+      "address": "Sirhali Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6df333b13220913e",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.33360161,
+        "lon": 74.9556771
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Naushera Pannuan",
+      "habitation": "Naushera Pannuan",
+      "address": "Naushehra Pannuan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e21d9c4f869b4a0",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.47799275,
+        "lon": 75.1893442
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Khoskipur",
+      "address": "khojkipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6109f36b4541946",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.296874847139,
+        "lon": 75.0235887738
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Chohla Sahib",
+      "habitation": "Brahampura",
+      "address": "Brahmpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c678546427407a8",
+      "name": "children hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.39608493,
+        "lon": 75.04851921
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Voin Poin",
+      "address": "vain poin",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e08206ad8aea8afa",
+      "name": "Common health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.41479774,
+        "lon": 75.16384029
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Verowal",
+      "address": "verowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/209d396a31a1f03c",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.46750681,
+        "lon": 74.83645809
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Kot Dharam Kalan",
+      "address": "kot dharam chand kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/470c66bad3e990d7",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.333515294828,
+        "lon": 74.86636267975
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Patti",
+      "habitation": "Kairon",
+      "address": "karion",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/367cc166f5378882",
+      "name": "community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.479263389483,
+        "lon": 74.881219519302
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Tharu",
+      "address": "Tharu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/febdb6a769b2c8b2",
+      "name": "community Health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.50498196017,
+        "lon": 75.008266959339
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Pakhoka",
+      "address": "pakhoka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b3c0e44bc95aa89",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.164980786853,
+        "lon": 74.945777356625
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Patti",
+      "habitation": "Harike",
+      "address": "harike",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f3cc206e73692a5",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.221309900284,
+        "lon": 74.735682606697
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Patti",
+      "habitation": "Gharyala",
+      "address": "Ghariala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53831214afea1136",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.369495159015,
+        "lon": 75.138563141227
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Bharowal",
+      "address": "bharowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d949450fb477d4ed",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.478413333333,
+        "lon": 74.78888
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Jhabal",
+      "address": "jhabal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8621198d1f2d5683",
+      "name": "community hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.538758333333,
+        "lon": 74.75004
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Gandiwind",
+      "habitation": "Kesal",
+      "address": "kesal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa19e985b67f5f52",
+      "name": "dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.47931666,
+        "lon": 75.08503245
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Mallah",
+      "address": "mallah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad614c87e42e3b7d",
+      "name": "dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.44674665,
+        "lon": 75.12209069
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Nagoke",
+      "address": "nagoke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/59d46245e3aecaf9",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.434895587154,
+        "lon": 75.036867018789
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Kallah",
+      "address": "Kallah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f193c412b276697",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.521541038528,
+        "lon": 74.898270657286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Gohalwar",
+      "address": "Gohalwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8904da2697e73304",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.504583316855,
+        "lon": 75.036672474816
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Jajangir",
+      "address": "jajangir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ed0a32fd5db2932",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.45685558673,
+        "lon": 75.037304637954
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Kang",
+      "address": "Kang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3ab905993d2fc2b",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.396423405968,
+        "lon": 75.049441717565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Voin Poin",
+      "address": "Voin poin",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae4994e807f3fce5",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.367030795664,
+        "lon": 74.967105863616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Naushera Pannuan",
+      "habitation": "Usma",
+      "address": "usma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc648c136ada7989",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.381792374887,
+        "lon": 74.987950148061
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Naushera Pannuan",
+      "habitation": "Duggri",
+      "address": "Duggri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a0a005252d2261b",
+      "name": "Government community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.242196666667,
+        "lon": 74.59964
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Valtoha",
+      "habitation": "Mehmoodpura",
+      "address": "Mehmoodpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c0507e21dee7c6a",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.48082095,
+        "lon": 75.13064638
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Chak Kre Khan",
+      "address": "chak kare kha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a15039147e6a7f9a",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.48355806,
+        "lon": 75.15247113
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Mianwind",
+      "address": "mianwimd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a67c03eaaffb300a",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.35439769,
+        "lon": 74.62983948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Mari Megha",
+      "address": "harika khalra road to dall",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2eee65e53d17417",
+      "name": "health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.39666491,
+        "lon": 75.07080151
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Bharowal",
+      "address": "bharowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f80dfdf2881361e9",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.500212908722,
+        "lon": 74.929402638227
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Ratol",
+      "address": "Ratol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e39734bf5fa6403f",
+      "name": "Pharmacy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.171556666667,
+        "lon": 74.578721666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Valtoha",
+      "habitation": "Bhura Kohna",
+      "address": "Bhura kohna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/103dbe41790faf9b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.479972000051,
+        "lon": 74.671888246357
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Gandiwind",
+      "habitation": "Cheema Kalan",
+      "address": "cheema kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a626bf97b6e73d7a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.291547836028,
+        "lon": 75.065639620542
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Chohla Sahib",
+      "habitation": "Munda Pind",
+      "address": "Munda Pind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f3d863c3ac7711e6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.26087785253,
+        "lon": 74.997721430454
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Chohla Sahib",
+      "habitation": "Chohla Sahib",
+      "address": "Chohla Sahib",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c75e7b8336bf0f7",
+      "name": "piramy health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.33274022,
+        "lon": 74.68122355
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Soorwind",
+      "address": "tarataran raod to dialpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70cf702f260b335e",
+      "name": "piramy health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.36415473,
+        "lon": 74.76691904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Sugga",
+      "address": "bhkihkiwind to sbajpura raod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95a8cff6a6b3e2fb",
+      "name": "piramy health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.3093047,
+        "lon": 74.74512011
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Dial Pura",
+      "address": "tanatara to dialpura raod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/25121e5cf135d0b9",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.47647816,
+        "lon": 74.87734092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Tharu",
+      "address": "tharu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b6474dfd158a039",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.182698244229,
+        "lon": 74.85147180967
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Patti",
+      "habitation": "Sabhraon",
+      "address": "sabhra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/455a2db9c2209344",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.522104302421,
+        "lon": 74.898399151862
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Gohalwar",
+      "address": "Gohalwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48b38c25a073e926",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.515218820423,
+        "lon": 74.928186256439
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Ratol",
+      "address": "Ratol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49c4365c54707479",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.483704037964,
+        "lon": 74.948519831523
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Ked Gill",
+      "address": "kedgill",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d904f1c0b8d34a7",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.48290884681,
+        "lon": 74.968104818836
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Bagrian",
+      "address": "Bagrian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5dcdf89851aa5683",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.4363357,
+        "lon": 74.91199366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Dalake",
+      "address": "dalake",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a3b98dde621fc9b",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.499238261022,
+        "lon": 74.93465339765
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Bahla",
+      "address": "Bahla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b2f3828003ecdee",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.375199630857,
+        "lon": 74.95191433467
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Naushera Pannuan",
+      "habitation": "Sheron",
+      "address": "Sheron",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9add422253f5abb2",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.211109543219,
+        "lon": 74.889447530732
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Patti",
+      "habitation": "Kirtowal",
+      "address": "kirtowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac8f00dbe5513142",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.202143333333,
+        "lon": 74.638728333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Valtoha",
+      "habitation": "Valtoha",
+      "address": "Valtoha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b11351cbeb7dd519",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.484747794457,
+        "lon": 75.038627134636
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Dinewal",
+      "address": "Dinewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f32ee7bbc49eebdc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.435045916587,
+        "lon": 74.988776268438
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Noarangabad",
+      "address": "Noarangabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21a23900ecac6817",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.148635,
+        "lon": 74.740195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Valtoha",
+      "habitation": "Toot",
+      "address": "Toot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b8f5953339005fa",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.278203333333,
+        "lon": 74.550635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Valtoha",
+      "habitation": "Rajoke",
+      "address": "Rajoke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c2c6b62dc1cc399",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.28239616,
+        "lon": 74.65020975
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Algon",
+      "address": "kamkaran to asr raod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35dd722a3a855ebe",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.514483333333,
+        "lon": 74.81352
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Manan",
+      "address": "manan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42c2089fe98a7fbf",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.37984746,
+        "lon": 74.90068681
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Naushera Pannuan",
+      "habitation": "Sarhali Khurd",
+      "address": "Sarhali khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70e5bb85211d8ba9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.29990164,
+        "lon": 74.60356804
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Basarke",
+      "address": "abk raod to vah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79ea65a496fd2fe4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.34760218,
+        "lon": 74.69751288
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Bhikhiwind",
+      "address": "bhkihkiwind to sbajpura raod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a79f172469aa0375",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.40578952,
+        "lon": 74.6376326
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Narli",
+      "address": "khalra to bidhi Chand Sheena raod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cdb7df1aa6dce22a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.33200987,
+        "lon": 74.71452756
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Kale",
+      "address": "harika khalra road to kale",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfd51ae642386594",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.39255035,
+        "lon": 74.93155791
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Naushera Pannuan",
+      "habitation": "Dial",
+      "address": "dial",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d228171296948951",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.424921666667,
+        "lon": 74.79107
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Ramroani",
+      "address": "Ramroni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/35cbfbeb596f06ee",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.419233333333,
+        "lon": 74.825231666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Jehobala",
+      "address": "jehobala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5627514e8ee59234",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.418635,
+        "lon": 74.874706666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Dalake",
+      "address": "Dalaka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5660dd5e29e2b000",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.34963747,
+        "lon": 74.67473253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Bhikhiwind",
+      "habitation": "Pahoo Wind",
+      "address": "Marika khalra road to cheela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/57345c46eba88f2a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.509193333333,
+        "lon": 74.69172
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Gandiwind",
+      "habitation": "Sarai Amanat Khan",
+      "address": "Sarai Amanat khan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64ed16d2688a9949",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.456015,
+        "lon": 74.78258
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Panjwar",
+      "address": "pajwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/780e7714c3c6186f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.39011,
+        "lon": 74.763363333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Padhria",
+      "address": "padhria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc74937a072c7495",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.45705816,
+        "lon": 74.95990359
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Pandori Gola",
+      "address": "Pandori Gola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1b1b9e0c653b1d0",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.480235,
+        "lon": 74.671811666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Gandiwind",
+      "habitation": "Cheema Kalan",
+      "address": "Cheema kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f23bf5e04bfcc1d3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.420956666667,
+        "lon": 74.755075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Musha",
+      "address": "musha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/872ad6d91e714c66",
+      "name": "private health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.36987374,
+        "lon": 75.13815841
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Goindwal",
+      "address": "goindwal sahib",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb6656fa5debf8a3",
+      "name": "SHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.43482425,
+        "lon": 75.17539078
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Jalalabad",
+      "address": "Jalalabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c005c0f616a4a750",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.4632871,
+        "lon": 75.0022068
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Bath",
+      "address": "Bath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1699427bc0dac0a0",
+      "name": "sub centre PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.39563066,
+        "lon": 74.89761859
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Tarn Taran",
+      "habitation": "Mughalchak",
+      "address": "mughalchak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c69c20cd4e94cf2",
+      "name": "sub divisional hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.42217431,
+        "lon": 75.10387207
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Tarn Taran",
+      "block": "Khadoor Sahib",
+      "habitation": "Abadi Kaler",
+      "address": "khadoor sahib",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,4026 @@
+{
+  "state": "Punjab",
+  "district": "Jalandhar",
+  "records": [
+    {
+      "id": "pmgsy/fbaa1e0accf400fc",
+      "name": "Assistant Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.389965,
+        "lon": 75.712991666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Haripur",
+      "address": "VPO Haripur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d357b25f1add2e11",
+      "name": "ayurvedic centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.01535851,
+        "lon": 75.5003791
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "umrwal billa",
+      "address": "umrewal billa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06609d9eccd6b899",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.280545,
+        "lon": 75.550598333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Khambra",
+      "address": "khambra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a34a4506af21868c",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.35253,
+        "lon": 75.612953333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Kangniwal",
+      "address": "kangniwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c3d0293a4a00226a",
+      "name": "bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.11314777,
+        "lon": 75.4273328
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Gandhran",
+      "address": "Gandhran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d783471d4c32a2d",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.16485574,
+        "lon": 75.61651902
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "jandiala",
+      "address": "Jandiala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf7a30d98ea671d8",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.14997925,
+        "lon": 75.5336944
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Shankar",
+      "address": "Shankar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf2fe43323fa7d67",
+      "name": "Bilga General Hospital CMC unit Ludhiana",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.05981409,
+        "lon": 75.6444281
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Bilga",
+      "address": "Bilga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67652a43fedadd9f",
+      "name": "charitable dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.32018998,
+        "lon": 75.53501617
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Nahal",
+      "address": "Nahal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e764a341d340f26",
+      "name": "Charitable hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.39525728,
+        "lon": 75.77402506
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Kalra",
+      "address": "vill kalra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8433360588bc7990",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.02388955,
+        "lon": 75.39833506
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Parjian Kalan",
+      "address": "parjian kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f978f5e2ad9eb254",
+      "name": "cheema hospital mehatpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.0485843,
+        "lon": 75.4733544
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Mehatpur",
+      "address": "mehatpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e9c0bc2cdaeeb901",
+      "name": "civil hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.04526237,
+        "lon": 75.47593002
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Mehatpur",
+      "address": "Mehatpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2839a185d9cf551",
+      "name": "civil hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.02162391,
+        "lon": 75.79062296
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Phillaur Dehati",
+      "address": "phillaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c61a9aa63649ac2",
+      "name": "community centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.20845387,
+        "lon": 75.5969216
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Pandori Rajputan",
+      "address": "pandori Rajputana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f7769ad3dac2621",
+      "name": "community centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.38630893,
+        "lon": 75.5738832
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Randhawa Masandan",
+      "address": "Village Randhawa Masandan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c0ff4b6f5aca423",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.233815,
+        "lon": 75.62171
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Jamsher",
+      "address": "jamsher",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a01c5bae76307549",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.47631469,
+        "lon": 75.63013851
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Bhogpur",
+      "habitation": "Kala Bakra",
+      "address": "Kala bakra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1d2c8d809b93229",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.243076666667,
+        "lon": 75.525613333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Lohar Sukha Singh",
+      "address": "lohar Sukha Singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d30358da84526b84",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.264565,
+        "lon": 75.592866666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Pholriwal",
+      "address": "pholriwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ecf899017745bc4",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.23424294,
+        "lon": 75.5621688
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Udhopur",
+      "address": "Udhopur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b280ca201db94fc",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.156961666667,
+        "lon": 75.211788333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Lohian",
+      "habitation": "Lohian Khas",
+      "address": "Lohian khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e51f6e0be0e6b685",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.08123813,
+        "lon": 75.28517899
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Kohar Kalan",
+      "address": "kohar kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/677331bee57e40cd",
+      "name": "Community Health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.14248612,
+        "lon": 75.66330605
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Bundala",
+      "address": "Bundala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55297f016046a82c",
+      "name": "community sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.21559138,
+        "lon": 75.51288616
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Kangsahboo",
+      "address": "Kang sabhu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f60d94ccce9b57fe",
+      "name": "dispancry",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.14368438,
+        "lon": 75.22827949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Lohian",
+      "habitation": "Ghudu Wal",
+      "address": "giduwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/45aa6d93de3498ab",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.0437565,
+        "lon": 75.42855095
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Bulunda",
+      "address": "bulanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/584a9c5819201ed5",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.07573396,
+        "lon": 75.50431928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Bath",
+      "address": "bath kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc631eb6a15d0c75",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06975393,
+        "lon": 75.38001509
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Tut Sher Singh",
+      "address": "Tut Sher singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eebc1b98b49853d0",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.09950539,
+        "lon": 75.44089302
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Pandori Khas",
+      "address": "pandori khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7e55835f4ad0fc4",
+      "name": "dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.250236666667,
+        "lon": 75.580925
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Kandianwali",
+      "address": "kadiawali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8fde31aa7cbfcbb",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.08708148,
+        "lon": 75.49461751
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Muhem",
+      "address": "mohem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95d43ddb7594b5f5",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.372186666666,
+        "lon": 75.732378333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Dhandor",
+      "address": "Village Dhandor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ada74ee106a0c45",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.12746291,
+        "lon": 75.35505773
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Shala Nagar",
+      "address": "Shala Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b43a9b2e9a10d677",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.12783646,
+        "lon": 75.29226632
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Lohian",
+      "habitation": "Muridwal",
+      "address": "muridwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/836ac1ec8e6dddfc",
+      "name": "dispensary sangowal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.00822516,
+        "lon": 75.48589962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Sangowal",
+      "address": "sangowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2183a8928c680277",
+      "name": "GND Charitable Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.09372456,
+        "lon": 75.68788946
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Pasla",
+      "address": "Pasla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff1d110065e29411",
+      "name": "Government Ayurvedic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.409998333333,
+        "lon": 75.78373
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Darolli",
+      "address": "Village Daroli Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/095248c1a06d62a9",
+      "name": "Government Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.427428333333,
+        "lon": 75.734439999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Arjanwal",
+      "address": "Village Chomo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fda7ae4cdd123f6",
+      "name": "govt ayurvedic dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.04810366,
+        "lon": 75.51507183
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Tandoura",
+      "address": "tandaoura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e31a5fc4da7fb91",
+      "name": "Govt Ayurvedic Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.46305,
+        "lon": 75.674965
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Dhure",
+      "address": "Dhure",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cae80b2f118884a",
+      "name": "Govt Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.320273689189,
+        "lon": 75.688620462134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Kotli Than Singh",
+      "address": "kotli than Singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c042fea37fa05ce",
+      "name": "Govt Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.03638463,
+        "lon": 75.72968173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Bhaini",
+      "address": "Bhaini",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3feabfa63961d6fd",
+      "name": "Govt Sub Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.17790639,
+        "lon": 75.63573336
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Samrai",
+      "address": "Vill Samrai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbccf45d9b44d1c8",
+      "name": "Guru Nanak nursing training institute n hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.34445503,
+        "lon": 75.52664396
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Wariana",
+      "address": "Wariana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6b746045ca8e183",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.21359846,
+        "lon": 75.52415204
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Khunkhun",
+      "address": "khunkhun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ad2146015b624f6",
+      "name": "health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.098266858401,
+        "lon": 75.825324773618
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Phal Pota",
+      "address": "Phal Pota",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03d156af936b1b5e",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.173428201709,
+        "lon": 75.784956778865
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Paddi Khalsa",
+      "address": "Paddi Khalsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11cd69bb444f4241",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.13181686401,
+        "lon": 75.740687749388
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Suraja",
+      "address": "Suraja",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b570675a0716ed1",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.166013570029,
+        "lon": 75.838805581963
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Dosanj Kalan",
+      "address": "Dosanj Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2634e75a21a50ca3",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.133945080397,
+        "lon": 75.763326929534
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Chak Thothar",
+      "address": "Chak Thothar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b99cdca42ba427f",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.154948824881,
+        "lon": 75.737020328429
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Ghurka",
+      "address": "Ghurka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5efb0a9d4973f7e7",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.421395,
+        "lon": 75.753985
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Arjanwal",
+      "address": "Village Kandola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d457a5c2ab0fce2",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.416083333333,
+        "lon": 75.762456666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Arjanwal",
+      "address": "Village Dhomunda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86097a56c7c1b389",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.142679934376,
+        "lon": 75.764316810981
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Sargundi",
+      "address": "sargundi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/972c165f93e35e92",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.155594701894,
+        "lon": 75.787037517211
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Gohawar",
+      "address": "Gohawar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99b6ca3370545b4d",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.09432624118,
+        "lon": 75.731320697053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Jajan Kalan",
+      "address": "Jajan Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0149330d7426281",
+      "name": "Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.114966093663,
+        "lon": 75.81363426005
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Bara Pind",
+      "address": "Bara Pind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b10c74074cac54ea",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.116916224987,
+        "lon": 75.745934174837
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Dhanda",
+      "address": "Dhanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8264879094036cd",
+      "name": "Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.122445086304,
+        "lon": 75.744131826794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Dhesian Sang",
+      "address": "Dhesian Sang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3589b9abad76a6d3",
+      "name": "Health wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.42012177,
+        "lon": 75.56561956
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Kala Bahian",
+      "address": "Village Kala Bahian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73b8dd82103d223f",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.086545535363,
+        "lon": 75.879384241998
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Apra",
+      "address": "apra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e016e328ddd30c6",
+      "name": "Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.092474164692,
+        "lon": 75.799223437808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Mansoorpur",
+      "address": "Mansoorpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/105f11ec23811c49",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.05303647,
+        "lon": 75.86365637
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Thala",
+      "address": "thala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85bf59174824dcde",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.01530651,
+        "lon": 75.78732691
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Phillaur Qila",
+      "address": "phillaur Qila",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d07bc1a59b81322a",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.04266299,
+        "lon": 75.89424475
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Raipur Ariyan",
+      "address": "Raipur Ariyan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6e5b8e3a30cb834",
+      "name": "medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.04341459,
+        "lon": 75.83711442
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Nagar",
+      "address": "nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e946ad66cbdd26e",
+      "name": "Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.01132653,
+        "lon": 75.60507122
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Talwan",
+      "address": "Talwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f1788402546c8fc",
+      "name": "MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.10167191,
+        "lon": 75.26896541
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Lasuri",
+      "address": "Mini PHC",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c64109348f004fa0",
+      "name": "national rural health mission",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.42984494,
+        "lon": 75.5909483
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Naugajja",
+      "address": "Village Naugajja",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07bd132074b86256",
+      "name": "nivia charitable hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.34408185,
+        "lon": 75.50520033
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Sangal Sohal",
+      "address": "samgal Sohal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3bab56a05b29a6d",
+      "name": "P H C hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.4004472,
+        "lon": 75.5970663
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Raipur Rasulpur",
+      "address": "Village Raipur Rasulpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42ef9d53307d3b63",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.16498094,
+        "lon": 75.61657914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "jandiala",
+      "address": "Jandiala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53ede2a3d9582c6b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.13907792,
+        "lon": 75.38019622
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Kanga",
+      "address": "kangana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68ca16c7a6d92952",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.2643859,
+        "lon": 75.51848143
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Kalyanpur",
+      "address": "Kalyanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d982a235de1a16af",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.345719733297,
+        "lon": 75.652951742738
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Bolina",
+      "address": "Bolina",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/502cbc96073bad3c",
+      "name": "PHC Bilga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.02136637,
+        "lon": 75.6906097
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Mao Sahib",
+      "address": "Bilga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0423b254a9f3a42d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.1547026,
+        "lon": 75.49775502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Alowal",
+      "address": "alowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c440223690b3b6d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.12892116,
+        "lon": 75.4293422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Ladhran",
+      "address": "Ladhran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14645effb14c30bf",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.21360524,
+        "lon": 75.42721208
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Uggi",
+      "address": "Uggi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fc4d8bc0c6de994",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.16628896,
+        "lon": 75.38037157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Gill",
+      "address": "Gill",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5185f4417363cf2d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.11031621,
+        "lon": 75.51980237
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Bir Pind",
+      "address": "bir pind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e5a8c314bd5b284",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.27305,
+        "lon": 75.558776666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Khambra",
+      "address": "khambra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7032e10c2a26479d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.17647563,
+        "lon": 75.46122609
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Heran",
+      "address": "Heran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/754a62334556c1e9",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.22090284,
+        "lon": 75.45989233
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Rasulpur Kalan",
+      "address": "Rasulpur kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/767863495c9decac",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.18416208,
+        "lon": 75.40306105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Mallian Khurd",
+      "address": "Mallian khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/830aedc65041668d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.1428498,
+        "lon": 75.47713352
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Malarri",
+      "address": "Malarri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/923636b8308eee38",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.234106666667,
+        "lon": 75.620606666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Jamsher",
+      "address": "jamsher",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0f39c68e8c12264",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.11733708,
+        "lon": 75.42721466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Gandhran",
+      "address": "Gandhran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c312b07d1d9f1e80",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.19031791,
+        "lon": 75.49031353
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Muddan",
+      "address": "Muddan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c4aa9e66ef812b1",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.18246028,
+        "lon": 75.41488768
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Mallian Kalan",
+      "address": "Mallian kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14ca820c06414d62",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.19822089,
+        "lon": 75.58456871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Bajuha Kalan",
+      "address": "Bajuha kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/182267388c10819b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.061343248002,
+        "lon": 75.885745100677
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Sultanpur",
+      "address": "sultanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18d8db38ece36329",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.14284955,
+        "lon": 75.55969313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Sarinh",
+      "address": "sarinh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1acc2d889738617e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06015462,
+        "lon": 75.8056672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Tehang",
+      "address": "tehang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bac2825f761c50e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.098118848167,
+        "lon": 75.853985566646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Samrali",
+      "address": "samrarhi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/245c35d1d0fd1987",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.25600143,
+        "lon": 75.48863329
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Lallian Kalan",
+      "address": "lallian kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/323e5363aa3f9dc5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.10954049,
+        "lon": 75.1764729
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Lohian",
+      "habitation": "Mehrajwala",
+      "address": "mehrajwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34601ea671a288b3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06419718,
+        "lon": 75.7411448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Kang Aryian",
+      "address": "kang aryian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/393c1b1aeaaff11e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.16807791,
+        "lon": 75.51552039
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Bopa Rai",
+      "address": "Bopa Rai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e4a38948487d71a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.17409128,
+        "lon": 75.57297256
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Chanian",
+      "address": "Chanian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f8dd1efdd1e1261",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.50043049,
+        "lon": 75.53263644
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Alampur",
+      "address": "Village Alampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/464af72430b10839",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.15927479,
+        "lon": 75.54874868
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Tahli",
+      "address": "Tahli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ee422afdd29f699",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.04817673,
+        "lon": 75.76564501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Akalpur",
+      "address": "akalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ebed1c762a51be3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.30050068,
+        "lon": 75.52481205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Dhaliwal",
+      "address": "Dhaliwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70e25689eb3ba28d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.29399497,
+        "lon": 75.45860691
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Kohala",
+      "address": "kohala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7303dc4d4c578524",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.17277754,
+        "lon": 75.59308946
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Dhaliwal",
+      "address": "Dhaliwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7377083bcd35220c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.103202598169,
+        "lon": 75.894306125119
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Tooran",
+      "address": "tooran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2392512b8e9d419",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.1757862,
+        "lon": 75.53298651
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Chak Kalan",
+      "address": "chak kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a385653a00d41217",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.31649367,
+        "lon": 75.48905766
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Gill",
+      "address": "gill",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b88333eec5db07d6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.29417102,
+        "lon": 75.54515009
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Wadala",
+      "address": "wadala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c16f8c86ed23cfa3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.127394824289,
+        "lon": 75.872615855187
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Cheema Kalan",
+      "address": "cheema kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c24d2376cbeea7ab",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.118032615632,
+        "lon": 75.899001667276
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Massani",
+      "address": "massani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3711f38e07e46f6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.00416623,
+        "lon": 75.52099509
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Baghella",
+      "address": "bahela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da592925788c2539",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.22760245,
+        "lon": 75.51005966
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Singh",
+      "address": "Singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e45dd69cd255a8f2",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.17464302,
+        "lon": 75.5002057
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Gohiran",
+      "address": "gohir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec137fae08c70ee4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.23564498,
+        "lon": 75.47748616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Chitti",
+      "address": "Chitti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/05ad7dcacfd95a13",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.033369568177,
+        "lon": 75.935336127877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Lasara",
+      "address": "lassara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20d4e2f7c7d9bc10",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.2818874,
+        "lon": 75.59499443
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Subana",
+      "address": "subhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0589fa588fa80a2",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.079348581843,
+        "lon": 75.893736323342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Mandi",
+      "address": "Mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b43b536df15bcfcf",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.457468333333,
+        "lon": 75.723215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Pandori Nijjran",
+      "address": "Pandori Nijjran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc9e3f410727bf24",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.057885461487,
+        "lon": 75.908203655854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Dianlpur",
+      "address": "Diyalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed12fbc0856f6382",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.418293333333,
+        "lon": 75.696486666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Arjanwal",
+      "address": "Arjanwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a27f3094988c29d",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.27274783,
+        "lon": 75.66880517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Kot Kalan",
+      "address": "Vill Kot Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/258ca84fd57eae67",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.23381602,
+        "lon": 75.6216325
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Jamsher",
+      "address": "Village Jamsher Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c09a92fd2e7dca7",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.54725541,
+        "lon": 75.58101155
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Bhogpur",
+      "habitation": "Buttran",
+      "address": "Buttran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8565966bb8d70c5b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.39957,
+        "lon": 75.675418333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Churwali",
+      "address": "Village Churwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9549c612c8bb4d98",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.23084244,
+        "lon": 75.6745125
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Raipur Pharala",
+      "address": "Vill Raipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a69c771264d38cef",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.404933333333,
+        "lon": 75.771933333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Darolli",
+      "address": "Village Daroli Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81c30d65186ea273",
+      "name": "Primary heath centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.061460720375,
+        "lon": 75.885751219466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Sultanpur",
+      "address": "sultanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1e01751e021dcff",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.11986927,
+        "lon": 75.20394222
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Lohian",
+      "habitation": "Kang Khurd",
+      "address": "kang khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/998d600b97fcfb3d",
+      "name": "primary sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.110053,
+        "lon": 75.49673856
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Mahuwal",
+      "address": "Mahuwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d44a3e5fe60d1a1",
+      "name": "R M SUNRISE COMMUNITY CENTRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.38905873,
+        "lon": 75.57661755
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Randhawa Masandan",
+      "address": "vpo Randhawa masandan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ee6678905379788",
+      "name": "Sant Sarwan Dass ji charitable Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.41300818,
+        "lon": 75.59689303
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Bal",
+      "address": "bal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/680c2cecc18c870a",
+      "name": "SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06023938,
+        "lon": 75.80576972
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Phillaur",
+      "habitation": "Tehang",
+      "address": "village tehang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87fce2311e503866",
+      "name": "SHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.36857894,
+        "lon": 75.59987205
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Nurpur",
+      "address": "Nurpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0357170a3de2e93a",
+      "name": "Shrimann hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.36614531,
+        "lon": 75.59713804
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Nurpur",
+      "address": "Nurpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5474840f9876fa6e",
+      "name": "SPD memorial charitable hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.40440876,
+        "lon": 75.57663093
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Raipur Rasulpur",
+      "address": "Village Raipur Rasulpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84a58713ccdef7b4",
+      "name": "sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.00899482,
+        "lon": 75.65826412
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Liddar Kalan",
+      "address": "liddar kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/029ea56e9e6b3cfb",
+      "name": "Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.11399015,
+        "lon": 75.5970934
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Chukeki",
+      "address": "Chuheki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7409073daf2241d3",
+      "name": "Sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.09623256,
+        "lon": 75.61736808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Chema Kalan",
+      "address": "china kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5aac26098d1b99d3",
+      "name": "Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.08226666,
+        "lon": 75.71596108
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Mehsampur",
+      "address": "Mehsampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bafc04bdf59c487",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.18948717,
+        "lon": 75.30509585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Lohian",
+      "habitation": "Sohalpur",
+      "address": "sohal Talkha dakhni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0debd57357349446",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.05193098,
+        "lon": 75.30454096
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Bhamanian",
+      "address": "bhamnian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ea0a6c2af70a918",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.359619250031,
+        "lon": 75.683890053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Budiana",
+      "address": "Budiana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20b3309923c99d42",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.350983013692,
+        "lon": 75.726055004896
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Isherwal",
+      "address": "Isherwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5fa17c57370a5ea7",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.07680653,
+        "lon": 75.4002017
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Talwandi Sangera",
+      "address": "talawandi sanghera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d34ee9db797625f",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.35725655941,
+        "lon": 75.641660305952
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Hazara",
+      "address": "Hazara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a80b3b719fd4eb4d",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.01527938,
+        "lon": 75.50044165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "umrwal billa",
+      "address": "umrewal billa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb83127b5b9d6a08",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.457675,
+        "lon": 75.71286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Dingeria",
+      "address": "Dingeria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf1acf4b54f21da3",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.078283,
+        "lon": 75.3619877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Kotla Surajmal",
+      "address": "kotla surajmal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfbfc0e9894bed77",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.355470589208,
+        "lon": 75.663972895095
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Jaitewali",
+      "address": "jaitewali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb558a1a87387547",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.1409773,
+        "lon": 75.24550938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Lohian",
+      "habitation": "Nawanpind Danewal",
+      "address": "nawa pind danewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e30b36c154741ec",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.97753138,
+        "lon": 75.59703257
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Ghug Dhangra",
+      "address": "Ghug Dhangra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16eea9280d62a201",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.331020313235,
+        "lon": 75.652098994047
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Bhojowal",
+      "address": "Bhojowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1907ac2349d734b7",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.4018,
+        "lon": 75.636455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Dhogri",
+      "address": "Dhogri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ba0edf1da0ef2bb",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.11922129,
+        "lon": 75.63166935
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Sunnar Kalan",
+      "address": "Sunnar kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b942fcd137bfd27",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.12646496,
+        "lon": 75.34991287
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Shahkot",
+      "habitation": "Malsian",
+      "address": "Malsian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89c9fd2ef9908875",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.343061461094,
+        "lon": 75.673106941717
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Patara",
+      "address": "Patara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1fdcd846c20cb88",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.445083333333,
+        "lon": 75.715271666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Kadiana",
+      "address": "Kadiana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a230afbdbd5cacf5",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.0609194,
+        "lon": 75.54093641
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Shamshadbad",
+      "address": "Shamshabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7f9166da8f7f7c8",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.45632,
+        "lon": 75.768646666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Kuthar",
+      "address": "Kathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae204d210b63bada",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.04828928,
+        "lon": 75.57976923
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Ramewal",
+      "address": "Ranewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccf0512f78f06284",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.08204279,
+        "lon": 75.56680707
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Uppal Jagir",
+      "address": "Upload jagur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d02e7fb356fa9c12",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.446923333333,
+        "lon": 75.785078333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Chakhiara",
+      "address": "Chakhiara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e02b7f8515726747",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.08787358,
+        "lon": 75.63653447
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Sakgarpur",
+      "address": "Sagarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb7a3643e45679eb",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.12178554,
+        "lon": 75.57780109
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Bandal Himitq",
+      "address": "Bhandal himit",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd5c68eba3dce6ba",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.04794025,
+        "lon": 75.61311855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Umarpur",
+      "address": "Umarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79f021b385d66649",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.437691666667,
+        "lon": 75.782345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Manko",
+      "address": "Manko",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80b48f6aae2db7ad",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.09923025,
+        "lon": 75.68565365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Pasla",
+      "address": "Pasla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f554fb17938e8bb",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.405141666667,
+        "lon": 75.803698333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Padhian",
+      "address": "Padhiana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aac810e64145ae3e",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.460738333333,
+        "lon": 75.660156666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Dolike",
+      "address": "Dolike",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb6db1bedd19fc62",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.430061666667,
+        "lon": 75.626585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "daultpur",
+      "address": "Daultpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/328d674a05652b3f",
+      "name": "SUB Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.08526402,
+        "lon": 75.66910017
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nurmehal",
+      "habitation": "Pharwala",
+      "address": "Pharwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d586ad1a0c2c1ead",
+      "name": "Sub Centre Narangpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.374065,
+        "lon": 75.699736666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Narangpur",
+      "address": "viilage Narangpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f8777326fad2869",
+      "name": "sub centre phc adraman",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.02057246,
+        "lon": 75.46451966
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Adraman",
+      "address": "adraman",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f4b143c9417f5cf",
+      "name": "sub centre primary health centre dhesian kahna",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.146624627169,
+        "lon": 75.686282897716
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Dhesian Kahna",
+      "address": "sub centre primary health centre dhesian kahna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbdcb5ec89878d3d",
+      "name": "sub centre primary health centre rurka kalan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.123610155362,
+        "lon": 75.704707412719
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Rurka",
+      "habitation": "Rurka Kalan",
+      "address": "sub centre primary health centre rurka kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a27bbbdd1715d45",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.08938122,
+        "lon": 75.45604678
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Maheru",
+      "address": "maheru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ddfe090e9feecbf1",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.337539172925,
+        "lon": 75.749913748663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Ucha",
+      "address": "ucha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ea669a71d8dd4544",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.09858736,
+        "lon": 75.44377524
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Pandori Khas",
+      "address": "pandori khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f33e13c21c345aeb",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.02046596,
+        "lon": 75.42744422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Bir Balo ki",
+      "address": "bir baloki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8dafefc93eb8f04",
+      "name": "sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.03711219,
+        "lon": 75.42901049
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Uddowal",
+      "address": "udhowal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d496f59c29e9cad",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.294296548503,
+        "lon": 75.668599547533
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Salempur",
+      "address": "Salempur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cd7e95daf33e301",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.450755,
+        "lon": 75.633165
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Beas Pind",
+      "address": "Beas pind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc2421ab44104e18",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.494281666667,
+        "lon": 75.726811666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Dhurial",
+      "address": "Dhurial",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5b50ddfd5fe00ff",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.368765,
+        "lon": 75.600075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Nurpur",
+      "address": "Nurpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c70c85153a13ed0",
+      "name": "Sub Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.415663333333,
+        "lon": 75.64518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Sakinderpur",
+      "address": "Sakinderpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6602fdc8c4bf154a",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.398143333333,
+        "lon": 75.780061666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Kalra",
+      "address": "village Kalra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91afda4d4f871809",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.377393333333,
+        "lon": 75.67878
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Kapoor Pind",
+      "address": "Village Kapoorpind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7d2d634eaa03aee",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.23603798,
+        "lon": 75.66063801
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Hardo Pharala",
+      "address": "Vill Hardo Pharala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d78f30586fe22f06",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.21443075,
+        "lon": 75.61463527
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Dewali",
+      "address": "Village Dewali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4836d156b4ca54b",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.393305,
+        "lon": 75.658508333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Madar",
+      "address": "village Madar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6152b7a815fee32",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.363956666666,
+        "lon": 75.772031666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Lutera Kalan",
+      "address": "village Lutera kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7dd06c99aa70ee5",
+      "name": "sub health centre adraman",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.02066666,
+        "lon": 75.46433696
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Akbarpur Kalan",
+      "address": "adraman",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e10088bdd83fdb9",
+      "name": "sub health centre rauli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06541256,
+        "lon": 75.45300531
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Rauli",
+      "address": "rauli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa799cad1c9cc773",
+      "name": "subsidary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06210904,
+        "lon": 75.51841668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Nakodar",
+      "habitation": "Haripur",
+      "address": "haripur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/967fbb5fe4f7783e",
+      "name": "Subsidary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.442088333333,
+        "lon": 75.792661666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Adampur",
+      "habitation": "Ghurial",
+      "address": "Ghurial",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce81a8d2ecf0623a",
+      "name": "Subsidiary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.258478410302,
+        "lon": 75.661300942145
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Kukkarpind",
+      "address": "kukkarpind",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edde91225c2e5624",
+      "name": "Subsidiary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.364179618146,
+        "lon": 75.763131144693
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar East",
+      "habitation": "Kotli Jamit Singh",
+      "address": "kotli jammit singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fd331c244f50c8b",
+      "name": "Suman superficiality hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.25108743,
+        "lon": 75.52932034
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Jalandhar",
+      "block": "Jalandhar West",
+      "habitation": "Lambra",
+      "address": "lambra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

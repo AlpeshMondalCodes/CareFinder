@@ -1,0 +1,526 @@
+{
+  "state": "Odisha",
+  "district": "Sambalpur",
+  "records": [
+    {
+      "id": "pmgsy/25d2cf5e5dc3baea",
+      "name": "Bebed Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.05230348,
+        "lon": 84.28219164
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Bamra",
+      "habitation": "Govindpur",
+      "address": "Govindpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc52e21f30217e5c",
+      "name": "Bebed Hospital Garposh",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.13071228,
+        "lon": 84.4247702
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Bamra",
+      "habitation": "Garposh",
+      "address": "Garposh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cd278715c14b8f3",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.79049951,
+        "lon": 84.52154538
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Kuchinda",
+      "habitation": "Kuntura",
+      "address": "Kuntara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da73ec4d3ab15afb",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.599511666667,
+        "lon": 84.287671666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jamankira",
+      "habitation": "Fasimal",
+      "address": "Fashimal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8da1c57e9124fccc",
+      "name": "Community Health Centre Jujomura",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.235104268352,
+        "lon": 84.12906068513
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jujumura",
+      "habitation": "jujumura",
+      "address": "AT/PO- Jujomura, Dist- Sambalpur, Odisha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9a38426cca7f3cc2",
+      "name": "Gochhara PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.80216579,
+        "lon": 84.4116938
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Kuchinda",
+      "habitation": "Gochhara",
+      "address": "Gochhara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c748f5c736922c4",
+      "name": "Health and wellness centet",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.82318508,
+        "lon": 84.50155301
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Kuchinda",
+      "habitation": "Tureiniktimal",
+      "address": "Tureiniktimal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/118368487e4f82ce",
+      "name": "HEALTH AND WELLNESS CENTRE PHC HATIBARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.327153126742,
+        "lon": 84.097512907549
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jujumura",
+      "habitation": "Hatibari",
+      "address": "AT PO- HATIBARI, Via- Jujumura, Dist- SAMBALPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b55c2611c359d841",
+      "name": "HEALTH AND WELLNESS CENTRE PHC New PADIABAHAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.449222825468,
+        "lon": 84.154750490561
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jujumura",
+      "habitation": "Padiabahal",
+      "address": "At po Padiabahal Via Goudpali Dist Sambalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62c31c73ee6ead52",
+      "name": "P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.76356168,
+        "lon": 84.5245221
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Kuchinda",
+      "habitation": "Kusumi",
+      "address": "Kusumi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/23bb3563f21c5979",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.645776666667,
+        "lon": 84.234213333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jamankira",
+      "habitation": "Kenadhipa",
+      "address": "Kenadhipa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3837f9f420ec9677",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.53305,
+        "lon": 84.383905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jamankira",
+      "habitation": "Jamankira",
+      "address": "Jamankira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8da8f48eecdfd80e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.655943442834,
+        "lon": 84.402811754973
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jamankira",
+      "habitation": "Bhojpur",
+      "address": "Bhojpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9acef676b3470973",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.449201666667,
+        "lon": 84.182318333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jamankira",
+      "habitation": "Kulundi",
+      "address": "Kulundi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd86c38b26ea1e44",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.11801113,
+        "lon": 84.31664722
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Bamra",
+      "habitation": "Kutarimal",
+      "address": "Kutarimal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f1bbd4a06ed58e28",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.733768333333,
+        "lon": 84.295203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Kuchinda",
+      "habitation": "Kuturachuan",
+      "address": "kuturachuan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf0b4ae1afa136c5",
+      "name": "PHC Banjari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.602672338486,
+        "lon": 84.423826932907
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jamankira",
+      "habitation": "Banjari",
+      "address": "Banjari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f61691c1637e79f",
+      "name": "PHC BATAGAON",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.238757804967,
+        "lon": 84.656775863841
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Naktideul",
+      "habitation": "Batgaon",
+      "address": "BATAGAON",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8bba3cd61e9f327e",
+      "name": "PHC katerbaga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.646966841072,
+        "lon": 84.129218459129
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Rengali",
+      "habitation": "Katerbaga",
+      "address": "katerbaga Rengali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff62d5640baf787f",
+      "name": "PHC khinda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.74309683498,
+        "lon": 83.98666751571
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Rengali",
+      "habitation": "Khinda New",
+      "address": "At-po-khinda via-Rengali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4523786b85c7d782",
+      "name": "PHC New Meghpal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.348585,
+        "lon": 84.242185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Jujumura",
+      "habitation": "Meghapal",
+      "address": "AT/PO-Meghpal via-Goudpali Sambalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7c6d2bbaf9d69b3",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.954053333333,
+        "lon": 84.311463333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Rairakhole",
+      "habitation": "Kadaligarh",
+      "address": "kadaligarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/036b524659c8bb9d",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.85781076,
+        "lon": 84.41107486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Bamra",
+      "habitation": "Mahulpali",
+      "address": "Bamra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d1d4be28aae37dca",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.86779417,
+        "lon": 84.46145759
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Bamra",
+      "habitation": "Babuniktimal",
+      "address": "Bamra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a8546ab9889520b",
+      "name": "Public Health Center Deogaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.218620827422,
+        "lon": 83.916206806898
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Maneswar",
+      "habitation": "Deogaon",
+      "address": "At Deogaon Po Via Dhama Dist Sambalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c8fadf8b8f1c6e9",
+      "name": "Urban primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.4119751,
+        "lon": 84.02798952
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Sambalpur",
+      "block": "Maneswar",
+      "habitation": "Maneswar",
+      "address": "AtPo Maneswar via Dhanupali District Sambalpur Odisha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

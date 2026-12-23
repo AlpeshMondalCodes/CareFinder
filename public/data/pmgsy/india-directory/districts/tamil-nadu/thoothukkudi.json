@@ -1,0 +1,706 @@
+{
+  "state": "Tamil Nadu",
+  "district": "Thoothukkudi",
+  "records": [
+    {
+      "id": "pmgsy/866b3f767a74ad9c",
+      "name": "Aparna Hospital, Murugesapuram Paramakurchi",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 8.492653526,
+        "lon": 78.04523685
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Udangudi",
+      "habitation": "Murugesapuram",
+      "address": "Murugesapuram Paramakurchi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bc512fe1cc0a638e",
+      "name": "Leprasi Hospital, Mappillaiurani",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 8.828549981,
+        "lon": 78.14765632
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Thoothukudi",
+      "habitation": "Leprosy Hospital",
+      "address": "Mappillaiurani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a40f55da74bffb8",
+      "name": "Primary Health Centre, Ahilandapuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.986783968,
+        "lon": 77.80346948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kayathar",
+      "habitation": "Ahilandapuram",
+      "address": "Ahilandapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0faad0e1dd909938",
+      "name": "Primary Health Centre, Avalnatham",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.21880973,
+        "lon": 77.86772674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kovilpatti",
+      "habitation": "Avalnatham",
+      "address": "Avalnatham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e02e731ed5c4217",
+      "name": "Primary Health Centre, Boothalapuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.25866106,
+        "lon": 78.22793823
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Pudur",
+      "habitation": "Boothalapuram",
+      "address": "Boothalapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec812373e5afca1a",
+      "name": "Primary Health Centre, Idaiseval",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.088956667,
+        "lon": 77.80910667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kovilpatti",
+      "habitation": "Idaiseval",
+      "address": "Idaiseval",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1953a3f18c116b54",
+      "name": "Primary Health Centre, Kadalkudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.205641286,
+        "lon": 78.24169222
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Pudur",
+      "habitation": "Kadalkudi",
+      "address": "Kadalkudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/42e753211dd6057f",
+      "name": "Primary Health Centre, kalukasalapuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.12678321,
+        "lon": 78.09133867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Vilathikulam",
+      "habitation": "Kalugasalapuram",
+      "address": "kalukasalapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8228b193a0209564",
+      "name": "Primary Health Centre, Keelasekkarakudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.79617486,
+        "lon": 77.95034721
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Karungulam",
+      "habitation": "Keela Sekkarakudi",
+      "address": "Keelasekkarakudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab601bb4ade30741",
+      "name": "Primary Health Centre, Koppampatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.07275286,
+        "lon": 77.90753381
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kayathar",
+      "habitation": "Koppampatti",
+      "address": "Koppampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29cfee85501875f1",
+      "name": "Primary Health Centre, Kovankadu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.69012809,
+        "lon": 78.08696274
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Kovankadu",
+      "address": "Kovankadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72a9f79b3e8d3dfc",
+      "name": "Primary Health Centre, Mappillaiurani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.83298956,
+        "lon": 78.13186314
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Thoothukudi",
+      "habitation": "Mappilaiyurani",
+      "address": "Mappillaiurani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfcec64536869a1e",
+      "name": "Primary Health Centre, Maramangalam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.65273389,
+        "lon": 78.06084035
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Maramangalam Kaspa",
+      "address": "Maramangalam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6f0fb1a9c3ee6f6",
+      "name": "Primary Health Centre, Mela alwarthoppu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.615717911,
+        "lon": 77.94018804
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "M.Alwarthoppu",
+      "address": "Mela alwarthoppu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/495833282c43aa0f",
+      "name": "Primary Health Centre, Melauthoor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.61787206,
+        "lon": 78.06851188
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Alwarthirunageri",
+      "habitation": "Punnai sathan kurichi",
+      "address": "Melauthoor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e35aab69f0a0141",
+      "name": "Primary Health Centre, Mukkani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.64061219,
+        "lon": 78.07719072
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Mukkani",
+      "address": "Mukkani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/240da2d6a401bfd1",
+      "name": "Primary Health Centre, Nattathi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.6668812,
+        "lon": 78.01047625
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Nattathi",
+      "address": "Nattathi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79041f32be3eaca0",
+      "name": "Primary Health Centre, padarnthapuli",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.14401578,
+        "lon": 78.03727113
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Vilathikulam",
+      "habitation": "Padarnthapuli",
+      "address": "padarnthapuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3eea2b8ef4c7c1cd",
+      "name": "Primary Health Centre, Palayakayal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.66706752,
+        "lon": 78.09069314
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Palayakayal",
+      "address": "Palayakayal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/34d8a34115f0b615",
+      "name": "Primary Health Centre, Parakiramapandi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.636596394,
+        "lon": 77.96035691
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "parakiramapandi",
+      "address": "Parakiramapandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/045a82ba6dd6bd24",
+      "name": "Primary Health Centre, Peroor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.641884285,
+        "lon": 77.94503245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Perur",
+      "address": "Peroor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/159ff1fca6bd35c4",
+      "name": "Primary Health Centre, Pungavarnatham",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.04367297,
+        "lon": 78.00135443
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kayathar",
+      "habitation": "Pungavarnatham",
+      "address": "Pungavarnatham",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e154a946568194a",
+      "name": "Primary Health Centre, Rajapudukudi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.899506438,
+        "lon": 77.77469432
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kayathar",
+      "habitation": "Rajapudukudi",
+      "address": "Rajapudukudi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8144418abcf3f6f1",
+      "name": "Primary Health Centre, Santhapuram Meignaapuram",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.471802204,
+        "lon": 77.99822009
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Udangudi",
+      "habitation": "Santhapuram",
+      "address": "Santhapuram Meignaapuram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f294a8033c5fdd0f",
+      "name": "Primary Health Centre, Serakulam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.57193479,
+        "lon": 77.81982876
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Karungulam",
+      "habitation": "Serakulam",
+      "address": "Serakulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb8aebed7f2e9584",
+      "name": "Primary Health Centre, Singathakurichi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.79172237,
+        "lon": 77.87806906
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Karungulam",
+      "habitation": "Sinkathakurichi",
+      "address": "Singathakurichi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/746dc8b5e351bf49",
+      "name": "Primary Health Centre, Sivagalai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.637131536,
+        "lon": 77.97564307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Sivakalai",
+      "address": "Sivagalai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ed13a50e6b9b168",
+      "name": "Primary Health Centre, Theethampatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.02515652,
+        "lon": 77.94925651
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kayathar",
+      "habitation": "Theethampatti",
+      "address": "Theethampatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69d02aaecded550e",
+      "name": "Primary Health Centre, Umarikadu",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.62585282,
+        "lon": 78.05889468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Umarikadu",
+      "address": "Umarikadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3283ded502df8e95",
+      "name": "Primary Health Centre, vallakulam",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.604100258,
+        "lon": 77.84747003
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Karungulam",
+      "habitation": "Vallakulam",
+      "address": "vallakulam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a06ccb9cb817b4cb",
+      "name": "Primary Health Centre, velidupatti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.15286215,
+        "lon": 78.11477079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Vilathikulam",
+      "habitation": "Velidupatty",
+      "address": "velidupatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/893c825ae5cbf3ea",
+      "name": "Primary Health Centre, vellalankottai",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 9.024904193,
+        "lon": 77.74077787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Kayathar",
+      "habitation": "Vellalankottai",
+      "address": "vellalankottai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e840c6e24702c529",
+      "name": "Primary Health Centre, Vellore",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 8.615740626,
+        "lon": 77.89717337
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Srivaikuntam",
+      "habitation": "Velur",
+      "address": "Vellore",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e165bb9e40424bd",
+      "name": "shyamala Hospital, Andivilai Chettiapathu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 8.43037655,
+        "lon": 78.01537047
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Udangudi",
+      "habitation": "Aandivilai",
+      "address": "Andivilai Chettiapathu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4925e7b99dead328",
+      "name": "Victoria Hospital, Manapadu",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 8.37555997,
+        "lon": 78.05648828
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Tamilnadu",
+      "reportedDistrict": "Tuticorin",
+      "block": "Udangudi",
+      "habitation": "Manapadu",
+      "address": "Manapadu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

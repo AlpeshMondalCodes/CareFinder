@@ -1,0 +1,706 @@
+{
+  "state": "Jharkhand",
+  "district": "Pakur",
+  "records": [
+    {
+      "id": "pmgsy/3884c9aaf39a0365",
+      "name": "ANM Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.762695431709,
+        "lon": 87.727407217025
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Sahibganj",
+      "block": "Patna",
+      "habitation": "Bara Durgapur",
+      "address": "Bara Durgapur Pathna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/480b855913a3c598",
+      "name": "CHC Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.64907368,
+        "lon": 87.69480189
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Hiranpur",
+      "habitation": "DANGAPARA",
+      "address": "CHC Center Danapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36ec366cdf00d6b8",
+      "name": "CHC Center Deopur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.67043519,
+        "lon": 87.76001035
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Hiranpur",
+      "habitation": "DEOPUR",
+      "address": "CHC Center Deopur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31692a93927849a8",
+      "name": "CHC Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.67752793,
+        "lon": 87.88058533
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakur Sadar",
+      "habitation": "ILAMI",
+      "address": "CHC Centre Ilami",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/662d4dfb58400b52",
+      "name": "CHC Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.69924052,
+        "lon": 87.62341715
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "LITTIPARA",
+      "address": "CHC Centre Littipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a143a6e309f826e8",
+      "name": "CHC Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.555823333333,
+        "lon": 87.554528333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Amrapara",
+      "habitation": "AMRAPARA",
+      "address": "CHC Centre Amrapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af1d5a7cf111d433",
+      "name": "CHC Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.64852686,
+        "lon": 87.79301541
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakur Sadar",
+      "habitation": "SONAJORI",
+      "address": "CHC Centre Sonajori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b1f9544878ac4d28",
+      "name": "CHC Centre Dhanimara",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 24.6614516,
+        "lon": 87.70276143
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Hiranpur",
+      "habitation": "DHANIAMARA",
+      "address": "CHC Centre Dhanimara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c262836a7076dd2",
+      "name": "Kundapahari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.51968815,
+        "lon": 87.47262082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Dumka",
+      "block": "Gopikander",
+      "habitation": "Kundapahari",
+      "address": "dame",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1039e680602173a7",
+      "name": "PH Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.66623439,
+        "lon": 87.70792646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Hiranpur",
+      "habitation": "CHAUKIDHAB",
+      "address": "PH Center Chukidhab",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b53c1025056a2fd6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.52289371,
+        "lon": 87.7810787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "MAHULBONA",
+      "address": "PHC Mahulbona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/067267f413485a81",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.70568182,
+        "lon": 87.7003642
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "JABARDHAHA",
+      "address": "PHC Center, Jabardaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ef93a07973c112b",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.68503669,
+        "lon": 87.6708115
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "BICHAMHAL",
+      "address": "PHC Center Bichamahal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39b0e21c4453a299",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.68972063,
+        "lon": 87.51362198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "KUNJBONA",
+      "address": "PHC Center Kunjbona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/788b2604843a5c1e",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.69963929,
+        "lon": 87.62260526
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "LITTIPARA",
+      "address": "PHC Center Littipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86c9e1a027478db5",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.66855681,
+        "lon": 87.64621685
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "BARASARSA",
+      "address": "PHC Center Barasarsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d47cc1a8d7443e6b",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.74176334,
+        "lon": 87.63087135
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "BANDOO",
+      "address": "PHC Center Bandoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/157f79fdbb67a668",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.43126565,
+        "lon": 87.64904403
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "DEVINAGAR",
+      "address": "PHC Centre Debinagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a08ccbf2811897b",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.38978178,
+        "lon": 87.57961515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakuria",
+      "habitation": "TILBARIA",
+      "address": "PHC Centre Tilbaria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53b9e39ad985c03d",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.60449806,
+        "lon": 87.87938946
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakur Sadar",
+      "habitation": "JHAIKARHATTI",
+      "address": "PHC Centre Jhaikarhatti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c95ec7f76af5901",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.774264,
+        "lon": 87.59269023
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "PATWARA",
+      "address": "PHC Centre Patwara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5e097aeb445358c8",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.2881328,
+        "lon": 87.68741124
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakuria",
+      "habitation": "SRIRAMPUR",
+      "address": "PHC Centre Srirampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60dac20985276dda",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.74641786,
+        "lon": 87.57716635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "SATHIA",
+      "address": "PHC Centre Satiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61a63d945e958e5d",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.35490173,
+        "lon": 87.59623503
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakuria",
+      "habitation": "MOHALIGAIPATHER",
+      "address": "PHC Centre Mohaligaipather",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/694e002382eb3ed7",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.57043849,
+        "lon": 87.71329743
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "SAHARGRAM",
+      "address": "PHC Centre Sahargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84a18dcd6e179cf9",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7048112,
+        "lon": 87.87044725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakur Sadar",
+      "habitation": "BELDANGA",
+      "address": "PHC Centre Beldanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b79730b23e3ac27",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.51031791,
+        "lon": 87.69625877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "SIRISTOLLA",
+      "address": "PHC Centre Siristolla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d69b6b4af965fce",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.44824819,
+        "lon": 87.69898244
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "BARKIYARI",
+      "address": "PHC Centre Barkiyari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8fb16f2d0d51b0fb",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.41468728,
+        "lon": 87.666533
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "NARAINGARH",
+      "address": "PHC Centre Naraingarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/919514309595afc0",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.7155849,
+        "lon": 87.87163873
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakur Sadar",
+      "habitation": "JAMSERPUR",
+      "address": "PHC Centre Jamshespur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a36130083a0c795e",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.3907738,
+        "lon": 87.71170341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "NIMDANGA",
+      "address": "PHC Centre Nimdanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a47825bda5a6b768",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.65075011,
+        "lon": 87.6106046
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "SURAJBERA",
+      "address": "PHC Centre Surajbera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a88242f8394af3b5",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.40935724,
+        "lon": 87.74577679
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Maheshpur",
+      "habitation": "JAINAGAR",
+      "address": "PHC Centre Jainagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa1067b8bc3b901e",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.33786556,
+        "lon": 87.59185898
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Pakuria",
+      "habitation": "SIULIBANA",
+      "address": "PHC Centre Siulibana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dedcaa360f8fd44f",
+      "name": "PHC Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 24.70112472,
+        "lon": 87.67388752
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jharkhand",
+      "reportedDistrict": "Pakur",
+      "block": "Littipara",
+      "habitation": "TAL JHARI",
+      "address": "PHC Centre Taljhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

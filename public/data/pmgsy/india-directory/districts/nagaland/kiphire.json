@@ -1,0 +1,106 @@
+{
+  "state": "Nagaland",
+  "district": "Kiphire",
+  "records": [
+    {
+      "id": "pmgsy/b641bcd32c9f3a75",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.81025853,
+        "lon": 94.8448902
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Kiphire",
+      "block": "Pungro",
+      "habitation": "Pungro Hdq",
+      "address": "Pungro Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/311474855eb61966",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.92388777,
+        "lon": 94.64569544
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Kiphire",
+      "block": "Sitimi",
+      "habitation": "Seyochung hdq",
+      "address": "Seyochung Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bb41cc208b7c11f7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.83643433,
+        "lon": 94.68045038
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Kiphire",
+      "block": "Sitimi",
+      "habitation": "Sitimi Hq",
+      "address": "Sitimi Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecc82fd76c652f48",
+      "name": "PHC Amahator",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.94103726,
+        "lon": 94.74617797
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Kiphire",
+      "block": "Kiphire",
+      "habitation": "Amahator Hdq",
+      "address": "Amahator",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af05c01ae7e06b77",
+      "name": "PHC Longmatra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.78545664,
+        "lon": 94.74686549
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Kiphire",
+      "block": "Sitimi",
+      "habitation": "Longmatra Hdq",
+      "address": "Longmatra Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

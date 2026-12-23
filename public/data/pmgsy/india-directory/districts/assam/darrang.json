@@ -1,0 +1,686 @@
+{
+  "state": "Assam",
+  "district": "Darrang",
+  "records": [
+    {
+      "id": "pmgsy/5b7c850cfc0d2cc8",
+      "name": "BARAMPUR Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.486734813079,
+        "lon": 91.87721950002
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Sarabari Barampur Part 1",
+      "address": "BARAMPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c71aa055b881770b",
+      "name": "Baznapathar 30 bedded Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.2718073,
+        "lon": 91.82999838
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Khalihai-Gaon",
+      "address": "Baznapathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4df0110bdddec3de",
+      "name": "Besimari 30 bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.624190313741,
+        "lon": 92.177804606035
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Bechimari",
+      "habitation": "Bechimari",
+      "address": "Bechimari, P O Bechimari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a9fe8818ec53402b",
+      "name": "CHAMATIAPARA MINI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.511715231463,
+        "lon": 91.87014886178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Samatiapara Part1",
+      "address": "CHAMATIAPARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8bffa1f98b8906bc",
+      "name": "Chamuapara Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.487736666666,
+        "lon": 91.998215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pachim Mangaldoi",
+      "habitation": "Chamuapara",
+      "address": "Chamuapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e78ec2f73aa07d0",
+      "name": "CHENGELIAJHAR MINI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.41725333,
+        "lon": 91.8457324
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Ghopeli",
+      "address": "CHENGELIAJHAR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ba3fb99c691b21c",
+      "name": "DEOMORNOI COMMUNITY HEALTH CENTRE 30 bedded",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.497471666666,
+        "lon": 91.922
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Kharkhowapara part 1",
+      "address": "DEOMORNOI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61887a9e34562439",
+      "name": "Dhula New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.488329999999,
+        "lon": 92.093133333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pub Mangaldoi",
+      "habitation": "Paniakhat",
+      "address": "Paniakhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c4d3e13efb44da2",
+      "name": "GARUKHUTI MINI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.318653333333,
+        "lon": 91.89871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Rajapukhuri Part 1",
+      "address": "GARUKHUTI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/829a5a804d141bb3",
+      "name": "Goshaigaon Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.41916542,
+        "lon": 92.00173986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pachim Mangaldoi",
+      "habitation": "Konwarpara",
+      "address": "Goshaigaon Konwarpara B",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bfad9c653565d63f",
+      "name": "HAZARIKAPARA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.380576666666,
+        "lon": 91.930285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Hazarikapara part 6",
+      "address": "HAZARIKAPARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d1c17b427dcdb3e",
+      "name": "HENGALPARA MINI PRIMARY HEALTH CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.453796666666,
+        "lon": 91.793571666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Hengalpara part 3",
+      "address": "HENGALPARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efd8a3cda05ba22f",
+      "name": "Hospital Borgara Tea Estate",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.610499061644,
+        "lon": 92.221244573593
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Bechimari",
+      "habitation": "Borgora Bagicha",
+      "address": "Borgara, P O Kopati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4e796ae4e717d7a8",
+      "name": "Hospital Chikonmati Tea Estate",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.618530559353,
+        "lon": 92.190071521326
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Bechimari",
+      "habitation": "Chikanmati-Bagisha",
+      "address": "Chikonmati P O Bechimari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8c8dd5ca9c57b68",
+      "name": "Jaljali Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.46792,
+        "lon": 91.966619999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pachim Mangaldoi",
+      "habitation": "Kameipara",
+      "address": "Jaljali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed0d474bc777f7e1",
+      "name": "Janaram chowka Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.44300324,
+        "lon": 91.95961334
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pachim Mangaldoi",
+      "habitation": "Kabikara",
+      "address": "Janaramchowka kabikara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9cdd9fb3db4f2755",
+      "name": "KENDUGURI MINI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.442441666666,
+        "lon": 91.8456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Kenduguri Part 1",
+      "address": "KENDUGURI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/458e8a8d5ae0d2da",
+      "name": "Kharupetia FRU Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.529173333333,
+        "lon": 92.148988333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Dalgaon Sialmari",
+      "habitation": "Nagazani part 2",
+      "address": "Nagazani, P O Kharupetia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0159dede0a3ec9a6",
+      "name": "KURUA SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.2351548,
+        "lon": 91.82356501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Dakhin Kuruah Part 1",
+      "address": "KURUA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d10a75ea0cce3110",
+      "name": "Kuwaripukhuri Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.567241666666,
+        "lon": 92.123828333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Dalgaon Sialmari",
+      "habitation": "No.1 Kowaripukhuri",
+      "address": "Kowaripukhuri, P O Kowaripukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/347c9590976a045f",
+      "name": "Kuwaripukhuri Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.566618333333,
+        "lon": 92.124613333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Dalgaon Sialmari",
+      "habitation": "No.1 Kowaripukhuri",
+      "address": "Kowaripukhuri, P O Kowaripukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/735e74a4520f2d28",
+      "name": "LAWJAN MINI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.392395,
+        "lon": 91.828783333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Bachachuba Part 1",
+      "address": "LAWJAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f5dcde81afebc73",
+      "name": "Magurmari RPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.473936666666,
+        "lon": 92.144976666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pub Mangaldoi",
+      "habitation": "Magurmari No.1",
+      "address": "No 1 Maagurmari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2500e43f649bac74",
+      "name": "Mahatma Gandhi Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.46079473,
+        "lon": 91.82737475
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Duni Part 1",
+      "address": "Duni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c78ce93cf5b2fce",
+      "name": "Mangaldai Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.43718965,
+        "lon": 92.03638598
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pachim Mangaldoi",
+      "habitation": "Mangaldai Gaon",
+      "address": "Mangaldai Town ward no 1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3ffb916d228edab",
+      "name": "Niz Dahi primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.43864431,
+        "lon": 91.93301615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pachim Mangaldoi",
+      "habitation": "Niz Dahi Pt II",
+      "address": "Niz Dahi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73680e8e6296ca76",
+      "name": "No 4 Arimari Riverine PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.50019158,
+        "lon": 92.18199087
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Dalgaon Sialmari",
+      "habitation": "Arimari No.4",
+      "address": "Arimari No 4, P O Kharupetia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b762724874de3ec",
+      "name": "Panbari PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.595571981743,
+        "lon": 92.078967634588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Kalaigaon",
+      "habitation": "Panbari-Habi",
+      "address": "Panbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3295003fe659e317",
+      "name": "PATHARIGHAT PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.445863333333,
+        "lon": 91.892855
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Niranchuba Part 2",
+      "address": "PATHARIGHAT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31060f9dc99330ac",
+      "name": "PHC Bechimari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.624663681723,
+        "lon": 92.176891984418
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Bechimari",
+      "habitation": "Bechimari",
+      "address": "Bechimari, P O Bechimari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a527a317c02f8aff",
+      "name": "Rangamati Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.392815,
+        "lon": 91.974725
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Pachim Mangaldoi",
+      "habitation": "Dariapara",
+      "address": "Rangamati Dariapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/453e5ce7083c13db",
+      "name": "SARABARI SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.4816,
+        "lon": 91.84611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Dagiapara",
+      "address": "SARABARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf06757b0a3101f8",
+      "name": "SHYAMPUR NEW PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.49884333,
+        "lon": 92.21690133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Dalgaon Sialmari",
+      "habitation": "Shyampurchapari No.4",
+      "address": "Shyampurchapari No 4, P O Dalgaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/828d3e100eaa5152",
+      "name": "Sipajhar Primary and Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.401165,
+        "lon": 91.902533333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Darrang",
+      "block": "Sipajhar",
+      "habitation": "Dakhin-Chuburi Part 2",
+      "address": "Sipajhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "state": "Meghalaya",
+  "district": "West Garo Hills",
+  "records": [
+    {
+      "id": "pmgsy/03d4cf40a0206c7d",
+      "name": "Ampati Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.494475528409,
+        "lon": 89.94260650136
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Betasing",
+      "habitation": "Bolsalgre",
+      "address": "Bolsalgre Ampati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efc0e4e8648b1bb8",
+      "name": "Anogre Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.72267947,
+        "lon": 90.37781407
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Anogre",
+      "address": "Anogre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e98495244e1a331",
+      "name": "Asanang PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.600395,
+        "lon": 90.274206666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Asananggre",
+      "address": "Asanang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d7fd1caf9871c02d",
+      "name": "Baljek Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.664501666667,
+        "lon": 90.34117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "BaljekAgal",
+      "address": "Baljek P O Jengjal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee044c17dc57ce79",
+      "name": "Batabari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.82359451,
+        "lon": 90.05151826
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Selsella",
+      "habitation": "Batabari",
+      "address": "batabari healthcenter",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/783dbf4b19d08338",
+      "name": "Belbari Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.54215778,
+        "lon": 89.89132966
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Betasing",
+      "habitation": "Belbari",
+      "address": "Belbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad1b3ddca7773407",
+      "name": "Chidekgre Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.59365,
+        "lon": 90.168211666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Chidekgre",
+      "address": "Chidekgre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c5b8b47676c267d",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.232696666667,
+        "lon": 90.207948333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "BARENGAPARA",
+      "address": "Dalu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e05ed9dd4d433f1a",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.29832571,
+        "lon": 89.86396884
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Zikzak",
+      "habitation": "M/Ganj Bazar",
+      "address": "Mahendraganj Saglipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7566a958d2421128",
+      "name": "Edenbari Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.55539471,
+        "lon": 90.19887566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Edenbari",
+      "address": "Edenbari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00dc21e3164775eb",
+      "name": "Galwanggre Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.607836666667,
+        "lon": 90.213711666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Galwanggre",
+      "address": "Galwanggre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9196011010182e2",
+      "name": "Gonchudare Health Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.352490553549,
+        "lon": 90.145243665151
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "GONCHUDAREGRE",
+      "address": "Gonchudare",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f126133cdf675966",
+      "name": "Govt Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.70895388,
+        "lon": 90.18658221
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dadenggre",
+      "habitation": "Dadenggre",
+      "address": "Dadenggre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/949964cb499b915f",
+      "name": "Josipara Songsarek Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.266748076006,
+        "lon": 90.221352164285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "JOSIPARA SONGSAREK",
+      "address": "Josipara Songsarek",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/053dc2766872db74",
+      "name": "Kashiabari Public Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.75986456,
+        "lon": 89.96302971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Selsella",
+      "habitation": "Rajabala",
+      "address": "Rajabala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c162a311d8bc596",
+      "name": "Manggakgre Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.790133333333,
+        "lon": 90.335083333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Manggakgre",
+      "address": "Manggakgre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5f24278b074e6611",
+      "name": "MCH and Family Welfare Dept",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 25.2311705,
+        "lon": 90.2105824
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "BARENGAPARA",
+      "address": "Barengapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad919fb2719a692d",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.344058212495,
+        "lon": 90.216040334149
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "KERAPARA BAZAR ALDA",
+      "address": "kerapara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69ec18d9e17952ff",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.35072897,
+        "lon": 89.84954388
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Zikzak",
+      "habitation": "Nagorpara",
+      "address": "Nogorpara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29518f8d848dd9af",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.29665834,
+        "lon": 90.00881922
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "PURAKHASIA",
+      "address": "Purakhasia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee4e4a524fe9b9ef",
+      "name": "PRIMARY HEALTH SUB CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.26405,
+        "lon": 90.069315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "HALCHATI",
+      "address": "HALCHATI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a14a1d0b9c2e06f9",
+      "name": "Rombagre Health Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.558468333333,
+        "lon": 90.35792
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Rombagre",
+      "address": "Rombagre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d311c214625147e0",
+      "name": "SESENGPARA PRIMARY HEALTH SUB CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.234053333333,
+        "lon": 90.123923333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Dalu",
+      "habitation": "SESENGPARA",
+      "address": "SESENGPARA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cd5de862faffe44d",
+      "name": "Tosekgree Primary Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.53838,
+        "lon": 90.288993333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Tosekgre",
+      "address": "Tosekgree Rongram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73c814d7e98dfa0c",
+      "name": "Waram Songma Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 25.627143333333,
+        "lon": 90.243886666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Meghalaya",
+      "reportedDistrict": "West Garo Hills",
+      "block": "Rongram",
+      "habitation": "Waram Songma",
+      "address": "Waram Songma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_meghalaya.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

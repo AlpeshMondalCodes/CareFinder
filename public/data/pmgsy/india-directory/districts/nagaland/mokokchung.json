@@ -1,0 +1,526 @@
+{
+  "state": "Nagaland",
+  "district": "Mokokchung",
+  "records": [
+    {
+      "id": "pmgsy/a3dd942d9360f03c",
+      "name": "2nd NAP Battalion Unit Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.27027484,
+        "lon": 94.44786979
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (S)",
+      "habitation": "Alichen",
+      "address": "Alichen",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d82d547a26b34907",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.323378333333,
+        "lon": 94.450376666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Kubza",
+      "address": "Kubza",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4312ac70b3dd78e9",
+      "name": "CHC Tuli",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.67729736,
+        "lon": 94.6447231
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Changtongya",
+      "habitation": "Merangkong",
+      "address": "Tuli Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/775b376baf53e055",
+      "name": "health and wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.39323754,
+        "lon": 94.53305214
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Kobulong",
+      "habitation": "Mopungchuket",
+      "address": "mopungchuket",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18e619ed99de7dba",
+      "name": "Health and wellness centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.35635587,
+        "lon": 94.60561871
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Longmisa",
+      "address": "Longmisa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5449f2ebc205793d",
+      "name": "Health and Wellness Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.39241915,
+        "lon": 94.55156087
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Kobulong",
+      "habitation": "Sungratsu",
+      "address": "Sungratsu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3edf6965ae27ae47",
+      "name": "Imkongmeren Memorial District Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.31876317,
+        "lon": 94.5213401
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Ungma",
+      "address": "Ungma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b87c13ac99e631f7",
+      "name": "Kangtsung PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.7088135,
+        "lon": 94.7085162
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Changtongya",
+      "habitation": "Kangtsung",
+      "address": "Kangtsung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31623d9db54388fa",
+      "name": "Merangkong PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.61069679,
+        "lon": 94.66548194
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Changtongya",
+      "habitation": "Merangkong",
+      "address": "Merangkong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19514533591cd5d5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.224564011208,
+        "lon": 94.551200252026
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Longsa",
+      "address": "Longsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26fbd9d1ba97b9d3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.37987365,
+        "lon": 94.4460443
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (S)",
+      "habitation": "Chungtia",
+      "address": "Chungtia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97909b31cd7f75e6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.297133333333,
+        "lon": 94.501756666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Ungma",
+      "address": "Ungma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f029b418f4c908e5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.43211,
+        "lon": 94.664565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Changtongya",
+      "habitation": "Phangsang",
+      "address": "Pangsang compound",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e14e0aaedae6636",
+      "name": "PHC Chuchuyimlang",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.465094999999,
+        "lon": 94.643926666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Changtongya",
+      "habitation": "Chuchuyimlang hq",
+      "address": "Chuchuyimlang Hq",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99bdd6e1cea1890d",
+      "name": "PHC Lakhuni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.557508333333,
+        "lon": 94.438695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Longchem",
+      "habitation": "Alongtaki Compound",
+      "address": "Alongtaki Compound",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7604fb1e80e09120",
+      "name": "PHC Longchem",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.616361666666,
+        "lon": 94.50273
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Longchem",
+      "habitation": "Longchem Compound",
+      "address": "Longchem Compound",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d27d6efd8d53959",
+      "name": "Primary health and welfare centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.35641395,
+        "lon": 94.60584485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Longmisa",
+      "address": "Longmisa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29173aa01a586c53",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.44593651,
+        "lon": 94.5453133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Kobulong",
+      "habitation": "Longjang",
+      "address": "Longjang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ceb8dcd360415c3",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.37728811,
+        "lon": 94.44950749
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (S)",
+      "habitation": "Chungtia",
+      "address": "Chungtia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/019f2696032410fa",
+      "name": "Primary health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.297126666666,
+        "lon": 94.501749999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Ungma",
+      "address": "Ungma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0910060c2604135a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.26553421,
+        "lon": 94.41587254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (S)",
+      "habitation": "Longkhum",
+      "address": "Longkhum",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4df4f79df82731a8",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.29304821,
+        "lon": 94.40047719
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (S)",
+      "habitation": "Mangmetong",
+      "address": "Mangmetong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0d976d2e84dfd53",
+      "name": "Sub centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.37478957,
+        "lon": 94.42995251
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (S)",
+      "habitation": "Kinunger",
+      "address": "Kinunger",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6194ced5f5e0fe81",
+      "name": "Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.297231666666,
+        "lon": 94.50182
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Ungma",
+      "address": "Ungma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad8fb583a8f34e46",
+      "name": "Sub Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.37873557,
+        "lon": 94.43703028
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (S)",
+      "habitation": "Aliba",
+      "address": "Aliba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/814c00a28ede1cff",
+      "name": "TB Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.31836404,
+        "lon": 94.52126409
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Nagaland",
+      "reportedDistrict": "Mokokchung",
+      "block": "Ongpangkong (N)",
+      "habitation": "Ungma",
+      "address": "Ungma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_nagaland.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

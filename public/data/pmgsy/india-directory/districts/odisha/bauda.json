@@ -1,0 +1,306 @@
+{
+  "state": "Odisha",
+  "district": "Bauda",
+  "records": [
+    {
+      "id": "pmgsy/f4bb28f364a0a788",
+      "name": "CHC Adenigada",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.495682433248,
+        "lon": 84.479403728619
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Harbhanga",
+      "habitation": "Adenigarh",
+      "address": "Adenigada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abff4bd00d3e04a7",
+      "name": "Community Health centre at Kantamal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.6527295,
+        "lon": 83.74979333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Kantamal",
+      "habitation": "Kantamal",
+      "address": "Kantamal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e47f21cc1ff1cd43",
+      "name": "New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.75694359,
+        "lon": 84.23160086
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Boudh",
+      "habitation": "Baghiapada",
+      "address": "Baghiapada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b34a1e50690ab09e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.73199524,
+        "lon": 84.23247538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Boudh",
+      "habitation": "Baghiapada",
+      "address": "baghiapada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd9d4f0c1e5037fe",
+      "name": "PHC at Charichhak",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.58414856,
+        "lon": 84.42288653
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Harbhanga",
+      "habitation": "Banibhusanpur",
+      "address": "Banibhusandapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e488148bd1cde9e7",
+      "name": "PHC at Janhapank",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.85333119,
+        "lon": 84.20363986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Boudh",
+      "habitation": "Janhapank",
+      "address": "Janhapank",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f3de2bd070a0ea9",
+      "name": "PHC at Mundapada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.7883765,
+        "lon": 84.18650853
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Boudh",
+      "habitation": "Mundapada",
+      "address": "Mundapada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1392ebe2a5d75fc6",
+      "name": "PHC at Palsagora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.73417303,
+        "lon": 83.81353616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Kantamal",
+      "habitation": "Palasagora",
+      "address": "Palsagora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d6e406716aadd60",
+      "name": "PHC Sagada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.68737728,
+        "lon": 84.03425928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Boudh",
+      "habitation": "Sagada",
+      "address": "Sagada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a1271fa95c700d09",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.531695,
+        "lon": 83.675435
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Kantamal",
+      "habitation": "Ghantapada",
+      "address": "Ghantapada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daacc83d66e06e2b",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.451278333333,
+        "lon": 83.6753
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Kantamal",
+      "habitation": "Khuntigora",
+      "address": "Khuntigora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03c286c02325f563",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.702009727247,
+        "lon": 84.485939182341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Harbhanga",
+      "habitation": "Talagaon",
+      "address": "Talagaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/178f2dc2fdf2e99b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.70033473,
+        "lon": 84.11403078
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Boudh",
+      "habitation": "Ambajhari",
+      "address": "Ambajhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1972cfdbd47b4088",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.70084514562,
+        "lon": 84.482654230669
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Harbhanga",
+      "habitation": "Dhalpur",
+      "address": "Dhalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f604d7629c5b1c4e",
+      "name": "Xrt",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.844154621193,
+        "lon": 84.318554224879
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Boudh",
+      "block": "Harbhanga",
+      "habitation": "Arkhapadar",
+      "address": "Boudh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

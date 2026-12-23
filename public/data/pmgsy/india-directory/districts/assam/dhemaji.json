@@ -1,0 +1,466 @@
+{
+  "state": "Assam",
+  "district": "Dhemaji",
+  "records": [
+    {
+      "id": "pmgsy/0151443878c9595b",
+      "name": "Amguri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.44138447,
+        "lon": 94.63677093
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Sissiborgaon",
+      "habitation": "No.1 Amguri",
+      "address": "Amguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c19573d2f253777",
+      "name": "Batgharia SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.417976666666,
+        "lon": 94.527583333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Dhemaji",
+      "habitation": "Singimari",
+      "address": "Dhemaji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d32e7b1a156a4c8a",
+      "name": "BCB Care Hospitals Private Limited",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.470495696179,
+        "lon": 94.558212719857
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Dhemaji",
+      "habitation": "Nalanipam",
+      "address": "Dhemaji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c059dcc8fbeba412",
+      "name": "Bijoypur MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.76390124,
+        "lon": 95.15588645
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Murkongsellek",
+      "habitation": "Bijoy Pur",
+      "address": "Bijoypur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/519d0a90893f578c",
+      "name": "Borala New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.512133003919,
+        "lon": 94.328614825348
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Bordoloni",
+      "habitation": "Uriamguri",
+      "address": "Borola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/deb4534c597c48db",
+      "name": "Bordoloni MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.420675277201,
+        "lon": 94.441348406687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Bordoloni",
+      "habitation": "Holowdunga",
+      "address": "Hollodunga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bf05a8632c23eb2",
+      "name": "Chimenmukh MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.669385,
+        "lon": 94.817616666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Sissiborgaon",
+      "habitation": "Lama Borgayan",
+      "address": "lama borgayan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7a20a9a1fb90840a",
+      "name": "Chowkham Gaon PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.403288190696,
+        "lon": 94.417331176609
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Bordoloni",
+      "habitation": "Burhakuri",
+      "address": "Chowkham Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a49ecac9322fc5cc",
+      "name": "Deorighat State Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.51381225,
+        "lon": 94.75530639
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Sissiborgaon",
+      "habitation": "No.1 Deorighat",
+      "address": "Deorighat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0b8f8369fab9b99",
+      "name": "Dhemaji Town Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.479981957003,
+        "lon": 94.564970294013
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Dhemaji",
+      "habitation": "Era Dhal",
+      "address": "Dhemaji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4afe5af4af41d800",
+      "name": "Gerukamukh UHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.474586509135,
+        "lon": 94.309090663478
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Bordoloni",
+      "habitation": "Dirpai NLR Grant",
+      "address": "Gerukamukh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cb6b7ed47d0e4b9",
+      "name": "Jonai CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.836489444598,
+        "lon": 95.216650860384
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Murkongsellek",
+      "habitation": "No 2 Murkong Selek",
+      "address": "Murkong Selek No 2, jonai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94be1bb6f4e192c0",
+      "name": "Laimekuri Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.75517045,
+        "lon": 95.07236359
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Murkongsellek",
+      "habitation": "No 1 Majulipur",
+      "address": "Majulipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa4d6b11f2c5bbeb",
+      "name": "Lamajan Health and Wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.62718834,
+        "lon": 94.89669783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Murkongsellek",
+      "habitation": "Lamajan Joypur",
+      "address": "Lamajan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c90bf36916ceb256",
+      "name": "Machkhowa Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.33675674,
+        "lon": 94.60521965
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Machkhowa",
+      "habitation": "Sisi Bangali",
+      "address": "Machkhowa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/707505dbc8bf21e7",
+      "name": "Mechaki Tangani MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.462108135223,
+        "lon": 94.701043367385
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Sissiborgaon",
+      "habitation": "No 1 Machaki Tongani",
+      "address": "Mechaki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3c3f237d278918b",
+      "name": "Mili Hospital and Research Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.472918333333,
+        "lon": 94.558118333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Dhemaji",
+      "habitation": "Tanga Para Nepali",
+      "address": "Dhemaji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/57b783bafab3c732",
+      "name": "Ramdhan MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.725365449999,
+        "lon": 95.056323633333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Murkongsellek",
+      "habitation": "Ramdhan No 3",
+      "address": "Ramdhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/639480c2fd9a37dd",
+      "name": "Silapathar UHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.60076223,
+        "lon": 94.72502597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Sissiborgaon",
+      "habitation": "Silapathar Na Gaon",
+      "address": "Silapathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46132633c4d4122b",
+      "name": "Simenchapori MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.702317247324,
+        "lon": 94.917895301371
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Murkongsellek",
+      "habitation": "Siman Chapari No 3",
+      "address": "simenchapori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b566fdf260eed485",
+      "name": "Sissikalghar Songsonia noiporiaMPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.36682404,
+        "lon": 94.62219004
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Sissiborgaon",
+      "habitation": "Chumani",
+      "address": "Borlung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbe48511cccb2c36",
+      "name": "Sissimukh MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.337026666666,
+        "lon": 94.605016666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Machkhowa",
+      "habitation": "Sisi Bangali",
+      "address": "SISSIMUKH",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0d5dce8d2749c22",
+      "name": "Somkong PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.67221238,
+        "lon": 94.89343817
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Dhemaji",
+      "block": "Murkongsellek",
+      "habitation": "Somkong Boro",
+      "address": "Somkong",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

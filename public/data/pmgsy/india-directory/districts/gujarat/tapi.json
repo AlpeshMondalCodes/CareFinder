@@ -1,0 +1,1046 @@
+{
+  "state": "Gujarat",
+  "district": "Tapi",
+  "records": [
+    {
+      "id": "pmgsy/3b6577b2a552bace",
+      "name": "Ayurvedic Dispensary Virpor",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.96627776,
+        "lon": 73.32592619
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Valod",
+      "habitation": "Virpor",
+      "address": "At Manav Kalyan trust opp virpor college virpor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38a00add9072842a",
+      "name": "bandharpada PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.07108857,
+        "lon": 73.50291346
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Bandharpada",
+      "address": "PHC center at Bandharpada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba7e02c42adfbb36",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.17760208,
+        "lon": 73.7685656
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Fulwadi",
+      "address": "at uchchhal ta uchchhal dist tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e69f1f6d3de919ad",
+      "name": "CHCenter",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.48081034,
+        "lon": 74.2079106
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Nizar",
+      "address": "At Nizar Ta Nizar Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a175643a4202261",
+      "name": "Helth Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.4814227,
+        "lon": 74.14595682
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Musalma",
+      "address": "at K Velda Ta Nizar Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e8848cf033b7849",
+      "name": "MAA Umiya Hospital Talav Street Buhari",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.97081704,
+        "lon": 73.3061972
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Valod",
+      "habitation": "Talav Falia",
+      "address": "Talav Street Buhari Andhatri road Buhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0430f4b7e4d9d920",
+      "name": "P H C",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.47630579,
+        "lon": 74.19620286
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Patel",
+      "address": "At Nizar Ta Nizar Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/802af10b5fab4d26",
+      "name": "P H C",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.46408999,
+        "lon": 74.11116459
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Khodada",
+      "address": "At Khorda Ta Nizar Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88408b9c0ae46d4a",
+      "name": "P H Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.48453038,
+        "lon": 74.22713974
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Wanka",
+      "address": "At Wanka Ta Nizar Dist Tapu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba75056431ccc3a1",
+      "name": "P H Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.51752024,
+        "lon": 74.31869547
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Vyaval",
+      "address": "At vyaval Ta Nizar Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0df512115137f3bd",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.43219751,
+        "lon": 74.0029474
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Raigadh",
+      "address": "raigh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef1055f8f3022c0c",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.33312403,
+        "lon": 73.91689931
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Fulumaran faliya",
+      "address": "at fulumran ta uchchhal dist tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88d95f8e4b211e77",
+      "name": "PHc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.38899569,
+        "lon": 73.91363669
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Chitpur",
+      "address": "At patibandhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/01869bf83ee08939",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.17689178,
+        "lon": 73.77423672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Patel",
+      "address": "at uchchhal ta uchchhal dist tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61b48c1526d7f74a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.47981362,
+        "lon": 74.13767423
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Veldha",
+      "address": "ATK Veldha Ta Nizar Ta Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d50b661deb298f6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.54082339,
+        "lon": 74.29266014
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Sadgavan",
+      "address": "At Sadgavan Ta Kukarmunda Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cddf96e945959b08",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.28815075,
+        "lon": 73.861686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Mohini",
+      "address": "AT Mohini Ta Uchchhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f30a6455bf73eeb8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.16200052,
+        "lon": 73.71656094
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Upla",
+      "address": "At Sakarda Ta Uchchhal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa679e80e263255e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.17707599,
+        "lon": 73.77444867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Babarghat falia",
+      "address": "At Babarghat ta Uchchhal Dist Tap",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e052b4b79dc8f23",
+      "name": "PHC Algat",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.95808173,
+        "lon": 73.22671442
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Valod",
+      "habitation": "Gokul Falia",
+      "address": "Gokul faliyu Algat Ta Valod Di Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f00ba9cea0c2da5",
+      "name": "PHC at Balpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.00639413,
+        "lon": 73.42659929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Balpur Falia",
+      "address": "PHC at Balpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5001db1e5838c012",
+      "name": "PHC at Buhari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.97095897,
+        "lon": 73.30606077
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Valod",
+      "habitation": "Buhari",
+      "address": "buhari Andhatri road Buhari Ta Valod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6832a9b9be58afd1",
+      "name": "PHC at Champawadi Dadri Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.170683091875,
+        "lon": 73.38678561151
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Dadri Falia",
+      "address": "PHC at Champawadi Dadri Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c21115f7b3e55b1",
+      "name": "PHC at Chhindiya Dungri Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.06618943,
+        "lon": 73.41193455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Dungri falia",
+      "address": "PHC at Chhindiya Dungri Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/920313ec05387a0e",
+      "name": "PHC at Jesingpura Dadari falia",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.00027986,
+        "lon": 73.36397487
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Dadari falia",
+      "address": "PHC at Jesingpura Dadari falia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e22b481d0fd0e255",
+      "name": "PHC at Kala Vyara Dankuva Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.260568899522,
+        "lon": 73.406201452016
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Dhantuve",
+      "address": "PHC at Kala Vyara Dankuva Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ae7052ece601041",
+      "name": "PHC at Karanjkhed Bazaar Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.885189130934,
+        "lon": 73.430986946537
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Karanjkhed",
+      "address": "PHC at Karanjkhed Bazaar Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03f85423b3166d91",
+      "name": "PHC at Khanpur Kotval Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.04080449,
+        "lon": 73.3467309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Khanpur",
+      "address": "PHC at Khanpur Kotval Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa07b054a11fe372",
+      "name": "PHC at Lakhali Dadari Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.028152539597,
+        "lon": 73.490551225841
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Dadri falia",
+      "address": "PHC at Lakhali Dadari Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f30d86db8fbe7b7",
+      "name": "PHC at Maipur Fafdi Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.103012190993,
+        "lon": 73.348118551075
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Mainpur",
+      "address": "PHC at Maipur Fafdi Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7762d4f17f22dc3b",
+      "name": "PHC at Padamdungari Patel Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.834727250611,
+        "lon": 73.396068736911
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Patel falia",
+      "address": "PHC at Padamdungari Patel Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b6a2a4be39a7e98",
+      "name": "PHC at Panchol Bus Stand Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.922765294089,
+        "lon": 73.375967172905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Panchol",
+      "address": "PHC at Panchol Bus Stand Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5dd763233dbcc9f5",
+      "name": "PHC at Pipalwada Mandir faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.894839122771,
+        "lon": 73.477045297622
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Pipalwada",
+      "address": "PHC at Pipalwada Mandir faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12c227098efdcee7",
+      "name": "PHC at Pithadara High School Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.91071406,
+        "lon": 73.40583253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "High school",
+      "address": "PHC at Pithadara High School Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d9ab4c1d07866da",
+      "name": "PHC at Vaghpani Nishal Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.183596762689,
+        "lon": 73.410147652029
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Vaghpani",
+      "address": "PHC at Vaghpani Nishal Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/639ab430cbe9a6d7",
+      "name": "PHC Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.52535198,
+        "lon": 74.00051477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Gangtha",
+      "address": "At Gangtha Ta Kukarmunda Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/585c6b3018eacb27",
+      "name": "PHC Nimbhora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.52919933,
+        "lon": 74.27340157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Nibhora",
+      "address": "At Kukarmunda Ta Kukarmunda Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0958da92b714e06",
+      "name": "PHC singapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.25265496,
+        "lon": 73.51781094
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Singapur",
+      "address": "PHC at Singapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bb250c97bcdd87d",
+      "name": "Primary health Center Agaswan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.16971419,
+        "lon": 73.43290845
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Agasvan",
+      "address": "Primary health Center at Agaswan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1147ff29efa6cf65",
+      "name": "Primary Health Center at Gadat Nishal Faliya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.971196683968,
+        "lon": 73.358287476003
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Gadat",
+      "address": "Primary Health Center at Gadat Nishal Faliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1481113dbe22ae3",
+      "name": "Primary Health Center at Jamkhadi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.09124538,
+        "lon": 73.62137669
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Jamkhadi",
+      "address": "Jamkhadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0626b6b7482cdb16",
+      "name": "Primary health center at Khervada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.28014005,
+        "lon": 73.46927253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Kheravada",
+      "address": "Primary health center at Khervada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7052f8493ad88f6",
+      "name": "Primary health center at Virthva",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.00393086,
+        "lon": 73.80093383
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Virathva",
+      "address": "Primary health center at Virthva",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/970b4a2fcdc1e69a",
+      "name": "Primary Health Centre at Dolvan Depo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.90687368,
+        "lon": 73.3333528
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Vyara",
+      "habitation": "Depo",
+      "address": "Primary Health Centre at Dolvan Depo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5c5734ac3651c1af",
+      "name": "Primary Health Centre kalamkui",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.15804934,
+        "lon": 73.30854813
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Valod",
+      "habitation": "Nishal Falia",
+      "address": "Primary Health Centre at kalamkui nishal falia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24bcbc77b9c29147",
+      "name": "Primary Helth Centre at Degama village",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.07818654,
+        "lon": 73.32233134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Valod",
+      "habitation": "Kokanvad",
+      "address": "Primary Helth Centre at degama kokanvad falia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c25c195ade99fd9e",
+      "name": "Primey health center Borda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.39035722,
+        "lon": 73.74889884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Amalpad",
+      "address": "Primey health center at Amlpada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e4011ed94f40574",
+      "name": "Public Helth Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.4894225,
+        "lon": 74.18243264
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Nizar",
+      "habitation": "Mubarkpur",
+      "address": "At Mubbarakpur TaNizar Dist Tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca3a0a79aa1ec0b5",
+      "name": "Referral and Community Health Center of Valod Taluka",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.04734003,
+        "lon": 73.26805504
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Valod",
+      "habitation": "Valod",
+      "address": "Near Valod Char Rasta, Valod Taluka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e553ad087c82c123",
+      "name": "Refral Hospital Uchchhal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.17458408,
+        "lon": 73.77162919
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Uchchhal",
+      "habitation": "Fulwadi",
+      "address": "At Fulwadi ta Uchahhal dist tapi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6792f53a3216f293",
+      "name": "ukai phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.2234513,
+        "lon": 73.57932268
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Bhurival",
+      "address": "ukai phc at bhurivel",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/159b99ed218544de",
+      "name": "Ukhalda PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.2215028,
+        "lon": 73.48742925
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Gujarat",
+      "reportedDistrict": "Tapi",
+      "block": "Songadh",
+      "habitation": "Ukhalda",
+      "address": "PHC Center at Ukhalda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

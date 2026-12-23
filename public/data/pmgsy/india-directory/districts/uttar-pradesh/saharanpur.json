@@ -1,0 +1,4566 @@
+{
+  "state": "Uttar Pradesh",
+  "district": "Saharanpur",
+  "records": [
+    {
+      "id": "pmgsy/71a49178fee6e31e",
+      "name": "Anum Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.74000774,
+        "lon": 77.65143502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Shakankla",
+      "address": "Shakankla Devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4578e2f0ada82f9",
+      "name": "ayurvedic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.8311099,
+        "lon": 77.6198123
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Mirpur Mohanpur",
+      "address": "mirpur nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a61857dc2034ddb3",
+      "name": "Bedded hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.01300886,
+        "lon": 77.71505884
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Chamarikhera",
+      "address": "chamarikhera puwarka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40963aae710dd809",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.63996875,
+        "lon": 77.51901288
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Jaipur",
+      "address": "jaipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/76c7edcbd6dfb013",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.20053231,
+        "lon": 77.57394531
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Sadholi Kadim",
+      "address": "Sadholi Kadeem",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b29b681b8c692499",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.16646798,
+        "lon": 77.62032457
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Beht Dehat",
+      "address": "Behat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bec0c40ba7e91ca1",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.93142056,
+        "lon": 77.46802365
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Sabdalpur Shivdaspur",
+      "address": "Shabdalpur Shivdaspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1282cafe76cb15db",
+      "name": "CHC Ambehata Peer",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.857139065862,
+        "lon": 77.328045079485
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Ambehata Dehat",
+      "address": "Ambehata",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8f87c559643817a",
+      "name": "CHC CHILKANA SRE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.084534273483,
+        "lon": 77.470242055133
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Chilkana Dehat",
+      "address": "Sultanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e6bdcd4b113f1dd",
+      "name": "CHC Nakur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.921234054491,
+        "lon": 77.300013899803
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Nakur Dehat",
+      "address": "Nakur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/010ff4b851063034",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.77737423,
+        "lon": 77.45672332
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Tipra",
+      "address": "tipra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/440eea3fcebec70f",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.12349451,
+        "lon": 77.69593178
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Puwarka",
+      "address": "puwarka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/50cf742aeafe0c3b",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.646118333333,
+        "lon": 77.644961666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Imliya",
+      "address": "Lmliya devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/64be85fb00357e83",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.04307157,
+        "lon": 77.76018953
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Fatehpur bhado",
+      "address": "fatehpur bhado",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7254233ae3137c6d",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.71541978,
+        "lon": 77.42110049
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Nanota Dehat",
+      "address": "Nanota dehat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/83b37a6789fe0631",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.98973729,
+        "lon": 77.68435925
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Harora Must",
+      "address": "harora must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7d5ecf178e3b612",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.77509443,
+        "lon": 77.54674547
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Ambehata Chand",
+      "address": "ambehata chand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb70bd5e8fc1c211",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.09647942,
+        "lon": 77.5963583
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Randaul",
+      "address": "randaul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0297b1e5f664d731",
+      "name": "Community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.620351666667,
+        "lon": 77.65364
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Rankhandi",
+      "address": "rankhandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bead4faf9f155d84",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.922521556727,
+        "lon": 77.687764260917
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Sunehti Khad khadi",
+      "address": "Sunahati Khadkadi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/135ebc365189bedf",
+      "name": "Dr Sharauf Charity Eye Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.884331838084,
+        "lon": 77.501717096024
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Manani",
+      "address": "Manali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39145d034b9b001f",
+      "name": "Health Center Bhalswa Issapur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.91745817475,
+        "lon": 77.635337216779
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Bhalswa issapur",
+      "address": "Bhalswa Issapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bc75e6790440e2c",
+      "name": "Health Sub Center Dholamajra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.885031860321,
+        "lon": 77.258318793028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Dhola Majra",
+      "address": "Dhola Majra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6333e19fcf17119",
+      "name": "Kunwar Shekhar Vijendra Hospital and Research Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.782121200114,
+        "lon": 77.275932272896
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Gangoh Majbata Dehat",
+      "address": "Gangoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/528f8f32cc91c4e5",
+      "name": "MS Hospital and Ultrasound",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.787731585092,
+        "lon": 77.260868651792
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Gangoh Majbata Dehat",
+      "address": "Gangoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/005b365e113807a6",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.962137113325,
+        "lon": 77.371303830295
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Sapla Bagampur",
+      "address": "Sapla Begampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02102ce566cc7386",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.882531831972,
+        "lon": 77.420673575252
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Harpali",
+      "address": "Harpali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/088075d830eef052",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.886699336711,
+        "lon": 77.472329959758
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Nalhera Gujjar",
+      "address": "Nalhera Gujjar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18fdf739205f2005",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.971258677542,
+        "lon": 77.469510314986
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Chater Sali",
+      "address": "Chater Sali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2accf9ba4fc4f340",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.646116666666,
+        "lon": 77.616888333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Ambehata Sheikh",
+      "address": "Ambehata sheikh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c6262e8a6ac1705",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.9458148,
+        "lon": 77.4700179
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Kumaharheda",
+      "address": "Kumharheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5029a4ad64dfd090",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.968003313988,
+        "lon": 77.380946539342
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Gadarhedi",
+      "address": "Gadarhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/518472fba6ae599f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.838515063747,
+        "lon": 77.402915088459
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Islamnagar",
+      "address": "Islamnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5386f99fca3bea78",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.047289999201,
+        "lon": 77.450959822162
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Chalakpur",
+      "address": "Chalakpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8161a9e0d266bc6f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.9409839,
+        "lon": 77.47659249
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Bittiya",
+      "address": "Bitiya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8cbd72686c317059",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0597118,
+        "lon": 77.47967187
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Patni",
+      "address": "Patni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bd3f17270a9a603",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.90008728,
+        "lon": 77.44782962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Sahajawa",
+      "address": "Sahjawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3bc51a57784279e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.02755648,
+        "lon": 77.32793744
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Kutubpur Must",
+      "address": "Kutubpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4728dda9c13027d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.026409253478,
+        "lon": 77.431859979406
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Ibrahimpura",
+      "address": "Ibrahimpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b29a829707b6b453",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.918219000101,
+        "lon": 77.525484496727
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Mawikalan",
+      "address": "New Awas Vikas Kashiram Colony",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b56cddce5e40bdab",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.947024499997,
+        "lon": 77.470781849697
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Ahamedpur Bhrahman",
+      "address": "Ahamadpur Brahamn Majara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0a68b10f8db285b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.00383905135,
+        "lon": 77.471780218184
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Pilkhani",
+      "address": "Pilakhani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff4f01495b6d810d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.924381501041,
+        "lon": 77.575311390683
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Sheikh pura Kadim",
+      "address": "Sheikh pura Kadim",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55aa37bb6121d19f",
+      "name": "PHC Adhyana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.90171209909,
+        "lon": 77.278413651511
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Adiyana",
+      "address": "Adhyana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/239a427f0c26d861",
+      "name": "PHC Kamboha mazra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.170743907802,
+        "lon": 77.531112777069
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Rasoolpur",
+      "address": "Kamboha mazra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5bb162fab98e5831",
+      "name": "PHC Salarpura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.826288255862,
+        "lon": 77.256235135719
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Salarpura",
+      "address": "Salarpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/532503a83395a75e",
+      "name": "PHC Tabar Must",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.970339643769,
+        "lon": 77.271844251081
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Tabar Must",
+      "address": "Tabar Must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd5cc50191272265",
+      "name": "Prathmik Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.87576858,
+        "lon": 77.5655808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Nandi Must",
+      "address": "Baliyakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f310521abb8df425",
+      "name": "primary healtcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.75398912,
+        "lon": 77.45426334
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Sona Arjunpur",
+      "address": "sono arjunpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b0d5690a9b9313c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.81262424,
+        "lon": 77.63510669
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Baseda",
+      "address": "baseda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d542c21b02e7c50",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.84446452,
+        "lon": 77.59457624
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Nanheda Bhuddakheda",
+      "address": "nanheda bhuddakheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17b4545d5fb597ba",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08655617,
+        "lon": 77.60500545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Redi Mehiuddinpur",
+      "address": "redi mehiuddinpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22f1bb71d573fc55",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.80123236,
+        "lon": 77.58838461
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Sitla khera Must",
+      "address": "sitla khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24c46894587f6f6d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.82117718,
+        "lon": 77.67451215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Tajpur",
+      "address": "tajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46616e0e8aa410e3",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.645676666667,
+        "lon": 77.665341666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Gunarsa",
+      "address": "Gunarsa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/491386afafd5558c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.82573288,
+        "lon": 77.73970055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Falodha",
+      "address": "falodha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7974b2e8ed5673dc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.81401916,
+        "lon": 77.71090873
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Bachiti",
+      "address": "bachiti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcd53014ad7b6fdb",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.79637943,
+        "lon": 77.73166842
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Bhatol",
+      "address": "bhatol nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d79fac0e1930d4cd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.14923992,
+        "lon": 77.69069464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Rampur",
+      "address": "rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d878b8b5321fc25f",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.79424363,
+        "lon": 77.66378363
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Paniyali Kasimpur",
+      "address": "paniyali kasimpur nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f18eba490d319b62",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.78454527,
+        "lon": 77.58556802
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Sohan chida Must",
+      "address": "sohan chida nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2036df74648f2802",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.8406438,
+        "lon": 77.69834719
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Khara Mugal",
+      "address": "Khara Mugal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24a4943020c7e3b6",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.77571059,
+        "lon": 77.69178905
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Isamilpur Gujjar",
+      "address": "Isamilpur Gujjar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5d51da86a9e885c",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73908085,
+        "lon": 77.61850047
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Adiyana",
+      "address": "Adiyana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e08fa50028b16280",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.869136,
+        "lon": 77.68676281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Dangheda",
+      "address": "Dangheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03aa0a63e2e4de85",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16100082,
+        "lon": 77.73440996
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Samaspur",
+      "address": "samaspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04f54dacff8aa1fb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.70572996,
+        "lon": 77.52858605
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Badgaun",
+      "address": "badgaun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/056ae8a0682d7517",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.72741399,
+        "lon": 77.3707557
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Tikrol",
+      "address": "tikrol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07ec0913ebbdcfd5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.13952477,
+        "lon": 77.86620949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Ganeshpur",
+      "address": "Ganeshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/08dd4725c4ecdc4f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.77056571,
+        "lon": 77.65922796
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Thalheri bujurg",
+      "address": "Thalhedi bujurg nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09e83b917f27712d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.1248938,
+        "lon": 77.67650568
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Bubka",
+      "address": "bubka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a8a7483e68ccc5a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.75773975,
+        "lon": 77.76452361
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Chondaheri",
+      "address": "Chondaheri nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0c033d13141e76c2",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0370254,
+        "lon": 77.56876658
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Nagrajpur",
+      "address": "nagrajpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ce4c89d8da0aaf4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.71157983,
+        "lon": 77.75594198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Dugchadi Malakpur",
+      "address": "Dugchadi Malakpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0d249def1a583bc1",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.99679908,
+        "lon": 77.56509447
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Rasoolpur",
+      "address": "rasoolpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/118929b600b5f1c5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69440744,
+        "lon": 77.43595748
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Pando Kheri",
+      "address": "pando kheri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1352b4d9c25c4565",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.691996666667,
+        "lon": 77.788363333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Ransura",
+      "address": "Ransura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/14aac899f5b0c984",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73422825,
+        "lon": 77.7232611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Salhapur",
+      "address": "Salhapur nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/175b6df650dae3ce",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.19233555,
+        "lon": 77.69069844
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Jashmaur",
+      "address": "jashmaur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18508394318462af",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.03134121,
+        "lon": 77.59171159
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Mirzapur",
+      "address": "mirzapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1bcf4995b574dc4a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09524429,
+        "lon": 77.73225036
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Khujnawar Must",
+      "address": "khujnawar must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22d0ba7d7d2586f8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.68114911,
+        "lon": 77.48984173
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Mora",
+      "address": "mora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2310c17e7beeba44",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.66742881,
+        "lon": 77.37150694
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Babsi Raipur",
+      "address": "babsi raipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/242fb0a5a8361b6a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.66819693,
+        "lon": 77.74798937
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Fulush Akbarpur",
+      "address": "Fulash akbarpur devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2eb72074441e54d0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.7221334,
+        "lon": 77.64397381
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Khedi Asha",
+      "address": "Khedi Asha devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f2bbee3165ba66b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.06105254,
+        "lon": 77.67461803
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Baheda Kalan",
+      "address": "baheda kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3db75ff21672bd2a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.13205005,
+        "lon": 77.65518147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Sansarpur",
+      "address": "sansarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ef1675c4caa638d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08859836,
+        "lon": 77.62357902
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Pansar",
+      "address": "pansar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40ecfa751469b07f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.64464654,
+        "lon": 77.54367513
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Bhatpura",
+      "address": "bhatpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/445621caa98bf767",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.03068202,
+        "lon": 77.60172623
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Piki",
+      "address": "piki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44cbcefddfbd8d22",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.67049227,
+        "lon": 77.56319717
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Chirau Must",
+      "address": "chirau must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f10d2efd124147f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16389332,
+        "lon": 77.70693279
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Khurrampur",
+      "address": "khurrampur block muzaffarabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/537832ee8a196581",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12752611,
+        "lon": 77.62522861
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Nagla Babail khurd",
+      "address": "nagla babail khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54a1cd9c4474be22",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.18076507,
+        "lon": 77.72200606
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Jaitpur kalan",
+      "address": "jaitpur kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5a5024b22ab520c5",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09936037,
+        "lon": 77.82551854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Beharigarh",
+      "address": "beharigarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5be476038490c638",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08415957,
+        "lon": 77.67795885
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Musail",
+      "address": "musail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60b9cfbe2cc4fd5a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.74553757,
+        "lon": 77.47269588
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Sambhalheri",
+      "address": "sambhalheri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60f278605b8648fb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.76508219,
+        "lon": 77.64950063
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Amboli",
+      "address": "Amboli Nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65d5548a9df507ae",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.9737567,
+        "lon": 77.66825278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Makkabans",
+      "address": "makkabans",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6babf5926a5df41c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69540915,
+        "lon": 77.74259099
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Miragpur",
+      "address": "miragpur dvbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6daf86055dc1cb6e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.6836061,
+        "lon": 77.50534895
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Ballumajra",
+      "address": "ballumajra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e87d083bbd48cfb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12660529,
+        "lon": 77.6554627
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Khidkawa Bhatkawa",
+      "address": "khidkawa bhatakawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70f274725398dc62",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69725018,
+        "lon": 77.72273909
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Manki",
+      "address": "manki devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72823aa2a5a22485",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.9928212,
+        "lon": 77.6779407
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Harora Aht",
+      "address": "harora aht",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/751920985c905918",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.18104278,
+        "lon": 77.7385051
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Kothdi Bahalolpur",
+      "address": "kothdi bahalolpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/788f9ca701c6380c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.71914785,
+        "lon": 77.5141719
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Dalheri",
+      "address": "dalheri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7bd9d0c8973a1815",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.7475759,
+        "lon": 77.60190189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "ChandanaKoli Must",
+      "address": "ChandanaKoli Must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c658c179ebe4c3f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12286482,
+        "lon": 77.71529167
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Muzaffrabad",
+      "address": "muzaffarabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cf891899322def6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.74327028,
+        "lon": 77.54986484
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Sahji",
+      "address": "sahji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d463ef9f28ddd36",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.65642755,
+        "lon": 77.71091665
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Babupur",
+      "address": "Babupur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80e2d9e225890a5d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.74965291,
+        "lon": 77.52938787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Miyangi",
+      "address": "miyangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a09a0bfba4f8133",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.671955,
+        "lon": 77.71257
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Fetahpur",
+      "address": "Fetehpur devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ac810c864d3dc1d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.71086541,
+        "lon": 77.50412793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Jhabiran",
+      "address": "jhabiran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8efbfbc7f017662f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.98749879,
+        "lon": 77.73299151
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Sambalki Gujjar",
+      "address": "sambalki gujjar block puwarka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91c7f7b90b3e5a6c",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.99768262,
+        "lon": 77.53051361
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Halalpur",
+      "address": "halalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93233f8868e136f0",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.681551666666,
+        "lon": 77.376241666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Bhari Dindarpur",
+      "address": "bhari dindarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/940936a6141c2ecf",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08635054,
+        "lon": 77.71016131
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Muradnagar Alis Jiwala Must",
+      "address": "muradnagar alis jiwala must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9456317231d4179b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.70247927,
+        "lon": 77.61613057
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Bhayala Kla",
+      "address": "Bhayala kla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/95c24e87997ed831",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.24371486,
+        "lon": 77.73282851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Nagal Mafi",
+      "address": "nagal mafi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e9d0fec5f376e81",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.682911666667,
+        "lon": 77.63854
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Jhabiran",
+      "address": "Jhabiran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3d60920815f44c8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.79640392,
+        "lon": 77.73184712
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Korwa",
+      "address": "Korwa nagal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad569936f42adfcc",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.68528435,
+        "lon": 77.55929102
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Shimlana Must",
+      "address": "shimlana must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b0bb982e23361665",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.97416054,
+        "lon": 77.63588274
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Kailashpur",
+      "address": "kailasjpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b25d5dbe8d048ccc",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.97187442,
+        "lon": 77.59576154
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Sadak Dudhali",
+      "address": "sadak dudhali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b334cb9cde59ad3b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05722365,
+        "lon": 77.73971984
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "kamalpur Must",
+      "address": "kamalpur must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b444a6d4d54b00ea",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.06177361,
+        "lon": 77.60480764
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Ghanakhandi",
+      "address": "ghanakhandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8635f6c51df76fa",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08139038,
+        "lon": 77.78314394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Sherpur Khanzadpur",
+      "address": "sherpur khanzadpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8bb3222684989ff",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.68216191,
+        "lon": 77.47711221
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Babupura",
+      "address": "babupura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba4d058225c9a838",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05264679,
+        "lon": 77.72094265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Halwana Must",
+      "address": "halwana must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bba35c6bc44bfcac",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.98456825,
+        "lon": 77.48664585
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Ismailpur",
+      "address": "ismailpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bec7fbd5b096995e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.94625045,
+        "lon": 77.72326656
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Chaura dev",
+      "address": "chaura dev",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6f3f44d324fc599",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.67637745,
+        "lon": 77.72860431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Sapla Bakal",
+      "address": "Sapla Bakal devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c79683e28eafeaa4",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.72717246,
+        "lon": 77.48490534
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Gudambh",
+      "address": "gudambh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb75afe73eccb181",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12601001,
+        "lon": 77.67549757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Anwarpur Baroli",
+      "address": "anwarpur baroli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cbb68482b72f244e",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.12822961,
+        "lon": 77.64477565
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Khidka junardar",
+      "address": "khidka junardar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf645a42ffc11695",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.664865,
+        "lon": 77.78827
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Rajupur",
+      "address": "Rajupur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd19e2c9dfb35069",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.01774917,
+        "lon": 77.74446512
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Gangouli",
+      "address": "gangouli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de46b05f705e3da2",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.15120699,
+        "lon": 77.70780192
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Kabirpur",
+      "address": "kabirpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e06c8c297ab086d9",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.08074474,
+        "lon": 77.74170195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "faridpur Alis Manduwala",
+      "address": "faridpur Alis manduwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e101831851f9b8b3",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09681932,
+        "lon": 77.65298157
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Jhijholi Mahmoodpur",
+      "address": "jhijholi mahmoodpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e14cb146c7cab105",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.76434711,
+        "lon": 77.40942703
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nanauta",
+      "habitation": "Amantmau",
+      "address": "amantmau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e88db153adb51e23",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22577717,
+        "lon": 77.70719429
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Alipur Alis Bhaguwala",
+      "address": "alipur ali bhaguwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eada066a983e711d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.74945922,
+        "lon": 77.48669498
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Husainpur",
+      "address": "husainpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb0264e5f64c1694",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05025205,
+        "lon": 77.70297163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Chobara",
+      "address": "chobara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb2859603d8552cf",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.17641403,
+        "lon": 77.65150227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Patharva",
+      "address": "patharva",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed3c377213e04052",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0083693,
+        "lon": 77.60192658
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Sambalki Sheikh",
+      "address": "sambalki sheikh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eda930f1046b626a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.00526254,
+        "lon": 77.64324611
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Nawada",
+      "address": "nawada block puwarka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edf1abf0e5e4bf14",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.75649929,
+        "lon": 77.51289693
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Sirsali Khurd",
+      "address": "sirsali khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef19937064446cd6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09914147,
+        "lon": 77.82562684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Thappel Ismailpur",
+      "address": "thappel ismailpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f441f2aa41cd7457",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.14623571,
+        "lon": 77.83654486
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Khushalipur",
+      "address": "khushalipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa232cd215ec7b13",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.85366607,
+        "lon": 77.55836943
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Shadholi Hariya",
+      "address": "shadholi hariya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fec48204add80040",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.9581813,
+        "lon": 77.69355794
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Puwarka",
+      "habitation": "Nagal",
+      "address": "nagal ahir",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffb6ab07be3f4d36",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.19417571,
+        "lon": 77.76778495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Kaluwala pahadpur",
+      "address": "kaluwala pahadpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/18cae204998c20ec",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73375166,
+        "lon": 77.75589074
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Gangdhaspur",
+      "address": "Gangdhaspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e6a3b53c932da9c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.676743333333,
+        "lon": 77.65453
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Lakhnoli",
+      "address": "Lakhnoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aebc2d86c53e9b33",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.7414976,
+        "lon": 77.68820844
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Bastam",
+      "address": "Bastam Devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b285d079691f163b",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.75807949,
+        "lon": 77.72610626
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Bhandeda Khas",
+      "address": "Bhndeda khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e6b6044c1dd90e1",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.887034086913,
+        "lon": 77.552769206778
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Malhipur",
+      "address": "Malhipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55633cf7331cf693",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.753578137606,
+        "lon": 77.236542273313
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Mohara",
+      "address": "Mohra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7153038037acfcca",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.25301537,
+        "lon": 77.62283278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Mizapur Poail",
+      "address": "Mirjapur Poele",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7bdbf57f7e99e4de",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.685408789665,
+        "lon": 77.307230802253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Titro Dehat",
+      "address": "Titro",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8440875e57130ac3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.706533364952,
+        "lon": 77.182443626225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Dulavali",
+      "address": "Kinda Kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/924d24151d206df2",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.783450025134,
+        "lon": 77.289012819529
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Sikanderpur",
+      "address": "Sikanderpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92a5188f8d647f2a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.892571092471,
+        "lon": 77.519255407811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Kankarui",
+      "address": "Kankar kui",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9785a7a988ab0d9c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.91817548,
+        "lon": 77.47930135
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Rehdi Malakpur",
+      "address": "Rehdi Malakpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7d6e13de8feec04",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.893793631345,
+        "lon": 77.602153681218
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Lakhnor Must",
+      "address": "Lakhnor Must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6c5b982a7dae3e5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.881918082639,
+        "lon": 77.526768854101
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Landhora Gujjar",
+      "address": "Landhora Gujjar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ce64e4acdeb29d94",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.13365269,
+        "lon": 77.46629664
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Panchkua",
+      "address": "Panchkua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de6cdc7b2979bafc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.951756168156,
+        "lon": 77.649547141045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Khajoori Akbarpur Must",
+      "address": "Khajoori Akbarpur Must",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/30f1645f9fb3215a",
+      "name": "primary healthcentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.82489579,
+        "lon": 77.50049555
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Rampur Maniharan",
+      "habitation": "Ghatheda",
+      "address": "ghatheda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5a3e92d5dc8eafd",
+      "name": "primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.943853333333,
+        "lon": 77.573624999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Dabki Junardar",
+      "address": "Dabki Junardar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ebb09862cba3ddd",
+      "name": "PSC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.928597933612,
+        "lon": 77.418084237724
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Fundpuri",
+      "address": "Fundpuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4debae0dfc27a6f",
+      "name": "PSC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.895672225393,
+        "lon": 77.377130510285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Kheda Afgan",
+      "address": "Kheda Afgan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11184ced27a3115c",
+      "name": "public health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.1066035,
+        "lon": 77.61637736
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Muzaffarabad",
+      "habitation": "Babail",
+      "address": "babail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9665ac544d6148e1",
+      "name": "Rajkiya Ayurvedic Chikatsalya Mahangi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.746312284842,
+        "lon": 77.325071431696
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Mahangi",
+      "address": "Mahangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65e34d44daac55e1",
+      "name": "Rajkiya Unani Chikitsalaya",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.0462965,
+        "lon": 77.51472617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Bhuddakhera",
+      "address": "Buddhakhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8bf233d0e7fa4af9",
+      "name": "Sub Centre Sirska",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.874350507743,
+        "lon": 77.255602972581
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Sirska",
+      "address": "Sirska",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2a04aab9aeb489b",
+      "name": "Sub Health Cenre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.11641386,
+        "lon": 77.54560634
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Kheda Mavat",
+      "address": "Khera Mevat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e30889f0c9d9455c",
+      "name": "Sub Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.8825035,
+        "lon": 77.39883187
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Dhorala",
+      "address": "Dhorala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/015a4b6b014ec25f",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.7866241,
+        "lon": 77.3498502
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Kher Shal",
+      "address": "Khersal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/121435b00769e63b",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.07796114,
+        "lon": 77.40301248
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Chouri",
+      "address": "Chouri Mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1989d2d8ff7b95fa",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22378438,
+        "lon": 77.61064692
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Fetahullahpura",
+      "address": "Jatowala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/248bc06c6e091cba",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.734892738052,
+        "lon": 77.26154582575
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Kutub khedi",
+      "address": "Kutub Kheri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c8d7bb71c103470",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.863221645355,
+        "lon": 77.395119667053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Kapoori",
+      "address": "Kapoori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3fae473aa8cecc3d",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.909448092803,
+        "lon": 77.407760666683
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Macharheri",
+      "address": "Machherhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/459caf29b86f733d",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.85042246,
+        "lon": 77.2878134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Ghatampur",
+      "address": "Ghatampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f316b4b9959f90f",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09584571,
+        "lon": 77.51040079
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Firozabad",
+      "address": "Firojabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/588de0d351e3c515",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.116922827438,
+        "lon": 77.474077194929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Bartha Kayast",
+      "address": "Bartha Kayast",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6264829b39d17578",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.21258225,
+        "lon": 77.65183586
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Alipura",
+      "address": "Alipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/633e9a0567bafe44",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.72474409733,
+        "lon": 77.222189689055
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Machroli",
+      "address": "Machhroli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63b5c69ff3a8aec2",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.82330463361,
+        "lon": 77.282478623092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Birakhedi",
+      "address": "Birakhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/695540012b14bbbb",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.31953808,
+        "lon": 77.59460673
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Faizabad",
+      "address": "Faijabad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ede36d4d20fed5c",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.926715609617,
+        "lon": 77.61039535515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Hasanpur Bhalsawa Must",
+      "address": "Hasanpur Bhalsawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87735d6e0286c737",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.831307171844,
+        "lon": 77.312268661335
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Radehdi",
+      "address": "Randhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87f63b5420be27b2",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.96905832,
+        "lon": 77.35324949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Shekhpura",
+      "address": "Shekhpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/91825a2f3b5c9627",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.693361371756,
+        "lon": 77.248511211947
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Khadlana",
+      "address": "Khadlana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d59b84781281741",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.997841715813,
+        "lon": 77.422553300858
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Sarsohedi",
+      "address": "Sarsohedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aeae91172b1d8422",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.112452339381,
+        "lon": 77.456902088597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Doodh garh",
+      "address": "Doodh garh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afeb26c4c31a0808",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.103836371563,
+        "lon": 77.464072974399
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Dholahedi",
+      "address": "Dholahedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be1c053696d2dc45",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22149107,
+        "lon": 77.56421632
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Sadholi Bhood",
+      "address": "Sadholi Bhood",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c227d90cbac7911e",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.23303709,
+        "lon": 77.61157546
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Ashgurpur",
+      "address": "Ashgarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ceebd20fd8c4e090",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.09297514,
+        "lon": 77.4358491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Dhumjheda",
+      "address": "Dhumjhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc2baa265ffc8a01",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69626955688,
+        "lon": 77.352529289201
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Manohra",
+      "address": "Manohara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/debb7846ee37beb8",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.27715086937,
+        "lon": 77.589515447617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Sikanderpur",
+      "address": "Sikandarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f02ca6056ed97a18",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.983513355255,
+        "lon": 77.404046058655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Budhera",
+      "address": "Budhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0ad4e97319ff41e",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.702787911519,
+        "lon": 77.166517423466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Kunda kla",
+      "address": "Kinda Kala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f460bb14bac3942f",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.696569293737,
+        "lon": 77.287454456091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Randhor",
+      "address": "Radour",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f88e15b8c185d8af",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.04628846,
+        "lon": 77.51473898
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Bhuddakhera",
+      "address": "Buddhakhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa70445d6d7c4245",
+      "name": "Sub Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.696836844087,
+        "lon": 77.317493017763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Tarbarkpur",
+      "address": "Tabrakpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cad3642f23458c4b",
+      "name": "Sub Health Centre Adhyana",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.91154323332,
+        "lon": 77.280612224713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Adiyana",
+      "address": "Adhyana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a6d9fe0e27396164",
+      "name": "Sub Health Centre Dhaiki",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.829114968888,
+        "lon": 77.34031509608
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Dhaiki",
+      "address": "Dhaiki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/27631932fc401d96",
+      "name": "Sub Health Centre Ismailpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.037752105854,
+        "lon": 77.355778701603
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Ismailpur",
+      "address": "Ismailpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d20ca93ce77d951b",
+      "name": "Sub Health Centre Jhabiran",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.958424307406,
+        "lon": 77.399577498436
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Jhabiran",
+      "address": "Jhabiran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a916eaca3fcaf28",
+      "name": "Sub Health Centre Kallarhedi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.844596260227,
+        "lon": 77.217890527099
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Kallarhedi",
+      "address": "Kallarhedi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ad08de450a3c166b",
+      "name": "Sub Health Centre Madthi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.250604837202,
+        "lon": 77.563295848668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sadholi Quadim",
+      "habitation": "Madthi must",
+      "address": "Madthi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17ee7e3e19902d23",
+      "name": "Sub Health Centre Nasrulla garh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.943024865352,
+        "lon": 77.248678263277
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nakur",
+      "habitation": "Nasrulla garh",
+      "address": "Nasrulla garh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e2eea2f5d23a7b5",
+      "name": "Sub Health Centre or Jaccha Bachha kendra Lakhnoti",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.776578666642,
+        "lon": 77.198244435713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Gangoh",
+      "habitation": "Lakhnoti Must",
+      "address": "Lakhnoti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02345e4b445a7cf8",
+      "name": "Sub Health Centre Raipur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.003847265616,
+        "lon": 77.437321962789
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Raipur",
+      "address": "Raipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f9727dbdc03489a1",
+      "name": "Sub PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.14036874,
+        "lon": 77.49820202
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Sarsawa",
+      "habitation": "Dholatpur",
+      "address": "Daulatpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a248331cb07b3601",
+      "name": "Subcenter Beritaga",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.938972257077,
+        "lon": 77.616932317614
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Beritaga Must",
+      "address": "Beritaga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15dc3539db659f49",
+      "name": "Subcenter Sawalpur Nawada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.92941613309,
+        "lon": 77.510466976091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Baliakheri",
+      "habitation": "Sawalpur Nawada",
+      "address": "Sawalpur Nawada",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/47ec3af738d69658",
+      "name": "up swasth Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.84461516,
+        "lon": 77.73174019
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Shivpur",
+      "address": "shivpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eca092b311d534d8",
+      "name": "up swasth Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.83337857,
+        "lon": 77.67549132
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Ranmalpur",
+      "address": "ranmalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d9fd02cbc4542b26",
+      "name": "upkendr nagal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.77876041,
+        "lon": 77.61308549
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Nagal",
+      "habitation": "Pirad",
+      "address": "pirad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/16b655f8817b4671",
+      "name": "Upkendra health centre Kurlki",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.63793227,
+        "lon": 77.71729431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Kurlki",
+      "address": "Kurlki Devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6c29e73723e529b",
+      "name": "Upkendra Labkari",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69742831,
+        "lon": 77.65166839
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Labkari",
+      "address": "Labkari devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e7f2e51172d3550",
+      "name": "Upkendra Naunabaddi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.72330184,
+        "lon": 77.58911027
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Naunabadi",
+      "address": "Naunabadi Devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0fc88ea2fef87756",
+      "name": "upkendra primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62565009,
+        "lon": 77.74589156
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttar Pradesh",
+      "reportedDistrict": "Saharanpur",
+      "block": "Deoband",
+      "habitation": "Kenduki",
+      "address": "Kenduki devbond",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

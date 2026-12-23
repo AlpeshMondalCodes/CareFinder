@@ -1,0 +1,2026 @@
+{
+  "state": "Assam",
+  "district": "Sivasagar",
+  "records": [
+    {
+      "id": "pmgsy/063a8133e7cd279b",
+      "name": "aditya diagnostics",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.97730924,
+        "lon": 94.63131382
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Kamarfadia",
+      "address": "hcb road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c69651b85d65e07",
+      "name": "Amgoorie Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.759252026677,
+        "lon": 94.566805930808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Amguri Bagan",
+      "address": "Amguri Bagan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03bb50e2cd6f750e",
+      "name": "Amguri Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.80503451,
+        "lon": 94.52507539
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Abhoipuria Gaon",
+      "address": "Pengara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd4df38a6178563c",
+      "name": "Angera Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.95610222,
+        "lon": 94.84665409
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Angera Konwar Gaon Pt 3",
+      "address": "Angera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2437c90360781c79",
+      "name": "Attabarrie TE hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.095622997731,
+        "lon": 94.741633655503
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Pakhi Mayuri",
+      "address": "Attabarrie",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/285165e6079cbe4f",
+      "name": "Bagjan Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.788736041635,
+        "lon": 94.552872860804
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Baghjan",
+      "address": "Baghjan T E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f6eb938d7adff98",
+      "name": "Bampather Bengenabari Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.04373465,
+        "lon": 95.09920808
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Teok Habi Gaon",
+      "address": "Bampather Bengenabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9609076ddbb023a1",
+      "name": "Bamrajabari MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.21632802,
+        "lon": 94.69842049
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Rajabari",
+      "address": "Rajabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d35013b6a811360",
+      "name": "Bamunphukhuri TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.85844795,
+        "lon": 94.77792843
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Bamunpukhuri labour basti",
+      "address": "Bamunpukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d8a26cfbb21576dd",
+      "name": "Banmukh MINI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.0154401,
+        "lon": 94.60386998
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Patrachetia",
+      "address": "Banmukh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e63aa7e1cf82dd9d",
+      "name": "Barahi Tea PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.047295668162,
+        "lon": 94.981147628277
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Borahi Grant",
+      "address": "Barahi Sonari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2508b9410a7f7dbf",
+      "name": "Bihubor TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.82669855,
+        "lon": 94.784726
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Bihubor Bagan",
+      "address": "Bihubor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98ffc1ea562974ec",
+      "name": "Bokata MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.023979644291,
+        "lon": 94.783609975129
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Moliachuk",
+      "address": "Nemuguri Sivasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/660d07b0248424c0",
+      "name": "Boliaghat Pathalial MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.95558727,
+        "lon": 94.55143974
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Aila mukh Habi Part 2",
+      "address": "Boliaghat, Sivsagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/973ca181828163b3",
+      "name": "Borbaruakhat MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.11560647,
+        "lon": 95.22937672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Borbaruakhat Bor Line",
+      "address": "Barbaruahkhat Borline Salkathoni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8984cbbf836c83ec",
+      "name": "Borbil PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.08781575784,
+        "lon": 94.97553711757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Borbill gaon",
+      "address": "Mahmora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5f1adb23c650315",
+      "name": "Borhat Began Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.14863495,
+        "lon": 95.34401874
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Borhat Bagicha",
+      "address": "Borhat T.E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d50d24302e123ef",
+      "name": "Borhat MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.16120842,
+        "lon": 95.27589582
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Borhat Habi Gaon",
+      "address": "Borhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba2e0c2f266b09d2",
+      "name": "Chalapather Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.02447787,
+        "lon": 94.91088309
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Shyam Gaon",
+      "address": "Chalapothar Shyam Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/301cdc9fd9475356",
+      "name": "Charaideo Parbat TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.916366666666,
+        "lon": 94.857853333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Charaideo",
+      "address": "Charaideo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e090de83cf0a82b6",
+      "name": "Charaipung PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.0908091,
+        "lon": 95.25087351
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Charaipung No.1 and Bimalapur",
+      "address": "Charaipung",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22c46d36ff598d53",
+      "name": "Charing MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.903565,
+        "lon": 94.53911
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Gojpuria Gaon",
+      "address": "Gojpuria Charing",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f830b80c76f68ecf",
+      "name": "Chunpora Gohain Khanda MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.95075704,
+        "lon": 94.74610134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Longkak Chetia Chuck",
+      "address": "Lonkak chetia chuk",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84113ceb5c0e38f1",
+      "name": "Dangorikumar MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.14163014,
+        "lon": 95.34001612
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Dangari Kumar",
+      "address": "Dangorikumar Tiokia Charaideo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e03595c46f5fb20",
+      "name": "Demow Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.14028087,
+        "lon": 94.73946337
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Raichai 2",
+      "address": "Raichai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/705b0cb8c2af9693",
+      "name": "Deopani TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.78899715,
+        "lon": 94.64740812
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Deopani grant",
+      "address": "Deopani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f489cd5936f3b2dc",
+      "name": "Deopani Tea Estate",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.789043333333,
+        "lon": 94.647435
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Misajan",
+      "address": "Deopani tea estate",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f8dcde7d5229cc0",
+      "name": "Dhemaji Desangpani SD",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.047938333333,
+        "lon": 94.91481
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Dhemajibill Chuburi",
+      "address": "Desangpani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79f6fd61258cee10",
+      "name": "Dhupdar Mini Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.77413687,
+        "lon": 94.56746463
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Lalimchiga",
+      "address": "Uria Bosti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1076c2bb3a0f5faf",
+      "name": "Dikhowmukh MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.98126,
+        "lon": 94.464923333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Dikhow mukh gaon",
+      "address": "Bharalua, Dikhowmukh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a00515fb3bae9d1d",
+      "name": "Doomur Dolong New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.216138630174,
+        "lon": 94.960661670193
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Majpathar",
+      "address": "Majpathar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80ca46ab36c12bbd",
+      "name": "Doomur Dullung TE Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.117972210981,
+        "lon": 94.893318107352
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Domardolong Bagan",
+      "address": "Doomur Dullung TE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb97776a1bcb8e9c",
+      "name": "Dubba T.E Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.088365610689,
+        "lon": 94.88657830283
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Doba Grant",
+      "address": "Doba Tiniali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/039e5c52d12d04cb",
+      "name": "East Point Hospital and Research Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.99570529,
+        "lon": 94.63185993
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Dorika Kinar",
+      "address": "BG Road, Sivsagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90923ceba7329df8",
+      "name": "Ekorani Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.9687154,
+        "lon": 94.86806026
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Ekorani pt 2",
+      "address": "Ekorani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13e5c8c8093b1668",
+      "name": "Gaurisagar BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.94447718,
+        "lon": 94.54083954
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Pragati Chuck",
+      "address": "Gaurisagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33ca0c06229d44f8",
+      "name": "Geleky BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.80342541,
+        "lon": 94.69907182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Napam Baruati Gaon 1",
+      "address": "Gelekey Chutia Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07c8ec7d07614eeb",
+      "name": "Geleky TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.79006536,
+        "lon": 94.68731925
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Athkhel TE Area",
+      "address": "Athkhel",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e931664c41cf54a2",
+      "name": "Goriapothar Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.95960235,
+        "lon": 94.82665182
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Gohain Chuk",
+      "address": "Goriapothar Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8c42c8b2535f62f",
+      "name": "Hafaluting SCPPE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.886421666667,
+        "lon": 94.55989
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Hafoloting Gorakahoria",
+      "address": "Hafaluting",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ae74a5ca9c3f118",
+      "name": "Haluwating 30 Beded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.773164770566,
+        "lon": 94.555226163939
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Lahdoigarh",
+      "address": "Haluwting",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32dc321cc6f23e57",
+      "name": "Haluwating 30 Beded Hospitsl",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.79930428,
+        "lon": 94.53095362
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Lahdoigarh",
+      "address": "Haluwating",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e499052d316d4974",
+      "name": "Haluwating Div Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.764253173023,
+        "lon": 94.543494684621
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Haluwating T.E.",
+      "address": "Haluwatng T E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73ed0a7e1273b8e1",
+      "name": "Hanumanbagan TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.87279275,
+        "lon": 94.71349501
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Hanuman Bagan Kher line gaon",
+      "address": "Hanumanbagan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2d3f6f66a9ae8cf",
+      "name": "Jhani SHC Sivasagar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.84722047,
+        "lon": 94.49297383
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Boruah Chuck",
+      "address": "Lefera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7aeda6c571f5556c",
+      "name": "Jhanji S H C Sivassgar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.84708411,
+        "lon": 94.49299001
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Barua Kuri",
+      "address": "Jhanji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5cd22887fde148e9",
+      "name": "Joboka Tea PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.018430740572,
+        "lon": 95.042912699282
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Bhabanipur",
+      "address": "Joboka Sonari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85d0b16dad497766",
+      "name": "Juktoli MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.92547071,
+        "lon": 94.67968393
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Maduri Gohain gaon",
+      "address": "Juktoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e52193bb1a872b31",
+      "name": "Kaloogaon BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.9143491,
+        "lon": 94.63245592
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Sensuwa Chuck",
+      "address": "Kaloogaon Sensuwa Chuk, Lunpuria",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dcba4ecf328b5a9a",
+      "name": "kalugaon primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.9245043,
+        "lon": 94.62735305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Kalugaon Part 1",
+      "address": "kalugaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/360cfc07a09ee286",
+      "name": "Khariabheta MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.16739267,
+        "lon": 95.21541915
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Kharia Bheta",
+      "address": "Khariabheta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b007ec00fcdac39",
+      "name": "Khelua BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.98716083,
+        "lon": 94.72719545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Ram Chuck",
+      "address": "khelua gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbe474f120f958ed",
+      "name": "Khona T.E.Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.01914341189,
+        "lon": 94.927058201283
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Khona Grant",
+      "address": "Khona T.E.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e25fde8a89e03fda",
+      "name": "Khongea Tea Hoispital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.073005982675,
+        "lon": 94.746111268178
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Khangia grant",
+      "address": "Khongea",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e56618af93d05de8",
+      "name": "KHSM SDH Ligiripukhuri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.88310945,
+        "lon": 94.71898413
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Hatsoi Grant I",
+      "address": "Ligiripukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10d545d24dfc52b8",
+      "name": "Konwarpur Subsidiary Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.96786659,
+        "lon": 94.55620202
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Howdor Chuck",
+      "address": "Boliaghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d00451f2626bafd4",
+      "name": "Krishna Bihari TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.079786355607,
+        "lon": 94.783751377836
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Ketelachowa",
+      "address": "Krishna Bihari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9286ff5a0ea3b2b5",
+      "name": "Lakhmijan TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.80392237,
+        "lon": 94.76234203
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Chengelilur gaon",
+      "address": "Lakhmijan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6e16cff261edf7f",
+      "name": "Lakwa Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.00139983,
+        "lon": 94.83790786
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Lakhimi pam Naharhabi Grant",
+      "address": "Lakwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d00aa5aa30710264",
+      "name": "Lakwa T E Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.02367017,
+        "lon": 94.87274126
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Lakwa Bagisa",
+      "address": "Lakwa T E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c550ebeb4f3fce9c",
+      "name": "Ligiripukhuri TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.87619127,
+        "lon": 94.70450283
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Kheronibari",
+      "address": "Ligiripukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0846094ad767f3c",
+      "name": "Longpotia MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.07963561,
+        "lon": 95.09666663
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Longpotia and Longpotia Rly. Stn.",
+      "address": "Longpotia Charaideo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bd284d24121a4b5",
+      "name": "Mackeypur TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.85716374,
+        "lon": 94.72499829
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Mackeypore Ting line gaon",
+      "address": "Mackeypur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e6c24a9c62d568f3",
+      "name": "Mathurapur Mini Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.98349955,
+        "lon": 94.90412178
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "101 No Grant Maniahula Pt 2",
+      "address": "Rangolichuk Mathurapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79848501fd09f6bd",
+      "name": "Mathurapur Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.99884672,
+        "lon": 94.87589356
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Sarumathurapur",
+      "address": "Mathurapur Mondol Bagan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f616745ea0b0de78",
+      "name": "Mathurapur TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.970091666666,
+        "lon": 94.913238333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Mathurapur Bagan",
+      "address": "Mathurapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0d5ace517fccf81",
+      "name": "Modinagar TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.80139795,
+        "lon": 94.70065857
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Baruati gaon",
+      "address": "Geleky",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8868b008eb1a7fb",
+      "name": "Monjushree Tea PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.971160117536,
+        "lon": 95.089455479756
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Manjusri Bagan",
+      "address": "Towkak Grant",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19fd815e101c8553",
+      "name": "Moran OIL INDIA Dispensary",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.145642004907,
+        "lon": 94.897956233472
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Moran Oil India",
+      "address": "Moran OIL INDIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f8f1ddc54b38b3c8",
+      "name": "Mourabazar BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.85188067,
+        "lon": 94.53715904
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Jora Dhora Gaon",
+      "address": "Mourabazar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11d811ab2b8d60e5",
+      "name": "Naharhabi Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.00139614,
+        "lon": 94.83793233
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Lakhimi pam Naharhabi Grant",
+      "address": "Lakwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d19bdc39b3f6a46d",
+      "name": "Naharhabi T E Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.99695175,
+        "lon": 94.85072326
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Naharhab chuk",
+      "address": "Naharhabi T E",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/735b6cab4818f9b8",
+      "name": "Namtiali Mini Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.855116666666,
+        "lon": 94.628909999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Amguri",
+      "habitation": "Komar Gaon",
+      "address": "Maiguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f302514c8191fc8",
+      "name": "Namtola T.E.PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.967933671549,
+        "lon": 95.058477474377
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Namtula",
+      "address": "Namtola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a2fdccf1e8ed2c01",
+      "name": "Naphuk Tea PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.00971615,
+        "lon": 94.97793932
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Telenga Line",
+      "address": "Naphuk Sonari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11f27e1d45878099",
+      "name": "Narod Kumar PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.176408157683,
+        "lon": 94.933552164584
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Amguri Gaon",
+      "address": "Moranhat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/931c09f557adab26",
+      "name": "Nazira SHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.91394565,
+        "lon": 94.73421973
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Chandbasa Handique",
+      "address": "Nazira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec77efee9469281a",
+      "name": "Netaipukhuri MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.22297189,
+        "lon": 94.76103036
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Dowari Chiga 2",
+      "address": "Dowari Chinga, Netaipukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6f4d222a4e06cfc",
+      "name": "Ouguri Lukhurakhan MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.02869726,
+        "lon": 95.14826285
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Owguri Shyam Gaon",
+      "address": "Ouguri Lukhurakhan Bengenabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ce6899af616f096",
+      "name": "Palengi MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.09288416896,
+        "lon": 94.687712201848
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Bongali chuck",
+      "address": "Palengi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af46aeb2c20518f6",
+      "name": "Patsaku BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.026104079559,
+        "lon": 94.828432872891
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sonari",
+      "habitation": "Patsaku",
+      "address": "Patsaku",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d53550d91dbc1bbb",
+      "name": "Progati Hospital Research Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.99750404,
+        "lon": 94.61990435
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Polakhani",
+      "address": "Jengonikatia sivasagr",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dc41fba9f9dec6f2",
+      "name": "Ratanpur TE PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.056057606824,
+        "lon": 95.050670569763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Teok Bogoriguri",
+      "address": "Teok Bogoriguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04eef70b9bf93239",
+      "name": "Samaguri Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.857660473324,
+        "lon": 94.579097572714
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Dibruwal 1",
+      "address": "Samaguri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a277f837035e7791",
+      "name": "Sampreeti Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.99570529,
+        "lon": 94.63185993
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Nowjan",
+      "address": "AT Road, Kanak Nagar, Sivasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b527b3b8288f65f6",
+      "name": "Santak MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.867624999999,
+        "lon": 94.791498333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Santak Bagan",
+      "address": "Santak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bec89a3ae565bc7d",
+      "name": "Santak TE Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.863703333333,
+        "lon": 94.800103333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Nazira",
+      "habitation": "Santak Bagan",
+      "address": "Santak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97cbcd1c38dd0779",
+      "name": "Sapekhati BPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.10049518,
+        "lon": 95.16294268
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Kathia Khunda No 1",
+      "address": "Sapekhati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0d5897358282fd5",
+      "name": "Sapekhati Model Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.07718161,
+        "lon": 95.17826718
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sapekhati",
+      "habitation": "Balikhetia",
+      "address": "Sapekhati Chariali Charaideo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f80c4c122c5b70b1",
+      "name": "Sarma Nursing Home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.98312088,
+        "lon": 94.62962347
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Mothadang Gaon",
+      "address": "Thana Road, Sivasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/99fbe44d642717d9",
+      "name": "Simaluguri Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.9278461,
+        "lon": 94.75775674
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Chetia Gaon",
+      "address": "Garmurh Henduri Pukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/786b65c2a9496800",
+      "name": "Siu Ka Pha Multispeciality Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.065732125192,
+        "lon": 94.696210781112
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Demow",
+      "habitation": "Dessang Deroi Habi 2",
+      "address": "Rajabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3d1b485bc94c10dc",
+      "name": "Sivasagar Civil Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 26.955173333333,
+        "lon": 94.611376666666
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Gauri Sagar",
+      "habitation": "Mankotia Chuck",
+      "address": "Joysagar, Sivasagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7528e66cacaa5f71",
+      "name": "Sonari T.E.PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.018122202717,
+        "lon": 95.002988856286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Sonari Grant 438",
+      "address": "Sonari T.E.",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12f2a2ea47a301cd",
+      "name": "Sonari Urban Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.026315261609,
+        "lon": 95.017963964492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Dakhin Sonari",
+      "address": "Sonari Town Sonari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d387c34160b7a7c",
+      "name": "Suffry Mini PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.022086381912,
+        "lon": 94.949430087581
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Mohan Gaon",
+      "address": "mon mohan Gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2b23fee639aa44eb",
+      "name": "Suffry MPHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.022292786277,
+        "lon": 94.949064301326
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Karia Fula Chuk",
+      "address": "Ronagapathar Sauffry",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d829a348782020fa",
+      "name": "Suffry TE HOSPITAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.995557406917,
+        "lon": 94.949106881394
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Maj suffry 1 No Grant",
+      "address": "Suffry Sonari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6f6009dea8c9426a",
+      "name": "Tengapukhuri Mini Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.92711405,
+        "lon": 94.82030538
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Lakwa",
+      "habitation": "Tenga Pukhuri pt 1",
+      "address": "Tengapukhuri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85b4f6a9133a8f69",
+      "name": "Teok TE PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.029154798947,
+        "lon": 95.015141358599
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Paschim Abhayapur",
+      "habitation": "Dakhin Rajabari",
+      "address": "Dakhin Rajabari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0e0b21c5aecbe136",
+      "name": "Wood Urban Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 26.98847669,
+        "lon": 94.63917607
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Assam",
+      "reportedDistrict": "Sibsagar",
+      "block": "Sivasagar",
+      "habitation": "Naojan Gaon",
+      "address": "Sivasagar Town",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_assam.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

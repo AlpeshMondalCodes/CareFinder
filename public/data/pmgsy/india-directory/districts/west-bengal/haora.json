@@ -1,0 +1,946 @@
+{
+  "state": "West Bengal",
+  "district": "Haora",
+  "records": [
+    {
+      "id": "pmgsy/1113184bb6d18c8d",
+      "name": "AMARDAHA SUSWASTHA KENDRA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.378871666667,
+        "lon": 88.014793333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Shyampur-II",
+      "habitation": "Amradaha",
+      "address": "AMARDAHA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cb45c4b4a6290ae1",
+      "name": "AMRAGORI B B DHAR RURAL HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.606746554375,
+        "lon": 87.934479117394
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-II",
+      "habitation": "Sal Doluipara",
+      "address": "JOYPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e16547644970dafb",
+      "name": "AMRAGORI PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.60923624,
+        "lon": 87.92036834
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-II",
+      "habitation": "Hazra Mondalpara",
+      "address": "AMRAGORI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/467d81d12b70ed84",
+      "name": "BANKRA ESI HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.61060667,
+        "lon": 88.28730547
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Domjur",
+      "habitation": "Beltala",
+      "address": "Bankra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53a5c6ad8ecc222b",
+      "name": "BANKURDAHA PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.44425101,
+        "lon": 87.93274315
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Bagnan-II",
+      "habitation": "Berapara",
+      "address": "Bankurdaha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/516488fc29c24ea8",
+      "name": "BARDA ZILAPARISHAD DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.62202369,
+        "lon": 87.96947509
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Udaynarayanpur",
+      "habitation": "Roypara",
+      "address": "BARDA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebc9b55a63e487b6",
+      "name": "BARGARCHUMBAK HOSPITAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.352365,
+        "lon": 88.043018333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Shyampur-II",
+      "habitation": "Bargarchumbak",
+      "address": "BARGRAM",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a64ac3c1c085fe55",
+      "name": "Basantapur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.694626666667,
+        "lon": 88.057188333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-I",
+      "habitation": "Bagdipara",
+      "address": "Mato",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31d4e8cd9b344646",
+      "name": "BHARAT NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.57311004,
+        "lon": 88.01726247
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-I",
+      "habitation": "Singhapara",
+      "address": "GUZARPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/320ab78f12950712",
+      "name": "BonHorishpur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.554655,
+        "lon": 88.104243333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Panchla",
+      "habitation": "Pandit Para",
+      "address": "Jala Biswanathpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c0f038105252586",
+      "name": "Brindabanpur CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.498397924937,
+        "lon": 88.100016508251
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Uluberia-II",
+      "habitation": "Karakpara",
+      "address": "Brindabanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3e97ee30fb15394",
+      "name": "CENTRAL NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.5746127,
+        "lon": 88.01316229
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-I",
+      "habitation": "Gaganpara",
+      "address": "AMTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d3596a41adbd827",
+      "name": "CHANDIPUR CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.47092868,
+        "lon": 88.02725949
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Uluberia-I",
+      "habitation": "Manikpur Dakshin",
+      "address": "Chandipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9d8eb2ac128a8344",
+      "name": "DEHIBHURSUIT PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.76078575,
+        "lon": 87.96735548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Udaynarayanpur",
+      "habitation": "Dharapara",
+      "address": "RAMPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1eeca82c83c381af",
+      "name": "Eden maternity And Nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.563795,
+        "lon": 88.15795
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Sankrail",
+      "habitation": "Malick O Daspara",
+      "address": "Ranihati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5e99baf8e8a26f3",
+      "name": "Gabberia Rajja Sadharan Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.565698333333,
+        "lon": 88.124673333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Panchla",
+      "habitation": "Majherpara",
+      "address": "Subharra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/450552ed8c842c5f",
+      "name": "Garbaliya Susasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.633607788011,
+        "lon": 88.112709894776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Jagatballavpur",
+      "habitation": "Chine para",
+      "address": "Garbaliya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7cb37b5a5aa13d45",
+      "name": "Hospital Udaynarayanpur",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.720456666667,
+        "lon": 87.988913333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Udaynarayanpur",
+      "habitation": "Maitypara",
+      "address": "Udaynarayanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ab2dda08857474a",
+      "name": "Jagatballavpur Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.681850125082,
+        "lon": 88.108842903748
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Jagatballavpur",
+      "habitation": "Palpara",
+      "address": "Jagatballavpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6744cacd2bddafed",
+      "name": "Jagatballavpur Susasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.682065917179,
+        "lon": 88.109602387995
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Jagatballavpur",
+      "habitation": "Kazipara",
+      "address": "Jagatballavpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e4be3ac76678f6f",
+      "name": "JHUMJHUMI GRAMIN HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.313906666667,
+        "lon": 87.972436666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Shyampur-II",
+      "habitation": "Mandal Para",
+      "address": "JHUMJHUMI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/88c9d732e50a96c4",
+      "name": "JOYPUR CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.58262411,
+        "lon": 87.92766993
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-II",
+      "habitation": "Sawpara",
+      "address": "JOYPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e5e3a20cc84af242",
+      "name": "KATLIYA P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.61643925,
+        "lon": 88.25415012
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Domjur",
+      "habitation": "Ghoshpara",
+      "address": "KATLIYA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6483fbb1ca0fdcae",
+      "name": "Khalna PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.542653333333,
+        "lon": 87.930826666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-II",
+      "habitation": "Singha Polleypara",
+      "address": "Khalna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0d8afd52533e7e6",
+      "name": "KULIA CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.55292212,
+        "lon": 88.15135125
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Panchla",
+      "habitation": "Skpara",
+      "address": "KULAI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/513d6429ba9114cd",
+      "name": "MAHABIR NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.56972894,
+        "lon": 88.00497242
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-I",
+      "habitation": "Ray Para",
+      "address": "AMTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a00b9bf3f5894f18",
+      "name": "MAKARDAH P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.61664952,
+        "lon": 88.23909105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Domjur",
+      "habitation": "Dongapara",
+      "address": "DONGA GHATA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e012017320b5bb1c",
+      "name": "MERCY HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.46669778,
+        "lon": 87.95856865
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Bagnan-I",
+      "habitation": "Muslimpara",
+      "address": "MANKUR MORE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7febb83e69542ba",
+      "name": "MOIHARI LAKSHMI KAMAL SUSASTHA KENDRA",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.58982068,
+        "lon": 88.2402871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Domjur",
+      "habitation": "Saha para",
+      "address": "MOIHARI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7e5ca0bb61dc864",
+      "name": "MUGKALYAN BLOCK PHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.412940768349,
+        "lon": 87.976869108604
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Bagnan-II",
+      "habitation": "Harinarayanpur",
+      "address": "Gunipara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2be1f90f651a7612",
+      "name": "NEW LIFE NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.47108741,
+        "lon": 87.9660121
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Bagnan-I",
+      "habitation": "Mallikpara",
+      "address": "BAGNAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/613c08fe5ad5b9ff",
+      "name": "Pantihal su sastha kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.660773333333,
+        "lon": 88.118311666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Jagatballavpur",
+      "habitation": "Mitrapara",
+      "address": "Pantihal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bec14eee7b5e1d53",
+      "name": "PHC dakshin bhatora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.571505,
+        "lon": 87.857121666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-II",
+      "habitation": "Singhpara",
+      "address": "Bhatora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f7d7d66516b3fd1f",
+      "name": "PICHALDAHA PRIMARY HELATH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.24833641,
+        "lon": 88.03417867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Shyampur-I",
+      "habitation": "Guzarpur2",
+      "address": "Gujarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0f7590cd7d9fbd7a",
+      "name": "Polgustia New PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.586797457188,
+        "lon": 88.067511068657
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Jagatballavpur",
+      "habitation": "Sanapara",
+      "address": "Polgustia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b9fe22f139aee1a",
+      "name": "PURPART PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.67566832,
+        "lon": 87.97728286
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Udaynarayanpur",
+      "habitation": "Mandalpara",
+      "address": "PURPART",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d144026f9b210312",
+      "name": "Raghudebbati So sasthya Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.526958333333,
+        "lon": 88.187983333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Sankrail",
+      "habitation": "Naskarpara",
+      "address": "Raghudebbati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f21b4199655a6a9c",
+      "name": "Sankarhati PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.65627,
+        "lon": 88.09366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Jagatballavpur",
+      "habitation": "Chakrabortypara",
+      "address": "Sankarhati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa9bed4d42862f3a",
+      "name": "Sankrail Haji ST Rural Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.561661666667,
+        "lon": 88.220886666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Sankrail",
+      "habitation": "Champatala N Home",
+      "address": "Sankrail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b49da6ce039e3b4a",
+      "name": "Sebayan Nursing Services",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.586140232161,
+        "lon": 88.226351151243
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Sankrail",
+      "habitation": "Sekh and Tarafderpara",
+      "address": "Argori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb75eb9ccfe4083c",
+      "name": "SINGTI ZILA PARISHAD DISPENSARY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.689272761345,
+        "lon": 87.974207997322
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Udaynarayanpur",
+      "habitation": "Das Ghoshpara",
+      "address": "SINGTI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca49226355cd5bc7",
+      "name": "SNEHA NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.56886873,
+        "lon": 88.01267892
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-I",
+      "habitation": "Ray Para",
+      "address": "AMTA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/000145613cb4f99a",
+      "name": "Speciality Nursing Clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.584597291425,
+        "lon": 88.244982529432
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Sankrail",
+      "habitation": "Ruidaspara",
+      "address": "Duilya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2e5fdff5b539224",
+      "name": "SUBHAM NURSING HOME",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.60685825,
+        "lon": 87.93187811
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Amta-II",
+      "habitation": "Sal Doluipara",
+      "address": "AMRAGORI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebdfda1bde5c4694",
+      "name": "SUNFLOWER HOSPITAL AND EYE CARE",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.46670726,
+        "lon": 87.96138345
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Bagnan-I",
+      "habitation": "Berapara",
+      "address": "BAGNAN",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/be9113842ef1ff2c",
+      "name": "UDHAYNARANPUR SEBA SADAN",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.719908952713,
+        "lon": 87.988724112511
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Udaynarayanpur",
+      "habitation": "Maitypara",
+      "address": "UDHAYNARANPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b84ba398f7b75f36",
+      "name": "ULUBERIA HOSPITAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.4700257,
+        "lon": 88.09361167
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Howrah",
+      "block": "Uluberia-I",
+      "habitation": "Daspara",
+      "address": "ULUBERIA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

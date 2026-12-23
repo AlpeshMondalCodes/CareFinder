@@ -1,0 +1,3246 @@
+{
+  "state": "Punjab",
+  "district": "Firozpur",
+  "records": [
+    {
+      "id": "pmgsy/4482007d5e261b4b",
+      "name": "ANGANWARI AND HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06349468,
+        "lon": 74.99785517
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "SHIHAN PARI",
+      "address": "MAKHU ZIRA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2c3f458993128be",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.87750286,
+        "lon": 74.78565534
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "FEROZESHAH",
+      "address": "C H C Ferozeshah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0d0d34a09d5b2e1",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.060469225049,
+        "lon": 74.693810138851
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Basti Ram Lal",
+      "address": "Basti Ram Lal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b4197d0d398e54c",
+      "name": "C H C",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.88446193,
+        "lon": 74.78064298
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "FEROZESHAH",
+      "address": "Ferozeshah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2add3c867ec9016a",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.112443333333,
+        "lon": 74.064571666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Khuian Sarwar",
+      "address": "khuian sarwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0d3fd3faefadd2a",
+      "name": "Children hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.94974651,
+        "lon": 74.62110787
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Azad Nagar",
+      "address": "Malwal road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36b3de7898982d4a",
+      "name": "Commenty Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.038731666667,
+        "lon": 73.954008333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Kalar Khera",
+      "address": "Kalar Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/339e3c2f676c9f65",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.38892121,
+        "lon": 74.08619294
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Churian Wali",
+      "address": "churianwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44790b4370c161c7",
+      "name": "community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.37331013,
+        "lon": 73.95156112
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Asaf Wala",
+      "address": "asafwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b2aa85bd0e5d646",
+      "name": "Community Health centree",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.34580227,
+        "lon": 73.9358395
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Churi Wala Chisti",
+      "address": "Churiwala chisti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/719ce1111e466ae0",
+      "name": "Community Health Centree",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.37880496,
+        "lon": 74.04334795
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Rampura",
+      "address": "Rampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61b27b474c6f5d06",
+      "name": "communnity hall",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.411150972359,
+        "lon": 74.213557345793
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Alina",
+      "address": "aliana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/68f126a3802fca71",
+      "name": "Cumminity health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.066208817227,
+        "lon": 74.20797017357
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Ramsara",
+      "address": "Ramsara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa1806b1def71078",
+      "name": "Cumminity health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.028401468231,
+        "lon": 74.362226116114
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Sitto Gunno",
+      "address": "Sitto gunno",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/315982808a3b8df4",
+      "name": "dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.17993693,
+        "lon": 74.25629551
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Gobingarh",
+      "address": "gobindgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b202724a318fe005",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.467111666667,
+        "lon": 74.19255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Houz Khas",
+      "address": "Hauz Khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ccdaa0d43f0dba7d",
+      "name": "Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.293745,
+        "lon": 74.267178333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Ghuriana",
+      "address": "Ghuriana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0088893d13188e15",
+      "name": "Government Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.990241491236,
+        "lon": 74.625458316877
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Dulchike",
+      "address": "Dulchike FEROZEPUR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ceea669c1b78e69d",
+      "name": "Government Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.714137828909,
+        "lon": 74.402520060539
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Guruharsahai",
+      "address": "Faridkot road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8b32341f34aa2718",
+      "name": "Govt Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.120353333333,
+        "lon": 74.883556666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "Fatehgarh Sabran",
+      "address": "Fatehgarh Sabra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b7e1ab309972061",
+      "name": "govt hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.380482887849,
+        "lon": 74.15658781305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Talli Wala Bodla",
+      "address": "tahliwala bodla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72f33956e2b899cc",
+      "name": "govt hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.328266564757,
+        "lon": 74.256707970053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Dhab Wala kalan",
+      "address": "dabwala kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6e98936b12db2ef",
+      "name": "health care center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 31.11036048,
+        "lon": 74.91840497
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "Bahar Wali",
+      "address": "bahr walli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b0e11b98f3fa4f8",
+      "name": "HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.10337123,
+        "lon": 75.06349595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "JOGEWALA",
+      "address": "JOGGEWAL",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87313b7f9d18818e",
+      "name": "HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.08660204,
+        "lon": 75.10789434
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "AMIRSHAHWALA",
+      "address": "AMMIRSHAHWALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aaf7d12ddfb30b39",
+      "name": "HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.095401,
+        "lon": 75.08682235
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "MUNDI CHURIMAR",
+      "address": "Near BURJ Mohammed",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/296978f506944bd1",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.78336971,
+        "lon": 74.40516503
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Gudder Dhandi",
+      "address": "gudder dhandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/31afbb16936f8b68",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.20685167,
+        "lon": 74.10815039
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Churi Wala",
+      "address": "churi wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/455dfd02dcf4df2d",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.030573333333,
+        "lon": 74.562801666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Gatti Rajoke",
+      "address": "gatti rajoke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ad0b0d01b4a76bc",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.83156859,
+        "lon": 74.38701635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Khunder Uttar",
+      "address": "khunder uttar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6246f1a36899cfb1",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.17993732,
+        "lon": 74.25636443
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Gobingarh",
+      "address": "gobindgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90d86f9260241290",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.97168909,
+        "lon": 74.56021598
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Bareke",
+      "address": "Bareke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ac76cedb793f99aa",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.93567162,
+        "lon": 74.59536152
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Khilchi Qadim",
+      "address": "khilchi qadim",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b17d8e3342c07ee7",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.49717274,
+        "lon": 74.34067799
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Chak Janisar",
+      "address": "chak janisar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e52105c05dd2abe4",
+      "name": "health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.81247278,
+        "lon": 74.49277996
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Jhok Tehal Singh",
+      "address": "jhok tehal singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e34768f5005f6222",
+      "name": "Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.49835043,
+        "lon": 74.19760962
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Budhoke",
+      "address": "Budhoke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b6f3a1a5e1034e66",
+      "name": "health wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.17305403,
+        "lon": 74.31041596
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Balluana",
+      "address": "balluana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ad7404598a5b29f",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.320894680917,
+        "lon": 74.207307882607
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Kandhwala Hazar Khan",
+      "address": "kandhwala hazar khan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3b9fc098ce85c5b",
+      "name": "hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.36985786166,
+        "lon": 74.224409228191
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Mahuana BOdla",
+      "address": "mahuana bodla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86bca8d8367533c2",
+      "name": "Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.031483082769,
+        "lon": 74.203003726069
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Bahavwala",
+      "address": "Bahawa wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54cb4a6160560018",
+      "name": "hospitals",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.335569381714,
+        "lon": 74.284918606281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Mulian Wali",
+      "address": "mullianwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd792dbecef00d60",
+      "name": "hospitals",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.400295276195,
+        "lon": 74.272450609133
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Jandwala Bhime Shah",
+      "address": "jandwala bhime shah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/58db7b3b12446ddf",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.934579874607,
+        "lon": 74.706363705
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "SANDE HASHAM",
+      "address": "community health center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fe363c319c0ef6e",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.89795334,
+        "lon": 74.9028996
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "DHANNA SHEED",
+      "address": "cumnuty health center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7fefaa6c98db6061",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.974704070775,
+        "lon": 74.72515414022
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "YARSHAHWALA",
+      "address": "cumnuty health center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/811b71796bddc739",
+      "name": "medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.91663395,
+        "lon": 74.94997823
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "Rataul Rohi",
+      "address": "community health center rataul rohi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09cd58c3c9d5cd27",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.90723725,
+        "lon": 74.88284708
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "Boian Wala",
+      "address": "Sub Centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0beff072d2daf014",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.8341728,
+        "lon": 74.88197065
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "BHOLUWALA",
+      "address": "Sub Centre Bholuwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/276906d4fd8d970d",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.87714972,
+        "lon": 74.86372968
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Sulhani",
+      "address": "Sulhani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a1f0a2e0dc9dfbe",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.904427015821,
+        "lon": 74.676728148415
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Malwal Quadim",
+      "address": "PHC village malwal quadim",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bdc27574656330c",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.932380417362,
+        "lon": 74.776143897325
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Sodhi Nagar",
+      "address": "Sodhi Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/55c5e0b9e7627314",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.79762525,
+        "lon": 74.91707229
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Phidde",
+      "address": "Phidde",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71a1a34140aae743",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.968365799024,
+        "lon": 74.797915489389
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "SUR SINGH WALA",
+      "address": "SUR SINGH WALA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71d9fb8875be7fc4",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.934282869672,
+        "lon": 74.748181664336
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Jamitpur Dheru",
+      "address": "Sub center jamitpur dheru",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/775713bbf925bc60",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.82437425,
+        "lon": 74.81460955
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "WARA BHAI KA",
+      "address": "Wara Bhaika",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ce161824fb291b0",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.76673329,
+        "lon": 74.8569301
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Chander",
+      "address": "Chander",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/936008b11978edf6",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.818240733542,
+        "lon": 74.543903206544
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Mehma",
+      "address": "Mehma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9eb6fda25c11d209",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.89862981861,
+        "lon": 74.669603632061
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Bajidpur",
+      "address": "Sub center village bajidpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c95d2d0ca0c17a1f",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.89285219073,
+        "lon": 74.597262181157
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Fattu Wala",
+      "address": "Fattu Wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e875e4439af63ab5",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.884724207349,
+        "lon": 74.719735013429
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Piareana",
+      "address": "Sub center piareana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec93d22b56e6ed27",
+      "name": "Medical",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.947929350659,
+        "lon": 74.743042001501
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Sher Khan Wala",
+      "address": "Sher Khan Wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ff93e2f6a557cde",
+      "name": "pharmacy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.21111335,
+        "lon": 74.02446772
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Jandwala Mira Sangla",
+      "address": "jandwala Mira sangla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33b7099cb82c3f71",
+      "name": "pharmacy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.2365561,
+        "lon": 74.23794936
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Dharang Wala",
+      "address": "dharang wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49e5e07447e62251",
+      "name": "pharmacy",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.21308228,
+        "lon": 73.99247697
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Roopnagar",
+      "address": "roopnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e051e49a2c5003f7",
+      "name": "PHARMACY",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.06525229,
+        "lon": 75.0391501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "PEER MOHAMAD",
+      "address": "MOGA MAKHU ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07c78e63366dc99e",
+      "name": "phc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.24383077,
+        "lon": 74.00994862
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Kheo Wali Dhab",
+      "address": "kheo Wali dhab",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98a005a1ce4cfae5",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.506580742076,
+        "lon": 74.095280393958
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Ladhuka",
+      "address": "ladhuka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fbdd994b85420fa6",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.1698004,
+        "lon": 74.28426977
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Balluana",
+      "address": "balluana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/04dde7b3f934d5b1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22803898,
+        "lon": 74.31260288
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Ramgarh",
+      "address": "Ramgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/12cd975435cd00eb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.661666989326,
+        "lon": 74.343001842499
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Thatherian Wali",
+      "address": "village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1994b91a1ed68ec9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.16822146,
+        "lon": 74.0655949
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Panjkosi",
+      "address": "panjkosi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c5f9aea28fc54d0",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.768464002758,
+        "lon": 74.415051843971
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Chak Somian",
+      "address": "village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c6169845e1225d1",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.718404175714,
+        "lon": 74.459071839228
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Chugge",
+      "address": "village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/22a90570ec0bdce7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.32729391,
+        "lon": 73.97557763
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Kerian",
+      "address": "kerian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86a952c547a58fe7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.600533788092,
+        "lon": 74.392195399851
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Ratte Wala",
+      "address": "village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a931bb605c1f112b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.731402873062,
+        "lon": 74.398268591613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Joyian Singh Wala",
+      "address": "village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7c8434d5760eb0f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.560236573219,
+        "lon": 74.149421453476
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Ghubaya",
+      "address": "FF road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7cfbe25e1d3fb12",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.216203,
+        "lon": 74.26930518
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Kundal",
+      "address": "kundal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7ebbc997015779f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.949998333333,
+        "lon": 74.889476666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "KASSOANA",
+      "address": "Kassoana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb1155cef8a8089d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.573282837868,
+        "lon": 74.164870977402
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Lamochar Kalan Uttar",
+      "address": "FF road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a83d2f48813376c",
+      "name": "PHC front view",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.5401294,
+        "lon": 74.21979245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Bahmani Wala",
+      "address": "link road totian wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/007ef012ab7e03a9",
+      "name": "PHC Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.8762383461,
+        "lon": 74.637106060982
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Nurpur Sethan",
+      "address": "Nupur Sethan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f920208b816754c",
+      "name": "primary health",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.47848038,
+        "lon": 74.08193815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Behak Khas",
+      "address": "Behak khas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1001eac493085169",
+      "name": "primary health care center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.873213333333,
+        "lon": 74.47233
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Karma",
+      "address": "karma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c8eaeadf6e8af5d",
+      "name": "primary health care center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.905368333333,
+        "lon": 74.456655
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Chhanga Khurd",
+      "address": "chhanga khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f19ecfbfdb3d312",
+      "name": "primary health care center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.890711666667,
+        "lon": 74.471406666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Phullarwan",
+      "address": "phullarwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2088105a9427622e",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.70674,
+        "lon": 74.312273333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Panjeke Uttar",
+      "address": "panje ke uttar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/27bb81db5de8e5dd",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.691636666667,
+        "lon": 74.324143333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Jiwan Arian",
+      "address": "jiwan arian",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4294cf7a1419f85c",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.936965,
+        "lon": 74.569798333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Karian Pehlwan",
+      "address": "karian pehlwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4769444d1b83f0ee",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.065358333333,
+        "lon": 73.987496666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Moujgarh",
+      "address": "moujgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54623b518b5bc8b8",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.906728333333,
+        "lon": 74.55236
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Khai Phemeke",
+      "address": "khai phemeke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69ed93a727ce16ec",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.955615,
+        "lon": 74.580356666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Suba Qudim",
+      "address": "suba qudim",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92f12b431da90ea5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.870056666667,
+        "lon": 74.420205
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Mamdot",
+      "address": "mamdot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/985ee9447578bb0a",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.817951666667,
+        "lon": 74.543793333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Mehma",
+      "address": "mehma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a84c24ee7def65b5",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.894475,
+        "lon": 74.500318333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Tibbi Khurd",
+      "address": "tibbi khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afc1e45cd1031081",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.854665,
+        "lon": 74.547998333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Bhawra Azam Shah",
+      "address": "bhawra azam shah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c17eab947654b5fc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.745998333333,
+        "lon": 74.372276666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Guruharsahai",
+      "habitation": "Pindi",
+      "address": "pindi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4d7164e335e54cc",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.001975,
+        "lon": 73.962536666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Panniwala Mohlam",
+      "address": "panniwala mahala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ed1773e7baf8e20d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.1227489,
+        "lon": 74.90126803
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "Gatta Badshah",
+      "address": "gatta baadsha village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/66d9ac3451285575",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.03762124,
+        "lon": 74.73879536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Arifke",
+      "address": "Arifke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b5b9484c41dd9e2",
+      "name": "Primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.019223333333,
+        "lon": 74.07758
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Waryam Khera",
+      "address": "Waryam Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52fc62351fa23e4f",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.021271666667,
+        "lon": 74.050333333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Dhingan Wali",
+      "address": "Dhingan Wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77ddd767c14cded1",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.306543333333,
+        "lon": 74.242106666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Hanumangarh Burjan",
+      "address": "Hanumangarh Burjan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02498b9c5751be8a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.448232889175,
+        "lon": 74.093121886253
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Shama Khana",
+      "address": "shama khana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/096228fa450fdc15",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.43819114,
+        "lon": 73.9933802
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Moujam",
+      "address": "Moujam",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17b21e5c0c465596",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.03533539,
+        "lon": 74.20281227
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Amarpura",
+      "address": "amarpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1a12745325c1ce19",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.43715249,
+        "lon": 74.07365868
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Lalowali",
+      "address": "lalowali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cd82c0d01573700",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.498604774475,
+        "lon": 74.081443548203
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Noor Samandh",
+      "address": "Noor Samandh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ad70f0a6f562aba",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.973343281075,
+        "lon": 74.927959274501
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "Mehar Singh Wala",
+      "address": "zira to ferozepur road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b8ab6c9f0a8145d",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.05768324,
+        "lon": 74.16987019
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Kand Wala Amarkot",
+      "address": "kandh wala amarkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bb52cfaca18f54a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.27471234,
+        "lon": 74.00642616
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Tallian Wali",
+      "address": "tallian wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d9d6f2ca126ce3f",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.34203350544,
+        "lon": 74.080676436424
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Beggan Wali",
+      "address": "Beggan wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/523f87c92212e54a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.929506666667,
+        "lon": 74.999695
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "Suner",
+      "address": "suner",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53a756f2e0e20ee6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.009388333333,
+        "lon": 74.97656
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "MALLESHAH",
+      "address": "zira makhu road to malleshah",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/54dc12b3b4e9e28a",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22288306,
+        "lon": 73.9942919
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Bareke",
+      "address": "Bareke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/74b9b759b14e8f0b",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.009968333333,
+        "lon": 75.005063333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "MALOKE",
+      "address": "zira to maloke road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ce6697b137161bd",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.50629639,
+        "lon": 74.09520217
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Ladhuka",
+      "address": "Ladhuka",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8014e2abd4d184da",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.460313558578,
+        "lon": 74.133596420288
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Diplana Jhok",
+      "address": "Diplana jhok",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84151bd74b2d2c16",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.945341666667,
+        "lon": 74.843946666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "Holan Wali",
+      "address": "hardasa to gogoani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86ea246a8ab4d5ab",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.949425813742,
+        "lon": 74.964059628546
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "Lehra Rohi",
+      "address": "zira talwandi road to talwandi khosa dal singh road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/97475e5d63b93ffb",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.980627532117,
+        "lon": 75.059500336647
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "WARA POHWINDIA",
+      "address": "zira to awan road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a3c2e0b272cfda37",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.47542089,
+        "lon": 74.0394838
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Hasta Kalan",
+      "address": "Hasta kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9cf3fb7b51e65c6",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.24363856,
+        "lon": 74.01029158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Kheo Wali Dhab",
+      "address": "Kheo wali Dhab",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbbf3012da151380",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.29607589,
+        "lon": 74.09775729
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Khui Khera",
+      "address": "Khui khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de44d1666bd9f335",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.46329681,
+        "lon": 74.08842281
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Theh Qalander",
+      "address": "Theh Qalander",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec838a74ea03c6ec",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.97065236,
+        "lon": 74.84761158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Zira",
+      "habitation": "Khosa Dal Singh",
+      "address": "Khosa dal singh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f629c666bc882098",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.29023716,
+        "lon": 74.05033932
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Kabul Shah Khuban",
+      "address": "Kabul shah khuban",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/223978959a39140e",
+      "name": "primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.39214749,
+        "lon": 74.12533171
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Patti Puran",
+      "address": "patti puran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f5c70160868995f4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.008254965275,
+        "lon": 74.341504220163
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Bishanapura",
+      "address": "Bishanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/039f0121e085d1f4",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.45798696,
+        "lon": 74.04697686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Rana",
+      "address": "Rana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/00fd76bfb3ed7276",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.80724412,
+        "lon": 74.79796881
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Kailash",
+      "address": "Kailash",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/724219effd0e23f2",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.006611222401,
+        "lon": 74.637489616871
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Palla Megha",
+      "address": "Palla Megha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/da9393fee92c9b8f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.84423713,
+        "lon": 74.89414829
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Lalle",
+      "address": "Lalley",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eef06528940aa8cd",
+      "name": "primary health centree",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.27481093,
+        "lon": 74.00644324
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Tallian Wali",
+      "address": "Tallian wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa5104e125d8464f",
+      "name": "Primary Health centree",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.49656376,
+        "lon": 74.02989707
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "New Hasta Kalan",
+      "address": "New Hasta kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4cef0f939d208ab",
+      "name": "Primary Health centree",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.31291496,
+        "lon": 74.06890378
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Hiran Wali",
+      "address": "Hiran wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4bcba0d28584d53",
+      "name": "primary healthcare center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.915183333333,
+        "lon": 74.48345
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Mamdot",
+      "habitation": "Lakha Hazi",
+      "address": "lakha hazi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1f18b1717fdcccc8",
+      "name": "primary healthcenter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.34586475,
+        "lon": 73.9358296
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Churi Wala Chisti",
+      "address": "churi wala Christi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0bca504778b79db",
+      "name": "primary healthcenter",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.37473013,
+        "lon": 73.98098849
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Karni KHera",
+      "address": "karni Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/969728dc63a6600e",
+      "name": "SHC SUB CENTRE",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.070205166586,
+        "lon": 74.265328294689
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Rajan Wali",
+      "address": "Rajan wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11e0905ccfcad88e",
+      "name": "sub center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.356608713046,
+        "lon": 74.177652960643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Fazilka",
+      "habitation": "Islam Wala",
+      "address": "Islamwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a36bd87c1f0d4ca",
+      "name": "Sub center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 30.89282295,
+        "lon": 74.64917766
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ferozepur",
+      "habitation": "Khan Pur",
+      "address": "Khan pur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5c544c224d352c9",
+      "name": "SUB CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.09922808,
+        "lon": 75.01866605
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "SUDAN",
+      "address": "MAKHU MOGA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06c2126ae17973ca",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.60526241,
+        "lon": 74.22026185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Chak Sukker",
+      "address": "vill chak sukkar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/09db76d7176db661",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.42637643,
+        "lon": 74.23442814
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Nukerian",
+      "address": "link road shahpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/67c05234936c5877",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.25457695,
+        "lon": 74.12500642
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Ghallu",
+      "address": "ghallu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6fa685bc82586c2d",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.13604509,
+        "lon": 74.03744261
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Haripura",
+      "address": "haripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dccf6cab8a73329",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.25907987,
+        "lon": 74.18850617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Jhumian Wali",
+      "address": "jhumian wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a699ea8b37991d44",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.209612846375,
+        "lon": 74.16634619236
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Dangar Khera",
+      "address": "dangar Khera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b51d31d1e75dde56",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.07409055,
+        "lon": 74.28897477
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Dotarian Wali",
+      "address": "dotarian wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc47a5fb5ebbf221",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.22275894,
+        "lon": 73.99399265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Bareke",
+      "address": "bareke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4e2c955511874ab",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.24837402,
+        "lon": 74.09709189
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Khiipan Wali",
+      "address": "khiipan wali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4d64bbb92f8038e",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.18434937,
+        "lon": 74.18623082
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Burj Mohra",
+      "address": "Burj mohar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ff473875138ecf36",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.5469362,
+        "lon": 74.32490811
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Jalalabad",
+      "habitation": "Pacca Kale Wala",
+      "address": "pacca kale wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6733dee9914e1804",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.97238643138,
+        "lon": 74.28493422259
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Kulran",
+      "address": "Kular",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6c2357e6194224ae",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.008600378688,
+        "lon": 74.175327510134
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Khatwan",
+      "address": "Khatwan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4481ab407d0a935",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.962118449149,
+        "lon": 74.242345753108
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Dode Wala",
+      "address": "Dode wala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cfd5c3dcbfe35663",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.036909988651,
+        "lon": 74.106103525595
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Khui Khera-Rukan Pura",
+      "address": "Khui khera rukanpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f943fa577d88134e",
+      "name": "Sub health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.976948380578,
+        "lon": 74.212000308109
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Abohar",
+      "habitation": "Rajpura",
+      "address": "Rajpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a1dcbbe4ec45d94",
+      "name": "Sub Sidory Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.82022614,
+        "lon": 74.91370547
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Ghall Khurd",
+      "habitation": "Kot Karor Kalan",
+      "address": "Kot Karor Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2761731f9155c1d7",
+      "name": "SUBSIDIARY HEALTH CENTER",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 31.03768701,
+        "lon": 74.9817607
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Firozpur",
+      "block": "Makhu",
+      "habitation": "BEHAK PACHARIAN",
+      "address": "MAKHU ZIRA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/29bf140ae4e0b8c5",
+      "name": "veterinay hospitall",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 30.282868,
+        "lon": 74.05751449
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Punjab",
+      "reportedDistrict": "Fazilka",
+      "block": "Khuian Sarwar",
+      "habitation": "Ramkot",
+      "address": "Ramkot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

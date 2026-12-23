@@ -1,0 +1,3766 @@
+{
+  "state": "Rajasthan",
+  "district": "Jhunjhunun",
+  "records": [
+    {
+      "id": "pmgsy/2521277942831af1",
+      "name": "anm",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.250855072401,
+        "lon": 75.621571987867
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Shyopura",
+      "address": "mendralla road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0646bd9d1880d9d2",
+      "name": "ANM Sub Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.15262,
+        "lon": 75.463776666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Pratappura",
+      "address": "Partappura Near Govt senior school",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c31a54cbffac299c",
+      "name": "ANM Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.10534,
+        "lon": 75.531601666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Bhadunda Khurd",
+      "address": "In Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/46b513a391ab2f1d",
+      "name": "Aruvedic hospital and ANM Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.1725741,
+        "lon": 75.25341199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Churela",
+      "address": "Churela SH 37 KM 177",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9619b81b3ba30ef5",
+      "name": "Aureved Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.220083333333,
+        "lon": 75.467513333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Kasimpura",
+      "address": "Kashimpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/995a737003acadf9",
+      "name": "Aurved hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.231938333333,
+        "lon": 75.40548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Lalpura",
+      "address": "Lalpur near higher sec school",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/21821f5cbcfd7647",
+      "name": "aurvidik hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.295538327657,
+        "lon": 75.598527956754
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Narhar",
+      "address": "nahar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51983f35dd5c66ef",
+      "name": "ayurved hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.02229187,
+        "lon": 75.24287117
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Bhojasar",
+      "address": "Bhojasar Ghoriwara Bhojasar Nua Siriasar road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb338908e3c08f0c",
+      "name": "ayurved hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.21517859,
+        "lon": 75.25210787
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Lootoo",
+      "address": "main choke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b121a1432414bae",
+      "name": "Ayurved Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.126946666667,
+        "lon": 75.47198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Khajpur Naya",
+      "address": "Khajpur Naya near Govt School",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1fdb47b3fea756e7",
+      "name": "Ayurvedik hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.01959481,
+        "lon": 75.63858976
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Charawas",
+      "address": "Sultana Chanana Barau Babai Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c19e0668559fbcee",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.87378367,
+        "lon": 75.52573611
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Gudha Gorji",
+      "address": "Gudha Gorji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0ce77b75e4f0b69f",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.741895,
+        "lon": 75.493448333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Dhanawata",
+      "address": "bhanawta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2049152202740cce",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.87201215,
+        "lon": 75.66537125
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Deeppura",
+      "address": "deeppura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/33acbc232887b407",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.769301666666,
+        "lon": 75.680176666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Bagoli",
+      "address": "Bagoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3685b4cf71d7d906",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.86643569,
+        "lon": 75.46903193
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Bhorki",
+      "address": "bhorki",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a3dace78ff7178a",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.97120567,
+        "lon": 75.54505289
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Chhaosari",
+      "address": "chhaosari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7695e414cbe74c6d",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.859901666666,
+        "lon": 75.523395
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Duriya",
+      "address": "duriya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/913ab15b1812705c",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.91291249,
+        "lon": 75.56178869
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Bamlas",
+      "address": "bamlas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afd6dbb6a3b7a61d",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.94863326,
+        "lon": 75.46827627
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Chhau",
+      "address": "chhau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf79cc7551510b6b",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.790046666666,
+        "lon": 75.457023333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Dhola Khera",
+      "address": "dholakhera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c78007c85450d4ef",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.99453826,
+        "lon": 75.58553955
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Bhatiwar",
+      "address": "bhatiwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2783be3da73a1eb",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.833358333333,
+        "lon": 75.437821666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Dhamora",
+      "address": "dhamora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6b4ca55fbc6a4cf",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.738545,
+        "lon": 75.5492
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Chhapoli",
+      "address": "chhapoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f561a4c7987f8512",
+      "name": "chc",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.88061748,
+        "lon": 75.64027026
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Chanwara",
+      "address": "chanwra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02a1d60896952014",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.92155255,
+        "lon": 75.51288411
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Teetanwar",
+      "address": "Teetnwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03232921e559160e",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.95251682,
+        "lon": 75.57552228
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Kedwith Gopalpura",
+      "address": "Kedwith Gopalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06dbb4ce62f63018",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.742894999999,
+        "lon": 75.658826666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "katlipura",
+      "address": "Katlipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0bb4bdefacb89ad6",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.03851097,
+        "lon": 75.52252858
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Hansalsar",
+      "address": "Hansasar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11a8e4fc0dd82817",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.791275,
+        "lon": 75.684473333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Chuck Jodhpura",
+      "address": "Chucj jodhpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ad2aec6e594e620",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.669913333333,
+        "lon": 75.432165
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Kot",
+      "address": "Kot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d396a6a33f29a19",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.740298333333,
+        "lon": 75.588973333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Mandawara",
+      "address": "Mandawara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/202deddac49c87cb",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.8846495,
+        "lon": 75.65495102
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Kakrana",
+      "address": "Kakrana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cd03d6112480dc4",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.87322409,
+        "lon": 75.52420702
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Gudha Gorji",
+      "address": "Gudha Gorji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38cf7e5739edf3de",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.709768333333,
+        "lon": 75.582945
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Naharwari",
+      "address": "Naharwari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/423ffe029e971eb8",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.20432018,
+        "lon": 75.87493473
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Buhana",
+      "address": "Main Bus Stand",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4588fb447f7ce56f",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.831004999999,
+        "lon": 75.620976666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Ponkh",
+      "address": "Ponkh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/48107df5c5da59ca",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.90701355,
+        "lon": 75.62709107
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Mainpura",
+      "address": "Mainpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49cee955b17a1ea0",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.745911666666,
+        "lon": 75.680078333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Papra Kalan",
+      "address": "Papra Kalan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6792f6a345724499",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.824116666666,
+        "lon": 75.630971666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Guda",
+      "address": "guda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/683747cf9161fa08",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.739034999999,
+        "lon": 75.675993333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Papra Khurd",
+      "address": "Papra Khurd",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/69c1334eccd4bf11",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.032158333333,
+        "lon": 75.605448333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Chanana",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6d1e3fb57278dd91",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.97404866,
+        "lon": 75.61935914
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Hemantpura",
+      "address": "Hemantpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/754d9e3e24130a28",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.818736666666,
+        "lon": 75.473738333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Raghunathpura",
+      "address": "Raghunathpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/79b7f88599962517",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.754585,
+        "lon": 75.642336666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Manaksas",
+      "address": "Manaksas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7c473cd96f4c867c",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.720013333333,
+        "lon": 75.614283333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Mawta",
+      "address": "Mawta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/998d94eff837a92d",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.860565,
+        "lon": 75.62653444
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Kishorpura",
+      "address": "kishorpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e0aaae2674829aa",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.94168029,
+        "lon": 75.64331559
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Nagli Deepsingh",
+      "address": "Nagli Deepsingh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a059bb353a1e1a81",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.133956666666,
+        "lon": 75.610185
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Sultana",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a723b8c31afec9e0",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.99919022,
+        "lon": 75.5187157
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Seethal",
+      "address": "Seethal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b3ff82a4ebf10e31",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.97284871,
+        "lon": 75.46451886
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Gumana Ka Was",
+      "address": "Gumana ka was",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4bb3c63757b275c",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.01402438,
+        "lon": 75.58118812
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Shyonathpura",
+      "address": "shyonathpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b80834406352314c",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.760376666666,
+        "lon": 75.461465
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Inderpura",
+      "address": "Inderpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b99442c0a844b5a3",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.02450755,
+        "lon": 75.58957098
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Nangli Goojran",
+      "address": "Nangli Goojran",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0423a42a9dd007a",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.99556577,
+        "lon": 75.55223296
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Ramlalpura",
+      "address": "Ramlalpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c613157680d9f684",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.01617737,
+        "lon": 75.50980498
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Sainipura",
+      "address": "Sainipura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c90609238d43b26e",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.87334584,
+        "lon": 75.5247672
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Todi",
+      "address": "Todi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0a56e4418dac65e",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.852576666666,
+        "lon": 75.642478333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Neori",
+      "address": "Neori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d3917f84789027a4",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.722266666666,
+        "lon": 75.671241666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Pachlangi",
+      "address": "Pachlangi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d6a4cc4875260c24",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.693138333333,
+        "lon": 75.675798333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "jhadaya nagar",
+      "address": "Jhadaya Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dbfe462db029576c",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.723466666666,
+        "lon": 75.449095
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Nangal",
+      "address": "Nangal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dcc17020b10d5126",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.839175,
+        "lon": 75.498038333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Posana",
+      "address": "Posana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd559dcbf9b77165",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.785358333333,
+        "lon": 75.640163333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Khoh",
+      "address": "Khoh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de7e6900d5643eb4",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.775204999999,
+        "lon": 75.723073333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Surpura",
+      "address": "Surpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e2578e502de0c9c2",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.847506666666,
+        "lon": 75.415738333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Signor",
+      "address": "Signor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecf4667c0d63ae7b",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.89888118,
+        "lon": 75.62181464
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Heerwana",
+      "address": "Heerwana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f2afc45ff120d2eb",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.78406,
+        "lon": 75.713093333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Haripura",
+      "address": "Haripura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4d7b1adf89b21c7",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.736236666666,
+        "lon": 75.635553333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Jahaz",
+      "address": "Jahaz",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fb2513516307bddb",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.90948385,
+        "lon": 75.5402019
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Hukampura",
+      "address": "Hukampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca1f85156b4c753d",
+      "name": "Government ayurvedik Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.97011624,
+        "lon": 75.85309147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Bansiyal",
+      "address": "Bansiyal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7bd6323c41f2e15",
+      "name": "Government Ayurvedik Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.02203801,
+        "lon": 75.95210215
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Gorir",
+      "address": "Near Government school",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c83c66518ed20e2a",
+      "name": "Government Ayurvedik Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.98663551,
+        "lon": 75.75890269
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Beelwa",
+      "address": "Beelwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49f12195ce6415b1",
+      "name": "Government CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.96171329,
+        "lon": 75.67707154
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Barau",
+      "address": "Sultana Chanana Barau Babai Road ODR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/85b925fa4d5fdec4",
+      "name": "Government CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.88938628,
+        "lon": 75.76796305
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Babai",
+      "address": "State Highway 13 Babai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0641b4c709c7b052",
+      "name": "Government Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.09192632,
+        "lon": 75.61021487
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Padampura",
+      "address": "Sultanna Chanana road Padampura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10a783655e12e07f",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.92630835,
+        "lon": 75.80264251
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Papurana",
+      "address": "SH 13 Papurna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/566922839419020e",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.94290176,
+        "lon": 75.67458383
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Rasoolpur",
+      "address": "Rasoolpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/60a13de379f37256",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.06829677,
+        "lon": 75.96764214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Shimla",
+      "address": "Pacheri Ranwa Shimla Mehara Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62f5ed3a72294607",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.06921632,
+        "lon": 75.75231671
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Tateeja",
+      "address": "Main road Tateeja",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/70ae349cd0c23f05",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.93364985,
+        "lon": 75.91186377
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Sihor",
+      "address": "Main Village Sihor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81bb634212cdf7c7",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.04586552,
+        "lon": 76.00703302
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Thathwari",
+      "address": "Dudhwa Dhosi Road Thathwari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c3a682d1416c043",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.97026527,
+        "lon": 75.96435559
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Basai",
+      "address": "Tiba Road Basai",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf4b6948e61f7365",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.02035198,
+        "lon": 75.6380914
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Charawas",
+      "address": "Sultana Chanana Charawas Barau Babai Road Charawas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dee94296f7585319",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.97207324,
+        "lon": 75.8807536
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Tyonda",
+      "address": "Tyonda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/defb95890eb96558",
+      "name": "Government PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.82670514,
+        "lon": 75.72553297
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Sephara Gunwar",
+      "address": "Babai Kankariya Road Sephra Gunwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/371eecd522489515",
+      "name": "Govt Ayurved hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.271116018295,
+        "lon": 75.312786698341
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Rampura",
+      "address": "Rampura on SH41 km 68",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0eef0ea08be93374",
+      "name": "Govt Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.34902865,
+        "lon": 75.29607163
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Malsisar",
+      "address": "Malsisar SH41 km 78",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3184ff5d2ff45cf5",
+      "name": "Govt Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.097531581744,
+        "lon": 75.836154546508
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Singhana",
+      "address": "Purani Sabji Mandi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3620b4a45bee4082",
+      "name": "Govt Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.0411723,
+        "lon": 75.26677622
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Nooan",
+      "address": "Nuwa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/40ad542d4adb99dc",
+      "name": "Govt Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.07020371,
+        "lon": 75.24793229
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Hetamsar",
+      "address": "Hetamsar on NH 11 G P Bharoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/65c8924e18f46f8f",
+      "name": "Govt Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.27149396,
+        "lon": 75.15241885
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Gangiyasar",
+      "address": "Gangiyasar on MDR 82 km 8",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab3fe28d58882e1c",
+      "name": "Govt Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.01591974,
+        "lon": 75.20425386
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Bhadarwas",
+      "address": "Bhadarwas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c73d46d208271b46",
+      "name": "Govt Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.09022949,
+        "lon": 75.25721625
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Bharoo",
+      "address": "Bharoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d89a646a2f5b51e4",
+      "name": "Govt Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 28.20307433,
+        "lon": 75.04851979
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Mahansar",
+      "address": "Mahansar Bissau Ramgarh road km 7",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7d51a1d24a6c0fa",
+      "name": "Govt Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.30144428,
+        "lon": 75.212396
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Niradhanu",
+      "address": "Niradhanu Bissau Malsisar road MDR82 km 15",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/03f0a78e0a6b4770",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.21038087,
+        "lon": 75.73144037
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Kirwana",
+      "address": "Kidwana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/24f1eba169a0964e",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.18654087,
+        "lon": 75.33521193
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Loona",
+      "address": "Loona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41e356aa42b04e91",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.23160281,
+        "lon": 75.29953548
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Ladusar",
+      "address": "Ladusar Dhandoori Ladusar Lutoo road km 3",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/593401a8fb415a67",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.44405029,
+        "lon": 75.25257103
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Tamkor Kishangarh",
+      "address": "Tamkor Kishangarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8098a188e8f26ea9",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.35079642,
+        "lon": 75.20740105
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Kaliyasar",
+      "address": "Kaliasar on Malsisar Kaliasar road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8783755cd56ea98f",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.32052034,
+        "lon": 75.90088805
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Baloda",
+      "address": "Baloda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c0f3a32a5389a58f",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.25605381,
+        "lon": 75.25736888
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Kant",
+      "address": "Kant on Ladusar Kant road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4562f897b2ceb69",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.30091077,
+        "lon": 75.3930457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Dabri Dheersingh",
+      "address": "Dabri Dheersingh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f45ca82960de5653",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.22842113,
+        "lon": 75.3316692
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Dhanuri",
+      "address": "Dhanuri SH41 km 64",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc5db141c3d7f9a8",
+      "name": "Govt PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.18710652,
+        "lon": 75.19216423
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Birmi",
+      "address": "Birmi SH37 km 184",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee7f1031ac33547b",
+      "name": "Govt Primary Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.996045,
+        "lon": 75.453406666666
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Binjusar",
+      "address": "Binjusar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/542bebf0a86a1f86",
+      "name": "health",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.98451717,
+        "lon": 75.49134172
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Bajawa",
+      "address": "bajawa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1513b63b45f49563",
+      "name": "MEDICAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.89071468,
+        "lon": 75.3439868
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Barwasi",
+      "address": "DUNDLOD BARWASI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c02a2c22e8462e3",
+      "name": "MEDICAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.90088404,
+        "lon": 75.23078637
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Dundlod",
+      "address": "AR DUNDLOD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f125510aaf5dd5b",
+      "name": "MEDICAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.74953639,
+        "lon": 75.30029372
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Khiror",
+      "address": "KHIROR",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3b2472cfdacd87c6",
+      "name": "MEDICAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.909704446792,
+        "lon": 75.453377366065
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Jakhal",
+      "address": "DUNDLOD JAKHAL TITANWAR ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4d3bc5da3dee84b7",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.92858133,
+        "lon": 75.30086593
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Kairu",
+      "address": "KANWARPURA BALAJI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/818abb1923e5646d",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.9204662,
+        "lon": 75.38997462
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Bhagera",
+      "address": "BHAGERA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89aa667a11832486",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.99168339,
+        "lon": 75.33001929
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Jejusar",
+      "address": "NAWALGARH BIBASAR 0033",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8d02924f07d7de6c",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.04387894,
+        "lon": 75.32425366
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Dhigal",
+      "address": "SH 08",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a08ce1a6e03a9168",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.77867779,
+        "lon": 75.33157012
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Basawa",
+      "address": "MDR 25 B",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a317cb9684009003",
+      "name": "MEDICAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.70743709,
+        "lon": 75.41334134
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Chirana",
+      "address": "MDR 25 B",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b01432829cbd2491",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.81149032,
+        "lon": 75.31453334
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Jhajhar",
+      "address": "M D R 25 B",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ecd91095d80e2ddc",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.74285154,
+        "lon": 75.40424845
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Todpura",
+      "address": "TODPURA",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f6089ab966e8fa97",
+      "name": "MEDICAL",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 27.79762003,
+        "lon": 75.39857914
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Parasrampura",
+      "address": "JHAJHAR PARSRAMPURA ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/feefe930e82eb28a",
+      "name": "MEDICAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.80400887,
+        "lon": 75.33849091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Gothra",
+      "address": "GOTHARA PUJARI KI DHANI ROAD",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8f2752676ecf6750",
+      "name": "One MO and Staff",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.97389982,
+        "lon": 75.18994705
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Churi Chatarpura",
+      "address": "in Vill Churi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d17d3e35aa4df46",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.90369968,
+        "lon": 75.41578284
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Kari",
+      "address": "kari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/222707e0605ed8ea",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.76619312,
+        "lon": 75.38588076
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Bhojnagar",
+      "address": "bhojnagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa4ea19c90a689a1",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.0261813,
+        "lon": 75.51713748
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Bara Gaon",
+      "address": "bara gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/abf4d3885270f616",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.03073779,
+        "lon": 75.56928579
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Natas",
+      "address": "natas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c1e3d9432327d9e1",
+      "name": "phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.28049402684,
+        "lon": 75.509700402617
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Dhattarwala",
+      "address": "dhatarwala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3a7bf0cb14f0575d",
+      "name": "Phc",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.137655,
+        "lon": 75.816495
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Khanpur",
+      "address": "khanpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a05a6289a192a787",
+      "name": "PhC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.189331666666,
+        "lon": 75.604006666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Nari",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/061ae8839571a13b",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.089363333333,
+        "lon": 75.502031666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Indali",
+      "address": "Indali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07eb18e61c70debc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.297261898405,
+        "lon": 75.595419611781
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Narhar",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/113256db5c1381fd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.109568333333,
+        "lon": 75.596566666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Kishorpura",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/13fcac9e8a0d53cc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.060533333333,
+        "lon": 75.612581666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Bhukana",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/15b8a25fa9b04102",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.19093,
+        "lon": 75.524588333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Khudana",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1d24dedf311c1108",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.139358333333,
+        "lon": 75.499546666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Kali Pahari",
+      "address": "Kaliphari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1ee5dbab3aaa3188",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.106305003166,
+        "lon": 75.700252074748
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Ghardana Khurd",
+      "address": "Main Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/218fd816a60007c3",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.29873167,
+        "lon": 75.63319917
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Deorod",
+      "address": "South side of village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/315bd57dfa8e916f",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.421792127192,
+        "lon": 75.754041848704
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Peepli",
+      "address": "North side of village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/32cd04f801179cdb",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.148951666667,
+        "lon": 75.534166666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Islampur",
+      "address": "Islampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/371110eac212e153",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.464829847216,
+        "lon": 75.634672651067
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Bangothri Kalan",
+      "address": "West side of village on ODR 11",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3c6f06771e4c9972",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.247617394663,
+        "lon": 75.457003545016
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Lamba",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4679bca60d8e86d7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.22244207,
+        "lon": 75.98131238
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Udamandi",
+      "address": "South Side in Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/658094cf2a47d36d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.22955,
+        "lon": 75.611364999999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Ojtu",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6969eb2a4b42298c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.0010278,
+        "lon": 75.87904668
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Dada Fatehpura",
+      "address": "Dada Fatehpura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/71a7d7b7eeea1588",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.105928333333,
+        "lon": 75.6514
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Kithana",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/763165c5abcff7ef",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.143283942789,
+        "lon": 75.945197257999
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Pacheri Kalan",
+      "address": "Near MDR 64",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7884ef30577c1412",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.20983762,
+        "lon": 76.04181468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Sohli",
+      "address": "Near Govt School",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/788c65df479e8933",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.83622795,
+        "lon": 75.70276716
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Dalelpura",
+      "address": "Dalelpura padewa Road",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7ad6ac62c4a24091",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.18139785,
+        "lon": 75.12489684
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Tanee",
+      "address": "Tanyee",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7dea13ec38deba34",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.262445430441,
+        "lon": 75.956987283151
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Kuharwas",
+      "address": "Near SH 13 B",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/80e30be5676efe2a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.099391666666,
+        "lon": 75.338406666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Abusar",
+      "address": "IN Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86083eda440bd624",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.05319328,
+        "lon": 75.64732869
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Loyal",
+      "address": "Loyal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8abdf2fe66aa3eb9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.158141666666,
+        "lon": 75.814208333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Sanwlod",
+      "address": "Near Govt School",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c738c7379cb3382",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.141838333333,
+        "lon": 75.7597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Bhainsawat Kalan",
+      "address": "Near NH 11",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/974af2568d793827",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.26398683,
+        "lon": 75.37164113
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Bajla",
+      "address": "Bajla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/989733bc227094b7",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.00145569,
+        "lon": 75.36217643
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Dabri",
+      "address": "dabri baloda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9ef2f194a45604d9",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.8733633,
+        "lon": 75.52477247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Udaipurwati",
+      "habitation": "Gudha Gorji",
+      "address": "Gudha Gorji",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f2765c0df2e7293",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.121441666666,
+        "lon": 75.380358333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Patusari",
+      "address": "In Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a0044013efaae9be",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.04736,
+        "lon": 75.57198
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Gowla",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa067ab54e1d858a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.166764508932,
+        "lon": 75.679799979552
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Heerwa",
+      "address": "Near Rajvee Sewa Kendra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ab487e4b03a9226a",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.99603882,
+        "lon": 75.27261028
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Nawalgarh",
+      "habitation": "Mandasi",
+      "address": "mandasi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/af682d894b9e16b8",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.187931666666,
+        "lon": 75.632146666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Ardawata",
+      "address": "Near IT Center",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b903219741263176",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.482032110914,
+        "lon": 75.676393657922
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Chhapra",
+      "address": "In village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9887ae1a2da8b75",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.120796666666,
+        "lon": 75.567828333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Keharpura Kalan",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bbc0ca5c9bb24ed2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.31194544211,
+        "lon": 75.435667410492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Mandrela",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c42dd650635fb3cd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.074371666666,
+        "lon": 75.529301666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Bharunda Kalan",
+      "address": "South side in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c4b4a6eb4b9e6545",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.176538333333,
+        "lon": 75.65418
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Gidaniya",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca59b73eec2a3b22",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.98323431,
+        "lon": 75.92630446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Mehara Jatoowas",
+      "address": "Mehara Jatoowas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf22249520fbef75",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.17704004,
+        "lon": 75.98240118
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Panthroli",
+      "address": "West Side in village Near Bhuraram PG Collage",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d2010aa42ae11075",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.04911035,
+        "lon": 75.91007569
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Mandri",
+      "address": "Mandri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dfb3a22969d32c76",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.07001779,
+        "lon": 75.6983884
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Dhani Bara",
+      "address": "Dhani Bara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e1640834b6959dd2",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.284872313961,
+        "lon": 75.497123356908
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Jakhora",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e283c2ce87f57459",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.16915754191,
+        "lon": 75.916411717102
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Bhirr",
+      "address": "Near Rajvee Sewa Kendra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e3d622387e8fd3b5",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.064906666666,
+        "lon": 75.567016666666
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Shyolana",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ef81f1acbc0e4909",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.102797733193,
+        "lon": 75.919479499535
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Buhana",
+      "habitation": "Doomoli Khurd",
+      "address": "AT VILLAGE",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/efcf23c2b45cf33e",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.209474999999,
+        "lon": 75.553798333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Bakhtawarpura",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0d0915d59749634",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.83098284,
+        "lon": 75.7464
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Chichroli",
+      "address": "Main Road Chinchroli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f55f67407d3b17da",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.217377960681,
+        "lon": 75.567074865102
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Chirawa",
+      "habitation": "Gothra Nooniya",
+      "address": "in village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f594792844e695fd",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.342658914625,
+        "lon": 75.697937496006
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Kajra",
+      "address": "South side of village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f847184b6bf11f6d",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.326378995552,
+        "lon": 75.546745816245
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Khudaniya",
+      "address": "in Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98a84d18d5780507",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.27210418,
+        "lon": 75.75094686
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Kakora",
+      "address": "Kaoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f41764359a38860b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.3299575,
+        "lon": 75.80183468
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Surajgarh",
+      "habitation": "Jakhod",
+      "address": "Jakhod",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b07ba4a3b24f20a1",
+      "name": "sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.15362628,
+        "lon": 75.13703434
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Patoda",
+      "address": "MDR 25B KM 47",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e91ac5043b018690",
+      "name": "Sub centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.04232666,
+        "lon": 75.81308821
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Nanoowali Baori",
+      "address": "AR Nanoowali Baori",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6019249a53c01fb4",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 27.91662444,
+        "lon": 75.79400533
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Khetri",
+      "habitation": "Gadrata",
+      "address": "Near Panchayat Ghar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a45628b05931f4ed",
+      "name": "Sub Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.175788333333,
+        "lon": 75.515328333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Jhunjhunun",
+      "habitation": "Ashok Nagar",
+      "address": "In Village",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/346f179a1b74f05e",
+      "name": "Tebrewal PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.1758511,
+        "lon": 75.24580252
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Churela",
+      "address": "Churela SH37 km 178",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/81b55fb27f1aed14",
+      "name": "Y",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 28.30194335,
+        "lon": 75.28388816
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Rajasthan",
+      "reportedDistrict": "Jhunjhunun",
+      "block": "Alsisar",
+      "habitation": "Alsisar",
+      "address": "Village Alsisar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

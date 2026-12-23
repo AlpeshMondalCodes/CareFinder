@@ -1,0 +1,2926 @@
+{
+  "state": "Uttarakhand",
+  "district": "Almora",
+  "records": [
+    {
+      "id": "pmgsy/97398b9d7e06ece8",
+      "name": "ANM Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62499202,
+        "lon": 79.91263653
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Tapri",
+      "address": "Tapni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9dae249decd5577a",
+      "name": "ANM centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.63861,
+        "lon": 79.849781666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Fulai Agethi Gunth",
+      "address": "Fulai Agethi Gunth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4d470e84887d48f",
+      "name": "Baba Somnath Eye Hospital Someshwar",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.781388333333,
+        "lon": 79.6049
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Hatura Gunth",
+      "address": "Someshwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ccf10983014a598",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.492713333333,
+        "lon": 79.815613333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Jainti",
+      "address": "Jainti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c99ed3f84fb1f099",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.704881666667,
+        "lon": 79.263356666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Bhikiyasin",
+      "address": "Bhikiyasein",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f14d3ca000bed2f3",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.540623333333,
+        "lon": 79.750616666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "That",
+      "address": "That",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a56a183dd83cc95a",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.754665,
+        "lon": 79.424068333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Dadholi",
+      "address": "Dwarahat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4ff5ca6f6765063",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.90103335,
+        "lon": 79.22430393
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Syaldey",
+      "habitation": "BasanalGaon",
+      "address": "BasanalGaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bf9b2bd8943cf557",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.645795,
+        "lon": 79.633188333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Hawal Bagh Farm",
+      "address": "Nasha Mukti Kendra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d74d88deb4a87ab0",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.883651666667,
+        "lon": 79.351095
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Chandikhet",
+      "address": "Chaukhutia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ee85bf67798a0370",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.6612604,
+        "lon": 79.68757
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Kasun",
+      "address": "Bakshi Khola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acf81d00fa016ace",
+      "name": "community health centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.673576666667,
+        "lon": 79.78108
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhaisiachhana",
+      "habitation": "Kalon",
+      "address": "Kalon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6bb17007e4db7b0f",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.618546666667,
+        "lon": 79.675186666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Sail Gunth",
+      "address": "Sail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/afe5355b598e7b10",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.642681666667,
+        "lon": 79.63319
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Hawal Bagh Sahu",
+      "address": "Hawal Bagh Sahu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e7aeec1a4d528db5",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.64373165,
+        "lon": 79.14945914
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Sult",
+      "habitation": "Debayal",
+      "address": "Debayal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eddb321eb635a6c1",
+      "name": "Community Health Centre",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.63386,
+        "lon": 79.626131666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Katarmal Gunth",
+      "address": "Kosi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f46cea0fef8b7996",
+      "name": "Community Health Centre Takula",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.731916666667,
+        "lon": 79.70089
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Amkholi",
+      "address": "Amkholi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca8569cea78bedad",
+      "name": "Goverdhan Tiwari Base Hospital Almora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.592283333333,
+        "lon": 79.639376666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Khatyari CT",
+      "address": "Khatyari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c05f2159b0384531",
+      "name": "Government Allopathic hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.733935,
+        "lon": 79.398733333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Ashgoli Avam Chakpatal Raun",
+      "address": "Ashgoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0496f93eb6a2d7bb",
+      "name": "Government Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.770971666667,
+        "lon": 79.372636666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Malli Bitholi",
+      "address": "Malli Bitholi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/125267292b9d085c",
+      "name": "Government Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.88721703,
+        "lon": 79.1289988
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Syaldey",
+      "habitation": "Sarai khet",
+      "address": "Sarai Khet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/26762e471e2e35b1",
+      "name": "Government Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.72451108,
+        "lon": 79.43763112
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Kaphara",
+      "address": "kaphara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3193f1e5aa2f0ab9",
+      "name": "Government Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.85268373,
+        "lon": 79.1463393
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Syaldey",
+      "habitation": "Chanoli Talli Malli",
+      "address": "Chanoli Talli Malli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/63eaf6e7c2ec833e",
+      "name": "Government Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.695481666667,
+        "lon": 79.461286666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Manela",
+      "address": "Manela",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fd8c46931130ad85",
+      "name": "Government Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.79057281,
+        "lon": 79.15911978
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Syaldey",
+      "habitation": "Nail",
+      "address": "Nail",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89eabc2386b9189f",
+      "name": "Government Allopathic Hospital Basulisera",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.723631666667,
+        "lon": 79.491726666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Basulisera",
+      "address": "Basulisera",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98875ff5f7915637",
+      "name": "Government Allopethic Hospital Chitai Pant",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.619658333333,
+        "lon": 79.708581666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Chitai Pant",
+      "address": "Chitai pant",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0b018ef442eeb36e",
+      "name": "Government Ayurvedic Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.625971666667,
+        "lon": 79.556925
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Basar",
+      "address": "Basar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cda703a59a369be8",
+      "name": "Government Ayurvedic Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.741791666667,
+        "lon": 79.373571666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Simal Gaon Avam Chak Ghune",
+      "address": "Simal gaon",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e4468b03b1add4a9",
+      "name": "Government Ayurvedic Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.593975,
+        "lon": 79.541581666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Champa",
+      "address": "Shitlakhet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/84b07f13cfa8bc47",
+      "name": "Government Ayurvedik Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.709235,
+        "lon": 79.520696666667
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Kuwali",
+      "address": "Kuwali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/44f4bb78aac2b820",
+      "name": "Government Homeopathic Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.56155556,
+        "lon": 79.60664272
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Chausali",
+      "address": "Chausali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3881987e0074aa60",
+      "name": "Government Homeopathic Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.87124918,
+        "lon": 79.11380107
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Syaldey",
+      "habitation": "Matakhani",
+      "address": "Matakhani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/245a7b12c8cdb4e3",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73235,
+        "lon": 79.254096666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Sult",
+      "habitation": "Barkinda",
+      "address": "Barkinda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2522719c3864847a",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.81805987,
+        "lon": 79.33355384
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Dangar Khola",
+      "address": "Danger Khola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2efdc77574745728",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.658912420273,
+        "lon": 79.929120540619
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Nail Par",
+      "address": "Nail Par",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49e9b9dbfc182c1f",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.882645,
+        "lon": 79.380233333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Godi",
+      "address": "Godi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53f1d656aa57ee56",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.64718805,
+        "lon": 79.29458771
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Sinaura Dangwal",
+      "address": "Sinaura Dangwal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9411b2d9ce935754",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.537018333333,
+        "lon": 79.819973333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Fatqwal Dungra",
+      "address": "Devithal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d0b5db62ad402fb4",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.75433956,
+        "lon": 79.2947747
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Bajan",
+      "address": "Bajan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de3008ccb8c759b4",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.496801666667,
+        "lon": 79.870978333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Barakot",
+      "address": "Barakot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e38fdeba1c05f5e4",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.470783333333,
+        "lon": 79.75029
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Dol",
+      "address": "Dol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f62c0003982c99f7",
+      "name": "Govt Allopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.87236506,
+        "lon": 79.32391713
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Hat",
+      "address": "Dham Deval",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2ed978187b0ea04c",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.577239155769,
+        "lon": 79.781684875488
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Bamanswal",
+      "address": "Bamanswal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52710603452626f3",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.52450186,
+        "lon": 79.87884164
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Gunadity Gunth",
+      "address": "Gunadity Gunth",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/530c1ebb74ad186b",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.58021335,
+        "lon": 79.97272894
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Ara Salpar",
+      "address": "Ara Salpar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/72049a05c1a40d56",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.6266272,
+        "lon": 79.2993927
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Hauli",
+      "address": "Hauli Kathayat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9db58556e16b9ca4",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.626646666667,
+        "lon": 79.354576666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Sauni",
+      "address": "Sauni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aad8d9bdfa1f16f7",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.60776332,
+        "lon": 79.78659197
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Ban Thoke",
+      "address": "Ban Thoke",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ae698b0c681eda27",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69080265,
+        "lon": 79.24189091
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Sult",
+      "habitation": "Manuli",
+      "address": "Manuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d4010df43308a773",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.786106666667,
+        "lon": 79.563508333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Panth Gaon",
+      "address": "Jhupulchora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e262734f44347fd2",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.560401666667,
+        "lon": 79.481083333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Bajol",
+      "address": "Bajol",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e85606e89ad27728",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.51673,
+        "lon": 79.711996666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Dhar khola",
+      "address": "Bishaud kot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f0d35f24d8d37c2b",
+      "name": "Govt Ayurvedic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.499896666667,
+        "lon": 79.778576666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Sheunani",
+      "address": "Sheunani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b5a2bee8a50a0b74",
+      "name": "Govt Homeopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.755931666667,
+        "lon": 79.675056666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Kandey",
+      "address": "Gananath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f68f97879dde46b6",
+      "name": "Govt Homeopathic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.528658333333,
+        "lon": 79.762298333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Dhoora Sangroli",
+      "address": "Dhoora Sangroli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53ba15521aec9490",
+      "name": "Govt. Allopethic Hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.58227,
+        "lon": 79.70318
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Ujyoula",
+      "address": "Ujyoula Jaskot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b2b8ea8215f8b5bb",
+      "name": "Jeevan Jyoti Hospital Almora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.597079,
+        "lon": 79.6568582
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Hawal Bagh Bajar",
+      "address": "Mall Almora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ec189c18a5a86154",
+      "name": "Leprosy Hospital Almora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.583635,
+        "lon": 79.64032
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Mall",
+      "address": "Karbala",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b4d8e479a2a274fc",
+      "name": "M.N.Srivastava Hospital Ltd.",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.665085,
+        "lon": 79.4783
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Naini",
+      "address": "Kalika Ranikhet",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1da5f1dc5df47bc7",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5942,
+        "lon": 79.231203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Sult",
+      "habitation": "Machhor",
+      "address": "Machhor",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/555d601f5e7f7130",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.642783333333,
+        "lon": 79.63307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Hawal Bagh Sahu",
+      "address": "Hawal Bagh Sahu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6143d7e5a0888345",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.600191666667,
+        "lon": 79.581045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Dhamas",
+      "address": "Dhamas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7b32d77df0c961c4",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.629193333333,
+        "lon": 79.659368333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "chhana",
+      "address": "Chhana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/90a60162b8879f24",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.54953188,
+        "lon": 79.52809604
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Naugaon",
+      "address": "Naugaon Kakrighat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92fa4d00bf358e4e",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.746545,
+        "lon": 79.34742
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Irha Avam Chak Malla Bayera Ta",
+      "address": "Jalali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9431ef5b7d2f961d",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.681193333333,
+        "lon": 79.64305
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Mehla",
+      "address": "Mehla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b49f124bf72bc75",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.672411666667,
+        "lon": 79.577628333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Rikhai",
+      "address": "Daulaghat",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d25d94d3c2d6f753",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.725218333333,
+        "lon": 79.625081666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Nayal Jyula",
+      "address": "Nayal Jyula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d39938d7d5419e7a",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69168255,
+        "lon": 79.21780563
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Sult",
+      "habitation": "Sainanur",
+      "address": "Sainanur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e53cadaacd221385",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.609148333333,
+        "lon": 79.606675
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Dhari",
+      "address": "Dhari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fdf66ee13e83ac9d",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.582025,
+        "lon": 79.651088333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Mall",
+      "address": "Mall",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1c016a1eb3f01126",
+      "name": "Primary Health center masi",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.817445,
+        "lon": 79.27973
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Masi",
+      "address": "masi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a82b08367a9bfd32",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.540896666667,
+        "lon": 79.75009
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "That",
+      "address": "That",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0017f0a8276939c3",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.526423333333,
+        "lon": 79.995573333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Dhyari",
+      "address": "Dhyari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06777e209d3cef6c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.470976666667,
+        "lon": 79.783521666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Tareni",
+      "address": "Tareni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/06faac5e3f1284dc",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.69644371,
+        "lon": 79.18546801
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Sult",
+      "habitation": "Pipana",
+      "address": "Pipana",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0721bff8f4f26c59",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.56132716,
+        "lon": 79.945836
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Kafalni",
+      "address": "Kafalni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07617303fd42a22c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.814646666667,
+        "lon": 79.41456
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Chitalli",
+      "address": "Chitreshwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/07c843b5a3b819cf",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.868373333333,
+        "lon": 79.366773333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Jukanouli",
+      "address": "Jukanouli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/084ebadeddc5523f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.472805,
+        "lon": 79.719953333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Hatpalla",
+      "address": "Hatpalla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0a0dd14758da59cd",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73873758,
+        "lon": 79.1991199
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Sult",
+      "habitation": "Puriya chaura",
+      "address": "puriya chaura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/10effafd41593673",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.673418333333,
+        "lon": 79.381296666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Dinga",
+      "address": "Dinga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/11c7e4c98813b75f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.714066666667,
+        "lon": 79.281635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Khureri",
+      "address": "Khureri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1235d1f99302005f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.780385,
+        "lon": 79.498056666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dwarahat",
+      "habitation": "Binta",
+      "address": "Binta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1b3012a354d2df48",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.878645,
+        "lon": 79.435141666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Dhnar",
+      "address": "Dhnar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/258dd00118a9d67b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.553865,
+        "lon": 79.649938333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Chaumu",
+      "address": "Chaumu",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2e1cbbdaad1f823c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73308408,
+        "lon": 79.29763613
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Dyuna",
+      "address": "Dyuna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2f0d4b1fb80d8fde",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62600732,
+        "lon": 79.31178579
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Sirmoli",
+      "address": "Sirmoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3017d6f3406c8afb",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.641251666667,
+        "lon": 79.345953333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Naphar",
+      "address": "Deolikhet Naphar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38dacdf55e600ee7",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.92542,
+        "lon": 79.414178333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Khira",
+      "address": "Khira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3ac6f9fcda23b378",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.60388,
+        "lon": 79.73053
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Thana Matena",
+      "address": "Thana Matena",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4445b51ec2d0bc43",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.609588333333,
+        "lon": 79.934028333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Kheti",
+      "address": "Kheti",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/478e56ac0d1c7c26",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.793615,
+        "lon": 79.341351666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Takulty",
+      "address": "Takulty",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/483b772561f62f45",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.7371424,
+        "lon": 79.28949573
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Sinar",
+      "address": "Sinar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/49414572226e9e50",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.548676666667,
+        "lon": 79.687478333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Satyun",
+      "address": "Satyun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4b7d6d22eb393511",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.669776666667,
+        "lon": 79.309455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Tana",
+      "address": "Tana Chamarkhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/51a1a1f0523879d4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.64319342,
+        "lon": 79.26491254
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Syalkot walla",
+      "address": "Syalkot Walla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53036c1095b41fdd",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.892233333333,
+        "lon": 79.315116666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Khrktaya",
+      "address": "Kharaktaya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5686443baa1095db",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.619965,
+        "lon": 79.274203333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Dadhuli",
+      "address": "Dadhuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/73e17dea46ed3be5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.55490089,
+        "lon": 79.59773247
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Doba",
+      "address": "Doba",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/77cb0f301f852643",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.927511666667,
+        "lon": 79.349355
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Rampur",
+      "address": "Rampur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7d78c48651e54c4b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.59680416,
+        "lon": 79.36443026
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Matela Manihar",
+      "address": "Matela Manihar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e48d37494003fbe",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.82444,
+        "lon": 79.312583333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Kabdola",
+      "address": "Kabdola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/82b025fad2a24db8",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.706876666667,
+        "lon": 79.716673333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Sunoli Mafi",
+      "address": "Sunoli Mafi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/853ba9e0df83eedd",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.541916666667,
+        "lon": 79.809851666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Miroli",
+      "address": "Miroli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8764c3cf849fe2e2",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.808881666667,
+        "lon": 79.614545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Bunga",
+      "address": "Chanauda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c9b9491bd91240c",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.671368333333,
+        "lon": 79.342556666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Saula",
+      "address": "Saula",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e3a28ff4d8f0cd7",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.640346666667,
+        "lon": 79.742755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhaisiachhana",
+      "habitation": "Pandetoli",
+      "address": "Pandetoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/933bf83071a3d758",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.516398333333,
+        "lon": 79.853711666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Jhal Dungra",
+      "address": "Jhal Dungra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/98dd5d7bd14b4f7b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.798991666667,
+        "lon": 79.32981
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Nirkote",
+      "address": "Nirkote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b2c7bd85db97935",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.59408797,
+        "lon": 79.29590433
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Danpau",
+      "address": "Danpau",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9e633384f462a424",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.578385,
+        "lon": 79.670911666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Dhaura",
+      "address": "Dhaura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a256fc6627d1305b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.787478333333,
+        "lon": 79.301051666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Pali",
+      "address": "Pali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a27412bd8b5b2d47",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.62601028,
+        "lon": 79.72733459
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhaisiachhana",
+      "habitation": "Pateshal",
+      "address": "Pateshal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a4e338cceee5cfc6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.675513333333,
+        "lon": 79.46646
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Chaukuni",
+      "address": "Chaukuni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a97018dff8a76f41",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.676858333333,
+        "lon": 79.712758333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Binsar Captain Saiwej",
+      "address": "Ayarpani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/aa5f14db781ac91a",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.57418,
+        "lon": 79.483176666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Bajeena",
+      "address": "Bajeena",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b475b24d0c510718",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.552421666667,
+        "lon": 79.444045
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Musoli",
+      "address": "Musoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b62068b283a10eca",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.768288333333,
+        "lon": 79.235273333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Sanra",
+      "address": "Sanra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b7607141fa0fcffd",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.665658333333,
+        "lon": 79.344545
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Hadoli",
+      "address": "Hadoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba0844585e88121b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.587091666667,
+        "lon": 79.421213333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Naugarh",
+      "address": "Naugharh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd4e7321729ac652",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.706218333333,
+        "lon": 79.704393333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Basoli Bhakuni",
+      "address": "Basoli Bhakuni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c216e110b6982c36",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.877818333333,
+        "lon": 79.432183333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Taraghtall",
+      "address": "Taraghtall",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c7795e12cdbe45e1",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.521825,
+        "lon": 79.832023333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Badiyar Bisht",
+      "address": "Basantpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca01c8f578c280ee",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.578786666667,
+        "lon": 79.724123333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Lamgara",
+      "habitation": "Gauna",
+      "address": "Gauna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc9ddd855cfc33d4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.623223333333,
+        "lon": 79.277241666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Bamyoli",
+      "address": "Bamyoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d217ca9c80ea29f4",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.822095,
+        "lon": 79.210036666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Syaldey",
+      "habitation": "Chhayani",
+      "address": "Chhayani",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d80fe1bcf284b87e",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.568963333333,
+        "lon": 79.91755
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Danya",
+      "address": "Danya",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/daf846da5153a9a1",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.747893333333,
+        "lon": 79.314821666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Bhikiyasain",
+      "habitation": "Shilangh",
+      "address": "Shilangh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd5b3a60527ab4c6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.88105,
+        "lon": 79.275455
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Jaurashi",
+      "address": "Jaurashi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/dd5f210a375288e5",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.755993333333,
+        "lon": 79.631365
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Sunari",
+      "address": "Sunari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e8e54f1b6bce351f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.835095,
+        "lon": 79.388403333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Chaukhutia",
+      "habitation": "Mahatgaon",
+      "address": "Mahakaleshwar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ebcc1208cdcc4dbd",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.544845,
+        "lon": 79.90269
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Chil",
+      "address": "Chil",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f515411faf62eb8f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.60857,
+        "lon": 79.4448
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Pilkholi",
+      "address": "Pilkholi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc06d404e67d9086",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.5049338,
+        "lon": 79.9388195
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Dhauladevi",
+      "habitation": "Bhanoli",
+      "address": "Bhanoli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8c1d8b31e38fee52",
+      "name": "Primary Health Centre Dotiyal Gaon",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.73197,
+        "lon": 79.700441666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Amkholi",
+      "address": "Amkholi",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/39742eb58e9884dd",
+      "name": "Primary Health Centre Khaira kot",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.725066666667,
+        "lon": 79.625265
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Khaira kot",
+      "address": "Khaira Kot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b84c0cf088da353",
+      "name": "Primary Health Centre Kotyura",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.670565,
+        "lon": 79.684068333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Kotyura",
+      "address": "Kotyura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4a326d40ab901cbf",
+      "name": "Primary Health Centre Manan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.736246666667,
+        "lon": 79.617753333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Kakrad",
+      "address": "Manan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/20123a3d5b6b1118",
+      "name": "Primary Health Centre Someshwar",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.773436666667,
+        "lon": 79.60813
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Arjunrath",
+      "address": "Arjunrath",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7e62cfd65469b00b",
+      "name": "Samudayik Swashthya Kendra Tarikhet",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.618418333333,
+        "lon": 79.408763333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Tarikhet",
+      "habitation": "Taura",
+      "address": "Tarikhet Taura",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7fe5144986e039e",
+      "name": "Sitapur Eye Hospital Almora",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.5920598,
+        "lon": 79.6500857
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Hawal Bagh Bajar",
+      "address": "Mall Almora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/039d0f7e64b4b4fe",
+      "name": "The Leprosy Mission Hospital And Home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.58359152,
+        "lon": 79.64047781
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Khatyari CT",
+      "address": "Khatuari CT",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eb18ecb2e28a78fb",
+      "name": "Upkendra Jhupulchora",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 29.785998333333,
+        "lon": 79.564383333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Takula",
+      "habitation": "Panth Gaon",
+      "address": "Jhupulchora",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cf906ff567d50a0d",
+      "name": "Uttarayan Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 29.626738333333,
+        "lon": 79.67241
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Uttarakhand",
+      "reportedDistrict": "Almora",
+      "block": "Hawalbag",
+      "habitation": "Papar Saili",
+      "address": "Papar saili",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

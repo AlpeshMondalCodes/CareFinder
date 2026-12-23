@@ -1,0 +1,626 @@
+{
+  "state": "Jammu and Kashmir",
+  "district": "Reasi",
+  "records": [
+    {
+      "id": "pmgsy/08498a88991d8c0e",
+      "name": "Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.310086582787,
+        "lon": 74.86093070358
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Mahore",
+      "habitation": "Mahore",
+      "address": "Bedded Hospital Mahore",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/727799c553e1126f",
+      "name": "CHC",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.99440853,
+        "lon": 74.93477951
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Katra",
+      "habitation": "Katra",
+      "address": "Katra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/19de9e7e9d1a05f5",
+      "name": "Govt primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.32832924,
+        "lon": 74.71063899
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Chassana",
+      "habitation": "Bana",
+      "address": "banna",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6f4ef72da0f5557",
+      "name": "Health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.96852438,
+        "lon": 74.95083164
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Panthal",
+      "habitation": "Manun",
+      "address": "manun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7848a555a3c76a4a",
+      "name": "health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.07830483,
+        "lon": 74.5771648
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Rajouri",
+      "block": "Sunderbani",
+      "habitation": "Makol",
+      "address": "govt health centre barnara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/deaab63033963bf2",
+      "name": "Medical",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.11581498,
+        "lon": 74.92638024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Bamagh",
+      "habitation": "Chaura Kot",
+      "address": "Chourakote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/62e34b7e0041c31a",
+      "name": "New type primary health centre Mataa",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.146525979973,
+        "lon": 74.722944796085
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Thakrakote",
+      "habitation": "Mataa",
+      "address": "New Type Primary Health Centre Mataa",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6461a19cc8d8d1e8",
+      "name": "p h c bhagudass",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.42227421,
+        "lon": 74.80030431
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Chassana",
+      "habitation": "Bagudas",
+      "address": "bhagudass",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2aaaf14f1cd94985",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.35844421,
+        "lon": 74.71408444
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Chassana",
+      "habitation": "Gota",
+      "address": "Gota",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4ce05a2ac5ee8659",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.925928325393,
+        "lon": 74.929168530796
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Panthal",
+      "habitation": "Treen",
+      "address": "Treen (Miyari)",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cf27eaee63a8d12",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.968554292682,
+        "lon": 74.950951868566
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Panthal",
+      "habitation": "Manun",
+      "address": "manun",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/439307c681143294",
+      "name": "PHC Bharakh",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.124218131416,
+        "lon": 74.63589604944
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Pouni",
+      "habitation": "Bharakh",
+      "address": "Bharakh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e279bfbbfe8b3174",
+      "name": "PHC MIYARI",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.92677602,
+        "lon": 74.92796225
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Katra",
+      "habitation": "Nomain",
+      "address": "PHC MIYARI, BLOCK KATRA DISTRICT REASI",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1243ede6fb128c5a",
+      "name": "PHC PANTHAL",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.973429531678,
+        "lon": 74.97147381016
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Panthal",
+      "habitation": "Panthal",
+      "address": "panthl",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/92c8ea57bc572aec",
+      "name": "PHC Pouni",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.088296605274,
+        "lon": 74.6925732214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Pouni",
+      "habitation": "Pouni",
+      "address": "pouni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6e4d5007b0991d4e",
+      "name": "primary health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.97358533,
+        "lon": 74.971429
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Panthal",
+      "habitation": "Panthal",
+      "address": "panthal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7498bab08259045d",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 32.92579311,
+        "lon": 74.92915466
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Panthal",
+      "habitation": "Treen",
+      "address": "Treen mehari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0cda059ddbde6da7",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.36920257,
+        "lon": 74.8174307
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Chassana",
+      "habitation": "BalmatKot",
+      "address": "Balmatkote",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f39bbf6fbcb38c8",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.180236666667,
+        "lon": 74.736891666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Thakrakote",
+      "habitation": "Bandhar",
+      "address": "primary health centre, panchayat bandhar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a893fe3273d27afe",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.3442243,
+        "lon": 74.70179386
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Chassana",
+      "habitation": "Tuli",
+      "address": "tulli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f37874354da9de93",
+      "name": "primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.230385,
+        "lon": 74.758948333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Jig Bagli",
+      "habitation": "Jijkesri",
+      "address": "new type primary health centre",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1e3ab6e571a98489",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.27476619,
+        "lon": 74.95000815
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Thuroo",
+      "habitation": "Budhan",
+      "address": "Budhan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a7ade993d64b215a",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.405134,
+        "lon": 74.93426422
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Chassana",
+      "habitation": "Larh",
+      "address": "Lar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c6dc6fdbb9ef01b",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.25719459448,
+        "lon": 74.834657376632
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Thuroo",
+      "habitation": "Dharmari",
+      "address": "Primary Health Centre, Dharmari Arnas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b871e60fac67ce80",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.09216216,
+        "lon": 74.98007011
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Bamagh",
+      "habitation": "Toot",
+      "address": "Toot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9e46237a184951f",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.054265575483,
+        "lon": 74.576549492776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Pouni",
+      "habitation": "Mangahi",
+      "address": "Laiter",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d70f236e36239ac6",
+      "name": "Primary Health Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.180736666667,
+        "lon": 74.821071666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Arnas",
+      "habitation": "Arnas",
+      "address": "Primary Health Centre, Arnas",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/db61c252cccce09f",
+      "name": "Primary Health Centre Ransoo",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.164511197247,
+        "lon": 74.594845091924
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Pouni",
+      "habitation": "Ransoo",
+      "address": "Ransoo",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6ef3834c30bd56c5",
+      "name": "Primary health sentre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 33.40921406,
+        "lon": 74.89964272
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Gulab Garh",
+      "habitation": "Dewal",
+      "address": "Dewal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c6d4643885c85e16",
+      "name": "Shri Mata Vaishno devi narayana hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 32.947127692009,
+        "lon": 74.948864871177
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Panthal",
+      "habitation": "Kakrial",
+      "address": "kakrial",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c5a9d4923578c4b1",
+      "name": "sub center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 33.37205428,
+        "lon": 74.84483648
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Jammu And Kashmir",
+      "reportedDistrict": "Reasi",
+      "block": "Gulab Garh",
+      "habitation": "Baddar Upper",
+      "address": "Badder upper",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "state": "Odisha",
+  "district": "Dhenkanal",
+  "records": [
+    {
+      "id": "pmgsy/b57c6298a651f89b",
+      "name": "CHC analabereni",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.810852272653,
+        "lon": 85.540163462284
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kamakhyanagar",
+      "habitation": "Analabereni",
+      "address": "analabereni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ca2231dcd32e23e6",
+      "name": "CHC Beltikiri",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.691370870918,
+        "lon": 85.684028053656
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Dhenkanal",
+      "habitation": "Beltikiri",
+      "address": "Beltikiri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/7f15915cecbd8066",
+      "name": "Community health center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.901532173157,
+        "lon": 85.681305527687
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Bhuban",
+      "habitation": "Mathakaragola",
+      "address": "Mathakaragola",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5fb2cc83203e3fd",
+      "name": "Community Health Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.86189811,
+        "lon": 85.67504654
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Bhuban",
+      "habitation": "Jiral",
+      "address": "Jiral",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/38ae05852d62d5e2",
+      "name": "community health center odapada",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.76412282,
+        "lon": 85.41825127
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Odapada",
+      "habitation": "Odapada",
+      "address": "odapada, dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b10cc205da819851",
+      "name": "District Headquarter Hospital Dhenkanal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.65973545,
+        "lon": 85.58514983
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Dhenkanal",
+      "habitation": "Borapada",
+      "address": "Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bd501356a76e4f42",
+      "name": "ESI Dispensary",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.7995768,
+        "lon": 85.30412073
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Odapada",
+      "habitation": "Meramundali",
+      "address": "Meramundali",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/75488342cbe7660b",
+      "name": "GAD Gengutia",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.71577914,
+        "lon": 85.55994325
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Dhenkanal",
+      "habitation": "Gengutia",
+      "address": "Gengutia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9eedb38702b813b8",
+      "name": "Govt Homeopathic Dispenciary Nabkishorepur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.568340164609,
+        "lon": 85.366316456348
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Hindol",
+      "habitation": "Nabakishorpur",
+      "address": "Nabakishorepur Rasol Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/edc87df0b01dfb5d",
+      "name": "Govt Hospital Bhapur Dhenkanal",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.56621918,
+        "lon": 85.4858277
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Dhenkanal",
+      "habitation": "Bhapur",
+      "address": "Bhapur, Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/93e04dbe2712facb",
+      "name": "health and wellness center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.804800854329,
+        "lon": 85.462473506985
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kamakhyanagar",
+      "habitation": "Tumusinga",
+      "address": "srimula tumusinga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8175b7656e14d08",
+      "name": "Health and wellness Centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.59925282,
+        "lon": 85.64705891
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Dhenkanal",
+      "habitation": "Baladiabandha",
+      "address": "Baldiabandha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1faf0dd0c7905794",
+      "name": "Health and wellness centre Kankadahad",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.06797529,
+        "lon": 85.56999647
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kankadahad",
+      "habitation": "Kankadahad",
+      "address": "Kankadahad Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/94503a71d8edb215",
+      "name": "Heath and Wellness centre Joranda",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.785499056801,
+        "lon": 85.719804195687
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Gondia",
+      "habitation": "Joranda",
+      "address": "Joranda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d5461d7ab50920b4",
+      "name": "Meramundali Government hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.80267302,
+        "lon": 85.31027584
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Odapada",
+      "habitation": "Meramundali",
+      "address": "motogan, meramundali, dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3158d5351fd5a893",
+      "name": "P H C kantapal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.797092361946,
+        "lon": 85.448151664683
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kamakhyanagar",
+      "habitation": "Kanapal",
+      "address": "kantapal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/de4b0a39438a8379",
+      "name": "Pangatira PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.13126499,
+        "lon": 85.35175147
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kankadahad",
+      "habitation": "Pangatira",
+      "address": "Pangatira Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1cc203a82b78affe",
+      "name": "PHC at Deogan",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.694090337493,
+        "lon": 85.744244232774
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Gondia",
+      "habitation": "Deogan",
+      "address": "Deogan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bbaeb4f8f1ed9f9",
+      "name": "PHC Bedapada Dhenkanal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.720672998577,
+        "lon": 85.399082573131
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Hindol",
+      "habitation": "Bedapada",
+      "address": "Bedapada, Hindol, Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/cc025ebba32dee34",
+      "name": "PHC Building at Tarava",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.721978479996,
+        "lon": 85.603913655505
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Dhenkanal",
+      "habitation": "Tarava",
+      "address": "Tarava",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4424c7010274cb15",
+      "name": "PHC Kantapal",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.0916562,
+        "lon": 85.52020719
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kankadahad",
+      "habitation": "Kantapal",
+      "address": "Kantapal Kankadahad",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fe2d3d8102b5028f",
+      "name": "PHC new at Karamul",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.853444272652,
+        "lon": 85.750159341842
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Gondia",
+      "habitation": "Karamulapatna",
+      "address": "Karamul",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/36bad140727e8ade",
+      "name": "prathamika swastha kendra Pingua",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.81445325166,
+        "lon": 85.944972960278
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Gondia",
+      "habitation": "Pingua",
+      "address": "Pingua",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/86b4d738dc2eb64d",
+      "name": "primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.831341422903,
+        "lon": 85.623303848188
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kamakhyanagar",
+      "habitation": "Guneibili",
+      "address": "guneibili",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2865d23be447c52c",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.882911062799,
+        "lon": 85.895865233615
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Bhuban",
+      "habitation": "Mahulpal",
+      "address": "Mahulpal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8a29c5d97fc90e99",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.960627146997,
+        "lon": 85.746702728793
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Bhuban",
+      "habitation": "Odisha",
+      "address": "Odisha",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/924db55b6eeea095",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.86392327,
+        "lon": 85.71216912
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Bhuban",
+      "habitation": "Marthapur",
+      "address": "Marthapur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9bc825bd7800628f",
+      "name": "Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.935138659552,
+        "lon": 85.762088550255
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Bhuban",
+      "habitation": "Baruan",
+      "address": "Baruan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5b3d4212e6ab3457",
+      "name": "Primary Health center Balarampur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.67390994,
+        "lon": 85.49135901
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Odapada",
+      "habitation": "Balarampur",
+      "address": "Balarampur, Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/536f9a454b420446",
+      "name": "Primary Health Center Dadaraghati",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.044022843685,
+        "lon": 85.286643754197
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Parajang",
+      "habitation": "Akhuapal",
+      "address": "Dadaraghati Parjang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02bdf2257ef785b5",
+      "name": "primary health central khankira",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.736075625755,
+        "lon": 85.952500412241
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Gondia",
+      "habitation": "Khankira",
+      "address": "khankira",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2c32bc2d359b20fa",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.759249343302,
+        "lon": 85.250597528757
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Hindol",
+      "habitation": "Paikpunakote",
+      "address": "Paikapurunakot",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bb1fbfd4c8946df",
+      "name": "Primary Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.688266470198,
+        "lon": 85.258554435798
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Hindol",
+      "habitation": "Dudurkote",
+      "address": "Dudurkute",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/046c2a3b5afd90f2",
+      "name": "Primary health centre Lodhani",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.876088333333,
+        "lon": 85.324376666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Parajang",
+      "habitation": "Lodhani",
+      "address": "Lodhani Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4caa78a3d6cd55e",
+      "name": "Primary health centre Patrapada",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.874316666667,
+        "lon": 85.343928333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Parajang",
+      "habitation": "Patrapada",
+      "address": "Patrapada Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/114b6f663674e7ec",
+      "name": "primary hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.796827266864,
+        "lon": 85.510460045948
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Kamakhyanagar",
+      "habitation": "kantiokateni",
+      "address": "kantiokateni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5d86c2a8187eaf98",
+      "name": "Rasol Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.627693678252,
+        "lon": 85.321674523875
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Hindol",
+      "habitation": "Rasol",
+      "address": "Rasol, Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c244b785b059b9b",
+      "name": "Sankarpur PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 20.51605754,
+        "lon": 85.5755737
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Dhenkanal",
+      "habitation": "Sankarpur",
+      "address": "Sankarpur, Dhenkanal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/653e80bfd503d4dc",
+      "name": "Sriramchandrapur C H C Gondia",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.779359396547,
+        "lon": 85.805731192231
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Gondia",
+      "habitation": "Sri Ramachandrapur",
+      "address": "Gondia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e0f0b965a5825514",
+      "name": "Suub Divisional Hospital Hindol",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 20.607016696595,
+        "lon": 85.202721990645
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "Odisha",
+      "reportedDistrict": "Dhenkanal",
+      "block": "Hindol",
+      "habitation": "Nizigarh",
+      "address": "Nizigarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_odisha.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}

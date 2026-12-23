@@ -1,0 +1,1426 @@
+{
+  "state": "West Bengal",
+  "district": "Pashchim Medinipur",
+  "records": [
+    {
+      "id": "pmgsy/9562935cc95ae33f",
+      "name": "Andhria primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.52699042,
+        "lon": 86.96092446
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur I",
+      "habitation": "Tilabad",
+      "address": "Andhria jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0332a23a023084b4",
+      "name": "Babuidanga primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.850218333333,
+        "lon": 87.17515
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Garbeta II",
+      "habitation": "Babudanga",
+      "address": "Babudanga.garbeta2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5140e45d423af8c7",
+      "name": "Bagda gramin shastha kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.84157,
+        "lon": 87.41634
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Mohanpur",
+      "habitation": "Bagda",
+      "address": "Bagda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1198adfa80000cd2",
+      "name": "Barua Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.45869777,
+        "lon": 87.32685024
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Midnapur Sadar",
+      "habitation": "Barua",
+      "address": "Barua, Abash",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9ab53820777faaf",
+      "name": "Beaded Hospital Lalgarh",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.585424794815,
+        "lon": 87.048576911911
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur I",
+      "habitation": "Lalgarh Purba",
+      "address": "Lalgarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3e89826d5d661a2d",
+      "name": "Beded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.634434872307,
+        "lon": 86.760839167982
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur II",
+      "habitation": "Belpahari",
+      "address": "Belpahari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/759810b794db6850",
+      "name": "Binpur gramin hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.57255414,
+        "lon": 86.92021542
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur I",
+      "habitation": "Chhota Dhadka",
+      "address": "Binpur jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2797c30c27992f74",
+      "name": "boalia sastha kendra",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.22879504,
+        "lon": 87.54601726
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Pingla",
+      "habitation": "Bhatbarh",
+      "address": "Bhatbarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3968b0248edae5a8",
+      "name": "chaipat primary helth centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.57611446,
+        "lon": 87.8188795
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Daspur II",
+      "habitation": "Chaipat Madpukur Dakshin",
+      "address": "chaipat, daspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eec9bc7a9b1b4748",
+      "name": "Chandra block primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.46046513,
+        "lon": 87.15660578
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Midnapur Sadar",
+      "habitation": "Depara",
+      "address": "Depara chandra gurguripal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ba249c69b23209e6",
+      "name": "CHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.45020290371,
+        "lon": 86.873957896605
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Jamboni",
+      "habitation": "Chilkigarh",
+      "address": "chilkigarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/53319432182ed7ae",
+      "name": "Chichra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.30666752,
+        "lon": 86.88471457
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Jamboni",
+      "habitation": "Swargachhira",
+      "address": "Chichra, Jambani, Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4bc26426fbd8be5f",
+      "name": "dantan regional hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.9546586,
+        "lon": 87.27849765
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Dantan I",
+      "habitation": "Krishnapur",
+      "address": "krishnapur.dantan",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9b1d8f2802828767",
+      "name": "Dasgram primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.1094,
+        "lon": 87.498635
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Sabong",
+      "habitation": "Dasgram -II",
+      "address": "Dasgram Sabang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/41eee190b5ff190e",
+      "name": "Daspur rural Haspital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.606756666667,
+        "lon": 87.721833333333
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Daspur I",
+      "habitation": "Daspur Hospitalchak",
+      "address": "Daspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fc9562efaaef8a13",
+      "name": "debra rural hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.38163012,
+        "lon": 87.5618876
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Debra",
+      "habitation": "Gangaram Chak",
+      "address": "Gangaramchak",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b253d2d030278c77",
+      "name": "Deuli gramin hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.084193333333,
+        "lon": 87.32895
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Narayangarh",
+      "habitation": "Deuli Uttar",
+      "address": "Deuli.narayangar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c78c57f7d0e50c90",
+      "name": "Dhalhara Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.51480895,
+        "lon": 87.45221208
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshpur",
+      "habitation": "Dhalhara",
+      "address": "keshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f41f03bbb3df344f",
+      "name": "Dherua Health & wealth Center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.485795021057,
+        "lon": 87.102463245392
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Midnapur Sadar",
+      "habitation": "Dherua",
+      "address": "Dherua, Gurguripal",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c23bdfa8b1d292d9",
+      "name": "Dingal Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.649211287498,
+        "lon": 87.59741127491
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Chandrakona I",
+      "habitation": "Dingal",
+      "address": "Dingal, Chandrakona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8bc682f259462489",
+      "name": "goatsanda helth center",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 21.79333699,
+        "lon": 87.4161157
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Mohanpur",
+      "habitation": "Gotsanda",
+      "address": "Gotsanda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/52ebf877ca918d00",
+      "name": "gokulpur health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.26162117,
+        "lon": 87.46347776
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Kharagpur II",
+      "habitation": "Gokulpur",
+      "address": "gokulpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/0df8125c68659ba6",
+      "name": "Gopiballavpur Super Speciality Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.19966818,
+        "lon": 86.899175
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Gopiballavpur I",
+      "habitation": "Digli",
+      "address": "Digli, Gopiballavpur-1, Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/17c8366307e58de8",
+      "name": "harma prathamik swasthokendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.31524714,
+        "lon": 87.66578596
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Pingla",
+      "habitation": "Harma",
+      "address": "Harma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/ffd39cabe4564306",
+      "name": "Health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.13938878,
+        "lon": 87.67035381
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Sabong",
+      "habitation": "Bishnupur Uttar Purba",
+      "address": "Bishnupur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/546cc177f18518f3",
+      "name": "Jamirapal P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.9852664,
+        "lon": 87.20570847
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Nayagram",
+      "habitation": "Jamirapal",
+      "address": "Jamirapal, Nayagram, Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8e637712bb4b6df5",
+      "name": "Jara Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.76493966,
+        "lon": 87.58349017
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Chandrakona I",
+      "habitation": "Jara Uttar",
+      "address": "Jara, Chandrakona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a8e4299131f58f40",
+      "name": "kakui eye hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.109585,
+        "lon": 87.270716666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshiary",
+      "habitation": "Muktarpur",
+      "address": "Mutarpur Keshiary",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/57179046652e80d3",
+      "name": "Keshiyari gramin hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.12749,
+        "lon": 87.228966666667
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshiary",
+      "habitation": "Keshiary Gopalpur",
+      "address": "Keshiyari Gopalpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/945b014c0b2236b9",
+      "name": "keshpur gramin hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.55225618,
+        "lon": 87.45812456
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshpur",
+      "habitation": "Keshpur Uttar",
+      "address": "Plot no 17 Bhagwan Nagar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61d16c6f18e4ef75",
+      "name": "kewakole regional hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.708386666667,
+        "lon": 87.184185
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Garbeta II",
+      "habitation": "Kewakol",
+      "address": "kewakole garbeta2",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2bd7d051e766efbd",
+      "name": "khajraveri uccahataro prathomik sastho kendro",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.206331666667,
+        "lon": 87.259578333333
+      },
+      "specialties": [
+        "Community Health Centre"
+      ],
+      "facilityType": "Community Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshiary",
+      "habitation": "Khajraveri",
+      "address": "khajra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2cf70045f90a0d85",
+      "name": "Khandrui gramin hospital",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.95659279,
+        "lon": 87.41456672
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Dantan II",
+      "habitation": "Khandrui",
+      "address": "Khandrui",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3155415109a545ad",
+      "name": "Kharbandhi PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.27324908,
+        "lon": 87.02868242
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Gopiballavpur II",
+      "habitation": "Krishna nagar",
+      "address": "kharbandhi, Gopiballavpur-2, Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcdeef61a8d3b1a6",
+      "name": "Kharikamathani super speciality hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.00888992,
+        "lon": 87.1478583
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Nayagram",
+      "habitation": "Kharikmathani",
+      "address": "Kharika nayagram Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9c3a2c8909c5416f",
+      "name": "Kheamashuli Prathomik Sasthyo Kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.3401432,
+        "lon": 87.1804353
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Kharagpur I",
+      "habitation": "Patna",
+      "address": "Kheamashuli",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/9f281fca28ff634d",
+      "name": "khirai prathamik swastho kendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.29528872,
+        "lon": 87.61771975
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Pingla",
+      "habitation": "Khirai Uttar",
+      "address": "khirai, pingla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/c8c33505da285d9b",
+      "name": "Khirpai Block Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.71915218,
+        "lon": 87.61034597
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Chandrakona I",
+      "habitation": "Hematpur",
+      "address": "Khirpai, Chandrakona",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a517d7176fa9ccab",
+      "name": "Loghat PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.61594747,
+        "lon": 86.99695485
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur I",
+      "habitation": "Loghota",
+      "address": "Loghat jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6a449910243343a5",
+      "name": "Makarampur prathamik sastha candra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.5417871,
+        "lon": 87.66876848
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Daspur I",
+      "habitation": "Makrampur",
+      "address": "Makorampur, makorampur, Daspur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/89651c11f52fa5c9",
+      "name": "Mangrul Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.74809709,
+        "lon": 87.64108321
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Chandrakona I",
+      "habitation": "Nichna",
+      "address": "Nichna, Goaldanga",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/d28577cffc29c520",
+      "name": "medinipur children hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.4198047,
+        "lon": 87.33978455
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Midnapur Sadar",
+      "habitation": "Hosenabad",
+      "address": "hosnabad dharma",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2279b6d7070d1eef",
+      "name": "mohobani health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.64223641,
+        "lon": 87.47774092
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshpur",
+      "habitation": "Mohobani",
+      "address": "keshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1731a940b582a093",
+      "name": "Nota P H C",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.23856265,
+        "lon": 86.85320744
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Gopiballavpur II",
+      "habitation": "Nota",
+      "address": "Nota Gopiballavpur 2 Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4c8c4c89dca36428",
+      "name": "panchkhuri primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.44134323,
+        "lon": 87.38687781
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Midnapur Sadar",
+      "habitation": "Panchkhuri Dakshin",
+      "address": "panchkhuri midnapur sadar",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/1821c7b0199c2700",
+      "name": "Paparara Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.342801094055,
+        "lon": 87.429397702217
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Kharagpur II",
+      "habitation": "Paparara Dakshin",
+      "address": "Paparara",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/acdac0e42fdfc258",
+      "name": "Parbatipur primary Health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.854666666667,
+        "lon": 87.429968333333
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Garbeta I",
+      "habitation": "Dhanyachora",
+      "address": "Parbatipur.garbeta1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/61c92cc4fa838dfb",
+      "name": "Pasang primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.335323333333,
+        "lon": 87.575756666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Debra",
+      "habitation": "Jhanjia",
+      "address": "Jhanjia",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/02552fc7cdd9e184",
+      "name": "Pathra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.26037454,
+        "lon": 87.15569892
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Sankrail",
+      "habitation": "Pathra",
+      "address": "Pathra, Sankrail, Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/4f0c29c6c605478c",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.69093414,
+        "lon": 87.05442492
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur I",
+      "habitation": "Ramgarh",
+      "address": "Ramgarh jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/f4f53727477883cc",
+      "name": "PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.525257188827,
+        "lon": 86.87390123494
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Jamboni",
+      "habitation": "Bagda",
+      "address": "Kapgari",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/fa17453db61dbd1c",
+      "name": "PHC Raghunathpur",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.561079598963,
+        "lon": 86.82831114158
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur II",
+      "habitation": "Raghunathpur",
+      "address": "Ergoda",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6b88eed2138926f9",
+      "name": "Primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.70148725,
+        "lon": 86.68765343
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Binpur II",
+      "habitation": "Silda Dakshin",
+      "address": "Silda jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/87907b4e6ea415e4",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.8005523,
+        "lon": 87.50347696
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Chandrakona II",
+      "habitation": "Metala",
+      "address": "Metala, khirati",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/e48e4be840feca5c",
+      "name": "Primary health centre",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.00161008,
+        "lon": 87.4190022
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Dantan II",
+      "habitation": "Dhaneswarpur",
+      "address": "Sabra dhaneswarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/eaa9af3d33227c22",
+      "name": "Puyan Primary Health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 21.90006833,
+        "lon": 87.45225618
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Dantan II",
+      "habitation": "Puyan",
+      "address": "Puyan, Garharipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b9b1f1ea40ba76e9",
+      "name": "Radhanagar primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.052511666667,
+        "lon": 87.448986666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Narayangarh",
+      "habitation": "Radhanagar",
+      "address": "Radhanagar. Narayangarh",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/6cd4089e20bfb4ce",
+      "name": "Rajnagar primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.026658333333,
+        "lon": 87.226156666667
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Dantan I",
+      "habitation": "Rajnagar",
+      "address": "Rajnagar.dqntan1",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/3f2bd24dd696e3f4",
+      "name": "Ramkrishna nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.127983333333,
+        "lon": 87.237175
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshiary",
+      "habitation": "Keshiary Gopalpur",
+      "address": "Keshiary",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/5ed1b0e3f1cc73c9",
+      "name": "Ramkrishnapur Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.792924046516,
+        "lon": 87.623063921928
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Chandrakona I",
+      "habitation": "Ramkrishnapur",
+      "address": "Ramkrishnapur, Tatarpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/feaa1e11d589e22a",
+      "name": "Rogra PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.18176973,
+        "lon": 87.03103716
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Sankrail",
+      "habitation": "Kaptidarga",
+      "address": "Rogra Sankrail Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/348d87629853e435",
+      "name": "sabang gamin hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.180148460902,
+        "lon": 87.59377906099
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Sabong",
+      "habitation": "Sabang Gourbarh",
+      "address": "sabang",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2a84a6378bb3a8e6",
+      "name": "Salboni super speciality hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.640236666667,
+        "lon": 87.31538
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Salboni",
+      "habitation": "Salbani",
+      "address": "salboni",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/a5ac323b1da55e7f",
+      "name": "Sandhipur Primary health Center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.851111888885,
+        "lon": 87.508367300034
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Garbeta I",
+      "habitation": "Sandhipur",
+      "address": "Sandhipur, Garbeta",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/8ed27e74b89a6787",
+      "name": "Sankrail Bedded Hospital",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.20068342,
+        "lon": 87.14094122
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Sankrail",
+      "habitation": "Sankrail",
+      "address": "Sankrail, Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/622dfb863ba3cd3a",
+      "name": "Satyapur primary health center",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.467568333333,
+        "lon": 87.5654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Debra",
+      "habitation": "paschim Dharasol",
+      "address": "Paschim Dharasol Debra",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/899b54c3b87ea3a3",
+      "name": "Sekendari prathamik sastha cendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.53730848,
+        "lon": 87.71499083
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Daspur I",
+      "habitation": "Sekendari",
+      "address": "Sekendari, Sekendari, Daspur, Paschim Medinipur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/b8e0094ef53468ee",
+      "name": "swasthokendra",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.29657217,
+        "lon": 87.67941269
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Pingla",
+      "habitation": "Pindrui Shou Para",
+      "address": "pendrui pingla",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/57c3db41e19dc458",
+      "name": "Tapsia PHC",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.24954898,
+        "lon": 86.96972214
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Gopiballavpur II",
+      "habitation": "Tapsia",
+      "address": "Tapsia, Gopiballavpur-2, Jhargram",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/2945e218548e111c",
+      "name": "tara mahal nursing home",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 22.55254263,
+        "lon": 87.45985286
+      },
+      "specialties": [
+        "Bedded Hospital"
+      ],
+      "facilityType": "Bedded Hospital",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Paschim Medinipur",
+      "block": "Keshpur",
+      "habitation": "Keshpur Uttar",
+      "address": "keshpur",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    },
+    {
+      "id": "pmgsy/bcf825c29040f9f4",
+      "name": "Tulsibani PHC (Chandri)",
+      "category": "clinic",
+      "coordinates": {
+        "lat": 22.328830766492,
+        "lon": 86.924896817654
+      },
+      "specialties": [
+        "Primary Health Centre"
+      ],
+      "facilityType": "Primary Health Centre",
+      "reportedState": "West Bengal",
+      "reportedDistrict": "Jhargram",
+      "block": "Jhargram",
+      "habitation": "Tulsibani",
+      "address": "Chandri",
+      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
+      "dataDate": "2020-12-21"
+    }
+  ]
+}
