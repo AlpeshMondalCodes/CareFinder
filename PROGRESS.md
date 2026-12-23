@@ -78,3 +78,10 @@ Resume from here. Updated at the end of each part; run `npm test` and `npm run b
 - Address/coordinate conflicts are filtered out of exact results: `node/14076163807` (“Jayprakash Infotech”, address PIN 201002 Ghaziabad, point in New Delhi) is no longer rendered, and the count of hidden records is shown in the Data panel.
 - Phone map controls now sit in one compact bar above the map (bar top 89, map top 140), the overlay list can use the full map height, and popups are width-capped instead of clipped.
 - Tests: **58 pass / 0 fail**; build passes; axe-core **0 violations** at 360×740 and 1440×900.
+
+#### Final phone/layout fixes (complete)
+- Map legend and Grouped/All pins controls are separate rows on phones: legend 140–170px, toggles 89–140px at 320/360/414px. `elementFromPoint` at each centre returns the legend for the legend point and the mode buttons for the toggle point; no overlap.
+- Result cards on narrow screens put the specialty tag on its own full-width line (verified: tag top 707 vs main bottom 703 at 360px), so the category/distance line is no longer squeezed into two columns. Names wrap (`white-space: normal`) instead of truncating.
+- “Include approximate” now shows “No unconfirmed records nearby” when the loaded zone index is empty (verified at Delhi 5 km: note shown, 0 zones).
+- Pincode mirror verification against the official data.gov.in file could not be performed: the catalogue page is a client-rendered shell with no file URL, the API returned 404 without a key, guessed file URLs returned 405 and `files.data.gov.in` did not resolve. This is recorded in `public/data/pincode/NOTICE.md`; no 20-PIN comparison is claimed.
+- Phone screenshots at 320/360/414px are committed under `screenshots/`.

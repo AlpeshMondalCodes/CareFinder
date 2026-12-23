@@ -828,6 +828,15 @@ export default function MapCanvas({
           />
           Include approximate
         </label>
+        {includeApproximate && !approximateZones && (
+          <span className="map-approximate-note">Checking nearby zones…</span>
+        )}
+        {includeApproximate &&
+          approximateZones &&
+          approximateZones.zones.length === 0 &&
+          approximateZones.fallback.length === 0 && (
+            <span className="map-approximate-note">No unconfirmed records nearby</span>
+          )}
       </div>
       {(selectedZone || selectedFallback) && (
         <div
