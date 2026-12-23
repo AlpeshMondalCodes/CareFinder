@@ -1241,26 +1241,6 @@
       "address": "Ghuns",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/365d9e727c0b79bb",
-      "name": "Veterinary",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 30.451209302992,
-        "lon": 75.641649579629
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Punjab",
-      "reportedDistrict": "Barnala",
-      "block": "Barnala",
-      "habitation": "Gurm",
-      "address": "gurm",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

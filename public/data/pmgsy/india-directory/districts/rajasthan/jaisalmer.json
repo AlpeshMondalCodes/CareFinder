@@ -341,46 +341,6 @@
       "address": "Khetolai",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/1ae67b7a6f00050f",
-      "name": "VETERINARY HOSPITAL NARSINGHO KI DHANI",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.6616405,
-        "lon": 70.93741527
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Rajasthan",
-      "reportedDistrict": "Jaisalmer",
-      "block": "Sam",
-      "habitation": "Narsingon Ki Dhani",
-      "address": "NARSINGHO KI DHANI",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/864c975a115745ce",
-      "name": "VETERINARY HOSPITAL RASLA",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.715160198509,
-        "lon": 71.336257690563
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Rajasthan",
-      "reportedDistrict": "Jaisalmer",
-      "block": "Sam",
-      "habitation": "Rasla",
-      "address": "RASLA",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

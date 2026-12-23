@@ -2821,46 +2821,6 @@
       "address": "Vaghrol",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/7c2040dceb970aaa",
-      "name": "Veterinary Hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 24.35803792,
-        "lon": 71.51053542
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Gujarat",
-      "reportedDistrict": "Banaskantha",
-      "block": "Wav",
-      "habitation": "Vav",
-      "address": "Wav",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/b29a8c64c4c2e78e",
-      "name": "Veterinary Hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 24.157976666666,
-        "lon": 72.181988333333
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Gujarat",
-      "reportedDistrict": "Banaskantha",
-      "block": "Deesa",
-      "habitation": "Aseda",
-      "address": "Aseda",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

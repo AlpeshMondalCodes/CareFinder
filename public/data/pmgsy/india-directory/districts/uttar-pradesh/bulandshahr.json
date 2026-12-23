@@ -43,26 +43,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/d3c495947d160894",
-      "name": "bus stand",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 28.5216918,
-        "lon": 78.01889359
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Bulandshahr",
-      "block": "Jhangirabad",
-      "habitation": "Bhamroli",
-      "address": "Pali bhamroli",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/9e3d344d5d60a7f4",
       "name": "community health center",
       "category": "hospital",
@@ -739,26 +719,6 @@
       "block": "Jhangirabad",
       "habitation": "Khanpura",
       "address": "Khanpur",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/bcefff5c726dacc3",
-      "name": "pashu chikitsalaya",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 28.27811353,
-        "lon": 78.07945142
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Bulandshahr",
-      "block": "Shikarpur",
-      "habitation": "Boich",
-      "address": "Boich Shikarpur",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
     },
@@ -2443,26 +2403,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/b8caacdb95b3a641",
-      "name": "RAJKEEY PASHU chikitsalay",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 28.4887398,
-        "lon": 78.15991935
-      },
-      "specialties": [
-        "Community Health Centre"
-      ],
-      "facilityType": "Community Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Bulandshahr",
-      "block": "Unchagaon",
-      "habitation": "Madhiyan Khurd",
-      "address": "madhiyan khurd",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/12d25a5ff73fb967",
       "name": "rajkiy hemopathic chikitsalaya",
       "category": "clinic",
@@ -2499,26 +2439,6 @@
       "block": "Unchagaon",
       "habitation": "Mavai Bangar",
       "address": "mawai",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/271924803264cea4",
-      "name": "rajkiy pashu chikitsalay",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 28.322021666667,
-        "lon": 77.9496
-      },
-      "specialties": [
-        "Community Health Centre"
-      ],
-      "facilityType": "Community Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Bulandshahr",
-      "block": "Shikarpur",
-      "habitation": "Salempur",
-      "address": "salampur shikarpur",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
     },

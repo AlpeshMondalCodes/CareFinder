@@ -4761,26 +4761,6 @@
       "address": "Kansinghi",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/6f8dbac8bccb5994",
-      "name": "Veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 20.48852493,
-        "lon": 82.19208576
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Chhattisgarh",
-      "reportedDistrict": "Gariaband",
-      "block": "Gariaband",
-      "habitation": "Bindranawagarh",
-      "address": "Bindranawagarh",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

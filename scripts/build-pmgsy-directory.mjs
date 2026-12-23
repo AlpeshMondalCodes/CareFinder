@@ -8,6 +8,7 @@ import {
   validateCoordinateAgainstStateDistrict,
 } from "./build-hospital-directory.mjs";
 import { canonicalStates, districtForCoordinates } from "./build-osm-india-directory.mjs";
+import { isNonHealthFacilityName } from "./lib/facility-names.mjs";
 
 // Builds a per-district PMGSY rural health directory from the cleaned state
 // CSV files published at github.com/pratapvardhan/rural-facilities-pmgsy.
@@ -50,6 +51,7 @@ const includedSubcategories = new Map([
   ["Bedded Hospital", "hospital"],
 ]);
 const excludedSubcategories = ["Veterinary Hospital"];
+
 
 const indiaBounds = { minLat: 6, maxLat: 37.2, minLon: 68, maxLon: 97.5 };
 const mergeDistanceKm = 0.2;
@@ -229,6 +231,7 @@ const diagnostics = {
   csvRows: 0,
   medicalRows: 0,
   keptMedicalRows: 0,
+  removedNonHealthByName: 0,
   skippedMissingName: 0,
   invalidCoordinates: 0,
   outsideDistrictBoundaries: 0,
@@ -245,6 +248,7 @@ const diagnostics = {
   hospitalUnconfirmedCompared: hospitalUnconfirmedIndexed,
 };
 const subcategoryCounts = new Map();
+const removedNonHealthNames = new Map();
 const statesWithCsv = new Set();
 const confirmedByDistrict = new Map();
 const unconfirmedRecords = [];
@@ -280,6 +284,11 @@ for (const fileName of csvFiles) {
     const name = cleanText(row.facility_name);
     if (!name) {
       diagnostics.skippedMissingName += 1;
+      continue;
+    }
+    if (isNonHealthFacilityName(name)) {
+      diagnostics.removedNonHealthByName += 1;
+      removedNonHealthNames.set(name, (removedNonHealthNames.get(name) ?? 0) + 1);
       continue;
     }
     const reportedState = cleanText(row.state) || fileState;
@@ -511,6 +520,9 @@ const manifest = {
     statesWithCsv: statesWithCsv.size,
     missingStates,
     subcategoryCounts: Object.fromEntries([...subcategoryCounts.entries()].sort((a, b) => b[1] - a[1])),
+    removedNonHealthNameCounts: Object.fromEntries(
+      [...removedNonHealthNames.entries()].sort((a, b) => b[1] - a[1]).slice(0, 60),
+    ),
   },
   layers,
 };

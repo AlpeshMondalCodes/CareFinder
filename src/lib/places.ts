@@ -325,6 +325,8 @@ function stableIdentifiers(place: HealthcarePlace): string[] {
 
 function normalizedName(value: string): string {
   const expansions: Record<string, string[]> = {
+    bphc: ["block", "primary", "health", "centre"],
+    bphcs: ["block", "primary", "health", "centre"],
     chc: ["community", "health", "centre"],
     chcs: ["community", "health", "centre"],
     center: ["centre"],
@@ -332,6 +334,10 @@ function normalizedName(value: string): string {
     centres: ["centre"],
     phc: ["primary", "health", "centre"],
     phcs: ["primary", "health", "centre"],
+    sc: ["sub", "centre"],
+    scs: ["sub", "centre"],
+    subcenter: ["sub", "centre"],
+    subcentre: ["sub", "centre"],
     uphc: ["urban", "public", "health", "centre"],
     uphcs: ["urban", "public", "health", "centre"],
     uchc: ["urban", "community", "health", "centre"],
@@ -354,6 +360,51 @@ function normalizedName(value: string): string {
 function hasMeaningfulName(value: string): boolean {
   const tokens = normalizedName(value).split(" ").filter(Boolean);
   return tokens.length >= 2 && tokens.some((token) => !GENERIC_NAME_TOKENS.has(token));
+}
+
+export type HealthFacilityLevel =
+  | "sub-centre"
+  | "phc"
+  | "bphc"
+  | "chc"
+  | "hospital"
+  | "medical-college"
+  | "mixed"
+  | "other";
+
+/**
+ * Classifies the level named in a facility name. Abbreviations are expanded
+ * first (BPHC = Block Primary Health Centre, SC = Sub Centre, ...). A name that
+ * mixes levels (for example "PHC Sub Centre") returns "mixed" so callers never
+ * merge two different levels by accident.
+ */
+export function healthFacilityLevel(name: string): HealthFacilityLevel {
+  const value = String(name ?? "")
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase()
+    .replace(/[^\p{Letter}\p{Number}]+/gu, " ")
+    .trim();
+  const levels = new Set<Exclude<HealthFacilityLevel, "mixed" | "other">>();
+  const bphc = /\bbphcs?\b|\bblock\s+(?:primary\s+)?health\s+cent(?:re|er)\b/.test(value);
+  if (bphc) levels.add("bphc");
+  else if (/\bphcs?\b|\bprimary\s+health\s+cent(?:re|er)\b/.test(value)) levels.add("phc");
+  if (/\bchcs?\b|\bcommunity\s+health\s+cent(?:re|er)\b/.test(value)) levels.add("chc");
+  if (/\bscs?\b|\bhsc\b|\bsub\s*cent(?:re|er)\b|\bhealth\s+sub\s+cent(?:re|er)\b/.test(value)) {
+    levels.add("sub-centre");
+  }
+  if (/\bmedical\s+college\b/.test(value)) levels.add("medical-college");
+  if (/\bhospital\b|\bnursing\s+home\b/.test(value)) levels.add("hospital");
+
+  const nonHospital = [...levels].filter((level) => level !== "hospital");
+  if (nonHospital.length > 1) return "mixed";
+  if (levels.has("medical-college")) return "medical-college";
+  if (levels.has("bphc")) return "bphc";
+  if (levels.has("chc")) return "chc";
+  if (levels.has("phc")) return "phc";
+  if (levels.has("sub-centre")) return "sub-centre";
+  if (levels.has("hospital")) return "hospital";
+  return "other";
 }
 
 function normalizedNameSimilarity(a: string, b: string): number {
@@ -423,12 +474,29 @@ function canMergeByIdentity(a: HealthcarePlace, b: HealthcarePlace): boolean {
 }
 
 function canMergeHeuristically(a: HealthcarePlace, b: HealthcarePlace): boolean {
+  const levelA = healthFacilityLevel(a.name);
+  const levelB = healthFacilityLevel(b.name);
+  if (
+    levelA !== "other" &&
+    levelB !== "other" &&
+    levelA !== "mixed" &&
+    levelB !== "mixed" &&
+    levelA !== levelB
+  ) {
+    return false;
+  }
+  const sameLevel =
+    levelA === levelB && levelA !== "other" && levelA !== "mixed";
+  const categoriesCompatible =
+    a.category === b.category ||
+    (sameLevel && (a.category === "other" || b.category === "other"));
+  const distanceLimit = sameLevel ? 0.075 : MERGE_DISTANCE_KM;
   return (
-    a.category === b.category &&
+    categoriesCompatible &&
     !shareOpenCityLayer(a, b) &&
     !hasConflictingIdentifiers(a, b) &&
     !hasConflictingWard(a, b) &&
-    distanceBetween(a.coordinates, b.coordinates) <= MERGE_DISTANCE_KM &&
+    distanceBetween(a.coordinates, b.coordinates) <= distanceLimit &&
     hasMeaningfulName(a.name) &&
     hasMeaningfulName(b.name) &&
     normalizedNameSimilarity(a.name, b.name) >= MERGE_NAME_SIMILARITY

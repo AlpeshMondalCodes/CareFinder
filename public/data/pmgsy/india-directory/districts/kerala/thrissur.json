@@ -843,26 +843,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/201de4a16c4e2b6f",
-      "name": "krishibhavan",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 10.583718333333,
-        "lon": 76.227491666667
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Kerala",
-      "reportedDistrict": "Thrissur",
-      "block": "Puzhakkal",
-      "habitation": "Sankaran chira",
-      "address": "puthanmadam kunnu",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/3354847659f8490f",
       "name": "kudamba arogya kendram",
       "category": "hospital",
@@ -2919,26 +2899,6 @@
       "block": "Chavakkad",
       "habitation": "Komathelpadi",
       "address": "kallur",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/5ebdeab64ad81770",
-      "name": "Veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 10.71984073,
-        "lon": 76.08247159
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Kerala",
-      "reportedDistrict": "Thrissur",
-      "block": "Chowannur",
-      "habitation": "Vattamavu Jn",
-      "address": "kadavallur vattamavu",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
       "dataDate": "2020-12-21"
     }

@@ -1381,26 +1381,6 @@
       "address": "at sawangi M",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/70123215f955b64f",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 21.203453333333,
-        "lon": 78.186041666666
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Wardha",
-      "block": "Ashti",
-      "habitation": "Ashti",
-      "address": "ashti",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

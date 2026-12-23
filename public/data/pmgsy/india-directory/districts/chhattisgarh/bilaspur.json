@@ -2141,26 +2141,6 @@
       "address": "nawagaon",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/c30b6ed50c1ac681",
-      "name": "veterinary Hospital",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 22.100999490358,
-        "lon": 82.262958129868
-      },
-      "specialties": [
-        "Bedded Hospital"
-      ],
-      "facilityType": "Bedded Hospital",
-      "reportedState": "Chhattisgarh",
-      "reportedDistrict": "Bilaspur",
-      "block": "Masturi",
-      "habitation": "DEWARI",
-      "address": "Dewari",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_chhattisgarh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

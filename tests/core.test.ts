@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   formatIndianPhoneNumber,
+  healthFacilityLevel,
   mergeHealthcarePlaces,
   normalizeOverpassResults,
   placeMatchesSelection,
@@ -34,9 +35,11 @@ import {
   osmLayerIntersectsRadius,
 } from "../src/lib/adapters/osmIndiaSnapshot.ts";
 import {
+  displayPmgsyFacilityName,
   fetchPmgsyRural,
   pmgsyLayerIntersectsRadius,
 } from "../src/lib/adapters/pmgsyRural.ts";
+import { isNonHealthFacilityName } from "../scripts/lib/facility-names.mjs";
 import {
   buildDirectoryRecords,
   canonicalStates,
@@ -503,6 +506,110 @@ test("heuristically merges a close same-name government facility and OSM place",
   const [merged] = mergeHealthcarePlaces(origin, [osm], [government]);
   assert.equal(merged.sources.length, 2);
   assert.equal(merged.phone, "080-987654");
+});
+
+test("merges health-name abbreviations at the same level but keeps distinct levels apart", () => {
+  const mdBazar = { lat: 23.9821, lon: 87.5901 };
+  const osm = place({
+    id: "node/9001",
+    sourceId: "osm",
+    recordId: "node/9001",
+    name: "MD Bazar BPHC",
+    category: "other",
+    coordinates: { lat: 23.98217, lon: 87.59027 },
+    osmType: "node",
+    osmId: 9001,
+  });
+  const pmgsy = place({
+    id: "pmgsy/md-bazar",
+    sourceId: "pmgsy",
+    recordId: "pmgsy/md-bazar",
+    name: "MD BAZAR BLOCK PRIMARY HEALTH CENTRE",
+    category: "hospital",
+    coordinates: { lat: 23.98205775, lon: 87.58991669 },
+  });
+
+  assert.equal(healthFacilityLevel("MD Bazar BPHC"), "bphc");
+  assert.equal(healthFacilityLevel("MD BAZAR BLOCK PRIMARY HEALTH CENTRE"), "bphc");
+  const merged = mergeHealthcarePlaces(mdBazar, [osm], [pmgsy]);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].sources.length, 2);
+
+  const chc = place({
+    id: "pmgsy/md-bazar-chc",
+    sourceId: "pmgsy",
+    recordId: "pmgsy/md-bazar-chc",
+    name: "MD Bazar CHC",
+    category: "hospital",
+    coordinates: { lat: 23.98205775, lon: 87.58991669 },
+  });
+  assert.equal(mergeHealthcarePlaces(mdBazar, [osm], [chc]).length, 2);
+
+  const subCentre = place({
+    id: "pmgsy/md-bazar-sc",
+    sourceId: "pmgsy",
+    recordId: "pmgsy/md-bazar-sc",
+    name: "MD Bazar SC",
+    category: "clinic",
+    coordinates: { lat: 23.98205775, lon: 87.58991669 },
+  });
+  assert.equal(mergeHealthcarePlaces(mdBazar, [osm], [subCentre]).length, 2);
+  assert.equal(healthFacilityLevel("PHC Sub Centre"), "mixed");
+});
+
+test("PMGSY type-only names are displayed with their habitation", () => {
+  assert.equal(
+    displayPmgsyFacilityName({
+      name: "PHC",
+      facilityType: "Primary Health Centre",
+      habitation: "Subuk",
+      reportedDistrict: "South",
+    }),
+    "Primary Health Centre, Subuk",
+  );
+  assert.equal(
+    displayPmgsyFacilityName({
+      name: "Hospital",
+      facilityType: "Bedded Hospital",
+      block: "Ravongla",
+      reportedDistrict: "South",
+    }),
+    "Bedded Hospital, Ravongla",
+  );
+  assert.equal(
+    displayPmgsyFacilityName({
+      name: "MD Bazar BPHC",
+      facilityType: "Primary Health Centre",
+      habitation: "MD Bazar",
+      reportedDistrict: "Birbhum",
+    }),
+    "MD Bazar BPHC",
+  );
+});
+
+test("PMGSY name filter removes non-health rows without dropping medical colleges or mixed names", () => {
+  for (const name of [
+    "Veterinary Hospital",
+    "Primary School",
+    "BOB BANK",
+    "Panchayat Headquarter",
+    "Vegetable Market",
+    "Animal husbandry",
+    "State Animal Hospital",
+    "Govt fisheries dispensary",
+  ]) {
+    assert.equal(isNonHealthFacilityName(name), true, name);
+  }
+  for (const name of [
+    "Assam Medical College and Hospital",
+    "PES Medical College Hospital",
+    "Wandoor Grama panchayat Ayurveda Dispensary",
+    "PHC at Pithadara High School Faliya",
+    "Fakiragram Railway Hospital",
+    "Homeo college aathurashramam",
+  ]) {
+    assert.equal(isNonHealthFacilityName(name), false, name);
+  }
 });
 
 test("does not merge nearby, distinct facilities on one campus", () => {

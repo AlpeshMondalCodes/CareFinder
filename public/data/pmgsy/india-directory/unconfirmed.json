@@ -2,7 +2,7 @@
   "sourceUrl": "https://github.com/pratapvardhan/rural-facilities-pmgsy",
   "dataDate": "2020-12-21",
   "license": "GODL-India",
-  "recordCount": 1147,
+  "recordCount": 1142,
   "records": [
     {
       "id": "pmgsy/820d5d04b6d534dd",
@@ -2819,20 +2819,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/a9706edf44c6f038",
-      "name": "Pashu davakhanu",
-      "category": "clinic",
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Gujarat",
-      "reportedDistrict": "Gandhinagar",
-      "block": "Dehgam",
-      "habitation": "chakhala Pagi",
-      "address": "Chekhalapagi",
-      "reason": "districtMismatch",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/82e240dbfc618876",
       "name": "helth canter",
       "category": "clinic",
@@ -2842,20 +2828,6 @@
       "block": "Kapadwanj",
       "habitation": "Poonampura",
       "address": "poonadara",
-      "reason": "outsideDistrictBoundaries",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/a72eec1e292320c6",
-      "name": "Panchayat head quarter",
-      "category": "clinic",
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Gujarat",
-      "reportedDistrict": "Kheda",
-      "block": "Thasra",
-      "habitation": "Khijalpur Tadpad",
-      "address": "khijalpur talpad gram panchayat",
       "reason": "outsideDistrictBoundaries",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_gujarat.csv",
       "dataDate": "2020-12-21"
@@ -7425,20 +7397,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/6f2b5308906cef83",
-      "name": "Fisheries hospital",
-      "category": "clinic",
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Kerala",
-      "reportedDistrict": "Kannur",
-      "block": "Kallyassery",
-      "habitation": "Puthiyangadi centre",
-      "address": "payanghadi",
-      "reason": "outsideDistrictBoundaries",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/c7ef4e3670ae7f24",
       "name": "Health centre",
       "category": "hospital",
@@ -9030,20 +8988,6 @@
       "block": "Hingoli",
       "habitation": "Durgasawangi",
       "address": "durgasawangi",
-      "reason": "districtMismatch",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/cd5e1e2836b9dc8f",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Hingoli",
-      "block": "Aundha Nagn",
-      "habitation": "Salana",
-      "address": "salana",
       "reason": "districtMismatch",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
       "dataDate": "2020-12-21"
@@ -13706,20 +13650,6 @@
       "block": "Jahagirganj",
       "habitation": "Jagangirganj",
       "address": "Jahangirganj",
-      "reason": "districtMismatch",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/f2650d048ad1a18b",
-      "name": "Panchayat bhawan",
-      "category": "hospital",
-      "facilityType": "Community Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Ambedkarnagar",
-      "block": "Ramnagar",
-      "habitation": "Madhuwan Khas",
-      "address": "Lakhandeeh",
       "reason": "districtMismatch",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"

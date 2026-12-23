@@ -2641,26 +2641,6 @@
       "address": "UPHC TIPTUR",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/0eea0407df454ecd",
-      "name": "Veterinary Hospital Turuvekere",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 13.16832438,
-        "lon": 76.66846226
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Karnataka",
-      "reportedDistrict": "Tumkur",
-      "block": "Turuvekere",
-      "habitation": "Turuvekere",
-      "address": "Veterinary Hospital Turuvekere Turuvekere Tq",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

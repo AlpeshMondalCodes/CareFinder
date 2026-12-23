@@ -1821,26 +1821,6 @@
       "address": "sangha",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/1a9b0e0cf2c5154b",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 30.03678894,
-        "lon": 75.62414718
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Punjab",
-      "reportedDistrict": "Mansa",
-      "block": "Budhlada",
-      "habitation": "Herokhurd",
-      "address": "herokhurd",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_punjab.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

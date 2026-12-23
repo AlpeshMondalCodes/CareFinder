@@ -1623,46 +1623,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/13e3fa017321b96e",
-      "name": "Primary Helth Centre in Adambai panchayat",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 10.44720333,
-        "lon": 79.25857833
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Tamilnadu",
-      "reportedDistrict": "Thanjavur",
-      "block": "Thiruvonam",
-      "habitation": "Adambai south",
-      "address": "adambai north school road",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/7052a2f75348b859",
-      "name": "Primary Helth Centre inkavalipatti panchayat",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 10.5045495,
-        "lon": 79.15342975
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Tamilnadu",
-      "reportedDistrict": "Thanjavur",
-      "block": "Thiruvonam",
-      "habitation": "Kavalipatti",
-      "address": "keelamettupatti rod",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/56420d92a53a5cea",
       "name": "primery helath center",
       "category": "clinic",
@@ -1759,26 +1719,6 @@
       "block": "Pattukkottai",
       "habitation": "Malavenirkadu",
       "address": "59 shifa hospital Adirampattinam Pattukkottai Tk Thanjavur dt",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/92ea5780856b0190",
-      "name": "village panchayat office",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 10.73120936,
-        "lon": 79.15657578
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Tamilnadu",
-      "reportedDistrict": "Thanjavur",
-      "block": "Thanjavur",
-      "habitation": "Kandithampattu",
-      "address": "Kandithampattu keela street Thanjavur",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_tamilnadu.csv",
       "dataDate": "2020-12-21"
     }

@@ -1221,26 +1221,6 @@
       "address": "jatusana",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/a4358e5b9c13931f",
-      "name": "veterinary",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 28.27447938,
-        "lon": 76.67876163
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Haryana",
-      "reportedDistrict": "Rewari",
-      "block": "Rewari",
-      "habitation": "KHALILPURI",
-      "address": "khalilpur",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_haryana.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

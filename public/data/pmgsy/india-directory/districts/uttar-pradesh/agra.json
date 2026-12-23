@@ -863,26 +863,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/23526ccd51d59095",
-      "name": "oriental bank or commerce",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 27.081808070652,
-        "lon": 77.806859789416
-      },
-      "specialties": [
-        "Bedded Hospital"
-      ],
-      "facilityType": "Bedded Hospital",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Agra",
-      "block": "Akola",
-      "habitation": "Jengara",
-      "address": "jengara",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/7e2224a18b022663",
       "name": "P H C",
       "category": "clinic",
@@ -939,26 +919,6 @@
       "block": "Barauli Ahir",
       "habitation": "Bamrauli Katara",
       "address": "barauli katara",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/28971c5c614fa8f5",
-      "name": "panchayat headquarter",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 27.201310037635,
-        "lon": 77.904312238097
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Agra",
-      "block": "Bichpuri",
-      "habitation": "Jaupura",
-      "address": "jaupura",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
     },

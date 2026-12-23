@@ -223,26 +223,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/09f90bdb57bb495f",
-      "name": "High school",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 33.62969603,
-        "lon": 74.1143114
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Jammu And Kashmir",
-      "reportedDistrict": "Poonch",
-      "block": "Mendhar",
-      "habitation": "Maidan",
-      "address": "sakhi Maidan",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/edb998c84146d161",
       "name": "Hospital",
       "category": "hospital",
@@ -359,46 +339,6 @@
       "block": "Mankote",
       "habitation": "Kas Balari",
       "address": "Kasblari",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/ac517d3c6bf0f4f6",
-      "name": "panchayat ghar",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 33.623159215786,
-        "lon": 74.258060809225
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Jammu And Kashmir",
-      "reportedDistrict": "Poonch",
-      "block": "Surankote",
-      "habitation": "Surankote",
-      "address": "jaranwali gali",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/92e27b87e00d919d",
-      "name": "panchayat ghar behramgallah",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 33.60676874,
-        "lon": 74.41374147
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Jammu And Kashmir",
-      "reportedDistrict": "Poonch",
-      "block": "Bufliaz",
-      "habitation": "Behramgala",
-      "address": "behramgallah",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jammu_and_kashmir.csv",
       "dataDate": "2020-12-21"
     },

@@ -483,46 +483,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/2e0ae5f2fd76e0a3",
-      "name": "HIGH SCHOOL SAKARA",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 23.372891396284,
-        "lon": 85.050476370379
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Jharkhand",
-      "reportedDistrict": "Ranchi",
-      "block": "Mandar",
-      "habitation": "Sakra",
-      "address": "SAKARA",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/1715219d14f00dc0",
-      "name": "HIGH SCHOOL TANGARBASLI",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 23.37745194789,
-        "lon": 85.064497366547
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Jharkhand",
-      "reportedDistrict": "Ranchi",
-      "block": "Mandar",
-      "habitation": "Tangarbasli",
-      "address": "TANGARBASLI",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/e0801058a8b0d02e",
       "name": "hospital",
       "category": "hospital",
@@ -619,26 +579,6 @@
       "block": "Angara",
       "habitation": "Angara",
       "address": "Angara",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/e699ce17ff306e3b",
-      "name": "PANCHAYAT BHAWAN MANHA",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 23.49313063,
-        "lon": 85.2625602
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Jharkhand",
-      "reportedDistrict": "Ranchi",
-      "block": "Kanke",
-      "habitation": "Manha",
-      "address": "MANHA MALSIRING",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_jharkhand.csv",
       "dataDate": "2020-12-21"
     },

@@ -2081,46 +2081,6 @@
       "address": "lokkanahalli",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/5863cf818dde76a2",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 11.84430205,
-        "lon": 76.77771877
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Karnataka",
-      "reportedDistrict": "Chamarajanagar",
-      "block": "Gundlupet",
-      "habitation": "Belachavadi",
-      "address": "Belachavadi village",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/61df1da0655a7b55",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 11.75673012,
-        "lon": 76.62010897
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Karnataka",
-      "reportedDistrict": "Chamarajanagar",
-      "block": "Gundlupet",
-      "habitation": "Honnegowdanahalli",
-      "address": "Hoonegoudanahalli village",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

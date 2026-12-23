@@ -907,31 +907,44 @@ function App() {
               </div>
             )}
             {selectedLocation && queriedSourceIds.length > 0 && (
-              <div className="source-status-row" role="status" aria-label="Healthcare source search progress">
-                {activeSourceQueries.map((query, index) => {
-                  const sourceId = queriedSourceIds[index];
-                  const descriptor = sourceDescriptor(sourceId);
-                  const failed = query.isError;
-                  const searching = query.isPending || query.isFetching;
-                  const found = (query.data ?? []).filter((place) => place.distanceKm <= radiusKm).length;
-                  return (
-                    <div className={`source-status-chip${failed ? " failed" : searching ? " searching" : ""}`} key={sourceId}>
-                      <span className="source-status-dot" />
-                      <span className="source-status-name">{descriptor.name}</span>
-                      <span>{failed ? "Failed" : searching ? "Searching" : `${found} found`}</span>
-                      {failed && (
-                        <button
-                          className="source-retry-button"
-                          onClick={() => void query.refetch()}
-                          type="button"
-                        >
-                          Retry
-                        </button>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
+              <details className="source-status">
+                <summary>
+                  <span className="source-status-summary" role="status">
+                    {sourcesLoading
+                      ? `Checking ${queriedSourceIds.length} sources`
+                      : `${queriedSourceIds.length} sources checked`}
+                    {` · ${filteredPlaces.length} places`}
+                    {failedSourceNames.length > 0 &&
+                      ` · ${failedSourceNames.length} failed`}
+                  </span>
+                  <ChevronDown aria-hidden="true" className="source-status-chevron" size={15} />
+                </summary>
+                <div className="source-status-row" aria-label="Healthcare source search progress">
+                  {activeSourceQueries.map((query, index) => {
+                    const sourceId = queriedSourceIds[index];
+                    const descriptor = sourceDescriptor(sourceId);
+                    const failed = query.isError;
+                    const searching = query.isPending || query.isFetching;
+                    const found = (query.data ?? []).filter((place) => place.distanceKm <= radiusKm).length;
+                    return (
+                      <div className={`source-status-chip${failed ? " failed" : searching ? " searching" : ""}`} key={sourceId}>
+                        <span className="source-status-dot" />
+                        <span className="source-status-name">{descriptor.name}</span>
+                        <span>{failed ? "Failed" : searching ? "Searching" : `${found} found`}</span>
+                        {failed && (
+                          <button
+                            className="source-retry-button"
+                            onClick={() => void query.refetch()}
+                            type="button"
+                          >
+                            Retry
+                          </button>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </details>
             )}
             {sourceWarnings.length > 0 && !allSourcesFailed && (
               <div className="source-warning" role="status">

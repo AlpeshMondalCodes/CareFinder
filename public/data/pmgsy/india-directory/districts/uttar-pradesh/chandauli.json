@@ -163,26 +163,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/3bda247f7a425591",
-      "name": "Central animal hospital",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 25.41783243,
-        "lon": 83.21000093
-      },
-      "specialties": [
-        "Community Health Centre"
-      ],
-      "facilityType": "Community Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Chandauli",
-      "block": "Chahania",
-      "habitation": "Khandwari",
-      "address": "vill khandwari post-chahaniya thana-balua",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/c7e3bb1c6436b79a",
       "name": "city complex hospital",
       "category": "hospital",
@@ -799,26 +779,6 @@
       "block": "Chandauli",
       "habitation": "Chhito",
       "address": "chakia Gt Road chhitau",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/2d3fda72477d625b",
-      "name": "Jila sahkari bank naughar",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 24.786966666667,
-        "lon": 83.11157
-      },
-      "specialties": [
-        "Bedded Hospital"
-      ],
-      "facilityType": "Bedded Hospital",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Chandauli",
-      "block": "Chandauli",
-      "habitation": "chakiya",
-      "address": "Naughar",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
     },

@@ -3,26 +3,6 @@
   "district": "Nanded",
   "records": [
     {
-      "id": "pmgsy/1badf450af57d33e",
-      "name": "Bank",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 18.65881436,
-        "lon": 77.65030655
-      },
-      "specialties": [
-        "Bedded Hospital"
-      ],
-      "facilityType": "Bedded Hospital",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Nanded",
-      "block": "Biloli",
-      "habitation": "khatgaon",
-      "address": "Khatgaon",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/79a3463f2b59acb3",
       "name": "bedded hospital",
       "category": "hospital",

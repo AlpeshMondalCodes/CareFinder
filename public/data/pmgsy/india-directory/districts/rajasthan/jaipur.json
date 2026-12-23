@@ -3223,26 +3223,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/b23b030ac65f3ad0",
-      "name": "GOVT Veterinary Hospital PACHHODALA",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 27.51882836,
-        "lon": 76.19171023
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Rajasthan",
-      "reportedDistrict": "Jaipur",
-      "block": "Viratnagar (Bairath)",
-      "habitation": "Pachhodala",
-      "address": "Village Panchhodala",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/7f2d3ef266ff38b3",
       "name": "Medical",
       "category": "clinic",
@@ -6057,26 +6037,6 @@
       "block": "Viratnagar (Bairath)",
       "habitation": "Theekariya",
       "address": "Theekariya",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/fb451423d86831d4",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.84274743,
-        "lon": 75.46625207
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Rajasthan",
-      "reportedDistrict": "Jaipur",
-      "block": "Dudu",
-      "habitation": "Jharna",
-      "address": "jharna",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_rajasthan.csv",
       "dataDate": "2020-12-21"
     }

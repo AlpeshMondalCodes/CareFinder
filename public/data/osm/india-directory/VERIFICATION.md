@@ -1,6 +1,6 @@
 # Directory verification report
 
-Verified: 2026-12-23T04:18:25.163Z
+Verified: 2026-12-23T04:55:45.978Z
 
 ## File integrity
 
@@ -71,7 +71,7 @@ Radius: 20 km; each selected district centre has 1–80 local OSM records within
 | 7 | Nagaland | Mon | 26.735 | 95.01 | 0 | 4 | 4 | 11 | 15 |
 | 8 | Odisha | Debagarh | 21.435 | 84.85 | 0 | 6 | 6 | 5 | 11 |
 | 9 | Puducherry | Yanam | 16.73 | 82.245 | 1 | 25 | 25 | 18 | 44 |
-| 10 | Punjab | Rupnagar | 31.095 | 76.515 | 1 | 62 | 62 | 52 | 115 |
+| 10 | Punjab | Rupnagar | 31.095 | 76.515 | 1 | 62 | 62 | 51 | 114 |
 | 11 | Rajasthan | Pratapgarh | 24.02 | 74.645 | 0 | 12 | 12 | 6 | 18 |
 | 12 | Sikkim | North | 27.755 | 88.505 | 0 | 2 | 2 | 0 | 2 |
 | 13 | Tamil Nadu | Ariyalur | 11.15 | 79.225 | 0 | 64 | 64 | 24 | 88 |
@@ -79,7 +79,7 @@ Radius: 20 km; each selected district centre has 1–80 local OSM records within
 | 15 | Uttar Pradesh | Shrawasti | 27.61 | 81.915 | 0 | 17 | 17 | 14 | 31 |
 | 16 | Uttarakhand | Champawat | 29.29 | 80.06 | 0 | 42 | 42 | 42 | 84 |
 | 17 | Arunachal Pradesh | East Kameng | 27.445 | 92.905 | 0 | 1 | 1 | 9 | 10 |
-| 18 | Dadra and Nagar Haveli and Daman and Diu | Diu | 20.735 | 71.015 | 0 | 60 | 60 | 9 | 69 |
+| 18 | Dadra and Nagar Haveli and Daman and Diu | Diu | 20.735 | 71.015 | 0 | 60 | 60 | 8 | 68 |
 | 19 | Jammu and Kashmir | Ganderbal | 34.315 | 75.19 | 0 | 4 | 4 | 4 | 8 |
 | 20 | Assam | Dima Hasao | 25.395 | 93.005 | 0 | 3 | 3 | 4 | 7 |
 

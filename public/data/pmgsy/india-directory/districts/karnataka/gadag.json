@@ -1461,26 +1461,6 @@
       "address": "Harti",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/987aac969686b152",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 15.668516666666,
-        "lon": 75.411493333333
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Karnataka",
-      "reportedDistrict": "Gadag",
-      "block": "Nargund",
-      "habitation": "Banahatti",
-      "address": "Banahatti",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

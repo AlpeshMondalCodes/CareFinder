@@ -1341,26 +1341,6 @@
       "address": "Village Pashmi Post Office shillai",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_himachal_pradesh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/49bcfe93321f8c10",
-      "name": "Veterinary Hospital Kathwar",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 30.61402382,
-        "lon": 77.548114
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Himachal Pradesh",
-      "reportedDistrict": "Sirmaur",
-      "block": "Paonta Sahib",
-      "habitation": "Kathwar",
-      "address": "Vill Kathwar PO Kathwar Tehsil Paonta",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_himachal_pradesh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

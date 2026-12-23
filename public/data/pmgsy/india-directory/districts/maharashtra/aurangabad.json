@@ -1563,26 +1563,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/ec9c7bf808bca970",
-      "name": "post office",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 20.22928007,
-        "lon": 75.61712961
-      },
-      "specialties": [
-        "Community Health Centre"
-      ],
-      "facilityType": "Community Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Aurangabad",
-      "block": "Sillod",
-      "habitation": "Nillod",
-      "address": "Nillod",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/93557d7be3bd802d",
       "name": "Praimary Arogy Hospital",
       "category": "clinic",
@@ -4759,26 +4739,6 @@
       "block": "Vaijapur",
       "habitation": "Bajathan",
       "address": "bajathan",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/6336cfe7c606dc5b",
-      "name": "veterinary hospital",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 20.22553398,
-        "lon": 75.61710635
-      },
-      "specialties": [
-        "Bedded Hospital"
-      ],
-      "facilityType": "Bedded Hospital",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Aurangabad",
-      "block": "Sillod",
-      "habitation": "Nillod",
-      "address": "Nillod",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
       "dataDate": "2020-12-21"
     }

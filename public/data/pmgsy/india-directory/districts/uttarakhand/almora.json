@@ -2921,26 +2921,6 @@
       "address": "Papar saili",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/5c79e1373c46245d",
-      "name": "Veterinary Hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 29.50336426,
-        "lon": 79.93318048
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttarakhand",
-      "reportedDistrict": "Almora",
-      "block": "Dhauladevi",
-      "habitation": "Bhanoli",
-      "address": "Bhanoli",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttarakhand.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

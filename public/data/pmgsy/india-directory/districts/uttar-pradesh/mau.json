@@ -923,46 +923,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/f277ba70ee41e2cc",
-      "name": "Pashu Chikitsalaya",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.26655198168,
-        "lon": 83.510848078877
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Mau",
-      "block": "Dohrighat",
-      "habitation": "Dhanali Rampur",
-      "address": "Dhanauli Rampur",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/f628db2983aa263d",
-      "name": "Pashu Prathamik Chikitsalay",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.218787538819,
-        "lon": 83.609575666487
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Mau",
-      "block": "Dohrighat",
-      "habitation": "Surajpur",
-      "address": "Surajpur",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/8d61a3574fc96419",
       "name": "phc",
       "category": "clinic",
@@ -1623,26 +1583,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/c78ec5fe0920dfb7",
-      "name": "rajkiya pashu chikitsalay tighra",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.179477293044,
-        "lon": 83.776182420552
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Mau",
-      "block": "Fatehpur Mandaon",
-      "habitation": "Tighra",
-      "address": "tighra",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/a3d38025a41711d1",
       "name": "rajkya aayurvedik hospital",
       "category": "hospital",
@@ -1839,26 +1779,6 @@
       "block": "Badraon",
       "habitation": "Kapariya Dih",
       "address": "kapariya dih",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/4f924b56dda5a790",
-      "name": "veterinary hospital",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 26.035198333333,
-        "lon": 83.53392
-      },
-      "specialties": [
-        "Community Health Centre"
-      ],
-      "facilityType": "Community Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Mau",
-      "block": "Kopaganj",
-      "habitation": "Bhawarkol Rambrikch Ka Pura",
-      "address": "bhawarkol",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
     },

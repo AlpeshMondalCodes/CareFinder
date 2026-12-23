@@ -3901,26 +3901,6 @@
       "address": "near veterinary hospital",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/fced02f46ec4532e",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 16.72768273,
-        "lon": 80.82862866
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Andhra Pradesh",
-      "reportedDistrict": "Krishna",
-      "block": "Nuzvid",
-      "habitation": "Kotha Ravicherla",
-      "address": "Kotha ravicharla",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

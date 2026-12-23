@@ -781,26 +781,6 @@
       "address": "saifai",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/87e4b3aa1adb7826",
-      "name": "veterinary hospital",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 26.87817209,
-        "lon": 79.24077965
-      },
-      "specialties": [
-        "Bedded Hospital"
-      ],
-      "facilityType": "Bedded Hospital",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Etawah",
-      "block": "Takha",
-      "habitation": "SAMTHER",
-      "address": "samther",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

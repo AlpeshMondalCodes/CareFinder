@@ -1101,26 +1101,6 @@
       "address": "Vaterniary Hospital Hathiya",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/bc02539718eaafdc",
-      "name": "veterinary hospital",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 27.896569011395,
-        "lon": 77.749254405199
-      },
-      "specialties": [
-        "Bedded Hospital"
-      ],
-      "facilityType": "Bedded Hospital",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Mathura",
-      "block": "Nahjheel",
-      "habitation": "Pachara",
-      "address": "pachara",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

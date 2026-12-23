@@ -321,3 +321,58 @@ export async function fetchHospitalDirectory(request: SourceRequest): Promise<He
     )
     .sort((a, b) => a.distanceKm - b.distanceKm);
 }
+
+export type HospitalUnconfirmedState = {
+  id: string;
+  state: string;
+  file: string;
+  count: number;
+  creditText: string;
+  policyUrl: string;
+};
+
+export type UnconfirmedHospitalRecord = {
+  id: string;
+  name: string;
+  address?: string;
+  district?: string;
+  village?: string;
+};
+
+/** State-level index of hospital rows whose location could not be confirmed. */
+export async function loadHospitalUnconfirmedIndex(): Promise<HospitalUnconfirmedState[]> {
+  const manifest = await getManifest();
+  return manifest.layers
+    .filter((layer) => layer.unconfirmedCount > 0)
+    .map((layer) => ({
+      id: layer.id,
+      state: layer.state,
+      file: layer.file,
+      count: layer.unconfirmedCount,
+      creditText: layer.creditText,
+      policyUrl: layer.policyUrl,
+    }))
+    .sort((a, b) => a.state.localeCompare(b.state));
+}
+
+/**
+ * Loads one state layer on demand and returns only its unconfirmed rows.
+ * These records never carry coordinates, a distance or a map pin.
+ */
+export async function loadHospitalUnconfirmedState(
+  layerId: string,
+): Promise<UnconfirmedHospitalRecord[]> {
+  const manifest = await getManifest();
+  const layer = manifest.layers.find((item) => item.id === layerId);
+  if (!layer) throw new Error("Unknown hospital directory state layer.");
+  const records = await loadLayer(layer);
+  return records
+    .filter((record) => record.locationConfirmed === false || !record.coordinates)
+    .map((record) => ({
+      id: record.id,
+      name: record.name,
+      ...(record.address ? { address: record.address } : {}),
+      ...(record.district ? { district: record.district } : {}),
+      ...(record.village ? { village: record.village } : {}),
+    }));
+}

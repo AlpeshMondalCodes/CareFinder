@@ -1761,26 +1761,6 @@
       "address": "Kanamvayal",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_kerala.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/035b1297162eb774",
-      "name": "Veterinary hospital Birunani",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 12.01596888,
-        "lon": 75.87599994
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Karnataka",
-      "reportedDistrict": "Kodagu",
-      "block": "Virajpet",
-      "habitation": "Birunani",
-      "address": "Birunani",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_karnataka.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

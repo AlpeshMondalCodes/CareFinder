@@ -34,13 +34,14 @@
     "csvRows": 797334,
     "medicalRows": 92863,
     "keptMedicalRows": 59706,
+    "removedNonHealthByName": 170,
     "skippedMissingName": 0,
     "invalidCoordinates": 0,
-    "outsideDistrictBoundaries": 201,
+    "outsideDistrictBoundaries": 199,
     "stateMismatch": 139,
-    "districtMismatch": 1083,
-    "confirmedRecords": 54910,
-    "unconfirmedRecords": 1147,
+    "districtMismatch": 1080,
+    "confirmedRecords": 54745,
+    "unconfirmedRecords": 1142,
     "duplicatesWithinSource": 549,
     "duplicatesAgainstOsm": 3087,
     "duplicatesAgainstHospitalDirectory": 6,
@@ -65,6 +66,68 @@
       "Panchayat Headquarter": 2,
       "Bank": 2,
       "Fuel Station": 1
+    },
+    "removedNonHealthNameCounts": {
+      "veterinary hospital": 18,
+      "Veterinary Hospital": 8,
+      "Veterinary hospital": 5,
+      "panchayat headquarter": 5,
+      "Panchayat head quarter": 3,
+      "Primary School": 3,
+      "panchayat bhawan": 3,
+      "Panchayat bhawan": 2,
+      "veterinary Hospital": 2,
+      "veterinary": 2,
+      "High school": 2,
+      "bus stand": 2,
+      "primary school": 2,
+      "school": 2,
+      "community hall": 2,
+      "Bus stand": 1,
+      "Govt Veterinary Hospital": 1,
+      "GOVT VETERINARY CENTRE": 1,
+      "Panchayat headquarters": 1,
+      "Panchayat Headquarter Pausara": 1,
+      "panchayat building": 1,
+      "pashudavakhanu": 1,
+      "bank": 1,
+      "Veterinary Center at Karanjkhed Ashram Faliya": 1,
+      "Pashu davakhanu": 1,
+      "BOB BANK": 1,
+      "COMMUNITY HALL": 1,
+      "SDM High school": 1,
+      "State Animal Hospital": 1,
+      "Veterinary Dispansary Hawan": 1,
+      "Veterinary Dispensary Rohin": 1,
+      "Govt Veterinary Dispensary Bafrin": 1,
+      "Veterinary Hospital Kathwar": 1,
+      "Veterinary Dispensary at Dangri": 1,
+      "Veterinary Dispensary Delag": 1,
+      "VETERINARY DISPENSARY AT TATEHAL": 1,
+      "Veterinary DISPENSARY Bhager": 1,
+      "Veterinary dispensary Nangran": 1,
+      "Village Chah Ka Dohra PO Nalag Sub Tehsil Dehar": 1,
+      "panchayat ghar behramgallah": 1,
+      "land identified for medical college": 1,
+      "panchayat ghar": 1,
+      "PANCHAYAT BHAWAN MANHA": 1,
+      "higher secondary school": 1,
+      "HIGH SCHOOL SAKARA": 1,
+      "HIGH SCHOOL TANGARBASLI": 1,
+      "GOVT first grade college manki": 1,
+      "Primery School": 1,
+      "Govt Veterinary Hospital Huchavvanahalli": 1,
+      "Veterinary Hospital Turuvekere": 1,
+      "Veterinary hospital Birunani": 1,
+      "govt veterinary hospital": 1,
+      "Bus Stand": 1,
+      "degree college": 1,
+      "Animal husbandry": 1,
+      "govt veterinary dispensary": 1,
+      "Mary Matha College": 1,
+      "Vegetable Market": 1,
+      "shops poickattussery": 1,
+      "Govt fisheries dispensary": 1
     }
   },
   "layers": [
@@ -79,7 +142,7 @@
         "maxLon": 78.41022
       },
       "file": "districts/andhra-pradesh/anantapur.json",
-      "count": 272,
+      "count": 271,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -93,7 +156,7 @@
         "maxLon": 79.95563004
       },
       "file": "districts/andhra-pradesh/chittoor.json",
-      "count": 255,
+      "count": 254,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -121,7 +184,7 @@
         "maxLon": 80.88706854
       },
       "file": "districts/andhra-pradesh/guntur.json",
-      "count": 283,
+      "count": 282,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -135,7 +198,7 @@
         "maxLon": 81.44471594
       },
       "file": "districts/andhra-pradesh/krishna.json",
-      "count": 196,
+      "count": 195,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -149,7 +212,7 @@
         "maxLon": 78.91008919
       },
       "file": "districts/andhra-pradesh/kurnool.json",
-      "count": 160,
+      "count": 159,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -177,7 +240,7 @@
         "maxLon": 80.21249288
       },
       "file": "districts/andhra-pradesh/sri-potti-sriramulu-nellore.json",
-      "count": 192,
+      "count": 191,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -219,7 +282,7 @@
         "maxLon": 83.710045
       },
       "file": "districts/andhra-pradesh/vizianagaram.json",
-      "count": 98,
+      "count": 97,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -233,7 +296,7 @@
         "maxLon": 81.83033637
       },
       "file": "districts/andhra-pradesh/west-godavari.json",
-      "count": 171,
+      "count": 170,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1157,7 +1220,7 @@
         "maxLon": 85.853811381385
       },
       "file": "districts/bihar/nalanda.json",
-      "count": 359,
+      "count": 357,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1185,7 +1248,7 @@
         "maxLon": 84.73897411
       },
       "file": "districts/bihar/pashchim-champaran.json",
-      "count": 160,
+      "count": 159,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1367,7 +1430,7 @@
         "maxLon": 85.61294127
       },
       "file": "districts/bihar/vaishali.json",
-      "count": 164,
+      "count": 163,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1409,7 +1472,7 @@
         "maxLon": 82.39587
       },
       "file": "districts/chhattisgarh/bilaspur.json",
-      "count": 108,
+      "count": 107,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1493,7 +1556,7 @@
         "maxLon": 81.489135
       },
       "file": "districts/chhattisgarh/kabeerdham.json",
-      "count": 24,
+      "count": 23,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1535,7 +1598,7 @@
         "maxLon": 83.18119988
       },
       "file": "districts/chhattisgarh/mahasamund.json",
-      "count": 34,
+      "count": 33,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1577,7 +1640,7 @@
         "maxLon": 82.934942347929
       },
       "file": "districts/chhattisgarh/raipur.json",
-      "count": 239,
+      "count": 238,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1689,7 +1752,7 @@
         "maxLon": 72.9777284
       },
       "file": "districts/gujarat/banas-kantha.json",
-      "count": 143,
+      "count": 141,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1773,7 +1836,7 @@
         "maxLon": 71.205587089062
       },
       "file": "districts/gujarat/junagadh.json",
-      "count": 85,
+      "count": 84,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1815,7 +1878,7 @@
         "maxLon": 72.812519129365
       },
       "file": "districts/gujarat/mahesana.json",
-      "count": 72,
+      "count": 71,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1913,7 +1976,7 @@
         "maxLon": 73.61299932
       },
       "file": "districts/gujarat/sabar-kantha.json",
-      "count": 155,
+      "count": 154,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1955,7 +2018,7 @@
         "maxLon": 74.31869547
       },
       "file": "districts/gujarat/tapi.json",
-      "count": 53,
+      "count": 52,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -1983,7 +2046,7 @@
         "maxLon": 74.239366566762
       },
       "file": "districts/gujarat/vadodara.json",
-      "count": 156,
+      "count": 155,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2109,7 +2172,7 @@
         "maxLon": 76.749768862501
       },
       "file": "districts/haryana/jind.json",
-      "count": 130,
+      "count": 129,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2165,7 +2228,7 @@
         "maxLon": 76.34485167
       },
       "file": "districts/haryana/mahendragarh.json",
-      "count": 90,
+      "count": 88,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2221,7 +2284,7 @@
         "maxLon": 77.115074999999
       },
       "file": "districts/haryana/panipat.json",
-      "count": 65,
+      "count": 64,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2235,7 +2298,7 @@
         "maxLon": 76.72929322
       },
       "file": "districts/haryana/rewari.json",
-      "count": 62,
+      "count": 61,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2305,7 +2368,7 @@
         "maxLon": 76.86269145
       },
       "file": "districts/himachal-pradesh/bilaspur.json",
-      "count": 155,
+      "count": 151,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2319,7 +2382,7 @@
         "maxLon": 76.701019791648
       },
       "file": "districts/himachal-pradesh/chamba.json",
-      "count": 118,
+      "count": 117,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2333,7 +2396,7 @@
         "maxLon": 76.717401975765
       },
       "file": "districts/himachal-pradesh/hamirpur.json",
-      "count": 140,
+      "count": 138,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2347,7 +2410,7 @@
         "maxLon": 76.7987471
       },
       "file": "districts/himachal-pradesh/kangra.json",
-      "count": 271,
+      "count": 270,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2403,7 +2466,7 @@
         "maxLon": 77.345656681701
       },
       "file": "districts/himachal-pradesh/mandi.json",
-      "count": 204,
+      "count": 203,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2431,7 +2494,7 @@
         "maxLon": 77.76561325
       },
       "file": "districts/himachal-pradesh/sirmaur.json",
-      "count": 68,
+      "count": 67,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2459,7 +2522,7 @@
         "maxLon": 76.37134377
       },
       "file": "districts/himachal-pradesh/una.json",
-      "count": 97,
+      "count": 96,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2641,7 +2704,7 @@
         "maxLon": 74.422875
       },
       "file": "districts/jammu-and-kashmir/punch.json",
-      "count": 83,
+      "count": 80,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2739,7 +2802,7 @@
         "maxLon": 75.602435
       },
       "file": "districts/jammu-and-kashmir/udhampur.json",
-      "count": 40,
+      "count": 39,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -2879,7 +2942,7 @@
         "maxLon": 85.909059
       },
       "file": "districts/jharkhand/hazaribagh.json",
-      "count": 53,
+      "count": 52,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3033,7 +3096,7 @@
         "maxLon": 85.857191666666
       },
       "file": "districts/jharkhand/ranchi.json",
-      "count": 126,
+      "count": 123,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3145,7 +3208,7 @@
         "maxLon": 77.131208333333
       },
       "file": "districts/karnataka/bellary.json",
-      "count": 131,
+      "count": 130,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3159,7 +3222,7 @@
         "maxLon": 77.621542699635
       },
       "file": "districts/karnataka/bidar.json",
-      "count": 117,
+      "count": 116,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3187,7 +3250,7 @@
         "maxLon": 77.695083333333
       },
       "file": "districts/karnataka/chamrajnagar.json",
-      "count": 106,
+      "count": 104,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3229,7 +3292,7 @@
         "maxLon": 76.975857540965
       },
       "file": "districts/karnataka/chitradurga.json",
-      "count": 112,
+      "count": 111,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3257,7 +3320,7 @@
         "maxLon": 76.50638
       },
       "file": "districts/karnataka/davanagere.json",
-      "count": 106,
+      "count": 104,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3285,7 +3348,7 @@
         "maxLon": 76.018974781036
       },
       "file": "districts/karnataka/gadag.json",
-      "count": 74,
+      "count": 73,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3341,7 +3404,7 @@
         "maxLon": 76.04713003
       },
       "file": "districts/karnataka/kodagu.json",
-      "count": 89,
+      "count": 88,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3383,7 +3446,7 @@
         "maxLon": 77.228438984602
       },
       "file": "districts/karnataka/mandya.json",
-      "count": 176,
+      "count": 175,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3453,7 +3516,7 @@
         "maxLon": 77.4562538
       },
       "file": "districts/karnataka/tumkur.json",
-      "count": 133,
+      "count": 132,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3481,7 +3544,7 @@
         "maxLon": 75.08018774
       },
       "file": "districts/karnataka/uttara-kannada.json",
-      "count": 175,
+      "count": 174,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3523,7 +3586,7 @@
         "maxLon": 76.710425653809
       },
       "file": "districts/kerala/ernakulam.json",
-      "count": 247,
+      "count": 244,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3537,7 +3600,7 @@
         "maxLon": 77.25767432
       },
       "file": "districts/kerala/idukki.json",
-      "count": 243,
+      "count": 242,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3621,7 +3684,7 @@
         "maxLon": 76.35564957
       },
       "file": "districts/kerala/malappuram.json",
-      "count": 207,
+      "count": 206,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3649,7 +3712,7 @@
         "maxLon": 77.159916666667
       },
       "file": "districts/kerala/pathanamthitta.json",
-      "count": 260,
+      "count": 259,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3677,7 +3740,7 @@
         "maxLon": 76.559015
       },
       "file": "districts/kerala/thrissur.json",
-      "count": 147,
+      "count": 145,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3691,7 +3754,7 @@
         "maxLon": 76.34182514
       },
       "file": "districts/kerala/wayanad.json",
-      "count": 143,
+      "count": 142,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3817,7 +3880,7 @@
         "maxLon": 79.05658654
       },
       "file": "districts/madhya-pradesh/bhind.json",
-      "count": 44,
+      "count": 43,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -3873,7 +3936,7 @@
         "maxLon": 79.305424047634
       },
       "file": "districts/madhya-pradesh/chhindwara.json",
-      "count": 118,
+      "count": 117,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4181,7 +4244,7 @@
         "maxLon": 77.17488889
       },
       "file": "districts/madhya-pradesh/rajgarh.json",
-      "count": 110,
+      "count": 109,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4265,7 +4328,7 @@
         "maxLon": 80.15862685
       },
       "file": "districts/madhya-pradesh/seoni.json",
-      "count": 37,
+      "count": 36,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4279,7 +4342,7 @@
         "maxLon": 81.924679353833
       },
       "file": "districts/madhya-pradesh/shahdol.json",
-      "count": 52,
+      "count": 51,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4377,7 +4440,7 @@
         "maxLon": 76.196003333333
       },
       "file": "districts/madhya-pradesh/ujjain.json",
-      "count": 72,
+      "count": 71,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4433,7 +4496,7 @@
         "maxLon": 75.51437885
       },
       "file": "districts/maharashtra/ahmadnagar.json",
-      "count": 526,
+      "count": 525,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4475,7 +4538,7 @@
         "maxLon": 75.80065541
       },
       "file": "districts/maharashtra/aurangabad.json",
-      "count": 239,
+      "count": 237,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4517,7 +4580,7 @@
         "maxLon": 76.727105
       },
       "file": "districts/maharashtra/buldana.json",
-      "count": 54,
+      "count": 53,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4531,7 +4594,7 @@
         "maxLon": 79.9600055
       },
       "file": "districts/maharashtra/chandrapur.json",
-      "count": 57,
+      "count": 56,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4545,7 +4608,7 @@
         "maxLon": 75.14518593
       },
       "file": "districts/maharashtra/dhule.json",
-      "count": 174,
+      "count": 168,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4559,7 +4622,7 @@
         "maxLon": 80.59197683
       },
       "file": "districts/maharashtra/garhchiroli.json",
-      "count": 99,
+      "count": 98,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4587,7 +4650,7 @@
         "maxLon": 77.46630589
       },
       "file": "districts/maharashtra/hingoli.json",
-      "count": 122,
+      "count": 121,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4657,7 +4720,7 @@
         "maxLon": 79.58447919
       },
       "file": "districts/maharashtra/nagpur.json",
-      "count": 106,
+      "count": 105,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4671,7 +4734,7 @@
         "maxLon": 78.324999517419
       },
       "file": "districts/maharashtra/nanded.json",
-      "count": 259,
+      "count": 258,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4727,7 +4790,7 @@
         "maxLon": 77.04285625
       },
       "file": "districts/maharashtra/parbhani.json",
-      "count": 78,
+      "count": 77,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4839,7 +4902,7 @@
         "maxLon": 73.69595891
       },
       "file": "districts/maharashtra/thane.json",
-      "count": 185,
+      "count": 183,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4853,7 +4916,7 @@
         "maxLon": 79.163246015087
       },
       "file": "districts/maharashtra/wardha.json",
-      "count": 70,
+      "count": 69,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -4951,7 +5014,7 @@
         "maxLon": 94.387148333333
       },
       "file": "districts/manipur/senapati.json",
-      "count": 49,
+      "count": 48,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5441,7 +5504,7 @@
         "maxLon": 86.893565270097
       },
       "file": "districts/odisha/bhadrak.json",
-      "count": 51,
+      "count": 50,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5511,7 +5574,7 @@
         "maxLon": 85.12321758
       },
       "file": "districts/odisha/ganjam.json",
-      "count": 128,
+      "count": 127,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5539,7 +5602,7 @@
         "maxLon": 86.60895596
       },
       "file": "districts/odisha/jajapur.json",
-      "count": 65,
+      "count": 64,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5679,7 +5742,7 @@
         "maxLon": 82.79037704
       },
       "file": "districts/odisha/nabarangapur.json",
-      "count": 54,
+      "count": 53,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5833,7 +5896,7 @@
         "maxLon": 75.6814701
       },
       "file": "districts/punjab/barnala.json",
-      "count": 63,
+      "count": 62,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5889,7 +5952,7 @@
         "maxLon": 75.10789434
       },
       "file": "districts/punjab/firozpur.json",
-      "count": 164,
+      "count": 162,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5903,7 +5966,7 @@
         "maxLon": 75.91285427
       },
       "file": "districts/punjab/gurdaspur.json",
-      "count": 207,
+      "count": 206,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5945,7 +6008,7 @@
         "maxLon": 75.876435
       },
       "file": "districts/punjab/kapurthala.json",
-      "count": 78,
+      "count": 77,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5959,7 +6022,7 @@
         "maxLon": 76.35709225
       },
       "file": "districts/punjab/ludhiana.json",
-      "count": 241,
+      "count": 240,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -5973,7 +6036,7 @@
         "maxLon": 75.7625074
       },
       "file": "districts/punjab/mansa.json",
-      "count": 92,
+      "count": 91,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -6057,7 +6120,7 @@
         "maxLon": 76.171531666667
       },
       "file": "districts/punjab/sangrur.json",
-      "count": 115,
+      "count": 114,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -6071,7 +6134,7 @@
         "maxLon": 76.464198333333
       },
       "file": "districts/punjab/shahid-bhagat-singh-nagar.json",
-      "count": 63,
+      "count": 62,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -6323,7 +6386,7 @@
         "maxLon": 76.25029533
       },
       "file": "districts/rajasthan/jaipur.json",
-      "count": 304,
+      "count": 302,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -6337,7 +6400,7 @@
         "maxLon": 72.074029119685
       },
       "file": "districts/rajasthan/jaisalmer.json",
-      "count": 19,
+      "count": 17,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -6519,7 +6582,7 @@
         "maxLon": 73.113777637481
       },
       "file": "districts/rajasthan/sirohi.json",
-      "count": 230,
+      "count": 229,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -6533,7 +6596,7 @@
         "maxLon": 76.21454179
       },
       "file": "districts/rajasthan/tonk.json",
-      "count": 72,
+      "count": 71,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -6869,7 +6932,7 @@
         "maxLon": 79.52837392
       },
       "file": "districts/tamil-nadu/thanjavur.json",
-      "count": 89,
+      "count": 86,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7051,7 +7114,7 @@
         "maxLon": 79.86251795
       },
       "file": "districts/telangana/adilabad.json",
-      "count": 120,
+      "count": 119,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7233,7 +7296,7 @@
         "maxLon": 78.76976299
       },
       "file": "districts/uttar-pradesh/agra.json",
-      "count": 146,
+      "count": 144,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7247,7 +7310,7 @@
         "maxLon": 78.602206666667
       },
       "file": "districts/uttar-pradesh/aligarh.json",
-      "count": 127,
+      "count": 126,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7261,7 +7324,7 @@
         "maxLon": 82.315781666667
       },
       "file": "districts/uttar-pradesh/allahabad.json",
-      "count": 270,
+      "count": 269,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7331,7 +7394,7 @@
         "maxLon": 81.728493333333
       },
       "file": "districts/uttar-pradesh/bahraich.json",
-      "count": 184,
+      "count": 183,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7387,7 +7450,7 @@
         "maxLon": 81.661736666667
       },
       "file": "districts/uttar-pradesh/bara-banki.json",
-      "count": 136,
+      "count": 135,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7401,7 +7464,7 @@
         "maxLon": 79.695602059364
       },
       "file": "districts/uttar-pradesh/bareilly.json",
-      "count": 166,
+      "count": 165,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7457,7 +7520,7 @@
         "maxLon": 78.36309005
       },
       "file": "districts/uttar-pradesh/bulandshahr.json",
-      "count": 181,
+      "count": 177,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7471,7 +7534,7 @@
         "maxLon": 83.52885279
       },
       "file": "districts/uttar-pradesh/chandauli.json",
-      "count": 153,
+      "count": 151,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7527,7 +7590,7 @@
         "maxLon": 79.32535878
       },
       "file": "districts/uttar-pradesh/etawah.json",
-      "count": 40,
+      "count": 39,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7597,7 +7660,7 @@
         "maxLon": 77.70008825697
       },
       "file": "districts/uttar-pradesh/gautam-buddha-nagar.json",
-      "count": 82,
+      "count": 79,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7639,7 +7702,7 @@
         "maxLon": 82.537707192823
       },
       "file": "districts/uttar-pradesh/gonda.json",
-      "count": 125,
+      "count": 124,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7653,7 +7716,7 @@
         "maxLon": 83.62114427
       },
       "file": "districts/uttar-pradesh/gorakhpur.json",
-      "count": 110,
+      "count": 109,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7681,7 +7744,7 @@
         "maxLon": 80.797043333333
       },
       "file": "districts/uttar-pradesh/hardoi.json",
-      "count": 188,
+      "count": 186,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7761,11 +7824,11 @@
       "bbox": {
         "minLat": 26.19552474,
         "minLon": 79.607308333333,
-        "maxLat": 26.69795552,
+        "maxLat": 26.67705147,
         "maxLon": 80.129811666667
       },
       "file": "districts/uttar-pradesh/kanpur-dehat.json",
-      "count": 69,
+      "count": 68,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7779,7 +7842,7 @@
         "maxLon": 80.51979849
       },
       "file": "districts/uttar-pradesh/kanpur-nagar.json",
-      "count": 74,
+      "count": 73,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7807,7 +7870,7 @@
         "maxLon": 81.7883096
       },
       "file": "districts/uttar-pradesh/kaushambi.json",
-      "count": 71,
+      "count": 70,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7835,7 +7898,7 @@
         "maxLon": 84.343731729314
       },
       "file": "districts/uttar-pradesh/kushinagar.json",
-      "count": 77,
+      "count": 76,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7891,7 +7954,7 @@
         "maxLon": 83.77733055
       },
       "file": "districts/uttar-pradesh/maharajganj.json",
-      "count": 147,
+      "count": 146,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7919,7 +7982,7 @@
         "maxLon": 79.418033333333
       },
       "file": "districts/uttar-pradesh/mainpuri.json",
-      "count": 163,
+      "count": 162,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7933,7 +7996,7 @@
         "maxLon": 77.93367169
       },
       "file": "districts/uttar-pradesh/mathura.json",
-      "count": 56,
+      "count": 55,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -7947,7 +8010,7 @@
         "maxLon": 83.795067016035
       },
       "file": "districts/uttar-pradesh/mau.json",
-      "count": 94,
+      "count": 90,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8045,7 +8108,7 @@
         "maxLon": 81.607245113701
       },
       "file": "districts/uttar-pradesh/rae-bareli.json",
-      "count": 157,
+      "count": 155,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8073,7 +8136,7 @@
         "maxLon": 77.86620949
       },
       "file": "districts/uttar-pradesh/saharanpur.json",
-      "count": 230,
+      "count": 228,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8115,7 +8178,7 @@
         "maxLon": 80.28523701
       },
       "file": "districts/uttar-pradesh/shahjahanpur.json",
-      "count": 323,
+      "count": 322,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8185,7 +8248,7 @@
         "maxLon": 82.677286666667
       },
       "file": "districts/uttar-pradesh/sultanpur.json",
-      "count": 366,
+      "count": 362,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8199,7 +8262,7 @@
         "maxLon": 81.00896847
       },
       "file": "districts/uttar-pradesh/unnao.json",
-      "count": 122,
+      "count": 121,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8213,7 +8276,7 @@
         "maxLon": 83.160158333333
       },
       "file": "districts/uttar-pradesh/varanasi.json",
-      "count": 136,
+      "count": 134,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8227,7 +8290,7 @@
         "maxLon": 79.995573333333
       },
       "file": "districts/uttarakhand/almora.json",
-      "count": 147,
+      "count": 146,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8367,7 +8430,7 @@
         "maxLon": 78.878538333333
       },
       "file": "districts/uttarakhand/tehri-garhwal.json",
-      "count": 125,
+      "count": 124,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8423,7 +8486,7 @@
         "maxLon": 88.3516602
       },
       "file": "districts/west-bengal/barddhaman.json",
-      "count": 123,
+      "count": 122,
       "retrievedAt": "2020-12-21"
     },
     {
@@ -8549,7 +8612,7 @@
         "maxLon": 88.69996808
       },
       "file": "districts/west-bengal/murshidabad.json",
-      "count": 76,
+      "count": 75,
       "retrievedAt": "2020-12-21"
     },
     {

@@ -5641,26 +5641,6 @@
       "address": "Varagani",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/d2bfd1f30d140d05",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 16.06475952,
-        "lon": 80.22754574
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Andhra Pradesh",
-      "reportedDistrict": "Guntur",
-      "block": "Chilakaluripet",
-      "habitation": "Nagabhairavavaripalem",
-      "address": "nagabhairavavaripalemm",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_andhra_pradesh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

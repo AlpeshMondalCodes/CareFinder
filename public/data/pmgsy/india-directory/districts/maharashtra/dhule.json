@@ -183,26 +183,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/2ecb927aa6f083f8",
-      "name": "GRAM PANCHAYAT",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 21.09296128,
-        "lon": 74.86933802
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Dhule",
-      "block": "Shindkheda",
-      "habitation": "Kanchanpur",
-      "address": "at KANCHANPUR",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/2fa3c3ccc9a8f521",
       "name": "hospital",
       "category": "hospital",
@@ -239,26 +219,6 @@
       "block": "Sakri",
       "habitation": "Malangaon NV 115",
       "address": "malangaon",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/f6b5880cb43f8081",
-      "name": "panchayat head quarter",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 21.15421582,
-        "lon": 74.8249242
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Dhule",
-      "block": "Shindkheda",
-      "habitation": "Malich",
-      "address": "malich",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
       "dataDate": "2020-12-21"
     },
@@ -3343,46 +3303,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/2cbdeda443897509",
-      "name": "primary school",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 21.07585225247,
-        "lon": 74.027910649068
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Dhule",
-      "block": "Sakri",
-      "habitation": "Dhrnyachapada",
-      "address": "sutare",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/66a4e4d249a64fa1",
-      "name": "primary school",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 20.887118333333,
-        "lon": 74.18913
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Dhule",
-      "block": "Sakri",
-      "habitation": "Umbharti",
-      "address": "unmbharti",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/d49a76ceb1d22c6a",
       "name": "Public health center",
       "category": "clinic",
@@ -3439,46 +3359,6 @@
       "block": "Shirpur",
       "habitation": "Tarhadi Tarf Trahadi",
       "address": "Tarhadi",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/256935981d24ad64",
-      "name": "school",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 21.007963126016,
-        "lon": 74.014028107049
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Dhule",
-      "block": "Sakri",
-      "habitation": "Devlipada NV 129",
-      "address": "devalipada",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/aa23bbc5e1d8babd",
-      "name": "veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 21.22814145,
-        "lon": 74.50621285
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Maharashtra",
-      "reportedDistrict": "Dhule",
-      "block": "Shindkheda",
-      "habitation": "Karle",
-      "address": "karle",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_maharashtra.csv",
       "dataDate": "2020-12-21"
     }

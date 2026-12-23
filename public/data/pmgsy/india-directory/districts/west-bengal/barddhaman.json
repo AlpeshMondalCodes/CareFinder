@@ -2441,26 +2441,6 @@
       "address": "Pichkuri",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/d6c81cbf6c9a7213",
-      "name": "Veterinary Hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 23.397945,
-        "lon": 88.348058333333
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "West Bengal",
-      "reportedDistrict": "Purba Burdwan",
-      "block": "Purbasthali-I",
-      "habitation": "Srirampur",
-      "address": "Srirampur",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_west_bengal.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

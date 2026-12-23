@@ -7,6 +7,6 @@ The files in `public/data/pmgsy/india-directory/` are derived from the PMGSY Rur
 - Data date: 2020-12-21 (downloaded 2026-12-23)
 - Attribution: PMGSY Rural Facilities Dataset, Ministry of Rural Development 2020
 
-Only rows in the `Medical` facility category with the subcategories `Primary Health Centre`, `Community Health Centre` and `Bedded Hospital` are imported. `Veterinary Hospital` rows are excluded.
+Only rows in the `Medical` facility category with the subcategories `Primary Health Centre`, `Community Health Centre` and `Bedded Hospital` are imported. `Veterinary Hospital` rows are excluded, and names that clearly describe non-health places (veterinary/animal, school, bank, panchayat office, market, bus stand) are removed after review; medical colleges and mixed health names are retained.
 
-Coordinates are validated against the DataMeet Census 2011 district reference (CC BY 4.0). Records whose point cannot be confirmed are kept in `unconfirmed.json` with their reported state and district, but without coordinates, distance or a map pin.
+Coordinates are validated against the DataMeet Census 2011 district reference (CC BY 4.0). Records whose point cannot be confirmed are kept in `unconfirmed.json` with their reported state and district, but without coordinates, distance or a map pin. The same by-district browser also lists location-unconfirmed National Hospital Directory rows, loaded one state at a time.

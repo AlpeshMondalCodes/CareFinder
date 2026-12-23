@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:25:27.574Z",
+  "generatedAt": "2026-12-23T04:55:28.893Z",
   "scope": "36 states/UTs and 640 Census 2011 districts (DataMeet CC BY 4.0 reference; one unnamed placeholder polygon excluded). Post-2011 districts are not separately delineated and fall under their 2011 parent district.",
   "sources": {
     "osm": {
@@ -45,9 +45,9 @@
     "nhdMatched": 30260,
     "nhdUnmatched": 1,
     "pmgsyKeptMedicalRows": 59706,
-    "pmgsyRecords": 54910,
+    "pmgsyRecords": 54745,
     "pmgsyDistricts": 613,
-    "pmgsyUnconfirmed": 1147,
+    "pmgsyUnconfirmed": 1142,
     "pmgsyDuplicatesAgainstOsm": 3087,
     "pmgsyDuplicatesAgainstHospital": 6,
     "districtsWithoutAnyLocalRecord": 1
@@ -63,7 +63,7 @@
       "nhdConfirmed": 380,
       "nhdUnconfirmed": 835,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 2451,
+      "pmgsyRecords": 2443,
       "pmgsyUnconfirmed": 37,
       "pmgsyUnmatched": 5
     },
@@ -105,7 +105,7 @@
       "nhdConfirmed": 262,
       "nhdUnconfirmed": 777,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 2842,
+      "pmgsyRecords": 2838,
       "pmgsyUnconfirmed": 39,
       "pmgsyUnmatched": 1
     },
@@ -119,7 +119,7 @@
       "nhdConfirmed": 102,
       "nhdUnconfirmed": 343,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1486,
+      "pmgsyRecords": 1482,
       "pmgsyUnconfirmed": 6,
       "pmgsyUnmatched": 2
     },
@@ -147,8 +147,8 @@
       "nhdConfirmed": 647,
       "nhdUnconfirmed": 3159,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 2598,
-      "pmgsyUnconfirmed": 30,
+      "pmgsyRecords": 2591,
+      "pmgsyUnconfirmed": 28,
       "pmgsyUnmatched": 3
     },
     {
@@ -161,7 +161,7 @@
       "nhdConfirmed": 379,
       "nhdUnconfirmed": 1288,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1494,
+      "pmgsyRecords": 1489,
       "pmgsyUnconfirmed": 40,
       "pmgsyUnmatched": 7
     },
@@ -175,7 +175,7 @@
       "nhdConfirmed": 184,
       "nhdUnconfirmed": 297,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1443,
+      "pmgsyRecords": 1432,
       "pmgsyUnconfirmed": 25,
       "pmgsyUnmatched": 0
     },
@@ -189,7 +189,7 @@
       "nhdConfirmed": 166,
       "nhdUnconfirmed": 312,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1840,
+      "pmgsyRecords": 1836,
       "pmgsyUnconfirmed": 53,
       "pmgsyUnmatched": 0
     },
@@ -203,7 +203,7 @@
       "nhdConfirmed": 909,
       "nhdUnconfirmed": 1317,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 4081,
+      "pmgsyRecords": 4069,
       "pmgsyUnconfirmed": 44,
       "pmgsyUnmatched": 1
     },
@@ -217,8 +217,8 @@
       "nhdConfirmed": 381,
       "nhdUnconfirmed": 509,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 2840,
-      "pmgsyUnconfirmed": 75,
+      "pmgsyRecords": 2831,
+      "pmgsyUnconfirmed": 74,
       "pmgsyUnmatched": 0
     },
     {
@@ -231,7 +231,7 @@
       "nhdConfirmed": 351,
       "nhdUnconfirmed": 546,
       "nhdUnmatched": 1,
-      "pmgsyRecords": 3563,
+      "pmgsyRecords": 3557,
       "pmgsyUnconfirmed": 37,
       "pmgsyUnmatched": 2
     },
@@ -245,8 +245,8 @@
       "nhdConfirmed": 1546,
       "nhdUnconfirmed": 3260,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 5136,
-      "pmgsyUnconfirmed": 40,
+      "pmgsyRecords": 5117,
+      "pmgsyUnconfirmed": 39,
       "pmgsyUnmatched": 1
     },
     {
@@ -259,7 +259,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 19,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 312,
+      "pmgsyRecords": 311,
       "pmgsyUnconfirmed": 51,
       "pmgsyUnmatched": 0
     },
@@ -315,7 +315,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 718,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1664,
+      "pmgsyRecords": 1660,
       "pmgsyUnconfirmed": 17,
       "pmgsyUnmatched": 1
     },
@@ -329,7 +329,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 1201,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 2204,
+      "pmgsyRecords": 2195,
       "pmgsyUnconfirmed": 45,
       "pmgsyUnmatched": 8
     },
@@ -343,7 +343,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 1209,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 3230,
+      "pmgsyRecords": 3224,
       "pmgsyUnconfirmed": 28,
       "pmgsyUnmatched": 1
     },
@@ -371,7 +371,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 2399,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 2259,
+      "pmgsyRecords": 2256,
       "pmgsyUnconfirmed": 30,
       "pmgsyUnmatched": 3
     },
@@ -385,7 +385,7 @@
       "nhdConfirmed": 51,
       "nhdUnconfirmed": 1289,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1231,
+      "pmgsyRecords": 1230,
       "pmgsyUnconfirmed": 91,
       "pmgsyUnmatched": 73
     },
@@ -413,8 +413,8 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 3156,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 7707,
-      "pmgsyUnconfirmed": 124,
+      "pmgsyRecords": 7663,
+      "pmgsyUnconfirmed": 123,
       "pmgsyUnmatched": 9
     },
     {
@@ -427,7 +427,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 390,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1736,
+      "pmgsyRecords": 1734,
       "pmgsyUnconfirmed": 38,
       "pmgsyUnmatched": 2
     },
@@ -441,7 +441,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 1165,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1238,
+      "pmgsyRecords": 1236,
       "pmgsyUnconfirmed": 17,
       "pmgsyUnmatched": 1
     },
@@ -511,7 +511,7 @@
       "nhdConfirmed": 20,
       "nhdUnconfirmed": 76,
       "nhdUnmatched": 0,
-      "pmgsyRecords": 1030,
+      "pmgsyRecords": 1026,
       "pmgsyUnconfirmed": 129,
       "pmgsyUnmatched": 0
     },
@@ -566,7 +566,7 @@
       "nhdRecords": 29,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 29,
-      "pmgsyRecords": 120,
+      "pmgsyRecords": 119,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -577,7 +577,7 @@
       "nhdRecords": 199,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 199,
-      "pmgsyRecords": 146,
+      "pmgsyRecords": 144,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -599,7 +599,7 @@
       "nhdRecords": 115,
       "nhdConfirmed": 43,
       "nhdUnconfirmed": 72,
-      "pmgsyRecords": 526,
+      "pmgsyRecords": 525,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -654,7 +654,7 @@
       "nhdRecords": 69,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 69,
-      "pmgsyRecords": 127,
+      "pmgsyRecords": 126,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -676,7 +676,7 @@
       "nhdRecords": 145,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 145,
-      "pmgsyRecords": 270,
+      "pmgsyRecords": 269,
       "pmgsyUnconfirmed": 5,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -687,7 +687,7 @@
       "nhdRecords": 20,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 20,
-      "pmgsyRecords": 147,
+      "pmgsyRecords": 146,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -721,7 +721,7 @@
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 24,
       "pmgsyRecords": 68,
-      "pmgsyUnconfirmed": 6,
+      "pmgsyUnconfirmed": 5,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
     {
@@ -775,7 +775,7 @@
       "nhdRecords": 44,
       "nhdConfirmed": 19,
       "nhdUnconfirmed": 25,
-      "pmgsyRecords": 272,
+      "pmgsyRecords": 271,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -885,7 +885,7 @@
       "nhdRecords": 118,
       "nhdConfirmed": 43,
       "nhdUnconfirmed": 75,
-      "pmgsyRecords": 239,
+      "pmgsyRecords": 237,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -951,7 +951,7 @@
       "nhdRecords": 10,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 10,
-      "pmgsyRecords": 184,
+      "pmgsyRecords": 183,
       "pmgsyUnconfirmed": 8,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1028,7 +1028,7 @@
       "nhdRecords": 95,
       "nhdConfirmed": 7,
       "nhdUnconfirmed": 88,
-      "pmgsyRecords": 143,
+      "pmgsyRecords": 141,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1116,7 +1116,7 @@
       "nhdRecords": 25,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 25,
-      "pmgsyRecords": 136,
+      "pmgsyRecords": 135,
       "pmgsyUnconfirmed": 6,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1160,7 +1160,7 @@
       "nhdRecords": 117,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 117,
-      "pmgsyRecords": 123,
+      "pmgsyRecords": 122,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1171,7 +1171,7 @@
       "nhdRecords": 107,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 107,
-      "pmgsyRecords": 166,
+      "pmgsyRecords": 165,
       "pmgsyUnconfirmed": 8,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1193,7 +1193,7 @@
       "nhdRecords": 36,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 36,
-      "pmgsyRecords": 63,
+      "pmgsyRecords": 62,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1292,7 +1292,7 @@
       "nhdRecords": 53,
       "nhdConfirmed": 22,
       "nhdUnconfirmed": 31,
-      "pmgsyRecords": 131,
+      "pmgsyRecords": 130,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1314,7 +1314,7 @@
       "nhdRecords": 15,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 15,
-      "pmgsyRecords": 51,
+      "pmgsyRecords": 50,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1391,7 +1391,7 @@
       "nhdRecords": 1,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 1,
-      "pmgsyRecords": 44,
+      "pmgsyRecords": 43,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1446,7 +1446,7 @@
       "nhdRecords": 20,
       "nhdConfirmed": 5,
       "nhdUnconfirmed": 15,
-      "pmgsyRecords": 117,
+      "pmgsyRecords": 116,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1501,7 +1501,7 @@
       "nhdRecords": 67,
       "nhdConfirmed": 15,
       "nhdUnconfirmed": 52,
-      "pmgsyRecords": 108,
+      "pmgsyRecords": 107,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1512,7 +1512,7 @@
       "nhdRecords": 20,
       "nhdConfirmed": 4,
       "nhdUnconfirmed": 16,
-      "pmgsyRecords": 155,
+      "pmgsyRecords": 151,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1578,7 +1578,7 @@
       "nhdRecords": 52,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 52,
-      "pmgsyRecords": 181,
+      "pmgsyRecords": 177,
       "pmgsyUnconfirmed": 7,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1589,7 +1589,7 @@
       "nhdRecords": 19,
       "nhdConfirmed": 8,
       "nhdUnconfirmed": 11,
-      "pmgsyRecords": 54,
+      "pmgsyRecords": 53,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1655,7 +1655,7 @@
       "nhdRecords": 31,
       "nhdConfirmed": 16,
       "nhdUnconfirmed": 15,
-      "pmgsyRecords": 118,
+      "pmgsyRecords": 117,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1699,7 +1699,7 @@
       "nhdRecords": 15,
       "nhdConfirmed": 4,
       "nhdUnconfirmed": 11,
-      "pmgsyRecords": 106,
+      "pmgsyRecords": 104,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1710,7 +1710,7 @@
       "nhdRecords": 20,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 20,
-      "pmgsyRecords": 153,
+      "pmgsyRecords": 151,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1743,7 +1743,7 @@
       "nhdRecords": 35,
       "nhdConfirmed": 15,
       "nhdUnconfirmed": 20,
-      "pmgsyRecords": 57,
+      "pmgsyRecords": 56,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1798,7 +1798,7 @@
       "nhdRecords": 6,
       "nhdConfirmed": 2,
       "nhdUnconfirmed": 4,
-      "pmgsyRecords": 118,
+      "pmgsyRecords": 117,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -1842,7 +1842,7 @@
       "nhdRecords": 18,
       "nhdConfirmed": 7,
       "nhdUnconfirmed": 11,
-      "pmgsyRecords": 112,
+      "pmgsyRecords": 111,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -1875,7 +1875,7 @@
       "nhdRecords": 107,
       "nhdConfirmed": 35,
       "nhdUnconfirmed": 72,
-      "pmgsyRecords": 255,
+      "pmgsyRecords": 254,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2062,7 +2062,7 @@
       "nhdRecords": 38,
       "nhdConfirmed": 12,
       "nhdUnconfirmed": 26,
-      "pmgsyRecords": 106,
+      "pmgsyRecords": 104,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -2238,7 +2238,7 @@
       "nhdRecords": 48,
       "nhdConfirmed": 12,
       "nhdUnconfirmed": 36,
-      "pmgsyRecords": 174,
+      "pmgsyRecords": 168,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2458,7 +2458,7 @@
       "nhdRecords": 180,
       "nhdConfirmed": 101,
       "nhdUnconfirmed": 79,
-      "pmgsyRecords": 247,
+      "pmgsyRecords": 244,
       "pmgsyUnconfirmed": 8,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2491,7 +2491,7 @@
       "nhdRecords": 17,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 17,
-      "pmgsyRecords": 40,
+      "pmgsyRecords": 39,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -2590,7 +2590,7 @@
       "nhdRecords": 53,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 53,
-      "pmgsyRecords": 164,
+      "pmgsyRecords": 162,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2601,7 +2601,7 @@
       "nhdRecords": 26,
       "nhdConfirmed": 7,
       "nhdUnconfirmed": 19,
-      "pmgsyRecords": 74,
+      "pmgsyRecords": 73,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2635,8 +2635,8 @@
       "nhdConfirmed": 10,
       "nhdUnconfirmed": 82,
       "pmgsyRecords": 69,
-      "pmgsyUnconfirmed": 1,
-      "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
+      "pmgsyUnconfirmed": 0,
+      "gap": "OSM + NHD + PMGSY"
     },
     {
       "state": "Rajasthan",
@@ -2656,7 +2656,7 @@
       "nhdRecords": 55,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 55,
-      "pmgsyRecords": 128,
+      "pmgsyRecords": 127,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2667,7 +2667,7 @@
       "nhdRecords": 3,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 3,
-      "pmgsyRecords": 99,
+      "pmgsyRecords": 98,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -2700,7 +2700,7 @@
       "nhdRecords": 188,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 188,
-      "pmgsyRecords": 82,
+      "pmgsyRecords": 79,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -2788,7 +2788,7 @@
       "nhdRecords": 14,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 14,
-      "pmgsyRecords": 125,
+      "pmgsyRecords": 124,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2821,7 +2821,7 @@
       "nhdRecords": 106,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 106,
-      "pmgsyRecords": 110,
+      "pmgsyRecords": 109,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2865,7 +2865,7 @@
       "nhdRecords": 184,
       "nhdConfirmed": 50,
       "nhdUnconfirmed": 134,
-      "pmgsyRecords": 283,
+      "pmgsyRecords": 282,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -2876,7 +2876,7 @@
       "nhdRecords": 81,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 81,
-      "pmgsyRecords": 207,
+      "pmgsyRecords": 206,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -2920,7 +2920,7 @@
       "nhdRecords": 28,
       "nhdConfirmed": 9,
       "nhdUnconfirmed": 19,
-      "pmgsyRecords": 140,
+      "pmgsyRecords": 138,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -2975,7 +2975,7 @@
       "nhdRecords": 10,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 10,
-      "pmgsyRecords": 188,
+      "pmgsyRecords": 186,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3030,7 +3030,7 @@
       "nhdRecords": 25,
       "nhdConfirmed": 5,
       "nhdUnconfirmed": 20,
-      "pmgsyRecords": 53,
+      "pmgsyRecords": 52,
       "pmgsyUnconfirmed": 9,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3041,8 +3041,8 @@
       "nhdRecords": 8,
       "nhdConfirmed": 3,
       "nhdUnconfirmed": 5,
-      "pmgsyRecords": 122,
-      "pmgsyUnconfirmed": 4,
+      "pmgsyRecords": 121,
+      "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
     {
@@ -3107,7 +3107,7 @@
       "nhdRecords": 25,
       "nhdConfirmed": 6,
       "nhdUnconfirmed": 19,
-      "pmgsyRecords": 243,
+      "pmgsyRecords": 242,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3184,7 +3184,7 @@
       "nhdRecords": 408,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 408,
-      "pmgsyRecords": 304,
+      "pmgsyRecords": 302,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3195,7 +3195,7 @@
       "nhdRecords": 3,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 3,
-      "pmgsyRecords": 19,
+      "pmgsyRecords": 17,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -3206,7 +3206,7 @@
       "nhdRecords": 19,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 19,
-      "pmgsyRecords": 65,
+      "pmgsyRecords": 64,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -3448,7 +3448,7 @@
       "nhdRecords": 68,
       "nhdConfirmed": 6,
       "nhdUnconfirmed": 62,
-      "pmgsyRecords": 85,
+      "pmgsyRecords": 84,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -3558,7 +3558,7 @@
       "nhdRecords": 84,
       "nhdConfirmed": 33,
       "nhdUnconfirmed": 51,
-      "pmgsyRecords": 271,
+      "pmgsyRecords": 270,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3603,7 +3603,7 @@
       "nhdConfirmed": 16,
       "nhdUnconfirmed": 40,
       "pmgsyRecords": 206,
-      "pmgsyUnconfirmed": 10,
+      "pmgsyUnconfirmed": 9,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
     {
@@ -3613,7 +3613,7 @@
       "nhdRecords": 14,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 14,
-      "pmgsyRecords": 69,
+      "pmgsyRecords": 68,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3624,7 +3624,7 @@
       "nhdRecords": 174,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 174,
-      "pmgsyRecords": 74,
+      "pmgsyRecords": 73,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3646,7 +3646,7 @@
       "nhdRecords": 14,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 14,
-      "pmgsyRecords": 78,
+      "pmgsyRecords": 77,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3767,7 +3767,7 @@
       "nhdRecords": 7,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 7,
-      "pmgsyRecords": 71,
+      "pmgsyRecords": 70,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -3823,7 +3823,7 @@
       "nhdConfirmed": 22,
       "nhdUnconfirmed": 83,
       "pmgsyRecords": 200,
-      "pmgsyUnconfirmed": 3,
+      "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
     {
@@ -3921,7 +3921,7 @@
       "nhdRecords": 12,
       "nhdConfirmed": 4,
       "nhdUnconfirmed": 8,
-      "pmgsyRecords": 89,
+      "pmgsyRecords": 88,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4097,7 +4097,7 @@
       "nhdRecords": 193,
       "nhdConfirmed": 55,
       "nhdUnconfirmed": 138,
-      "pmgsyRecords": 196,
+      "pmgsyRecords": 195,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4152,7 +4152,7 @@
       "nhdRecords": 62,
       "nhdConfirmed": 19,
       "nhdUnconfirmed": 43,
-      "pmgsyRecords": 160,
+      "pmgsyRecords": 159,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4185,7 +4185,7 @@
       "nhdRecords": 15,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 15,
-      "pmgsyRecords": 77,
+      "pmgsyRecords": 76,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4350,7 +4350,7 @@
       "nhdRecords": 211,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 211,
-      "pmgsyRecords": 241,
+      "pmgsyRecords": 240,
       "pmgsyUnconfirmed": 7,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4405,7 +4405,7 @@
       "nhdRecords": 8,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 8,
-      "pmgsyRecords": 147,
+      "pmgsyRecords": 146,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4416,7 +4416,7 @@
       "nhdRecords": 7,
       "nhdConfirmed": 1,
       "nhdUnconfirmed": 6,
-      "pmgsyRecords": 34,
+      "pmgsyRecords": 33,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4449,7 +4449,7 @@
       "nhdRecords": 39,
       "nhdConfirmed": 5,
       "nhdUnconfirmed": 34,
-      "pmgsyRecords": 90,
+      "pmgsyRecords": 88,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4460,7 +4460,7 @@
       "nhdRecords": 199,
       "nhdConfirmed": 23,
       "nhdUnconfirmed": 176,
-      "pmgsyRecords": 72,
+      "pmgsyRecords": 71,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4482,7 +4482,7 @@
       "nhdRecords": 7,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 7,
-      "pmgsyRecords": 163,
+      "pmgsyRecords": 162,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4493,7 +4493,7 @@
       "nhdRecords": 49,
       "nhdConfirmed": 19,
       "nhdUnconfirmed": 30,
-      "pmgsyRecords": 207,
+      "pmgsyRecords": 206,
       "pmgsyUnconfirmed": 8,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4537,7 +4537,7 @@
       "nhdRecords": 58,
       "nhdConfirmed": 18,
       "nhdUnconfirmed": 40,
-      "pmgsyRecords": 204,
+      "pmgsyRecords": 203,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4570,7 +4570,7 @@
       "nhdRecords": 42,
       "nhdConfirmed": 11,
       "nhdUnconfirmed": 31,
-      "pmgsyRecords": 176,
+      "pmgsyRecords": 175,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4581,7 +4581,7 @@
       "nhdRecords": 15,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 15,
-      "pmgsyRecords": 92,
+      "pmgsyRecords": 91,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4603,7 +4603,7 @@
       "nhdRecords": 65,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 65,
-      "pmgsyRecords": 56,
+      "pmgsyRecords": 55,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4614,7 +4614,7 @@
       "nhdRecords": 13,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 13,
-      "pmgsyRecords": 94,
+      "pmgsyRecords": 90,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4779,7 +4779,7 @@
       "nhdRecords": 24,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 24,
-      "pmgsyRecords": 76,
+      "pmgsyRecords": 75,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4823,7 +4823,7 @@
       "nhdRecords": 11,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 11,
-      "pmgsyRecords": 54,
+      "pmgsyRecords": 53,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4867,7 +4867,7 @@
       "nhdRecords": 290,
       "nhdConfirmed": 122,
       "nhdUnconfirmed": 168,
-      "pmgsyRecords": 106,
+      "pmgsyRecords": 105,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -4889,7 +4889,7 @@
       "nhdRecords": 50,
       "nhdConfirmed": 17,
       "nhdUnconfirmed": 33,
-      "pmgsyRecords": 359,
+      "pmgsyRecords": 357,
       "pmgsyUnconfirmed": 7,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -4933,7 +4933,7 @@
       "nhdRecords": 34,
       "nhdConfirmed": 12,
       "nhdUnconfirmed": 22,
-      "pmgsyRecords": 259,
+      "pmgsyRecords": 258,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5043,7 +5043,7 @@
       "nhdRecords": 58,
       "nhdConfirmed": 12,
       "nhdUnconfirmed": 46,
-      "pmgsyRecords": 192,
+      "pmgsyRecords": 191,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -5263,7 +5263,7 @@
       "nhdRecords": 88,
       "nhdConfirmed": 15,
       "nhdUnconfirmed": 73,
-      "pmgsyRecords": 65,
+      "pmgsyRecords": 64,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5296,7 +5296,7 @@
       "nhdRecords": 14,
       "nhdConfirmed": 7,
       "nhdUnconfirmed": 7,
-      "pmgsyRecords": 78,
+      "pmgsyRecords": 77,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5307,7 +5307,7 @@
       "nhdRecords": 32,
       "nhdConfirmed": 7,
       "nhdUnconfirmed": 25,
-      "pmgsyRecords": 160,
+      "pmgsyRecords": 159,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -5351,7 +5351,7 @@
       "nhdRecords": 40,
       "nhdConfirmed": 14,
       "nhdUnconfirmed": 26,
-      "pmgsyRecords": 260,
+      "pmgsyRecords": 259,
       "pmgsyUnconfirmed": 22,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5505,7 +5505,7 @@
       "nhdRecords": 0,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 0,
-      "pmgsyRecords": 83,
+      "pmgsyRecords": 80,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + PMGSY"
     },
@@ -5593,7 +5593,7 @@
       "nhdRecords": 31,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 31,
-      "pmgsyRecords": 157,
+      "pmgsyRecords": 155,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5637,7 +5637,7 @@
       "nhdRecords": 170,
       "nhdConfirmed": 36,
       "nhdUnconfirmed": 134,
-      "pmgsyRecords": 239,
+      "pmgsyRecords": 238,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -5670,7 +5670,7 @@
       "nhdRecords": 3,
       "nhdConfirmed": 1,
       "nhdUnconfirmed": 2,
-      "pmgsyRecords": 110,
+      "pmgsyRecords": 109,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5769,7 +5769,7 @@
       "nhdRecords": 107,
       "nhdConfirmed": 48,
       "nhdUnconfirmed": 59,
-      "pmgsyRecords": 126,
+      "pmgsyRecords": 123,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5846,7 +5846,7 @@
       "nhdRecords": 70,
       "nhdConfirmed": 12,
       "nhdUnconfirmed": 58,
-      "pmgsyRecords": 62,
+      "pmgsyRecords": 61,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5912,7 +5912,7 @@
       "nhdRecords": 135,
       "nhdConfirmed": 4,
       "nhdUnconfirmed": 131,
-      "pmgsyRecords": 155,
+      "pmgsyRecords": 154,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -5934,7 +5934,7 @@
       "nhdRecords": 66,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 66,
-      "pmgsyRecords": 230,
+      "pmgsyRecords": 228,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -6044,7 +6044,7 @@
       "nhdRecords": 33,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 33,
-      "pmgsyRecords": 115,
+      "pmgsyRecords": 114,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -6132,7 +6132,7 @@
       "nhdRecords": 0,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 0,
-      "pmgsyRecords": 49,
+      "pmgsyRecords": 48,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + PMGSY + PMGSY unconfirmed"
     },
@@ -6143,7 +6143,7 @@
       "nhdRecords": 2,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 2,
-      "pmgsyRecords": 37,
+      "pmgsyRecords": 36,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -6165,7 +6165,7 @@
       "nhdRecords": 5,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 5,
-      "pmgsyRecords": 52,
+      "pmgsyRecords": 51,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -6176,7 +6176,7 @@
       "nhdRecords": 16,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 16,
-      "pmgsyRecords": 63,
+      "pmgsyRecords": 62,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -6187,7 +6187,7 @@
       "nhdRecords": 26,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 26,
-      "pmgsyRecords": 323,
+      "pmgsyRecords": 322,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6374,7 +6374,7 @@
       "nhdRecords": 25,
       "nhdConfirmed": 18,
       "nhdUnconfirmed": 7,
-      "pmgsyRecords": 68,
+      "pmgsyRecords": 67,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6385,7 +6385,7 @@
       "nhdRecords": 13,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 13,
-      "pmgsyRecords": 230,
+      "pmgsyRecords": 229,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6616,7 +6616,7 @@
       "nhdRecords": 34,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 34,
-      "pmgsyRecords": 366,
+      "pmgsyRecords": 362,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6715,7 +6715,7 @@
       "nhdRecords": 5,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 5,
-      "pmgsyRecords": 125,
+      "pmgsyRecords": 124,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -6726,7 +6726,7 @@
       "nhdRecords": 726,
       "nhdConfirmed": 111,
       "nhdUnconfirmed": 615,
-      "pmgsyRecords": 185,
+      "pmgsyRecords": 183,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6737,7 +6737,7 @@
       "nhdRecords": 51,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 51,
-      "pmgsyRecords": 89,
+      "pmgsyRecords": 86,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6836,7 +6836,7 @@
       "nhdRecords": 74,
       "nhdConfirmed": 37,
       "nhdUnconfirmed": 37,
-      "pmgsyRecords": 147,
+      "pmgsyRecords": 145,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6924,7 +6924,7 @@
       "nhdRecords": 16,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 16,
-      "pmgsyRecords": 72,
+      "pmgsyRecords": 71,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -6946,7 +6946,7 @@
       "nhdRecords": 51,
       "nhdConfirmed": 17,
       "nhdUnconfirmed": 34,
-      "pmgsyRecords": 133,
+      "pmgsyRecords": 132,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -6979,7 +6979,7 @@
       "nhdRecords": 3,
       "nhdConfirmed": 1,
       "nhdUnconfirmed": 2,
-      "pmgsyRecords": 40,
+      "pmgsyRecords": 39,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7012,7 +7012,7 @@
       "nhdRecords": 33,
       "nhdConfirmed": 10,
       "nhdUnconfirmed": 23,
-      "pmgsyRecords": 72,
+      "pmgsyRecords": 71,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7045,7 +7045,7 @@
       "nhdRecords": 32,
       "nhdConfirmed": 11,
       "nhdUnconfirmed": 21,
-      "pmgsyRecords": 97,
+      "pmgsyRecords": 96,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7056,7 +7056,7 @@
       "nhdRecords": 12,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 12,
-      "pmgsyRecords": 122,
+      "pmgsyRecords": 121,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -7100,7 +7100,7 @@
       "nhdRecords": 41,
       "nhdConfirmed": 11,
       "nhdUnconfirmed": 30,
-      "pmgsyRecords": 175,
+      "pmgsyRecords": 174,
       "pmgsyUnconfirmed": 11,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7122,7 +7122,7 @@
       "nhdRecords": 482,
       "nhdConfirmed": 85,
       "nhdUnconfirmed": 397,
-      "pmgsyRecords": 156,
+      "pmgsyRecords": 155,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -7133,7 +7133,7 @@
       "nhdRecords": 43,
       "nhdConfirmed": 4,
       "nhdUnconfirmed": 39,
-      "pmgsyRecords": 164,
+      "pmgsyRecords": 163,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7155,7 +7155,7 @@
       "nhdRecords": 169,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 169,
-      "pmgsyRecords": 136,
+      "pmgsyRecords": 134,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7221,7 +7221,7 @@
       "nhdRecords": 32,
       "nhdConfirmed": 8,
       "nhdUnconfirmed": 24,
-      "pmgsyRecords": 98,
+      "pmgsyRecords": 97,
       "pmgsyUnconfirmed": 4,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7243,7 +7243,7 @@
       "nhdRecords": 10,
       "nhdConfirmed": 0,
       "nhdUnconfirmed": 10,
-      "pmgsyRecords": 70,
+      "pmgsyRecords": 69,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -7265,7 +7265,7 @@
       "nhdRecords": 16,
       "nhdConfirmed": 5,
       "nhdUnconfirmed": 11,
-      "pmgsyRecords": 143,
+      "pmgsyRecords": 142,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -7309,7 +7309,7 @@
       "nhdRecords": 89,
       "nhdConfirmed": 27,
       "nhdUnconfirmed": 62,
-      "pmgsyRecords": 171,
+      "pmgsyRecords": 170,
       "pmgsyUnconfirmed": 2,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7419,7 +7419,7 @@
       "nhdRecords": 14,
       "nhdConfirmed": 2,
       "nhdUnconfirmed": 12,
-      "pmgsyRecords": 24,
+      "pmgsyRecords": 23,
       "pmgsyUnconfirmed": 0,
       "gap": "OSM + NHD + PMGSY"
     },
@@ -7441,7 +7441,7 @@
       "nhdRecords": 36,
       "nhdConfirmed": 11,
       "nhdUnconfirmed": 25,
-      "pmgsyRecords": 130,
+      "pmgsyRecords": 129,
       "pmgsyUnconfirmed": 3,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },
@@ -7551,7 +7551,7 @@
       "nhdRecords": 13,
       "nhdConfirmed": 4,
       "nhdUnconfirmed": 9,
-      "pmgsyRecords": 53,
+      "pmgsyRecords": 52,
       "pmgsyUnconfirmed": 1,
       "gap": "OSM + NHD + PMGSY + PMGSY unconfirmed"
     },

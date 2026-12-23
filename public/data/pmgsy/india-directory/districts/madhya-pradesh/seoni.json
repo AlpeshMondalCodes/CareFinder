@@ -721,26 +721,6 @@
       "address": "chamarikhurd",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
       "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/d025f73fe76e3686",
-      "name": "Veterinary hospital",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 22.64372918,
-        "lon": 80.12034016
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Madhya Pradesh",
-      "reportedDistrict": "Seoni",
-      "block": "Ghansor",
-      "habitation": "Bhilai",
-      "address": "Bhilai",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_madhya_pradesh.csv",
-      "dataDate": "2020-12-21"
     }
   ]
 }

@@ -335,6 +335,57 @@ function clamp(value: number, minimum: number, maximum: number): number {
   return Math.min(Math.max(value, minimum), maximum);
 }
 
+const typeOnlyTokens = new Set([
+  "phc",
+  "chc",
+  "bphc",
+  "sc",
+  "hsc",
+  "uphc",
+  "uchc",
+  "hospital",
+  "health",
+  "centre",
+  "center",
+  "primary",
+  "community",
+  "block",
+  "sub",
+  "bedded",
+  "rural",
+  "govt",
+  "government",
+  "the",
+  "and",
+  "care",
+]);
+
+/**
+ * Type-only PMGSY names ("PHC", "Hospital", ...) are not useful on their own.
+ * Display them as "<Type>, <habitation>" while leaving the raw name untouched
+ * in the generated data.
+ */
+export function displayPmgsyFacilityName(record: {
+  name: string;
+  facilityType: string;
+  habitation?: string;
+  block?: string;
+  reportedDistrict: string;
+}): string {
+  const name = record.name.trim().replace(/\s+/g, " ");
+  const tokens = name
+    .toLowerCase()
+    .replace(/[^\p{Letter}\p{Number}]+/gu, " ")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  const typeOnly = tokens.length > 0 && tokens.every((token) => typeOnlyTokens.has(token));
+  if (!typeOnly) return name;
+  const location = record.habitation || record.block || record.reportedDistrict;
+  const type = record.facilityType || name;
+  return location ? `${type}, ${location}` : type;
+}
+
 export function pmgsyLayerIntersectsRadius(
   bbox: GeographicBounds,
   origin: Coordinates,
@@ -363,7 +414,7 @@ function toPlace(
   };
   return {
     id: record.id,
-    name: record.name,
+    name: displayPmgsyFacilityName(record),
     category: record.category,
     categoryLabel: categoryLabels[record.category],
     coordinates: record.coordinates,

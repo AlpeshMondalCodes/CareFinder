@@ -1503,26 +1503,6 @@
       "dataDate": "2020-12-21"
     },
     {
-      "id": "pmgsy/54e689beb5f3dee4",
-      "name": "chc pashu chikitsalay",
-      "category": "hospital",
-      "coordinates": {
-        "lat": 26.316311359406,
-        "lon": 82.075445652008
-      },
-      "specialties": [
-        "Community Health Centre"
-      ],
-      "facilityType": "Community Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Sultanpur",
-      "block": "Duvepur",
-      "habitation": "Amillya Khurd",
-      "address": "amiliya kala",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
       "id": "pmgsy/21727a0c3b2de5fc",
       "name": "Children Polyclinic and Metarnity hospital",
       "category": "hospital",
@@ -2459,66 +2439,6 @@
       "block": "Jaisinghpur",
       "habitation": "TEHRI",
       "address": "teari",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/97e421ff1f63d2a0",
-      "name": "panchayat bhawan",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.38891656,
-        "lon": 82.02195251
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Sultanpur",
-      "block": "Kurwar",
-      "habitation": "Naaugva",
-      "address": "naaugva",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/bad22aad165e8a45",
-      "name": "panchayat headquarter",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.064505,
-        "lon": 82.441616666667
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Sultanpur",
-      "block": "Kadipur",
-      "habitation": "Kammarpur",
-      "address": "kammarpur",
-      "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
-      "dataDate": "2020-12-21"
-    },
-    {
-      "id": "pmgsy/f59be6ba172f215c",
-      "name": "panchayat headquarter",
-      "category": "clinic",
-      "coordinates": {
-        "lat": 26.031838333333,
-        "lon": 82.447305
-      },
-      "specialties": [
-        "Primary Health Centre"
-      ],
-      "facilityType": "Primary Health Centre",
-      "reportedState": "Uttar Pradesh",
-      "reportedDistrict": "Sultanpur",
-      "block": "Kadipur",
-      "habitation": "Shahabuddinpur",
-      "address": "sahabuddinpur",
       "sourceUrl": "https://raw.githubusercontent.com/pratapvardhan/rural-facilities-pmgsy/master/pmgsy_facilities_uttar_pradesh.csv",
       "dataDate": "2020-12-21"
     },
