@@ -2,7 +2,6 @@ import type { SourceAdapter } from "./adapters/types";
 
 export type SourceId =
   | "osm"
-  | "osmIndiaSnapshot"
   | "pmgsy"
   | "nominatim"
   | "wikidata"
@@ -70,13 +69,6 @@ function dataGovAdapter() {
   };
 }
 
-function osmIndiaSnapshotAdapter() {
-  return async () => {
-    const { fetchOsmIndiaSnapshot } = await import("./adapters/osmIndiaSnapshot");
-    return fetchOsmIndiaSnapshot;
-  };
-}
-
 function pmgsyAdapter() {
   return async () => {
     const { fetchPmgsyRural } = await import("./adapters/pmgsyRural");
@@ -117,32 +109,6 @@ export const sourceRegistry = {
         corsVerifiedAt: "2026-11-01",
       },
     ],
-  },
-  osmIndiaSnapshot: {
-    id: "osmIndiaSnapshot",
-    name: "OpenStreetMap India directory (local)",
-    role: "Built-in India-wide directory of mapped healthcare places, including rural areas",
-    license: "ODbL-1.0",
-    evidenceUrl: "https://www.openstreetmap.org/copyright",
-    rightsEvidenceUrl: "https://www.openstreetmap.org/copyright",
-    rightsVerifiedAt: "2026-12-21",
-    corsVerifiedAt: "2026-12-21",
-    retrievedAt: "2026-12-22",
-    creditText: "© OpenStreetMap contributors",
-    attribution: "© OpenStreetMap contributors",
-    attributionUrl: "https://www.openstreetmap.org/copyright",
-    policyUrl: "https://opendatacommons.org/licenses/odbl/1-0/",
-    accessNote:
-      "Included with the app: 131,023 mapped places in 640 district files across all 36 states and UTs, from a December 2026 OpenStreetMap extract. Only districts near your search are loaded.",
-    restrictions:
-      "Coverage follows OpenStreetMap completeness and varies by area; this is not a verified register. Districts created after 2011 are shown under their 2011 parent district. Retain ODbL attribution and share-alike terms.",
-    status: "approved",
-    priority: 1.2,
-    coverageBbox: null,
-    queryable: true,
-    timeoutMs: 15_000,
-    staleTimeMs: 30 * 60 * 1000,
-    adapter: osmIndiaSnapshotAdapter(),
   },
   pmgsy: {
     id: "pmgsy",

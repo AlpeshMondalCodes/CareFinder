@@ -8,6 +8,8 @@ Resume from here. Updated at the end of each part; run `npm test` and `npm run b
 - [x] C. Usability
 - [x] D. Accessibility and health
 
+> 2026-12-23 update: the local OpenStreetMap India directory (`public/data/osm/india-directory/`) and its `osmIndiaSnapshot` source were removed at the user's request. Live Overpass OpenStreetMap and the bundled Delhi snapshot remain. Historical notes below describe the removed dataset and are kept for traceability.
+
 ## Baseline (starting state)
 - Local `main` = b75ea5c; uncommitted prior work adds the OSM India directory (`public/data/osm/india-directory/`, 131,023 records / 53 state shards) and location-confirm autoscroll. GitHub main was not re-fetched; local worktree preserved.
 - `npm test`: 43 passing. `npm run build`: passes.
@@ -85,3 +87,4 @@ Resume from here. Updated at the end of each part; run `npm test` and `npm run b
 - “Include approximate” now shows “No unconfirmed records nearby” when the loaded zone index is empty (verified at Delhi 5 km: note shown, 0 zones).
 - Pincode mirror verification against the official data.gov.in file could not be performed: the catalogue page is a client-rendered shell with no file URL, the API returned 404 without a key, guessed file URLs returned 405 and `files.data.gov.in` did not resolve. This is recorded in `public/data/pincode/NOTICE.md`; no 20-PIN comparison is claimed.
 - Phone screenshots at 320/360/414px are committed under `screenshots/`.
+- Phone verifier: for Indian numbers, more than 10 national digits keeps the first 10; if the remainder starts with 91, the next 10 digits are kept as an alternate number. An info button shows the raw dataset value. Non-Indian international numbers pass through unchanged.

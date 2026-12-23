@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   formatIndianPhoneNumber,
+  verifyPhoneNumber,
   healthFacilityLevel,
   mergeHealthcarePlaces,
   normalizeOverpassResults,
@@ -30,17 +31,11 @@ import {
   isDirectoryLayerEligible,
 } from "../src/lib/adapters/dataGovStatic.ts";
 import {
-  fetchOsmIndiaSnapshot,
-  isOsmIndiaLayerEligible,
-  osmLayerIntersectsRadius,
-} from "../src/lib/adapters/osmIndiaSnapshot.ts";
-import {
   displayPmgsyFacilityName,
   fetchPmgsyRural,
   pmgsyLayerIntersectsRadius,
 } from "../src/lib/adapters/pmgsyRural.ts";
 import { isNonHealthFacilityName } from "../scripts/lib/facility-names.mjs";
-import { loadUnconfirmedDistrictIndex } from "../src/lib/unconfirmedMap.ts";
 import {
   addressConflictsWithCoordinates,
   districtsIntersectingRadius,
@@ -50,7 +45,6 @@ import {
 import { zoneIntersectsRadius, type PincodeZone } from "../src/lib/pincodeZones.ts";
 import {
   buildDirectoryRecords,
-  canonicalStates,
   districtForCoordinates,
   stateForCoordinates,
 } from "../scripts/build-osm-india-directory.mjs";
@@ -106,6 +100,28 @@ test("phone numbers include India's country code when they are local", () => {
     display: "+442079460958",
     dial: "+442079460958",
   });
+});
+
+test("phone verifier keeps the first 10 digits and a 91-prefixed alternate", () => {
+  const multi = formatIndianPhoneNumber("+91 98765 43210 91 87654 32109");
+  assert.equal(multi.display, "+91 98765 43210");
+  assert.equal(multi.dial, "+919876543210");
+  assert.deepEqual(multi.alternate, {
+    display: "+91 87654 32109",
+    dial: "+918765432109",
+  });
+  assert.match(multi.info ?? "", /Numbers are processed/);
+  assert.match(multi.info ?? "", /\{\+91 98765 43210 91 87654 32109\}/);
+
+  const countryCodeOnly = verifyPhoneNumber("919876543210");
+  assert.equal(countryCodeOnly.primary, "9876543210");
+  assert.equal(countryCodeOnly.alternate, undefined);
+  assert.equal(countryCodeOnly.info, undefined);
+
+  const truncated = formatIndianPhoneNumber("98765432109");
+  assert.equal(truncated.display, "+91 98765 43210");
+  assert.equal(truncated.alternate, undefined);
+  assert.match(truncated.info ?? "", /Dataset shows \{98765432109\}/);
 });
 
 test("Overpass normalization excludes non-medical and unknown healthcare tags", () => {
@@ -816,8 +832,8 @@ test("every approved source has verified rights, attribution, policy, and CORS e
   }
   assert.equal(sourceRegistry.dataGovHospitals.status, "approved");
   assert.ok(queryableSourceIds().includes("dataGovHospitals"));
-  assert.equal(sourceRegistry.osmIndiaSnapshot.status, "approved");
-  assert.ok(queryableSourceIds().includes("osmIndiaSnapshot"));
+  assert.equal(sourceRegistry.pmgsy.status, "approved");
+  assert.ok(queryableSourceIds().includes("pmgsy"));
 });
 
 test("hospital directory state layers contain only sanitized, authorized fields", () => {
@@ -1101,172 +1117,6 @@ test("hospital directory skips state layers without confirmed coordinates", asyn
   }
 });
 
-test("local OpenStreetMap India directory covers every state, UT and Census 2011 district", () => {
-  const manifest = JSON.parse(
-    readFileSync("public/data/osm/india-directory/index.json", "utf8"),
-  ) as {
-    version: number;
-    license: string;
-    attribution: string;
-    sourceUrl: string;
-    licenseUrl: string;
-    districtReference: { license: string; source: string };
-    diagnostics: Record<string, number>;
-    layers: Array<{
-      id: string;
-      state: string;
-      district: string;
-      file: string;
-      count: number;
-      bbox: { minLat: number; minLon: number; maxLat: number; maxLon: number };
-    }>;
-  };
-  assert.equal(manifest.version, 2);
-  assert.equal(manifest.license, "ODbL-1.0");
-  assert.equal(manifest.attribution, "© OpenStreetMap contributors");
-  assert.equal(manifest.sourceUrl, "https://download.geofabrik.de/asia/india.html");
-  assert.equal(manifest.licenseUrl, "https://opendatacommons.org/licenses/odbl/1-0/");
-  assert.equal(manifest.districtReference.license, "CC BY 4.0");
-  assert.match(manifest.districtReference.source, /datameet\/maps/);
-  assert.equal(manifest.diagnostics.stateCount, 36);
-  assert.equal(manifest.diagnostics.districtLayers, 640);
-  assert.equal(manifest.diagnostics.keptRecords, 131023);
-  assert.equal(manifest.diagnostics.unassignedRecords, 0);
-
-  const statesPresent = new Set(manifest.layers.map((layer) => layer.state));
-  for (const state of canonicalStates) {
-    assert.ok(statesPresent.has(state), `OSM India directory has no district layer for ${state}`);
-  }
-  assert.equal(statesPresent.size, 36);
-  assert.equal(manifest.layers.length, 640);
-  assert.ok(manifest.layers.some((layer) => layer.state === "Puducherry" && layer.count > 0));
-  assert.ok(manifest.layers.some((layer) => layer.state === "Telangana" && layer.count > 0));
-  assert.ok(manifest.layers.some((layer) => layer.state === "Ladakh" && layer.count > 0));
-
-  const allowedKeys = new Set([
-    "id", "name", "category", "coordinates", "address", "phone", "website",
-    "specialties", "wikidataId",
-  ]);
-  const seenIds = new Set<string>();
-  const seenFiles = new Set<string>();
-  let totalRecords = 0;
-  for (const layer of manifest.layers) {
-    assert.equal(isOsmIndiaLayerEligible(layer), true, `${layer.id} lacks required metadata`);
-    assert.ok(layer.file.startsWith("districts/"), `${layer.id} is not a district file`);
-    assert.ok(!seenFiles.has(layer.file), `duplicate district file ${layer.file}`);
-    seenFiles.add(layer.file);
-    const data = JSON.parse(
-      readFileSync(`public/data/osm/india-directory/${layer.file}`, "utf8"),
-    ) as {
-      state: string;
-      district: string;
-      records: Array<Record<string, unknown> & { id: string; coordinates: { lat: number; lon: number } }>;
-    };
-    assert.equal(data.state, layer.state);
-    assert.equal(data.district, layer.district);
-    assert.equal(data.records.length, layer.count, `${layer.id} count mismatch`);
-    totalRecords += data.records.length;
-    for (const record of data.records) {
-      assert.ok(Object.keys(record).every((key) => allowedKeys.has(key)), `${layer.id}/${record.id} has extra fields`);
-      assert.ok(/^(node|way|relation)\/\d+$/.test(record.id));
-      assert.ok(!seenIds.has(record.id), `duplicate directory record ${record.id}`);
-      seenIds.add(record.id);
-      assert.ok(
-        record.coordinates.lat >= layer.bbox.minLat &&
-          record.coordinates.lat <= layer.bbox.maxLat &&
-          record.coordinates.lon >= layer.bbox.minLon &&
-          record.coordinates.lon <= layer.bbox.maxLon,
-        `${record.id} lies outside its district layer bbox`,
-      );
-    }
-  }
-  assert.equal(totalRecords, manifest.diagnostics.keptRecords);
-  assert.ok(manifest.layers.filter((layer) => layer.count === 0).length <= 1);
-});
-
-test("OpenStreetMap India directory loads overlapping district files and keeps object-level provenance", async () => {
-  const manifest = JSON.parse(
-    readFileSync("public/data/osm/india-directory/index.json", "utf8"),
-  ) as {
-    layers: Array<{
-      count: number;
-      bbox: { minLat: number; minLon: number; maxLat: number; maxLon: number };
-      file: string;
-    }>;
-  };
-  // Asansol, Paschim Bardhaman — a rural-industrial district with no usable
-  // coordinates in the National Hospital Directory source.
-  const point = { lat: 23.67735, lon: 86.974685 };
-  const expectedFiles = manifest.layers
-    .filter(
-      (layer) =>
-        layer.count > 0 && osmLayerIntersectsRadius(layer.bbox, point, 30),
-    )
-    .map((layer) => layer.file)
-    .sort();
-  assert.ok(expectedFiles.length > 0);
-
-  const previousWindow = globalThis.window;
-  const previousFetch = globalThis.fetch;
-  const requestedFiles: string[] = [];
-  globalThis.window = {
-    location: { href: "https://carefinder.test/", origin: "https://carefinder.test" },
-    setTimeout: globalThis.setTimeout.bind(globalThis),
-    clearTimeout: globalThis.clearTimeout.bind(globalThis),
-  };
-  globalThis.fetch = async (input) => {
-    const url = new URL(String(input));
-    assert.equal(url.origin, "https://carefinder.test");
-    const relativeFile = url.pathname.split("/data/osm/india-directory/")[1];
-    assert.ok(relativeFile);
-    if (relativeFile.startsWith("districts/")) requestedFiles.push(relativeFile);
-    return new Response(
-      readFileSync(`public/data/osm/india-directory/${relativeFile}`, "utf8"),
-      { status: 200 },
-    );
-  };
-  try {
-    const results = await fetchOsmIndiaSnapshot({
-      sourceId: "osmIndiaSnapshot",
-      origin: point,
-      radiusKm: 30,
-      signal: new AbortController().signal,
-    });
-    assert.deepEqual(requestedFiles.sort(), expectedFiles);
-    assert.ok(results.length > 0, "expected mapped facilities near Asansol");
-    assert.ok(results.every((result) => result.distanceKm <= 30));
-    assert.ok(results.every((result) => result.sources[0].sourceId === "osmIndiaSnapshot"));
-    assert.ok(
-      results.every((result) =>
-        result.sources[0].url === `https://www.openstreetmap.org/${result.sources[0].recordId}`,
-      ),
-    );
-    assert.ok(results.every((result) => !result.approximate || result.osmType !== "node"));
-    const distances = results.map((result) => result.distanceKm);
-    assert.deepEqual(distances, [...distances].sort((a, b) => a - b));
-
-    const nearbyOnly = await fetchOsmIndiaSnapshot({
-      sourceId: "osmIndiaSnapshot",
-      origin: point,
-      radiusKm: 1,
-      signal: new AbortController().signal,
-    });
-    assert.deepEqual(nearbyOnly, results.filter((result) => result.distanceKm <= 1));
-
-    // A rural Puducherry enclave must find its own district file and records.
-    const mahe = await fetchOsmIndiaSnapshot({
-      sourceId: "osmIndiaSnapshot",
-      origin: { lat: 11.73222, lon: 75.54189 },
-      radiusKm: 5,
-      signal: new AbortController().signal,
-    });
-    assert.ok(mahe.some((result) => result.name.includes("Palloor")));
-  } finally {
-    globalThis.fetch = previousFetch;
-    globalThis.window = previousWindow;
-  }
-});
-
 test("PMGSY directory keeps only Medical PHC/CHC/Bedded Hospital rows and separates unconfirmed records", () => {
   const manifest = JSON.parse(readFileSync("public/data/pmgsy/india-directory/index.json", "utf8"));
   const unconfirmed = JSON.parse(readFileSync("public/data/pmgsy/india-directory/unconfirmed.json", "utf8"));
@@ -1413,97 +1263,6 @@ test("India directory builder sanitizes elements, dedupes, and assigns state sha
   );
 });
 
-test("district coverage report and verification evidence cover every state and sparse rural checks", () => {
-  const report = JSON.parse(
-    readFileSync("public/data/osm/india-directory/district-report.json", "utf8"),
-  ) as {
-    totals: Record<string, number>;
-    states: Array<{ state: string; districts: number }>;
-    districts: Array<{ state: string; district: string; osmRecords: number; gap: string }>;
-  };
-  assert.equal(report.totals.states, 36);
-  assert.equal(report.totals.census2011Districts, 640);
-  assert.equal(report.totals.osmRecords, 131023);
-  assert.equal(report.totals.nhdRecords, 30261);
-  assert.equal(report.totals.districtsWithoutAnyLocalRecord, 1);
-  assert.equal(report.states.length, 36);
-  assert.equal(report.districts.length, 640);
-  assert.ok(
-    report.districts.some(
-      (row) =>
-        row.state === "Andaman and Nicobar Islands" &&
-        row.district === "Nicobar" &&
-        row.osmRecords === 0 &&
-        row.gap.includes("gap"),
-    ),
-  );
-  const coverage = readFileSync("public/data/osm/india-directory/COVERAGE.md", "utf8");
-  for (const row of report.states) {
-    assert.ok(coverage.includes(`| ${row.state} |`), `coverage report lacks ${row.state}`);
-  }
-  assert.match(coverage, /Post-2011 districts/i);
-
-  const verification = JSON.parse(
-    readFileSync("public/data/osm/india-directory/verification.json", "utf8"),
-  ) as {
-    integrity: { ok: boolean; states: number; districtFiles: number; records: number };
-    spotChecks: {
-      targetPerState: number;
-      states: number;
-      sampled: number;
-      matched: number;
-      sourceComparison: boolean;
-      summary: Array<{ state: string; sampled: number; matched: number }>;
-    };
-    rural: {
-      radiusKm: number;
-      locations: number;
-      westBengalLocations: number;
-      noRegressionVersusStateShards: boolean;
-      results: Array<{
-        state: string;
-        nhdOnlyBefore: number;
-        oldStateShardBefore: number;
-        osmDistrictAfter: number;
-        pmgsyAfter: number;
-        combinedAfter: number;
-      }>;
-    };
-  };
-  assert.equal(verification.integrity.ok, true);
-  assert.equal(verification.integrity.states, 36);
-  assert.equal(verification.integrity.districtFiles, 640);
-  assert.equal(verification.integrity.records, 131023);
-  assert.equal(verification.spotChecks.targetPerState, 10);
-  assert.equal(verification.spotChecks.states, 36);
-  assert.equal(verification.spotChecks.sampled, 356);
-  assert.equal(verification.spotChecks.matched, 356);
-  assert.equal(verification.spotChecks.sourceComparison, true);
-  for (const row of verification.spotChecks.summary) {
-    assert.equal(row.sampled, row.matched, `spot check mismatch for ${row.state}`);
-    assert.ok(row.sampled === 10 || (row.state === "Lakshadweep" && row.sampled === 6));
-  }
-  assert.equal(verification.rural.locations, 20);
-  assert.equal(verification.rural.radiusKm, 20);
-  assert.equal(verification.rural.westBengalLocations, 3);
-  assert.equal(
-    verification.rural.results.filter((row) => row.state === "West Bengal").length,
-    3,
-  );
-  assert.equal(new Set(verification.rural.results.map((row) => row.state)).size, 18);
-  assert.equal(verification.rural.noRegressionVersusStateShards, true);
-  for (const row of verification.rural.results) {
-    assert.ok(row.osmDistrictAfter <= 80, `${row.state} rural check is not sparse`);
-    assert.ok(row.osmDistrictAfter >= row.oldStateShardBefore);
-    assert.ok(row.pmgsyAfter >= 0);
-    assert.ok(row.combinedAfter >= row.osmDistrictAfter + row.pmgsyAfter);
-  }
-  assert.ok(
-    verification.rural.results.filter((row) => row.nhdOnlyBefore === 0 && row.combinedAfter > 0)
-      .length >= 15,
-  );
-});
-
 test("confirmed-location autoscroll respects reduced-motion preference", () => {
   assert.equal(scrollBehaviorForMotion(true), "auto");
   assert.equal(scrollBehaviorForMotion(false), "smooth");
@@ -1511,7 +1270,7 @@ test("confirmed-location autoscroll respects reduced-motion preference", () => {
 
 test("map marker clustering de-clutters overlapping places without losing any record", () => {
   const source: SourceRecord = {
-    sourceId: "osmIndiaSnapshot",
+    sourceId: "osm",
     recordId: "node/1",
     url: "https://www.openstreetmap.org/node/1",
     retrievedAt: "2026-12-22T08:09:19.829Z",
@@ -1519,7 +1278,7 @@ test("map marker clustering de-clutters overlapping places without losing any re
   const places: HealthcarePlace[] = Array.from({ length: 203 }, (_, index) => {
     const offset = (index - 101) * 0.00022;
     return {
-      id: `osmIndiaSnapshot/node/${index + 1}`,
+      id: `osm/node/${index + 1}`,
       name: `Clinic ${index + 1}`,
       category: "clinic",
       categoryLabel: "Clinic",
@@ -1630,34 +1389,6 @@ test("all-pins layout spreads coincident places without losing any", () => {
   assert.deepEqual(layout[2].offset, [0, 0]);
 });
 
-test("unconfirmed map index is district-level and keeps both source counts", async () => {
-  const previousWindow = globalThis.window;
-  const previousFetch = globalThis.fetch;
-  globalThis.window = {
-    location: { href: "https://carefinder.test/", origin: "https://carefinder.test" },
-    setTimeout: globalThis.setTimeout.bind(globalThis),
-    clearTimeout: globalThis.clearTimeout.bind(globalThis),
-  };
-  globalThis.fetch = async (input) => {
-    const url = new URL(String(input));
-    const relative = url.pathname.replace(/^\//, "");
-    return new Response(readFileSync(`public/${relative}`, "utf8"), { status: 200 });
-  };
-  try {
-    const districts = await loadUnconfirmedDistrictIndex();
-    assert.ok(districts.length > 0);
-    const birbhum = districts.find((row) => row.district === "Birbhum");
-    assert.ok(birbhum, "expected a Birbhum unconfirmed bubble");
-    assert.equal(birbhum.state, "West Bengal");
-    assert.equal(birbhum.count, 31);
-    assert.ok(birbhum.coordinates.lat > 23 && birbhum.coordinates.lat < 25);
-    assert.ok(birbhum.coordinates.lon > 87 && birbhum.coordinates.lon < 88);
-  } finally {
-    globalThis.fetch = previousFetch;
-    globalThis.window = previousWindow;
-  }
-});
-
 test("address conflicts with coordinates are flagged and nearby districts use polygons", () => {
   const reference = JSON.parse(
     readFileSync("public/data/reference/india-districts-2011.json", "utf8"),
@@ -1740,7 +1471,6 @@ test("approved user-facing source descriptions avoid developer diagnostics", () 
     assert.doesNotMatch(copy, /HTTP \d|CORS|same-origin|bbox|sanitized|Self-hosted/i, source.id);
   }
   assert.equal(sourceRegistry.osm.creditText, "© OpenStreetMap contributors");
-  assert.equal(sourceRegistry.osmIndiaSnapshot.attribution, "© OpenStreetMap contributors");
 });
 
 test("Overpass retries verified mirrors sequentially only for gateway errors", async () => {
@@ -2168,4 +1898,5 @@ test("fast source result is available while another source is artificially delay
   assert.ok(firstResultAt - startedAt < delayMs);
   await delayed;
 });
+
 

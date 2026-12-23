@@ -287,10 +287,29 @@ function ResultCard({
         {place.address && <p className="address-line">{place.address}</p>}
         <div className="result-actions">
           {phone && (
-            <a href={`tel:${phone.dial}`} onClick={(event) => event.stopPropagation()}>
-              <Phone size={14} />
-              {phone.display}
-            </a>
+            <span className="phone-entry">
+              <a href={`tel:${phone.dial}`} onClick={(event) => event.stopPropagation()}>
+                <Phone size={14} />
+                {phone.display}
+              </a>
+              {phone.alternate && (
+                <a
+                  className="phone-alternate"
+                  href={`tel:${phone.alternate.dial}`}
+                  onClick={(event) => event.stopPropagation()}
+                >
+                  Alt: {phone.alternate.display}
+                </a>
+              )}
+              {phone.info && (
+                <span className="phone-info-wrap">
+                  <button aria-label={phone.info} className="phone-info" type="button">
+                    i
+                  </button>
+                  <span className="phone-tooltip" role="tooltip">{phone.info}</span>
+                </span>
+              )}
+            </span>
           )}
           {place.website && (
             <a

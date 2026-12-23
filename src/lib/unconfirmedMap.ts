@@ -13,14 +13,6 @@ import {
   type PincodeZone,
 } from "./pincodeZones.ts";
 
-export type UnconfirmedDistrict = {
-  key: string;
-  state: string;
-  district: string;
-  count: number;
-  coordinates: Coordinates;
-};
-
 export type UnconfirmedMapRecord = {
   id: string;
   name: string;
@@ -38,19 +30,6 @@ export type ApproximateZone = PincodeZone & {
 export type ApproximateZoneIndex = {
   zones: ApproximateZone[];
   fallback: Array<{ state: string; district: string; count: number; coordinates: Coordinates }>;
-};
-
-type OsmLayer = {
-  state: string;
-  district: string;
-  bbox: { minLat: number; minLon: number; maxLat: number; maxLon: number };
-};
-
-type DistrictReportRow = {
-  state: string;
-  district: string;
-  pmgsyUnconfirmed: number;
-  nhdUnconfirmed: number;
 };
 
 function compact(value: string): string {
@@ -94,74 +73,6 @@ export function approximateZone(record: {
     .filter(Boolean);
   if (parts.length > 0) return parts[0];
   return record.district ?? record.reportedDistrict ?? "District not listed";
-}
-
-function staticDataUrl(file: string): URL {
-  const basePath = typeof import.meta.env === "undefined" ? "./" : import.meta.env.BASE_URL;
-  return new URL(`${basePath}${file}`, window.location.href);
-}
-
-async function fetchJson<T>(file: string): Promise<T> {
-  const response = await fetch(staticDataUrl(file), { headers: { Accept: "application/json" } });
-  if (!response.ok) throw new Error(`Could not load ${file} (HTTP ${response.status}).`);
-  return (await response.json()) as T;
-}
-
-let districtIndexPromise: Promise<UnconfirmedDistrict[]> | undefined;
-
-/**
- * District-level counts for the unconfirmed browser. Counts come from the
- * generated district report; points are the Census 2011 district layer
- * centres. Pincode zones are loaded separately from public/data/pincode.
- */
-export function loadUnconfirmedDistrictIndex(): Promise<UnconfirmedDistrict[]> {
-  if (!districtIndexPromise) {
-    const pending = Promise.all([
-      fetchJson<{ layers: OsmLayer[] }>("data/osm/india-directory/index.json"),
-      fetchJson<{ districts: DistrictReportRow[] }>("data/osm/india-directory/district-report.json"),
-    ]).then(([manifest, report]) => {
-      const layers = new Map(
-        manifest.layers.map((layer) => [`${layer.state}|${layer.district}`, layer]),
-      );
-      const districts: UnconfirmedDistrict[] = [];
-      for (const row of report.districts) {
-        const count = (row.pmgsyUnconfirmed ?? 0) + (row.nhdUnconfirmed ?? 0);
-        const layer = layers.get(`${row.state}|${row.district}`);
-        if (count <= 0 || !layer) continue;
-        districts.push({
-          key: `${row.state}|${row.district}`,
-          state: row.state,
-          district: row.district,
-          count,
-          coordinates: {
-            lat: (layer.bbox.minLat + layer.bbox.maxLat) / 2,
-            lon: (layer.bbox.minLon + layer.bbox.maxLon) / 2,
-          },
-        });
-      }
-      return districts.sort((a, b) => b.count - a.count || a.state.localeCompare(b.state));
-    });
-    districtIndexPromise = pending.catch((error: unknown) => {
-      districtIndexPromise = undefined;
-      throw error;
-    });
-  }
-  return districtIndexPromise;
-}
-
-/** Districts with unconfirmed records whose boundary intersects the search radius. */
-export async function loadNearbyUnconfirmedDistricts(
-  origin: Coordinates,
-  radiusKm: number,
-): Promise<UnconfirmedDistrict[]> {
-  const [districts, reference] = await Promise.all([
-    loadUnconfirmedDistrictIndex(),
-    loadDistrictReference(),
-  ]);
-  const nearby = new Set(
-    districtsIntersectingRadius(reference, origin, radiusKm).map((row) => districtKey(row)),
-  );
-  return districts.filter((row) => nearby.has(row.key));
 }
 
 const zoneIndexCache = new Map<

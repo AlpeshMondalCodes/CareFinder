@@ -61,20 +61,74 @@ export function placeMatchesSelection(
   return selectedKey !== null && place.sources.some((source) => sourceRecordKey(source) === selectedKey);
 }
 
-export function formatIndianPhoneNumber(value: string): { display: string; dial: string } {
+export type VerifiedPhoneNumber = {
+  raw: string;
+  primary: string;
+  alternate?: string;
+  info?: string;
+};
+
+/**
+ * Normalizes Indian phone strings that contain more than one number.
+ * The first 10 national digits are kept; if the remainder starts with 91,
+ * those two digits are treated as a country code and the next 10 digits are
+ * kept as an alternate number. Non-Indian international numbers pass through.
+ */
+export function verifyPhoneNumber(value: string): VerifiedPhoneNumber {
+  const raw = value.trim();
+  const allDigits = raw.replace(/\D/g, "");
+  if (raw.startsWith("+") && !raw.startsWith("+91")) {
+    return { raw, primary: allDigits };
+  }
+  if (raw.startsWith("00") && !raw.startsWith("0091")) {
+    return { raw, primary: allDigits };
+  }
+
+  let digits = allDigits;
+  if (digits.startsWith("0091") && digits.length >= 14) digits = digits.slice(4);
+  else if (digits.startsWith("91") && digits.length >= 12) digits = digits.slice(2);
+  if (digits.length === 11 && digits.startsWith("0")) digits = digits.slice(1);
+
+  let primary = digits;
+  let alternate: string | undefined;
+  let info: string | undefined;
+  if (digits.length > 10) {
+    primary = digits.slice(0, 10);
+    let remainder = digits.slice(10);
+    if (remainder.startsWith("91")) remainder = remainder.slice(2);
+    if (remainder.length >= 10) alternate = remainder.slice(0, 10);
+    info = `Numbers are processed. Dataset shows {${raw}}`;
+  }
+
+  return {
+    raw,
+    primary,
+    ...(alternate ? { alternate } : {}),
+    ...(info ? { info } : {}),
+  };
+}
+
+export function formatIndianPhoneNumber(value: string): {
+  display: string;
+  dial: string;
+  alternate?: { display: string; dial: string };
+  info?: string;
+} {
   const trimmed = value.trim();
   const digits = trimmed.replace(/\D/g, "");
-  const dial = trimmed.startsWith("+")
-    ? `+${digits}`
-    : digits.startsWith("00")
-      ? `+${digits.slice(2)}`
-      : digits.length === 10
-        ? `+91${digits}`
-        : digits.length === 11 && digits.startsWith("0")
-          ? `+91${digits.slice(1)}`
-          : digits.length === 12 && digits.startsWith("91")
-            ? `+${digits}`
-            : digits;
+  const verified = verifyPhoneNumber(value);
+  const dial =
+    verified.primary.length === 10
+      ? `+91${verified.primary}`
+      : trimmed.startsWith("+")
+        ? `+${digits}`
+        : digits.startsWith("00")
+          ? `+${digits.slice(2)}`
+          : digits.length === 11 && digits.startsWith("0")
+            ? `+91${digits.slice(1)}`
+            : digits.length === 12 && digits.startsWith("91")
+              ? `+${digits}`
+              : digits;
   const nationalNumber = dial.startsWith("+91") ? dial.slice(3) : "";
   const display =
     nationalNumber.length === 10
@@ -82,8 +136,19 @@ export function formatIndianPhoneNumber(value: string): { display: string; dial:
       : dial.startsWith("+")
         ? dial
         : trimmed;
+  const alternate = verified.alternate
+    ? {
+        display: `+91 ${verified.alternate.slice(0, 5)} ${verified.alternate.slice(5)}`,
+        dial: `+91${verified.alternate}`,
+      }
+    : undefined;
 
-  return { display, dial };
+  return {
+    display,
+    dial,
+    ...(alternate ? { alternate } : {}),
+    ...(verified.info ? { info: verified.info } : {}),
+  };
 }
 
 export type PlaceField =

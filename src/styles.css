@@ -1450,6 +1450,63 @@ a {
   text-decoration: underline;
 }
 
+.phone-entry {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.phone-alternate {
+  color: #6a7f78;
+}
+
+.phone-info-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.phone-info {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #b9cdc4;
+  border-radius: 50%;
+  background: #fff;
+  color: #467e70;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: help;
+}
+
+.phone-tooltip {
+  position: absolute;
+  z-index: 20;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  width: max-content;
+  max-width: 240px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #17352e;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.35;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+  transition: opacity 120ms ease;
+}
+
+.phone-info-wrap:hover .phone-tooltip,
+.phone-info:focus-visible + .phone-tooltip {
+  opacity: 1;
+}
+
 .source-details {
   margin-top: 7px;
   color: #758a82;
@@ -3603,4 +3660,10 @@ a {
   border-color: #34443d;
   background: #1b2622e6;
   color: #b5c2bb;
+}
+
+:root[data-theme="dark"] .phone-info {
+  border-color: #4b7968;
+  background: #1b2622;
+  color: #9adbc5;
 }
