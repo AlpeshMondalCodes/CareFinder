@@ -1048,6 +1048,7 @@ function App() {
               <span className="section-kicker">MAP VIEW</span>
               <h2>{selectedLocation ? selectedLocation.label : "New Delhi, India"}</h2>
             </div>
+            <div className="map-toolbar" id="map-toolbar" />
           </div>
           <DeferredMapCanvas
             draftMapLocation={draftMapLocation}

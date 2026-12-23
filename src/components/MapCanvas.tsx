@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import L from "leaflet";
 import { Crosshair } from "lucide-react";
 import {
@@ -56,6 +57,14 @@ function MapSizeWatcher() {
     return () => observer.disconnect();
   }, [map]);
   return null;
+}
+
+function MapChrome({ children }: { children: ReactNode }) {
+  const [target, setTarget] = useState<HTMLElement | null>(null);
+  useEffect(() => {
+    setTarget(document.getElementById("map-toolbar"));
+  }, []);
+  return target ? createPortal(children, target) : null;
 }
 
 function MapZoomWatcher({ onZoomChange }: { onZoomChange: (zoom: number) => void }) {
@@ -787,6 +796,12 @@ export default function MapCanvas({
             />
           ))}
       </MapContainer>
+      <MapChrome>
+        <div className="map-key">
+          <span><i className="key-practice" /> Practice</span>
+          <span><i className="key-clinic" /> Clinic</span>
+          <span><i className="key-hospital" /> Hospital</span>
+        </div>
       <div className="map-modes">
         <div aria-label="Map pin display" className="map-mode-switch" role="group">
           <button
@@ -838,6 +853,7 @@ export default function MapCanvas({
             <span className="map-approximate-note">No unconfirmed records nearby</span>
           )}
       </div>
+      </MapChrome>
       {(selectedZone || selectedFallback) && (
         <div
           aria-label={
@@ -911,11 +927,6 @@ export default function MapCanvas({
           </button>
         </div>
       )}
-      <div className="map-key">
-        <span><i className="key-practice" /> Practice</span>
-        <span><i className="key-clinic" /> Clinic</span>
-        <span><i className="key-hospital" /> Hospital</span>
-      </div>
       {sourceRegistry.osmTiles.status === "approved" && (
         <a
           className="map-attribution-link"
