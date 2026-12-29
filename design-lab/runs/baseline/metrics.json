@@ -1,0 +1,73 @@
+{
+  "variant": "legacy",
+  "generatedAt": "2026-12-24T16:46:16.767Z",
+  "tasks": {
+    "phone-locate-call": {
+      "taps": 2,
+      "callLinksOnVisibleCards": 93,
+      "calledHref": "tel:+911123013490",
+      "firstCardMs": 1951,
+      "settledMs": 4095,
+      "totalMs": 8305,
+      "firstCardBox": {
+        "x": 16,
+        "y": 447.8125,
+        "width": 326,
+        "height": 199
+      }
+    },
+    "phone-locate-directions": {
+      "taps": 2,
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.6092512,77.1998329",
+      "firstCardMs": 2082,
+      "settledMs": 4426,
+      "totalMs": 7213
+    },
+    "phone-search-directions": {
+      "taps": 4,
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.632137,77.208289",
+      "firstCardMs": 1026,
+      "settledMs": 13046,
+      "totalMs": 17665
+    },
+    "phone-denied": {
+      "errorText": "Location permission was denied. Search for a place to continue.",
+      "recoveryButtons": [
+        "+",
+        "−",
+        "© OpenStreetMap contributors",
+        "Search",
+        "All",
+        "Doctor practices",
+        "Clinics",
+        "Hospitals",
+        "Government",
+        "Other",
+        "Use my location",
+        "Explore Delhi",
+        "About this data"
+      ]
+    },
+    "pc-locate-directions": {
+      "clicks": 2,
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.6092512,77.1998329",
+      "firstCardMs": 920,
+      "settledMs": 1787,
+      "totalMs": 14041
+    },
+    "pc-search-call": {
+      "clicks": 3,
+      "hasCall": false,
+      "calledHref": null,
+      "firstCardMs": 730,
+      "settledMs": 12750,
+      "totalMs": 25261
+    }
+  },
+  "axe": {
+    "phone-start": [],
+    "phone-results": [],
+    "pc-results": [],
+    "pc-start": []
+  }
+}

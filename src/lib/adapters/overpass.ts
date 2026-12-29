@@ -73,34 +73,43 @@ export async function fetchOverpassResponse(
 
   let lastError: unknown;
   for (const endpoint of endpoints) {
-    try {
-      const response = await request(endpoint.url, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
-          Accept: "application/json",
-        },
-        body: `data=${encodeURIComponent(query)}`,
-        signal,
-      });
-      if (response.ok) return response;
-      if (response.status === 429) {
-        const retryAfter = retryAfterMilliseconds(response.headers.get("Retry-After"));
-        const delay = retryAfter ?? 30_000;
-        rateLimitedUntil = Date.now() + delay;
-        throw busyError(delay);
+    // Overpass gateways occasionally answer with a transient HTTP 502. Retry
+    // that same endpoint immediately once before failing over or reporting.
+    for (let attempt = 0; attempt <= 1; attempt += 1) {
+      try {
+        const response = await request(endpoint.url, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+            Accept: "application/json",
+          },
+          body: `data=${encodeURIComponent(query)}`,
+          signal,
+        });
+        if (response.ok) return response;
+        if (response.status === 429) {
+          const retryAfter = retryAfterMilliseconds(response.headers.get("Retry-After"));
+          const delay = retryAfter ?? 30_000;
+          rateLimitedUntil = Date.now() + delay;
+          throw busyError(delay);
+        }
+        if (response.status === 502 && attempt === 0) {
+          continue;
+        }
+        if (![502, 503, 504].includes(response.status)) {
+          throw new Error(`Nearby search failed (HTTP ${response.status}). Please try again later.`);
+        }
+        lastError = new Error(`Nearby search failed (HTTP ${response.status}).`);
+        break;
+      } catch (error) {
+        if (error instanceof DOMException && error.name === "AbortError") throw error;
+        if (error instanceof Error && error.message.startsWith("The public map-data service is busy.")) {
+          throw error;
+        }
+        if (error instanceof Error && !requestFailure(error)) throw error;
+        lastError = error;
+        break;
       }
-      if (![502, 503, 504].includes(response.status)) {
-        throw new Error(`Nearby search failed (HTTP ${response.status}). Please try again later.`);
-      }
-      lastError = new Error(`Nearby search failed (HTTP ${response.status}).`);
-    } catch (error) {
-      if (error instanceof DOMException && error.name === "AbortError") throw error;
-      if (error instanceof Error && error.message.startsWith("The public map-data service is busy.")) {
-        throw error;
-      }
-      if (error instanceof Error && !requestFailure(error)) throw error;
-      lastError = error;
     }
   }
 
@@ -323,7 +332,9 @@ export async function fetchOverpass({
 [out:json][timeout:20];
 (
 nwr(around:${radiusMeters},${origin.lat},${origin.lon})["healthcare"];
-nwr(around:${radiusMeters},${origin.lat},${origin.lon})["amenity"~"^(hospital|clinic|doctors)$"];
+nwr(around:${radiusMeters},${origin.lat},${origin.lon})["amenity"~"^(hospital|clinic|doctors|dentist)$"];
+nwr(around:${radiusMeters},${origin.lat},${origin.lon})["healthcare:speciality"];
+nwr(around:${radiusMeters},${origin.lat},${origin.lon})["healthcare:specialty"];
 );
 out center tags;
 `;

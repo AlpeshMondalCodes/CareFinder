@@ -1,0 +1,1270 @@
+{
+  "round": "round3",
+  "generatedAt": "2026-12-25T07:16:05.627Z",
+  "checks": {
+    "layout.phone.320": {
+      "start": {
+        "kind": "phone",
+        "viewport": [
+          320,
+          568
+        ],
+        "docScrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 268,
+          "w": 320,
+          "h": 300,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 568
+        },
+        "listScrollable": true,
+        "cards": 0,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "phone",
+        "viewport": [
+          320,
+          568
+        ],
+        "docScrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 268,
+          "w": 320,
+          "h": 300,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 568
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "detail": {
+        "name": "CGHS Dispensary South Avenue",
+        "nameFits": true,
+        "actionsBox": [
+          14,
+          306,
+          292
+        ],
+        "screen": 320,
+        "axeTargets": null
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "layout.phone.360": {
+      "start": {
+        "kind": "phone",
+        "viewport": [
+          360,
+          740
+        ],
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 370,
+          "w": 360,
+          "h": 370,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 740
+        },
+        "listScrollable": true,
+        "cards": 0,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "phone",
+        "viewport": [
+          360,
+          740
+        ],
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 370,
+          "w": 360,
+          "h": 370,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 740
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "detail": {
+        "name": "CGHS Dispensary South Avenue",
+        "nameFits": true,
+        "actionsBox": [
+          14,
+          346,
+          332
+        ],
+        "screen": 360,
+        "axeTargets": null
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "layout.phone.390": {
+      "start": {
+        "kind": "phone",
+        "viewport": [
+          390,
+          844
+        ],
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 422,
+          "w": 390,
+          "h": 422,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 844
+        },
+        "listScrollable": true,
+        "cards": 0,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "phone",
+        "viewport": [
+          390,
+          844
+        ],
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 422,
+          "w": 390,
+          "h": 422,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 844
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "detail": {
+        "name": "CGHS Dispensary South Avenue",
+        "nameFits": true,
+        "actionsBox": [
+          16,
+          374,
+          358
+        ],
+        "screen": 390,
+        "axeTargets": null
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "layout.phone.414": {
+      "start": {
+        "kind": "phone",
+        "viewport": [
+          414,
+          896
+        ],
+        "docScrollWidth": 414,
+        "bodyScrollWidth": 414,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 456,
+          "w": 414,
+          "h": 440,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 414,
+          "h": 896
+        },
+        "listScrollable": true,
+        "cards": 0,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "phone",
+        "viewport": [
+          414,
+          896
+        ],
+        "docScrollWidth": 414,
+        "bodyScrollWidth": 414,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": {
+          "x": 0,
+          "y": 456,
+          "w": 414,
+          "h": 440,
+          "detent": "half"
+        },
+        "sidebar": null,
+        "map": {
+          "x": 0,
+          "y": 0,
+          "w": 414,
+          "h": 896
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 1,
+        "sidebarFooters": 0,
+        "clippedText": []
+      },
+      "detail": {
+        "name": "CGHS Dispensary South Avenue",
+        "nameFits": true,
+        "actionsBox": [
+          16,
+          398,
+          382
+        ],
+        "screen": 414,
+        "axeTargets": null
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "layout.desktop.861": {
+      "start": {
+        "kind": "desktop",
+        "viewport": [
+          861,
+          800
+        ],
+        "docScrollWidth": 861,
+        "bodyScrollWidth": 861,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 336,
+          "h": 800
+        },
+        "map": {
+          "x": 336,
+          "y": 0,
+          "w": 525,
+          "h": 800
+        },
+        "listScrollable": false,
+        "cards": 0,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "desktop",
+        "viewport": [
+          861,
+          800
+        ],
+        "docScrollWidth": 861,
+        "bodyScrollWidth": 861,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 336,
+          "h": 800
+        },
+        "map": {
+          "x": 336,
+          "y": 0,
+          "w": 525,
+          "h": 800
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "layout.desktop.1024": {
+      "start": {
+        "kind": "desktop",
+        "viewport": [
+          1024,
+          768
+        ],
+        "docScrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 336,
+          "h": 768
+        },
+        "map": {
+          "x": 336,
+          "y": 0,
+          "w": 688,
+          "h": 768
+        },
+        "listScrollable": false,
+        "cards": 0,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "desktop",
+        "viewport": [
+          1024,
+          768
+        ],
+        "docScrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 336,
+          "h": 768
+        },
+        "map": {
+          "x": 336,
+          "y": 0,
+          "w": 688,
+          "h": 768
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "layout.desktop.1280": {
+      "start": {
+        "kind": "desktop",
+        "viewport": [
+          1280,
+          800
+        ],
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 371,
+          "h": 800
+        },
+        "map": {
+          "x": 371,
+          "y": 0,
+          "w": 909,
+          "h": 800
+        },
+        "listScrollable": false,
+        "cards": 0,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "desktop",
+        "viewport": [
+          1280,
+          800
+        ],
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 371,
+          "h": 800
+        },
+        "map": {
+          "x": 371,
+          "y": 0,
+          "w": 909,
+          "h": 800
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "layout.desktop.1440": {
+      "start": {
+        "kind": "desktop",
+        "viewport": [
+          1440,
+          900
+        ],
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 400,
+          "h": 900
+        },
+        "map": {
+          "x": 400,
+          "y": 0,
+          "w": 1040,
+          "h": 900
+        },
+        "listScrollable": false,
+        "cards": 0,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "results": {
+        "kind": "desktop",
+        "viewport": [
+          1440,
+          900
+        ],
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "horizontalOverflow": false,
+        "overflow": [],
+        "smallTargets": [],
+        "sheet": null,
+        "sidebar": {
+          "w": 400,
+          "h": 900
+        },
+        "map": {
+          "x": 400,
+          "y": 0,
+          "w": 1040,
+          "h": 900
+        },
+        "listScrollable": true,
+        "cards": 24,
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "clippedText": []
+      },
+      "pageErrors": [],
+      "axeStart": [],
+      "axeResults": []
+    },
+    "phone.searchSubmitAndCandidates": {
+      "focusedSheet": {
+        "detent": "full",
+        "height": 686,
+        "viewport": 740,
+        "activeId": "place-search"
+      },
+      "shortQuery": {
+        "nominatimRequests": 0,
+        "candidates": 0
+      },
+      "candidateInfo": {
+        "count": 2,
+        "heading": "Choose the matching place to search nearby",
+        "first": "Delhi, India",
+        "sheetDetent": "full"
+      },
+      "firstCardMs": 3024,
+      "after": {
+        "detent": "half",
+        "sheetHeight": 370,
+        "heading": "12 places so far",
+        "activeTag": "BODY",
+        "activeId": "",
+        "searchFormVisible": false,
+        "firstCard": "RG Stone Urology & Laparoscopy Hospital"
+      },
+      "pageErrors": [],
+      "axe": []
+    },
+    "phone.keyboardAwareAndBlur": {
+      "onFocus": {
+        "detent": "full",
+        "sheetHeight": 687,
+        "inlineHeight": "687.11px"
+      },
+      "withKeyboard": {
+        "viewportHeight": 430,
+        "visualHeight": 430,
+        "rootHeight": 430,
+        "sheetHeight": 378,
+        "sheetTop": 52,
+        "sheetBottom": 430,
+        "sheetFits": true
+      },
+      "afterBlur": {
+        "detent": "half",
+        "sheetHeight": 300
+      },
+      "restored": {
+        "viewportHeight": 740,
+        "sheetHeight": 370,
+        "detent": "half"
+      }
+    },
+    "phone.scrollFocusAndDetailDismiss": {
+      "origin": {
+        "scrollTop": 620,
+        "idx": 4,
+        "name": "CGHS Dispensary North Avenue"
+      },
+      "opened": {
+        "detail": "true",
+        "detent": "full",
+        "sheetHeight": 688,
+        "sheetTop": 52,
+        "activeClass": "back-button",
+        "activeLabel": null,
+        "name": "CGHS Dispensary North Avenue",
+        "mapKeyHidden": true,
+        "zoomHidden": true
+      },
+      "afterEscape": {
+        "detail": "false",
+        "detent": "half",
+        "scrollTop": 620,
+        "activeClass": "place-card__main",
+        "activeName": "CGHS Dispensary North Avenue",
+        "focusedCardName": "CGHS Dispensary North Avenue",
+        "mapKeyVisible": true
+      },
+      "midDrag": {
+        "height": 280,
+        "detail": "true"
+      },
+      "afterDragDismiss": {
+        "detail": "false",
+        "detent": "half",
+        "scrollTop": 620,
+        "activeClass": "place-card__main",
+        "activeName": "CGHS Dispensary North Avenue"
+      },
+      "pageErrors": [],
+      "axe": []
+    },
+    "phone.sheetDetentsAndRubberBand": {
+      "start": {
+        "detent": "half",
+        "height": 370
+      },
+      "toFull": {
+        "during": {
+          "height": 627,
+          "detent": "half"
+        },
+        "after": {
+          "height": 688,
+          "detent": "full",
+          "mapKeyOpacity": "0",
+          "zoomOpacity": "0",
+          "sheetTop": 52,
+          "ariaNow": "688"
+        }
+      },
+      "toHalf": {
+        "during": {
+          "height": 477,
+          "detent": "full"
+        },
+        "after": {
+          "height": 370,
+          "detent": "half",
+          "mapKeyOpacity": "1",
+          "zoomOpacity": "1",
+          "sheetTop": 370,
+          "ariaNow": "370"
+        }
+      },
+      "toPeek": {
+        "during": {
+          "height": 223,
+          "detent": "half"
+        },
+        "after": {
+          "height": 156,
+          "detent": "peek",
+          "mapKeyOpacity": "1",
+          "zoomOpacity": "1",
+          "sheetTop": 584,
+          "ariaNow": "156"
+        }
+      },
+      "toHalfFromPeek": {
+        "during": {
+          "height": 449,
+          "detent": "peek"
+        },
+        "after": {
+          "height": 370,
+          "detent": "half",
+          "mapKeyOpacity": "1",
+          "zoomOpacity": "1",
+          "sheetTop": 370,
+          "ariaNow": "370"
+        }
+      },
+      "rubber": {
+        "during": {
+          "height": 496,
+          "detent": "half"
+        },
+        "after": {
+          "height": 370,
+          "detent": "half",
+          "mapKeyOpacity": "1",
+          "zoomOpacity": "1",
+          "sheetTop": 370,
+          "ariaNow": "370"
+        }
+      },
+      "afterTap": {
+        "detent": "full",
+        "height": 688
+      },
+      "afterKeyUp": {
+        "detent": "full",
+        "height": 688
+      },
+      "pageErrors": []
+    },
+    "phone.permissionDenied": {
+      "info": {
+        "error": "Location permission was denied. Search for a place to continue.",
+        "buttons": [
+          "Try again",
+          "Search a place instead"
+        ],
+        "detent": "half"
+      },
+      "recovered": {
+        "heading": "187 places nearby",
+        "cards": 24
+      },
+      "axe": []
+    },
+    "phone.mapPickConfirmCancel": {
+      "picker": {
+        "confirmVisible": true,
+        "text": "Use this map point?28.67734, 77.20917Search hereCancel",
+        "draftMarker": true
+      },
+      "afterCancel": {
+        "confirmVisible": false,
+        "selectedLocation": false
+      },
+      "axe": []
+    },
+    "desktop.keyboardAndFocus": {
+      "startCounts": {
+        "listFooters": 0,
+        "sidebarFooters": 1,
+        "aboutButtons": 1
+      },
+      "slashFocus": {
+        "id": "place-search",
+        "selection": [
+          0,
+          0
+        ]
+      },
+      "typingGuard": {
+        "inspector": false,
+        "inputValue": "j"
+      },
+      "afterEscapeInput": {
+        "activeTag": "BODY",
+        "activeId": ""
+      },
+      "afterLocate": {
+        "heading": "187 places nearby",
+        "focusTag": "H2",
+        "focusClass": "",
+        "focusText": "187 places nearby"
+      },
+      "before": {
+        "scrollTop": 480,
+        "idx": 4,
+        "name": "CGHS Dispensary North Avenue",
+        "mapTransform": "translate3d(0px, 0px, 0px)",
+        "zoomDisabled": false
+      },
+      "selectedJ": {
+        "name": "CGHS Dispensary South Avenue",
+        "scrollTop": 2,
+        "mapTransform": "translate3d(209px, -27px, 0px)",
+        "activeCard": "CGHS Dispensary South Avenue"
+      },
+      "selectedDown": "Ram Manohar Lohia Hospital",
+      "selectedK": "CGHS Dispensary South Avenue",
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.6092512,77.1998329",
+      "callHref": "tel:+911123013490",
+      "afterClose": {
+        "inspector": false,
+        "scrollTop": 2,
+        "mapTransform": "translate3d(0px, 0px, 0px)",
+        "activeClass": "place-card__main",
+        "activeName": "CGHS Dispensary South Avenue",
+        "focusedCardName": "CGHS Dispensary South Avenue"
+      },
+      "callWithoutSelection": null,
+      "dialogState": {
+        "open": true,
+        "role": "dialog",
+        "modal": "true",
+        "activeLabel": "Close keyboard shortcuts",
+        "bodyOverflow": "hidden"
+      },
+      "focusTrapped": true,
+      "afterShortcuts": {
+        "open": false,
+        "focusIsTrigger": true,
+        "bodyOverflow": ""
+      },
+      "pageErrors": [],
+      "axe": []
+    },
+    "desktop.themePersistenceAndDarkAxe": {
+      "dark": {
+        "theme": "dark",
+        "colorScheme": "dark",
+        "meta": "#0d1411",
+        "stored": "dark"
+      },
+      "afterReload": {
+        "theme": "dark",
+        "toggleLabel": "Switch to light mode",
+        "stored": "dark"
+      },
+      "about": {
+        "dialog": true,
+        "backdrop": "rgba(0, 0, 0, 0.9)",
+        "title": "Know what you’re looking at",
+        "hasNominatim": true
+      },
+      "focusReturned": true,
+      "light": {
+        "theme": "light",
+        "stored": "light"
+      },
+      "axeDark": [],
+      "axeAboutDark": []
+    },
+    "desktop.noFilterMatchesAndMapPick": {
+      "chipInfo": [
+        {
+          "text": "All187",
+          "label": "All places 187 found",
+          "count": "187"
+        },
+        {
+          "text": "Doctor practices12",
+          "label": "Doctor practices 12 found",
+          "count": "12"
+        },
+        {
+          "text": "Clinics57",
+          "label": "Clinics 57 found",
+          "count": "57"
+        },
+        {
+          "text": "Hospitals50",
+          "label": "Hospitals 50 found",
+          "count": "50"
+        },
+        {
+          "text": "Government",
+          "label": "Government",
+          "count": null
+        },
+        {
+          "text": "Other68",
+          "label": "Other 68 found",
+          "count": "68"
+        }
+      ],
+      "zeroChip": {
+        "text": "Government",
+        "label": "Government",
+        "count": null
+      },
+      "noMatch": {
+        "stateHeading": "No places match these filters",
+        "clearButton": [
+          "Clear filters"
+        ]
+      },
+      "cleared": {
+        "heading": "187 places nearby",
+        "stateCard": null
+      },
+      "radiusSet": "1",
+      "picker": {
+        "visible": true,
+        "text": "Use this map point?28.52330, 77.05467Search hereCancel"
+      },
+      "afterCancel": {
+        "visible": false,
+        "heading": "0 places so far"
+      },
+      "afterConfirm": {
+        "heading": "0 places nearby",
+        "sub": "Within 1 km · sorted by distance",
+        "inputValue": "Pinned location · 28.52330, 77.05467",
+        "stateHeading": "No mapped places found nearby",
+        "stateText": "Coverage varies by area, and in rural areas the nearest mapped facility can be far away. Try a wider search radius.",
+        "widenButton": "Widen to 6 km",
+        "cards": 0,
+        "warning": "Some sources could not be reached right now: OpenStreetMap. Results from respond"
+      },
+      "afterWiden": {
+        "heading": "21 places nearby",
+        "sub": "Within 6 km · sorted by distance",
+        "stateHeading": null,
+        "widenButton": null,
+        "radiusLabel": null,
+        "cards": 21
+      },
+      "axe": []
+    },
+    "resilience.partialAndAllSourcesFailed": {
+      "partial": {
+        "warning": "Some sources could not be reached right now: OpenStreetMap. Results from responding sources are shown.",
+        "cards": 11,
+        "heading": "11 places nearby",
+        "failedSources": []
+      },
+      "statusPanel": {
+        "statusItems": [
+          "OpenStreetMapFailedRetry",
+          "PMGSY Rural Facilities0 found",
+          "Wikidata11 found",
+          "OpenCity0 found",
+          "data.gov.in National Hospital Directory0 found"
+        ],
+        "retryButtons": [
+          "Retry"
+        ]
+      },
+      "allFailed": {
+        "errorCard": "Couldn’t load nearby placesPlease check your connection and try again in a moment.Try again",
+        "retryButton": "Try again",
+        "heading": "Explore care options",
+        "sub": "Within 5 km · sorted by distance"
+      },
+      "recovered": {
+        "errorCard": false,
+        "cards": 24,
+        "heading": "187 places nearby"
+      },
+      "axePartial": [],
+      "axeAllFailed": []
+    },
+    "resilience.offline": {
+      "offlineStart": {
+        "banner": "You’re offline. Reconnect to load nearby places.",
+        "online": false
+      },
+      "offlineResults": {
+        "banner": "You’re offline. Showing results already loaded; map tiles and links may not update.",
+        "cards": 24
+      },
+      "axe": []
+    },
+    "preferences.reducedMotionAndTransparency": {
+      "samples": {
+        "samples": [
+          {
+            "t": 0,
+            "h": 370
+          },
+          {
+            "t": 153,
+            "h": 370
+          },
+          {
+            "t": 196,
+            "h": 688
+          },
+          {
+            "t": 304,
+            "h": 688
+          },
+          {
+            "t": 566,
+            "h": 688
+          },
+          {
+            "t": 1178,
+            "h": 688
+          }
+        ],
+        "transitionDuration": "1e-05s",
+        "spinnerAnimation": null
+      },
+      "reduced": {
+        "match": true,
+        "detailHeight": 688,
+        "fullDetent": "full"
+      },
+      "dialogReduced": {
+        "backdrop": "rgba(12, 18, 15, 0.88)",
+        "matches": true
+      },
+      "dialogNormal": {
+        "backdrop": "rgba(12, 18, 15, 0.56)",
+        "matches": false
+      },
+      "contrastMore": {
+        "matches": true,
+        "chipBorder": null,
+        "buttonBorder": null
+      }
+    },
+    "performance.cpu4x": {
+      "loadMs": 867,
+      "firstCardMs": 7466,
+      "start": {
+        "t": 1950
+      },
+      "interaction": {
+        "msTo24Frames": 1392,
+        "distinctSheetHeights": 10,
+        "heights": [
+          370,
+          492,
+          603,
+          648,
+          670,
+          682,
+          685,
+          686,
+          687,
+          688
+        ],
+        "longTasks": [
+          {
+            "start": 9376,
+            "duration": 4710
+          },
+          {
+            "start": 14087,
+            "duration": 68
+          },
+          {
+            "start": 14155,
+            "duration": 583
+          },
+          {
+            "start": 14740,
+            "duration": 154
+          },
+          {
+            "start": 14894,
+            "duration": 50
+          },
+          {
+            "start": 14955,
+            "duration": 53
+          },
+          {
+            "start": 15009,
+            "duration": 55
+          },
+          {
+            "start": 15068,
+            "duration": 59
+          },
+          {
+            "start": 15212,
+            "duration": 57
+          }
+        ],
+        "frames": 24,
+        "detailVisibleAtEnd": true
+      },
+      "end": {
+        "longTasks": [
+          {
+            "start": 9376,
+            "duration": 4710
+          },
+          {
+            "start": 14087,
+            "duration": 68
+          },
+          {
+            "start": 14155,
+            "duration": 583
+          },
+          {
+            "start": 14740,
+            "duration": 154
+          },
+          {
+            "start": 14894,
+            "duration": 50
+          },
+          {
+            "start": 14955,
+            "duration": 53
+          },
+          {
+            "start": 15009,
+            "duration": 55
+          },
+          {
+            "start": 15068,
+            "duration": 59
+          },
+          {
+            "start": 15212,
+            "duration": 57
+          }
+        ],
+        "frameCount": 60,
+        "maxGap": 4783,
+        "p95Gap": 67,
+        "medianGap": 17,
+        "longTaskCountDuringDetail": 9
+      }
+    },
+    "axe.remainingSurfaces": {
+      "approx": {
+        "approxBadges": 4,
+        "legend": "Practice Clinic Hospital Approx. zone",
+        "zonePaths": 0,
+        "unconfirmedBubbles": 0
+      },
+      "axeAbout": [],
+      "axeStartDark": [],
+      "axeFilters": []
+    }
+  },
+  "axe": {
+    "phone-320-start": [],
+    "phone-320-results": [],
+    "phone-320-detail": [],
+    "phone-360-start": [],
+    "phone-360-results": [],
+    "phone-390-start": [],
+    "phone-390-results": [],
+    "phone-390-detail": [],
+    "phone-414-start": [],
+    "phone-414-results": [],
+    "pc-861-start": [],
+    "pc-861-results": [],
+    "pc-1024-start": [],
+    "pc-1024-results": [],
+    "pc-1280-start": [],
+    "pc-1280-results": [],
+    "pc-1440-start": [],
+    "pc-1440-results": [],
+    "phone-candidates": [],
+    "phone-detail": [],
+    "phone-denied": [],
+    "phone-map-pick": [],
+    "pc-shortcuts": [],
+    "pc-dark-results": [],
+    "pc-dark-about": [],
+    "pc-map-pick-empty": [],
+    "pc-partial-failure": [],
+    "pc-all-failed": [],
+    "pc-offline-results": [],
+    "phone-about": [],
+    "phone-start-dark": [],
+    "phone-dark-results": [],
+    "phone-dark-filters-approx": [],
+    "phone-dark-detail": []
+  },
+  "screenshots": [
+    "design-lab\\runs\\round3\\screens\\phone-320-start.png",
+    "design-lab\\runs\\round3\\screens\\phone-320-results.png",
+    "design-lab\\runs\\round3\\screens\\phone-320-detail.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-start.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-results.png",
+    "design-lab\\runs\\round3\\screens\\phone-390-start.png",
+    "design-lab\\runs\\round3\\screens\\phone-390-results.png",
+    "design-lab\\runs\\round3\\screens\\phone-390-detail.png",
+    "design-lab\\runs\\round3\\screens\\phone-414-start.png",
+    "design-lab\\runs\\round3\\screens\\phone-414-results.png",
+    "design-lab\\runs\\round3\\screens\\pc-861-start.png",
+    "design-lab\\runs\\round3\\screens\\pc-861-results.png",
+    "design-lab\\runs\\round3\\screens\\pc-1024-start.png",
+    "design-lab\\runs\\round3\\screens\\pc-1024-results.png",
+    "design-lab\\runs\\round3\\screens\\pc-1280-start.png",
+    "design-lab\\runs\\round3\\screens\\pc-1280-results.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-start.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-results.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-candidates.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-search-results.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-keyboard-sim.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-detail-360.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-peek.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-denied.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-map-pick.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-detail.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-shortcuts.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-dark-start.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-dark-results.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-dark-about.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-map-pick-empty.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-partial-failure.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-all-failed.png",
+    "design-lab\\runs\\round3\\screens\\pc-1440-offline-results.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-reduced-motion-detail.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-cpu4x-detail.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-about.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-start-dark.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-dark-filters-approx.png",
+    "design-lab\\runs\\round3\\screens\\phone-360-dark-detail.png"
+  ],
+  "errors": [],
+  "axeSummary": {
+    "phone-320-start": [],
+    "phone-320-results": [],
+    "phone-320-detail": [],
+    "phone-360-start": [],
+    "phone-360-results": [],
+    "phone-390-start": [],
+    "phone-390-results": [],
+    "phone-390-detail": [],
+    "phone-414-start": [],
+    "phone-414-results": [],
+    "pc-861-start": [],
+    "pc-861-results": [],
+    "pc-1024-start": [],
+    "pc-1024-results": [],
+    "pc-1280-start": [],
+    "pc-1280-results": [],
+    "pc-1440-start": [],
+    "pc-1440-results": [],
+    "phone-candidates": [],
+    "phone-detail": [],
+    "phone-denied": [],
+    "phone-map-pick": [],
+    "pc-shortcuts": [],
+    "pc-dark-results": [],
+    "pc-dark-about": [],
+    "pc-map-pick-empty": [],
+    "pc-partial-failure": [],
+    "pc-all-failed": [],
+    "pc-offline-results": [],
+    "phone-about": [],
+    "phone-start-dark": [],
+    "phone-dark-results": [],
+    "phone-dark-filters-approx": [],
+    "phone-dark-detail": []
+  },
+  "axeViolationCount": 0
+}
