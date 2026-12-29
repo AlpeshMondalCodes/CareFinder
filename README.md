@@ -2,6 +2,8 @@
 
 CareFinder is an experimental healthcare-place discovery website for India. It helps people find nearby facilities from community and public datasets; it is not medical advice, a verified provider directory, or confirmation that a facility is open or accepting patients.
 
+> **Human-designed, AI-built.** Every idea, requirement, design decision, and product plan for CareFinder is conceived and directed by a human, while the implementation is written by AI under that direction.
+
 ## Purpose and current features
 
 CareFinder addresses the difficulty of locating nearby healthcare facilities in one place. The current website supports:
