@@ -216,6 +216,12 @@ const supportedHealthcareTypes = new Set([
   "vaccination_centre",
 ]);
 
+function hasSpecialtyTag(tags: Record<string, string>): boolean {
+  return Boolean(
+    tags["healthcare:speciality"]?.trim() || tags["healthcare:specialty"]?.trim(),
+  );
+}
+
 function isSupportedHealthcareListing(tags: Record<string, string>): boolean {
   const healthcare = tags.healthcare?.trim().toLowerCase();
   const amenity = tags.amenity?.trim().toLowerCase();
@@ -223,7 +229,9 @@ function isSupportedHealthcareListing(tags: Record<string, string>): boolean {
     (healthcare !== undefined && supportedHealthcareTypes.has(healthcare)) ||
     amenity === "hospital" ||
     amenity === "clinic" ||
-    amenity === "doctors"
+    amenity === "doctors" ||
+    amenity === "dentist" ||
+    (healthcare === undefined && hasSpecialtyTag(tags))
   );
 }
 
@@ -252,8 +260,12 @@ function getCategory(tags: Record<string, string>): PlaceCategory {
     healthcare === "doctors" ||
     healthcare === "physician" ||
     healthcare === "specialist" ||
-    amenity === "doctors"
+    amenity === "doctors" ||
+    amenity === "dentist"
   ) {
+    return "practice";
+  }
+  if (healthcare === undefined && amenity === undefined && hasSpecialtyTag(tags)) {
     return "practice";
   }
   return "other";

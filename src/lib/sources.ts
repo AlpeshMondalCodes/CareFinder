@@ -51,7 +51,13 @@ type GeocodeOptions = {
   request?: typeof fetch;
   waitForSlot?: () => Promise<void>;
   wait?: (milliseconds: number) => Promise<void>;
+  signal?: AbortSignal;
 };
+
+function abortError(signal?: AbortSignal): Error {
+  if (signal?.reason instanceof Error) return signal.reason;
+  return new DOMException("Aborted", "AbortError");
+}
 
 export async function geocodePlace(
   query: string,
@@ -60,6 +66,7 @@ export async function geocodePlace(
   if (sourceDescriptor("nominatim").status !== "approved") {
     throw new Error("Place-name search is disabled by the source registry.");
   }
+  const signal = options.signal;
   const url = new URL(NOMINATIM_URL);
   url.searchParams.set("q", query);
   url.searchParams.set("format", "jsonv2");
@@ -72,8 +79,9 @@ export async function geocodePlace(
   const waitBeforeRetry = options.wait ?? wait;
   for (let attempt = 0; attempt < 2; attempt += 1) {
     await waitForSlot();
+    if (signal?.aborted) throw abortError(signal);
     try {
-      const response = await request(url, { headers: { Accept: "application/json" } });
+      const response = await request(url, { headers: { Accept: "application/json" }, signal });
       if (!response.ok) {
         const retryAfterMs = response.status === 429
           ? retryAfterMilliseconds(response.headers.get("Retry-After")) ?? 30_000
@@ -103,6 +111,7 @@ export async function geocodePlace(
           : [];
       });
     } catch (error) {
+      if (signal?.aborted) throw abortError(signal);
       if (attempt === 0 && (error instanceof TypeError || error instanceof SyntaxError)) {
         await waitBeforeRetry(1200);
         continue;

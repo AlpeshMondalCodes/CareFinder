@@ -1,0 +1,553 @@
+{
+  "tapAt": 2072,
+  "events": [
+    {
+      "t": 2265,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/components/MapCanvas.tsx?t=1798178984753"
+    },
+    {
+      "t": 2352,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/components/MapCanvas.tsx?t=1798178984753"
+    },
+    {
+      "t": 2353,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=5153674c"
+    },
+    {
+      "t": 2353,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-leaflet.js?v=5153674c"
+    },
+    {
+      "t": 2353,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/mapClusters.ts?t=1798178984753"
+    },
+    {
+      "t": 2354,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/unconfirmedMap.ts"
+    },
+    {
+      "t": 2377,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/leaflet.js?v=5153674c"
+    },
+    {
+      "t": 2379,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/mapClusters.ts?t=1798178984753"
+    },
+    {
+      "t": 2386,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/unconfirmedMap.ts"
+    },
+    {
+      "t": 2386,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-leaflet.js?v=5153674c"
+    },
+    {
+      "t": 2386,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-A3VMJVZO.js?v=5153674c"
+    },
+    {
+      "t": 2419,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-A3VMJVZO.js?v=5153674c"
+    },
+    {
+      "t": 2830,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1462/853.png"
+    },
+    {
+      "t": 2830,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1463/853.png"
+    },
+    {
+      "t": 2830,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1462/854.png"
+    },
+    {
+      "t": 2830,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1463/854.png"
+    },
+    {
+      "t": 2830,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1462/852.png"
+    },
+    {
+      "t": 2830,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1463/852.png"
+    },
+    {
+      "t": 2831,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1462/855.png"
+    },
+    {
+      "t": 2835,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1463/855.png"
+    },
+    {
+      "t": 3163,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1462/856.png"
+    },
+    {
+      "t": 3164,
+      "kind": "req",
+      "url": "https://tile.openstreetmap.org/11/1463/856.png"
+    },
+    {
+      "t": 3247,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/adapters/overpass.ts"
+    },
+    {
+      "t": 3249,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/adapters/pmgsyRural.ts"
+    },
+    {
+      "t": 3249,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/adapters/wikidata.ts"
+    },
+    {
+      "t": 3249,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/adapters/openCityStatic.ts"
+    },
+    {
+      "t": 3249,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/adapters/dataGovStatic.ts"
+    },
+    {
+      "t": 3253,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1463/853.png"
+    },
+    {
+      "t": 3254,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1462/855.png"
+    },
+    {
+      "t": 3273,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1463/855.png"
+    },
+    {
+      "t": 3274,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/adapters/overpass.ts"
+    },
+    {
+      "t": 3274,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/adapters/pmgsyRural.ts"
+    },
+    {
+      "t": 3274,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/adapters/wikidata.ts"
+    },
+    {
+      "t": 3278,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/adapters/openCityStatic.ts"
+    },
+    {
+      "t": 3460,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1462/853.png"
+    },
+    {
+      "t": 3466,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1462/854.png"
+    },
+    {
+      "t": 3468,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1462/852.png"
+    },
+    {
+      "t": 3473,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1463/852.png"
+    },
+    {
+      "t": 3549,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1463/854.png"
+    },
+    {
+      "t": 3549,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1462/856.png"
+    },
+    {
+      "t": 3558,
+      "kind": "res",
+      "status": 200,
+      "url": "https://tile.openstreetmap.org/11/1463/856.png"
+    },
+    {
+      "t": 3576,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/adapters/dataGovStatic.ts"
+    },
+    {
+      "t": 3576,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/src/lib/localResponseCache.ts"
+    },
+    {
+      "t": 3594,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/src/lib/localResponseCache.ts"
+    },
+    {
+      "t": 3612,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/data/pmgsy/india-directory/index.json"
+    },
+    {
+      "t": 3612,
+      "kind": "req",
+      "url": "https://query.wikidata.org/sparql?query=%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fdistance+WHERE+%7B%0A++SERVI"
+    },
+    {
+      "t": 3612,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/data/opencity/index.json"
+    },
+    {
+      "t": 3612,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/data/osm/delhi.json"
+    },
+    {
+      "t": 3627,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/data/hospital-directory/index.json"
+    },
+    {
+      "t": 3666,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/data/pmgsy/india-directory/index.json"
+    },
+    {
+      "t": 3666,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/data/opencity/index.json"
+    },
+    {
+      "t": 3696,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/data/osm/delhi.json"
+    },
+    {
+      "t": 3697,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/data/hospital-directory/index.json"
+    },
+    {
+      "t": 3894,
+      "kind": "req",
+      "url": "http://127.0.0.1:5173/data/hospital-directory/layers/directory-haryana.json"
+    },
+    {
+      "t": 7821,
+      "kind": "res",
+      "status": 200,
+      "url": "http://127.0.0.1:5173/data/hospital-directory/layers/directory-haryana.json"
+    },
+    {
+      "t": 7823,
+      "kind": "res",
+      "status": 200,
+      "url": "https://query.wikidata.org/sparql?query=%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Fcoord+%3Fdistance+WHERE+%7B%0A++SERVI"
+    }
+  ],
+  "longTasks": [
+    {
+      "start": 571,
+      "duration": 359,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 1332
+    },
+    {
+      "start": 934,
+      "duration": 270,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 1340
+    },
+    {
+      "start": 1233,
+      "duration": 368,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 1758
+    },
+    {
+      "start": 2322,
+      "duration": 55,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 2537
+    },
+    {
+      "start": 2389,
+      "duration": 50,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 2538
+    },
+    {
+      "start": 2482,
+      "duration": 231,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 2913
+    },
+    {
+      "start": 2738,
+      "duration": 63,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 2914
+    },
+    {
+      "start": 2809,
+      "duration": 68,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 3164
+    },
+    {
+      "start": 3056,
+      "duration": 93,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 3566
+    },
+    {
+      "start": 3174,
+      "duration": 177,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 3567
+    },
+    {
+      "start": 3378,
+      "duration": 66,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 3568
+    },
+    {
+      "start": 3597,
+      "duration": 100,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 3823
+    },
+    {
+      "start": 3721,
+      "duration": 55,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 7794
+    },
+    {
+      "start": 3804,
+      "duration": 3698,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 7802
+    },
+    {
+      "start": 7761,
+      "duration": 3555,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 11516
+    },
+    {
+      "start": 11367,
+      "duration": 50,
+      "name": "self",
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "containerType": "window",
+          "containerUrl": ""
+        }
+      ],
+      "t": 11517
+    }
+  ],
+  "cardsLog": [
+    {
+      "t": 2695,
+      "cards": 0
+    },
+    {
+      "t": 3352,
+      "cards": 3
+    },
+    {
+      "t": 7502,
+      "cards": 24
+    }
+  ]
+}

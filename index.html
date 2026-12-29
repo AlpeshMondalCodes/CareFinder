@@ -2,15 +2,43 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f7f8f5" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#f5f0e6" />
     <script>
       (() => {
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      document.documentElement.dataset.theme = prefersDark ? "dark" : "light";
-      document.documentElement.style.colorScheme = prefersDark ? "dark" : "light";
-      const themeColor = document.querySelector('meta[name="theme-color"]');
-      if (themeColor && prefersDark) themeColor.setAttribute("content", "#111917");
+        let savedTheme = null;
+        try {
+          savedTheme = window.localStorage.getItem("carefinder-theme");
+        } catch {
+          savedTheme = null;
+        }
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const isDark = savedTheme === "dark" || (savedTheme !== "light" && prefersDark);
+        document.documentElement.dataset.theme = isDark ? "dark" : "light";
+        document.documentElement.style.colorScheme = isDark ? "dark" : "light";
+        const themeColor = document.querySelector('meta[name="theme-color"]');
+        if (themeColor) themeColor.setAttribute("content", isDark ? "#0d1411" : "#f5f0e6");
+        // Design theme: "Simple" (original CareFinder) or "Redesigned" (current branch).
+        // Only PC devices may render Simple; phones and tablets always use Redesigned.
+        let savedDesignTheme = null;
+        try {
+          savedDesignTheme = window.localStorage.getItem("carefinder-design-theme");
+        } catch {
+          savedDesignTheme = null;
+        }
+        const mobileUa = /Android|iPhone|iPod|iPad|Mobile|Tablet|Silk|Kindle|Opera Mini|IEMobile|BlackBerry|webOS/i;
+        const isMobileDevice =
+          navigator.userAgentData?.mobile === true ||
+          mobileUa.test(navigator.userAgent || "") ||
+          (/Macintosh/i.test(navigator.userAgent || "") && navigator.maxTouchPoints > 1);
+        if (savedDesignTheme === "simple" && !isMobileDevice) {
+          window.location.replace("./classic.html");
+          return;
+        }
+        document.documentElement.dataset.designTheme = "redesigned";
       })();
     </script>
     <meta
@@ -19,13 +47,7 @@
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="preconnect" href="https://tile.openstreetmap.org" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <title>Doctor Finder — Nearby care, clearly mapped</title>
+    <title>CareFinder — Find care around the corner</title>
   </head>
   <body>
     <div id="root"></div>

@@ -13,6 +13,8 @@ export type ClusterOptions = {
 };
 
 const DEFAULT_MAX_RADIUS_PX = 58;
+/** Centroids can drift closer than the join radius, so enforce a touch-safe gap. */
+const MIN_CLUSTER_SEPARATION_PX = 80;
 
 function clampLatitude(lat: number): number {
   return Math.min(Math.max(lat, -85.05112878), 85.05112878);
@@ -85,6 +87,32 @@ export function clusterMapPlaces(
     }
   }
 
+  // Groups can end up closer than the join radius once their centroids drift.
+  // Merge any close pair until every marker has room for a comfortable tap.
+  const minSeparationPx = Math.max(maxRadiusPx, MIN_CLUSTER_SEPARATION_PX);
+  let mergedClose = true;
+  while (mergedClose) {
+    mergedClose = false;
+    mergeCloseGroups: for (let i = 0; i < grouped.length; i += 1) {
+      for (let j = i + 1; j < grouped.length; j += 1) {
+        const first = grouped[i];
+        const second = grouped[j];
+        if (Math.hypot(first.x - second.x, first.y - second.y) >= minSeparationPx) continue;
+        const firstCount = first.places.length;
+        const secondCount = second.places.length;
+        const total = firstCount + secondCount;
+        first.x = (first.x * firstCount + second.x * secondCount) / total;
+        first.y = (first.y * firstCount + second.y * secondCount) / total;
+        first.lat = (first.lat * firstCount + second.lat * secondCount) / total;
+        first.lon = (first.lon * firstCount + second.lon * secondCount) / total;
+        first.places.push(...second.places);
+        grouped.splice(j, 1);
+        mergedClose = true;
+        break mergeCloseGroups;
+      }
+    }
+  }
+
   const clusters: MapCluster[] = grouped.map((cluster) => {
     const first = cluster.places[0];
     const count = cluster.places.length;
@@ -145,7 +173,8 @@ export function nextClusterZoom(
   currentZoom: number,
   maxZoom = 16,
 ): number | undefined {
-  for (let zoom = currentZoom + 1; zoom <= maxZoom; zoom += 1) {
+  // Fractional zoom is allowed for smooth gestures; test the next whole levels.
+  for (let zoom = Math.floor(currentZoom) + 1; zoom <= maxZoom; zoom += 1) {
     if (clusterMapPlaces(places, zoom).length > 1) return zoom;
   }
   return undefined;

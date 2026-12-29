@@ -16,6 +16,18 @@ import {
 } from "../src/lib/places.ts";
 import { fetchHealthsitesWithKey } from "../src/lib/adapters/healthsites.ts";
 import {
+  formatSpecialtyLabel,
+  formatSpecialtyTag,
+  groupSpecialties,
+  isFacilityTypeSpecialty,
+  specialtyCoverageHint,
+} from "../src/lib/display.ts";
+import {
+  isMapPinStyle,
+  MAP_PIN_STYLE_OPTIONS,
+  readMapPinStyle,
+} from "../src/lib/mapPinStyle.ts";
+import {
   fetchBundledDelhiPlaces,
   fetchOverpassPlaces,
   fetchOverpassResponse,
@@ -151,6 +163,80 @@ test("Overpass normalization excludes non-medical and unknown healthcare tags", 
   assert.deepEqual(results.map((result) => result.name), ["Community Clinic"]);
 });
 
+test("Overpass normalization accepts specialty-tagged and dentist listings", () => {
+  const results = normalizeOverpassResults(
+    [
+      {
+        type: "node",
+        id: 710,
+        lat: origin.lat,
+        lon: origin.lon,
+        tags: {
+          name: "Heart Care Clinic",
+          "healthcare:speciality": "cardiology;internal_medicine",
+        },
+      },
+      {
+        type: "node",
+        id: 711,
+        lat: origin.lat,
+        lon: origin.lon,
+        tags: { name: "Smile Dental", amenity: "dentist" },
+      },
+    ],
+    origin,
+  );
+  assert.deepEqual(
+    results.map((result) => [result.name, result.category, result.specialties]),
+    [
+      ["Heart Care Clinic", "practice", ["cardiology", "internal_medicine"]],
+      ["Smile Dental", "practice", []],
+    ],
+  );
+});
+
+test("specialty labels humanize clinical terms and separate facility types", () => {
+  assert.equal(formatSpecialtyLabel("cardiology"), "Cardiology (heart specialist)");
+  assert.equal(
+    formatSpecialtyLabel("ophthalmology"),
+    "Ophthalmology (eye specialist)",
+  );
+  assert.equal(formatSpecialtyLabel("some_new_term"), "Some new term");
+  assert.equal(isFacilityTypeSpecialty("Primary Health Centre"), true);
+  assert.equal(isFacilityTypeSpecialty("cardiology"), false);
+  const grouped = groupSpecialties([
+    "Primary Health Centre",
+    "cardiology",
+    "Bedded Hospital",
+    "ophthalmology",
+  ]);
+  assert.deepEqual(grouped, {
+    clinical: ["cardiology", "ophthalmology"],
+    facilityTypes: ["Primary Health Centre", "Bedded Hospital"],
+  });
+  assert.equal(
+    formatSpecialtyTag("Community Health Centre"),
+    "Facility type · Community Health Centre",
+  );
+  assert.match(
+    specialtyCoverageHint(["Primary Health Centre", "Bedded Hospital"]) ?? "",
+    /facility types only/i,
+  );
+  assert.equal(specialtyCoverageHint([]), undefined);
+});
+
+test("map pin style preference validates saved values and defaults to classic", () => {
+  assert.deepEqual(
+    MAP_PIN_STYLE_OPTIONS.map((option) => option.value),
+    ["medical", "circle", "classic"],
+  );
+  assert.equal(isMapPinStyle("medical"), true);
+  assert.equal(isMapPinStyle("classic"), true);
+  assert.equal(isMapPinStyle("other"), false);
+  assert.equal(readMapPinStyle(), "classic");
+  assert.equal(readMapPinStyle("circle"), "circle");
+});
+
 test("bundled Delhi OpenStreetMap cache is limited to Delhi and requested radius", async () => {
   const elements = Array.from({ length: MIN_CACHEABLE_RESPONSE_ELEMENTS }, (_, index) => ({
     type: "node",
@@ -283,6 +369,29 @@ test("Delhi cache generator strips non-allowlisted tags and out-of-radius featur
   assert.deepEqual(elements.map((element) => `${element.type}/${element.id}`), ["node/1", "way/3"]);
   assert.deepEqual(Object.keys(elements[0].tags).sort(), ["healthcare", "name", "phone"]);
   assert.deepEqual(Object.keys(elements[1].tags).sort(), ["amenity", "name"]);
+
+  const specialtyOnly = sanitizeElements({
+    elements: [
+      {
+        type: "node",
+        id: 4,
+        lat: delhiCacheOrigin.lat,
+        lon: delhiCacheOrigin.lon,
+        tags: { name: "Eye Centre", "healthcare:speciality": "ophthalmology" },
+      },
+      {
+        type: "node",
+        id: 5,
+        lat: delhiCacheOrigin.lat + 0.01,
+        lon: delhiCacheOrigin.lon,
+        tags: { name: "Dental Clinic", amenity: "dentist" },
+      },
+    ],
+  });
+  assert.deepEqual(
+    specialtyOnly.map((element) => `${element.type}/${element.id}`),
+    ["node/4", "node/5"],
+  );
 });
 
 test("Overpass reuses successful responses from the local response cache", async () => {
@@ -1355,6 +1464,7 @@ test("cluster taps always make progress for identical or very close points", () 
   );
   assert.equal(clusterTapAction(spreadApart, 12), "zoom");
   assert.ok((nextClusterZoom(spreadApart, 12) ?? 0) > 12);
+  assert.equal(nextClusterZoom(spreadApart, 12.4), nextClusterZoom(spreadApart, 12));
 });
 
 test("all-pins layout spreads coincident places without losing any", () => {
@@ -1491,7 +1601,30 @@ test("Overpass retries verified mirrors sequentially only for gateway errors", a
     },
   );
   assert.equal(response.status, 200);
-  assert.deepEqual(called, ["https://first.example/api", "https://second.example/api"]);
+  assert.deepEqual(called, [
+    "https://first.example/api",
+    "https://first.example/api",
+    "https://second.example/api",
+  ]);
+});
+
+test("Overpass retries an HTTP 502 immediately on the same endpoint", async () => {
+  const called: string[] = [];
+  const response = await fetchOverpassResponse(
+    [
+      { url: "https://flaky.example/api", policyUrl: "https://flaky.example/policy", corsVerifiedAt: "2026-11-02" },
+    ],
+    "[out:json];",
+    new AbortController().signal,
+    async (input) => {
+      called.push(String(input));
+      return called.length === 1
+        ? new Response("bad gateway", { status: 502 })
+        : new Response('{"elements":[]}', { status: 200 });
+    },
+  );
+  assert.equal(response.status, 200);
+  assert.deepEqual(called, ["https://flaky.example/api", "https://flaky.example/api"]);
 });
 
 test("Overpass fails over on network errors without parallel requests", async () => {

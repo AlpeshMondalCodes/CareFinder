@@ -1,0 +1,4 @@
+# Heavy visual evidence stays local; JSON reports and scripts are committed.
+runs/**/*.png
+runs/**/*.webm
+runs/**/*.txt

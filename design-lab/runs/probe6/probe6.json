@@ -1,0 +1,252 @@
+[
+  {
+    "t": 102,
+    "event": "framenavigated"
+  },
+  {
+    "label": "dom",
+    "real": 1180,
+    "t": 1136,
+    "ready": false,
+    "skeleton": {
+      "cls": "map-skeleton",
+      "bg": "rgb(247, 242, 231)",
+      "opacity": "1",
+      "z": "2",
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ],
+      "gridDisplay": "block"
+    },
+    "leaflet": null,
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "200ms",
+    "real": 1641,
+    "t": 1620,
+    "ready": false,
+    "skeleton": {
+      "cls": "map-skeleton",
+      "bg": "rgb(247, 242, 231)",
+      "opacity": "1",
+      "z": "2",
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ],
+      "gridDisplay": "block"
+    },
+    "leaflet": null,
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "380ms",
+    "real": 1806,
+    "t": 1782,
+    "ready": false,
+    "skeleton": {
+      "cls": "map-skeleton",
+      "bg": "rgb(247, 242, 231)",
+      "opacity": "1",
+      "z": "2",
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ],
+      "gridDisplay": "block"
+    },
+    "leaflet": null,
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "460ms",
+    "real": 2019,
+    "t": 1995,
+    "ready": true,
+    "skeleton": {
+      "cls": "map-skeleton",
+      "bg": "rgb(247, 242, 231)",
+      "opacity": "1",
+      "z": "2",
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ],
+      "gridDisplay": "block"
+    },
+    "leaflet": {
+      "bg": "rgb(239, 233, 220)",
+      "tiles": 0,
+      "tileTotal": 20,
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ]
+    },
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "560ms",
+    "real": 2311,
+    "t": 2284,
+    "ready": true,
+    "skeleton": {
+      "cls": "map-skeleton",
+      "bg": "rgb(247, 242, 231)",
+      "opacity": "1",
+      "z": "2",
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ],
+      "gridDisplay": "block"
+    },
+    "leaflet": {
+      "bg": "rgb(239, 233, 220)",
+      "tiles": 0,
+      "tileTotal": 20,
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ]
+    },
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "760ms",
+    "real": 3677,
+    "t": 3653,
+    "ready": true,
+    "skeleton": null,
+    "leaflet": {
+      "bg": "rgb(239, 233, 220)",
+      "tiles": 20,
+      "tileTotal": 20,
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ]
+    },
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "1100ms",
+    "real": 4334,
+    "t": 4313,
+    "ready": true,
+    "skeleton": null,
+    "leaflet": {
+      "bg": "rgb(239, 233, 220)",
+      "tiles": 20,
+      "tileTotal": 20,
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ]
+    },
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "1800ms",
+    "real": 4850,
+    "t": 4829,
+    "ready": true,
+    "skeleton": null,
+    "leaflet": {
+      "bg": "rgb(239, 233, 220)",
+      "tiles": 20,
+      "tileTotal": 20,
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ]
+    },
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  },
+  {
+    "label": "3000ms",
+    "real": 5374,
+    "t": 5352,
+    "ready": true,
+    "skeleton": null,
+    "leaflet": {
+      "bg": "rgb(239, 233, 220)",
+      "tiles": 20,
+      "tileTotal": 20,
+      "box": [
+        400,
+        0,
+        1040,
+        900
+      ]
+    },
+    "wrapBox": [
+      400,
+      0,
+      1040,
+      900
+    ]
+  }
+]

@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { createPortal } from "react-dom";
 import L from "leaflet";
 import { Crosshair } from "lucide-react";
 import {
@@ -37,6 +36,9 @@ import {
   type UnconfirmedMapRecord,
 } from "../lib/unconfirmedMap";
 import { sourceDescriptor, sourceRegistry } from "../lib/sourceRegistry";
+import { prefersReducedMotion } from "../lib/spring";
+import type { MapInset } from "../lib/careTypes";
+import type { MapPinStyle } from "../lib/mapPinStyle";
 
 const categoryStyles: Record<PlaceCategory, string> = {
   practice: "practice",
@@ -59,14 +61,6 @@ function MapSizeWatcher() {
   return null;
 }
 
-function MapChrome({ children }: { children: ReactNode }) {
-  const [target, setTarget] = useState<HTMLElement | null>(null);
-  useEffect(() => {
-    setTarget(document.getElementById("map-toolbar"));
-  }, []);
-  return target ? createPortal(children, target) : null;
-}
-
 function MapZoomWatcher({ onZoomChange }: { onZoomChange: (zoom: number) => void }) {
   const map = useMap();
   function update() {
@@ -83,18 +77,59 @@ function MapZoomWatcher({ onZoomChange }: { onZoomChange: (zoom: number) => void
   return null;
 }
 
-function MapRecenter({ position }: { position: Coordinates }) {
+function MapAttributionPrefix() {
   const map = useMap();
-  const previousPosition = useRef(position);
   useEffect(() => {
-    if (
-      previousPosition.current.lat === position.lat &&
-      previousPosition.current.lon === position.lon
-    ) {
+    // Keep the required OpenStreetMap credit without the Leaflet flag/logo
+    // prefix so the credit stays a compact single line on small screens.
+    map.attributionControl.setPrefix(false);
+  }, [map]);
+  return null;
+}
+
+function MapRecenter({
+  position,
+  inset,
+  minZoom = 12,
+}: {
+  position: Coordinates;
+  inset?: MapInset;
+  minZoom?: number;
+}) {
+  const map = useMap();
+  const previousPosition = useRef<Coordinates | null>(null);
+  const insetRef = useRef(inset);
+  insetRef.current = inset;
+
+  useEffect(() => {
+    const previous = previousPosition.current;
+    if (previous && previous.lat === position.lat && previous.lon === position.lon) {
       return;
     }
     previousPosition.current = position;
-    map.setView([position.lat, position.lon], Math.max(map.getZoom(), 12));
+
+    const zoom = Math.max(map.getZoom(), minZoom);
+    const size = map.getSize();
+    if (size.x <= 0 || size.y <= 0) {
+      map.setView([position.lat, position.lon], zoom, { animate: false });
+      return;
+    }
+
+    // Leave room for the bottom sheet or the inspector so the target pin is
+    // never tucked underneath the panel that selects it.
+    const bounds = insetRef.current ?? {};
+    const safeWidth = Math.max(96, size.x - (bounds.left ?? 0) - (bounds.right ?? 0));
+    const safeHeight = Math.max(96, size.y - (bounds.top ?? 0) - (bounds.bottom ?? 0));
+    const safeCenter = L.point(
+      (bounds.left ?? 0) + safeWidth / 2,
+      (bounds.top ?? 0) + safeHeight / 2,
+    );
+    const containerCenter = L.point(size.x / 2, size.y / 2);
+    const target = map.project([position.lat, position.lon], zoom);
+    const nextCenter = map.unproject(target.add(containerCenter.subtract(safeCenter)), zoom);
+
+    const reduced = prefersReducedMotion();
+    map.setView(nextCenter, zoom, { animate: !reduced });
   }, [map, position.lat, position.lon]);
   return null;
 }
@@ -112,13 +147,166 @@ function MapReady({ onReady }: { onReady: () => void }) {
 function MapLocationPicker({
   onPick,
 }: {
-  onPick: (coordinates: Coordinates) => void;
+  onPick: (coordinates: Coordinates, touchLike: boolean) => void;
 }) {
+  const onPickRef = useRef(onPick);
+  onPickRef.current = onPick;
   useMapEvents({
     click(event) {
-      onPick({ lat: event.latlng.lat, lon: event.latlng.lng });
+      const original = event.originalEvent as (MouseEvent & { pointerType?: string }) | undefined;
+      const touchLike = original?.pointerType
+        ? original.pointerType !== "mouse"
+        : !window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      onPickRef.current(
+        { lat: event.latlng.lat, lon: event.latlng.lng },
+        Boolean(touchLike),
+      );
     },
   });
+  return null;
+}
+
+type ZoomGestureControls = {
+  guardUntilRef: { current: number };
+  cancelPendingPick: () => void;
+};
+
+/**
+ * Undocumented touch/pen double-tap zoom. One-finger drags always pan through
+ * Leaflet in every direction, and two-finger pinch zoom stays native.
+ */
+function MapTouchZoomGestures({ controls }: { controls: ZoomGestureControls }) {
+  const map = useMap();
+  const controlsRef = useRef(controls);
+  controlsRef.current = controls;
+
+  useEffect(() => {
+    const container = map.getContainer();
+    const pointers = new Map<number, { x: number; y: number }>();
+    let tapCandidate: { pointerId: number; x: number; y: number; t: number } | null = null;
+    let lastTap: { x: number; y: number; t: number } | null = null;
+    let lastTouchAt = 0;
+
+    function isInteractiveTarget(target: EventTarget | null) {
+      return (
+        target instanceof Element &&
+        Boolean(
+          target.closest(
+            ".leaflet-marker-icon, .leaflet-control, .leaflet-popup, .leaflet-tooltip, button, a, input, select, textarea, [role='button']",
+          ),
+        )
+      );
+    }
+
+    function zoomInFrom(point: L.Point) {
+      const current = map.getZoom();
+      const target = Math.min(map.getMaxZoom(), current + 1);
+      if (target <= current) return;
+      map.setZoomAround(point, target, { animate: !prefersReducedMotion() });
+    }
+
+    function onPointerDown(event: PointerEvent) {
+      if (event.pointerType === "mouse") return;
+      lastTouchAt = performance.now();
+      // A new touch supersedes any delayed map-point pick from the last tap.
+      controlsRef.current.cancelPendingPick();
+      pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      if (pointers.size > 1) {
+        // Two fingers belong to Leaflet's native pinch zoom.
+        tapCandidate = null;
+        lastTap = null;
+        return;
+      }
+      if (isInteractiveTarget(event.target)) return;
+      tapCandidate = {
+        pointerId: event.pointerId,
+        x: event.clientX,
+        y: event.clientY,
+        t: performance.now(),
+      };
+    }
+
+    function onPointerMove(event: PointerEvent) {
+      if (event.pointerType === "mouse") return;
+      const tracked = pointers.get(event.pointerId);
+      if (tracked) {
+        tracked.x = event.clientX;
+        tracked.y = event.clientY;
+      }
+      const candidate = tapCandidate;
+      if (!candidate || candidate.pointerId !== event.pointerId) return;
+      const dx = event.clientX - candidate.x;
+      const dy = event.clientY - candidate.y;
+      if (Math.hypot(dx, dy) < 12) return;
+      // Any drag is a normal pan; leave it entirely to Leaflet.
+      tapCandidate = null;
+      lastTap = null;
+      controlsRef.current.cancelPendingPick();
+    }
+
+    function onPointerUp(event: PointerEvent) {
+      if (event.pointerType === "mouse") return;
+      pointers.delete(event.pointerId);
+      const candidate = tapCandidate;
+      if (!candidate || candidate.pointerId !== event.pointerId) return;
+      tapCandidate = null;
+      const now = performance.now();
+      if (
+        Math.hypot(event.clientX - candidate.x, event.clientY - candidate.y) > 12 ||
+        now - candidate.t > 320
+      ) {
+        lastTap = null;
+        return;
+      }
+      if (
+        lastTap &&
+        now - lastTap.t < 360 &&
+        Math.hypot(candidate.x - lastTap.x, candidate.y - lastTap.y) < 40
+      ) {
+        lastTap = null;
+        event.preventDefault();
+        event.stopPropagation();
+        controlsRef.current.cancelPendingPick();
+        controlsRef.current.guardUntilRef.current = now + 450;
+        const rect = container.getBoundingClientRect();
+        const point = L.point(candidate.x - rect.left, candidate.y - rect.top);
+        zoomInFrom(point);
+        return;
+      }
+      lastTap = { x: candidate.x, y: candidate.y, t: now };
+    }
+
+    function onPointerCancel(event: PointerEvent) {
+      if (event.pointerType === "mouse") return;
+      pointers.delete(event.pointerId);
+      if (tapCandidate?.pointerId === event.pointerId) tapCandidate = null;
+    }
+
+    function onDoubleClick(event: MouseEvent) {
+      // Touch double-tap is handled above; ignore the synthesized dblclick.
+      if (performance.now() - lastTouchAt < 900) {
+        event.preventDefault();
+        return;
+      }
+      event.preventDefault();
+      const rect = container.getBoundingClientRect();
+      const point = L.point(event.clientX - rect.left, event.clientY - rect.top);
+      zoomInFrom(point);
+    }
+
+    container.addEventListener("pointerdown", onPointerDown);
+    container.addEventListener("pointermove", onPointerMove);
+    container.addEventListener("pointerup", onPointerUp);
+    container.addEventListener("pointercancel", onPointerCancel);
+    container.addEventListener("dblclick", onDoubleClick);
+    return () => {
+      container.removeEventListener("pointerdown", onPointerDown);
+      container.removeEventListener("pointermove", onPointerMove);
+      container.removeEventListener("pointerup", onPointerUp);
+      container.removeEventListener("pointercancel", onPointerCancel);
+      container.removeEventListener("dblclick", onDoubleClick);
+    };
+  }, [map]);
   return null;
 }
 
@@ -233,18 +421,27 @@ function createClusterIcon(count: number) {
   return icon;
 }
 
+function pinMarkup(category: PlaceCategory, selected: boolean, style: MapPinStyle) {
+  const classes = `map-pin map-pin--${style} ${categoryStyles[category]}${selected ? " selected" : ""}`;
+  if (style === "medical") {
+    return `<span class="${classes}"><span class="map-pin__head"><span class="map-pin__plus"></span></span></span>`;
+  }
+  return `<span class="${classes}"><span></span></span>`;
+}
+
 function createPinIcon(
   category: PlaceCategory,
   selected: boolean,
   offset: [number, number] = [0, 0],
+  style: MapPinStyle = "classic",
 ) {
-  const key = `${category}:${selected}:${offset[0]}:${offset[1]}`;
+  const key = `${style}:${category}:${selected}:${offset[0]}:${offset[1]}`;
   const cachedIcon = pinIcons.get(key);
   if (cachedIcon) return cachedIcon;
 
   const icon = L.divIcon({
     className: "map-pin-wrap",
-    html: `<span class="map-pin ${categoryStyles[category]}${selected ? " selected" : ""}"><span></span></span>`,
+    html: pinMarkup(category, selected, style),
     iconSize: [30, 38],
     iconAnchor: [15 + offset[0], 34 + offset[1]],
     popupAnchor: [offset[0], -32 + offset[1]],
@@ -329,6 +526,7 @@ function ClusterMarkers({
   onHoverStart,
   onHoverEnd,
   onShowAllPins,
+  mapPinStyle,
 }: {
   places: HealthcarePlace[];
   selectedPlaceKey: string | null;
@@ -337,6 +535,7 @@ function ClusterMarkers({
   onHoverStart: (place: HealthcarePlace) => void;
   onHoverEnd: (place: HealthcarePlace) => void;
   onShowAllPins: () => void;
+  mapPinStyle: MapPinStyle;
 }) {
   const map = useMap();
   const [zoom, setZoom] = useState(() => map.getZoom());
@@ -411,6 +610,8 @@ function ClusterMarkers({
             icon={createPinIcon(
               cluster.places[0].category,
               placeMatchesSelection(cluster.places[0], selectedPlaceKey),
+              [0, 0],
+              mapPinStyle,
             )}
             key={cluster.id}
             label={placeMarkerAccessibleLabel(cluster.places[0])}
@@ -440,6 +641,7 @@ function AllPins({
   onSelectPlace,
   onHoverStart,
   onHoverEnd,
+  mapPinStyle,
 }: {
   places: HealthcarePlace[];
   selectedPlaceKey: string | null;
@@ -447,6 +649,7 @@ function AllPins({
   onSelectPlace: (place: HealthcarePlace) => void;
   onHoverStart: (place: HealthcarePlace) => void;
   onHoverEnd: (place: HealthcarePlace) => void;
+  mapPinStyle: MapPinStyle;
 }) {
   const layout = useMemo(() => layoutMapPins(places), [places]);
   return (
@@ -464,7 +667,12 @@ function AllPins({
               }
             },
           }}
-          icon={createPinIcon(place.category, placeMatchesSelection(place, selectedPlaceKey), offset)}
+          icon={createPinIcon(
+            place.category,
+            placeMatchesSelection(place, selectedPlaceKey),
+            offset,
+            mapPinStyle,
+          )}
           key={place.id}
           label={placeMarkerAccessibleLabel(place)}
           position={[place.coordinates.lat, place.coordinates.lon]}
@@ -485,6 +693,8 @@ function AllPins({
   );
 }
 
+export type MapMode = "grouped" | "pins";
+
 export type MapCanvasProps = {
   mapPosition: Coordinates;
   selectedLocation: Coordinates | null;
@@ -492,11 +702,18 @@ export type MapCanvasProps = {
   radiusKm: number;
   places: HealthcarePlace[];
   selectedPlaceKey: string | null;
+  mapMode: MapMode;
+  mapPinStyle?: MapPinStyle;
+  includeApproximate: boolean;
+  onMapModeChange: (mode: MapMode) => void;
+  onMapZoomChange?: (zoom: number) => void;
   onReady?: () => void;
+  onTilesSettled?: () => void;
   onSelectPlace: (place: HealthcarePlace) => void;
   onPickLocation: (coordinates: Coordinates) => void;
   onConfirmLocation: () => void;
   onCancelLocation: () => void;
+  recenterInset?: MapInset;
 };
 
 export default function MapCanvas({
@@ -506,16 +723,21 @@ export default function MapCanvas({
   radiusKm,
   places,
   selectedPlaceKey,
+  mapMode,
+  mapPinStyle = "classic",
+  includeApproximate,
+  onMapModeChange,
+  onMapZoomChange,
   onReady,
+  onTilesSettled,
   onSelectPlace,
   onPickLocation,
   onConfirmLocation,
   onCancelLocation,
+  recenterInset,
 }: MapCanvasProps) {
   const [hoveredPlaceId, setHoveredPlaceId] = useState<string | null>(null);
   const [hasInteractedWithMap, setHasInteractedWithMap] = useState(false);
-  const [mapMode, setMapMode] = useState<"grouped" | "pins">("grouped");
-  const [includeApproximate, setIncludeApproximate] = useState(false);
   const [approximateZones, setApproximateZones] = useState<ApproximateZoneIndex | null>(null);
   const [selectedZone, setSelectedZone] = useState<ApproximateZone | null>(null);
   const [selectedFallback, setSelectedFallback] = useState<{
@@ -525,12 +747,59 @@ export default function MapCanvas({
   } | null>(null);
   const [unconfirmedRecords, setUnconfirmedRecords] = useState<UnconfirmedMapRecord[] | null>(null);
   const [unconfirmedLoading, setUnconfirmedLoading] = useState(false);
-  const [mapZoom, setMapZoom] = useState(12);
+  // A narrow, tall map strip (phone) starts one zoom step wider so the whole
+  // search-radius circle fits between the legend and the sheet.
+  const [initialZoom] = useState(() => {
+    if (typeof window === "undefined") return 12;
+    const narrow = window.matchMedia("(max-width: 860px)").matches;
+    return narrow ? 11 : 12;
+  });
+  const [mapZoom, setMapZoom] = useState(initialZoom);
   const [autoPinsZoom, setAutoPinsZoom] = useState<number | null>(null);
   const hasShownHoverInfo = useRef(false);
   const hoverTimer = useRef<number | null>(null);
   const hoverIdleTimer = useRef<number | null>(null);
   const canHover = useRef(false);
+  const pickGuardUntilRef = useRef(0);
+  const pendingPickTimerRef = useRef<number | null>(null);
+  const pendingPickCoordinatesRef = useRef<Coordinates | null>(null);
+
+  function cancelPendingPick() {
+    if (pendingPickTimerRef.current !== null) {
+      window.clearTimeout(pendingPickTimerRef.current);
+      pendingPickTimerRef.current = null;
+    }
+    pendingPickCoordinatesRef.current = null;
+  }
+
+  useEffect(
+    () => () => {
+      if (pendingPickTimerRef.current !== null) {
+        window.clearTimeout(pendingPickTimerRef.current);
+        pendingPickTimerRef.current = null;
+      }
+    },
+    [],
+  );
+
+  function handleMapPick(coordinates: Coordinates, touchLike: boolean) {
+    if (performance.now() < pickGuardUntilRef.current) return;
+    if (!touchLike) {
+      cancelPendingPick();
+      onPickLocation(coordinates);
+      return;
+    }
+    cancelPendingPick();
+    pendingPickCoordinatesRef.current = coordinates;
+    pendingPickTimerRef.current = window.setTimeout(() => {
+      pendingPickTimerRef.current = null;
+      const next = pendingPickCoordinatesRef.current;
+      pendingPickCoordinatesRef.current = null;
+      if (next && performance.now() >= pickGuardUntilRef.current) {
+        onPickLocation(next);
+      }
+    }, 380);
+  }
 
   useEffect(() => {
     const mediaQuery = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -598,12 +867,20 @@ export default function MapCanvas({
   useEffect(() => {
     if (mapZoom >= 16 && mapMode === "grouped") {
       setAutoPinsZoom(16);
-      setMapMode("pins");
+      onMapModeChange("pins");
     } else if (autoPinsZoom !== null && mapZoom < autoPinsZoom && mapMode === "pins") {
       setAutoPinsZoom(null);
-      setMapMode("grouped");
+      onMapModeChange("grouped");
     }
-  }, [autoPinsZoom, mapMode, mapZoom]);
+  }, [autoPinsZoom, mapMode, mapZoom, onMapModeChange]);
+
+  useEffect(() => {
+    if (!includeApproximate) {
+      setSelectedZone(null);
+      setSelectedFallback(null);
+      setUnconfirmedRecords(null);
+    }
+  }, [includeApproximate]);
 
   async function openZone(zone: ApproximateZone) {
     setSelectedZone(zone);
@@ -687,24 +964,40 @@ export default function MapCanvas({
     <>
       <MapContainer
         center={[mapPosition.lat, mapPosition.lon]}
+        doubleClickZoom={false}
         scrollWheelZoom={false}
-        zoom={12}
+        zoom={initialZoom}
         zoomControl={false}
+        zoomSnap={0}
       >
         {sourceRegistry.osmTiles.status === "approved" && (
           <TileLayer
             attribution={sourceRegistry.osmTiles.mapAttribution}
+            eventHandlers={{
+              load: () => onTilesSettled?.(),
+              tileerror: () => onTilesSettled?.(),
+            }}
+            updateWhenZooming={false}
             url={sourceRegistry.osmTiles.endpoint}
           />
         )}
         <ZoomControl position="bottomright" />
-        <MapLocationPicker onPick={onPickLocation} />
+        <MapLocationPicker onPick={handleMapPick} />
         <MapInteractionWatcher onInteract={() => setHasInteractedWithMap(true)} />
         <TrackpadMapGestures />
+        <MapTouchZoomGestures
+          controls={{ guardUntilRef: pickGuardUntilRef, cancelPendingPick }}
+        />
+        <MapAttributionPrefix />
         <MapReady onReady={() => onReady?.()} />
-        <MapRecenter position={mapPosition} />
+        <MapRecenter inset={recenterInset} minZoom={initialZoom} position={mapPosition} />
         <MapSizeWatcher />
-        <MapZoomWatcher onZoomChange={setMapZoom} />
+        <MapZoomWatcher
+          onZoomChange={(zoom) => {
+            setMapZoom(zoom);
+            onMapZoomChange?.(zoom);
+          }}
+        />
         {selectedLocation && (
           <>
             <Circle
@@ -738,14 +1031,16 @@ export default function MapCanvas({
             onSelectPlace={selectMarker}
             onShowAllPins={() => {
               setAutoPinsZoom(mapZoom);
-              setMapMode("pins");
+              onMapModeChange("pins");
             }}
+            mapPinStyle={mapPinStyle}
             places={places}
             selectedPlaceKey={selectedPlaceKey}
           />
         ) : (
           <AllPins
             hoveredPlaceId={hoveredPlaceId}
+            mapPinStyle={mapPinStyle}
             onHoverEnd={endMarkerHover}
             onHoverStart={beginMarkerHover}
             onSelectPlace={selectMarker}
@@ -796,65 +1091,13 @@ export default function MapCanvas({
             />
           ))}
       </MapContainer>
-      <MapChrome>
-        <div className="map-key">
-          <span><i className="key-practice" /> Practice</span>
-          <span><i className="key-clinic" /> Clinic</span>
-          <span><i className="key-hospital" /> Hospital</span>
-        </div>
-      <div className="map-modes">
-        <div aria-label="Map pin display" className="map-mode-switch" role="group">
-          <button
-            aria-pressed={mapMode === "grouped"}
-            className={mapMode === "grouped" ? "selected" : ""}
-            disabled={mapZoom >= 16}
-            onClick={() => {
-              setAutoPinsZoom(null);
-              setMapMode("grouped");
-            }}
-            type="button"
-          >
-            Grouped
-          </button>
-          <button
-            aria-pressed={mapMode === "pins"}
-            className={mapMode === "pins" ? "selected" : ""}
-            onClick={() => {
-              setAutoPinsZoom(null);
-              setMapMode("pins");
-            }}
-            type="button"
-          >
-            All pins
-          </button>
-        </div>
-        <label className="map-approximate-toggle">
-          <input
-            checked={includeApproximate}
-            onChange={(event) => {
-              setIncludeApproximate(event.target.checked);
-              if (!event.target.checked) {
-                setSelectedZone(null);
-                setSelectedFallback(null);
-                setUnconfirmedRecords(null);
-              }
-            }}
-            type="checkbox"
-          />
-          Include approximate
-        </label>
-        {includeApproximate && !approximateZones && (
-          <span className="map-approximate-note">Checking nearby zones…</span>
-        )}
-        {includeApproximate &&
-          approximateZones &&
-          approximateZones.zones.length === 0 &&
-          approximateZones.fallback.length === 0 && (
-            <span className="map-approximate-note">No unconfirmed records nearby</span>
-          )}
+      <div className="map-key" aria-label="Map legend">
+        <span><i className="key-practice" /> Practice</span>
+        <span><i className="key-clinic" /> Clinic</span>
+        <span><i className="key-hospital" /> Hospital</span>
+        <span><i className="key-approximate" /> Approx.<span className="key-zone"> zone</span></span>
       </div>
-      </MapChrome>
-      {(selectedZone || selectedFallback) && (
+     {(selectedZone || selectedFallback) && (
         <div
           aria-label={
             selectedZone

@@ -1,0 +1,256 @@
+{
+  "label": "prod",
+  "url": "http://127.0.0.1:4173/",
+  "transparency": {
+    "initial": {
+      "backdrop": "rgba(12, 18, 15, 0.88)",
+      "matches": true
+    },
+    "noPreference": {
+      "backdrop": "rgba(12, 18, 15, 0.56)",
+      "matches": false
+    },
+    "reduce": {
+      "backdrop": "rgba(12, 18, 15, 0.88)",
+      "matches": true
+    },
+    "contrast": {
+      "matches": true,
+      "btnBg": "rgb(15, 107, 82)"
+    }
+  },
+  "cpu": {
+    "loadMs": 305,
+    "firstCardMs": 4022,
+    "afterLocate": {
+      "markStart": 1271,
+      "now": 5500,
+      "longTasks": [
+        {
+          "start": 1541,
+          "duration": 103
+        },
+        {
+          "start": 1688,
+          "duration": 221
+        },
+        {
+          "start": 2102,
+          "duration": 99
+        },
+        {
+          "start": 2433,
+          "duration": 63
+        },
+        {
+          "start": 2500,
+          "duration": 65
+        },
+        {
+          "start": 2594,
+          "duration": 78
+        },
+        {
+          "start": 2945,
+          "duration": 134
+        },
+        {
+          "start": 3145,
+          "duration": 2150
+        },
+        {
+          "start": 5295,
+          "duration": 197
+        }
+      ],
+      "cards": 24
+    },
+    "interaction": {
+      "start": 9526,
+      "msTo24Frames": 875,
+      "heights": [
+        370,
+        492,
+        585,
+        638,
+        670,
+        681,
+        685,
+        686,
+        687,
+        688
+      ],
+      "longTasks": [
+        {
+          "start": 9530,
+          "duration": 101
+        },
+        {
+          "start": 9631,
+          "duration": 137
+        },
+        {
+          "start": 9862,
+          "duration": 70
+        },
+        {
+          "start": 9933,
+          "duration": 81
+        }
+      ],
+      "frames": [
+        17,
+        17,
+        217,
+        50,
+        50,
+        67,
+        83,
+        50,
+        33,
+        17,
+        33,
+        17,
+        17,
+        33,
+        33,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "detailVisibleAtEnd": true
+    },
+    "afterInteract": {
+      "frameCount": 97,
+      "maxGap": 217,
+      "p95Gap": 50,
+      "medianGap": 17,
+      "cardsInDom": 24
+    },
+    "close": {
+      "start": 11635,
+      "msTo24Frames": 1015,
+      "heights": [
+        688,
+        566,
+        499,
+        451,
+        401,
+        381,
+        374,
+        371,
+        370
+      ],
+      "longTasks": [
+        {
+          "start": 11638,
+          "duration": 130
+        },
+        {
+          "start": 11769,
+          "duration": 101
+        },
+        {
+          "start": 11936,
+          "duration": 92
+        },
+        {
+          "start": 12032,
+          "duration": 125
+        },
+        {
+          "start": 12159,
+          "duration": 68
+        },
+        {
+          "start": 12239,
+          "duration": 69
+        },
+        {
+          "start": 12308,
+          "duration": 53
+        },
+        {
+          "start": 12380,
+          "duration": 64
+        }
+      ],
+      "frames": [
+        17,
+        217,
+        33,
+        33,
+        100,
+        133,
+        67,
+        83,
+        50,
+        17,
+        67,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "listVisibleAtEnd": true
+    },
+    "afterClose": {
+      "longTasks": [
+        {
+          "start": 11638,
+          "duration": 130
+        },
+        {
+          "start": 11769,
+          "duration": 101
+        },
+        {
+          "start": 11936,
+          "duration": 92
+        },
+        {
+          "start": 12032,
+          "duration": 125
+        },
+        {
+          "start": 12159,
+          "duration": 68
+        },
+        {
+          "start": 12239,
+          "duration": 69
+        },
+        {
+          "start": 12308,
+          "duration": 53
+        },
+        {
+          "start": 12380,
+          "duration": 64
+        }
+      ],
+      "frameCount": 97,
+      "maxGap": 217,
+      "p95Gap": 67,
+      "medianGap": 17,
+      "cardsInDom": 24,
+      "activeName": "CGHS Dispensary South Avenue"
+    }
+  }
+}

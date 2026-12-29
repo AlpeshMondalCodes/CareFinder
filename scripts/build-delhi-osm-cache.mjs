@@ -39,7 +39,9 @@ const query = `
 [out:json][timeout:30];
 (
   nwr(around:${radiusMeters},${origin.lat},${origin.lon})["healthcare"];
-  nwr(around:${radiusMeters},${origin.lat},${origin.lon})["amenity"~"^(hospital|clinic|doctors)$"];
+  nwr(around:${radiusMeters},${origin.lat},${origin.lon})["amenity"~"^(hospital|clinic|doctors|dentist)$"];
+  nwr(around:${radiusMeters},${origin.lat},${origin.lon})["healthcare:speciality"];
+  nwr(around:${radiusMeters},${origin.lat},${origin.lon})["healthcare:specialty"];
 );
 out center tags;
 `;
@@ -113,7 +115,14 @@ export function sanitizeElements(value) {
       const trimmed = rawValue.trim();
       if (trimmed) tags[key] = trimmed.slice(0, 500);
     }
-    if (!tags.healthcare && !tags.amenity) continue;
+    if (
+      !tags.healthcare &&
+      !tags.amenity &&
+      !tags["healthcare:speciality"] &&
+      !tags["healthcare:specialty"]
+    ) {
+      continue;
+    }
 
     const element = {
       type: candidate.type,

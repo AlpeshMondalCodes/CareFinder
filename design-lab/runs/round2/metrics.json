@@ -1,0 +1,159 @@
+{
+  "variant": "redesign",
+  "generatedAt": "2026-12-25T06:38:47.657Z",
+  "tasks": {
+    "phone-locate-call": {
+      "taps": 2,
+      "calledHref": "tel:+911123013490",
+      "name": "CGHS Dispensary South Avenue",
+      "box": {
+        "x": 14,
+        "y": 459,
+        "width": 332,
+        "height": 165
+      },
+      "hasCall": true,
+      "callVisibleInViewport": true,
+      "callLinksOnCards": 86,
+      "cardCount": 187,
+      "firstCardMs": 1490,
+      "settledMs": 4416,
+      "totalMs": 12295
+    },
+    "phone-locate-directions": {
+      "taps": 2,
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.6092512,77.1998329",
+      "firstCardMs": 1494,
+      "settledMs": 3226,
+      "totalMs": 4733
+    },
+    "phone-search-directions": {
+      "taps": 3,
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.632137,77.208289",
+      "name": "RG Stone Urology & Laparoscopy Hospital",
+      "box": {
+        "x": 14,
+        "y": 469,
+        "width": 332,
+        "height": 147
+      },
+      "hasCall": false,
+      "callVisibleInViewport": false,
+      "callLinksOnCards": 0,
+      "cardCount": 12,
+      "firstCardMs": 7851,
+      "settledMs": 22864,
+      "settled": false,
+      "totalMs": 28265
+    },
+    "phone-denied": {
+      "errorText": "Location permission was denied. Search for a place to continue.",
+      "recoveryButtons": [
+        "Try again",
+        "Search a place instead"
+      ],
+      "sheetHeight": 370
+    },
+    "pc-locate-directions": {
+      "clicks": 2,
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.6092512,77.1998329",
+      "firstCardMs": 1481,
+      "settledMs": 3352,
+      "totalMs": 11515
+    },
+    "pc-search-call": {
+      "clicks": 2,
+      "hasCall": false,
+      "calledHref": null,
+      "firstCardMs": 765,
+      "settledMs": 15775,
+      "settled": false,
+      "totalMs": 19184
+    }
+  },
+  "axe": {
+    "pc-results": [],
+    "phone-start": [],
+    "phone-results": [],
+    "phone-filters": [],
+    "phone-detail": [],
+    "phone-about": [],
+    "phone-results-dark": [],
+    "pc-start": [],
+    "pc-detail": [],
+    "pc-about": [],
+    "pc-shortcuts": [],
+    "pc-results-dark": []
+  },
+  "notes": {
+    "phoneExploreDelhi": {
+      "firstCardMs": 1466,
+      "settledMs": 2653,
+      "approxCard": "Ram Manohar Lohia Hospital",
+      "govtCard": null,
+      "trustNote": "Not medical advice or a verified directory.About this data",
+      "disclaimer": "Not medical advice or a verified directory."
+    },
+    "phoneApprox": {
+      "approxBadgeOnFirstVisible": true,
+      "legend": "Practice Clinic Hospital Approx. zone"
+    },
+    "pcKeyboard": {
+      "slashFocus": "place-search",
+      "escapedFocus": "BODY",
+      "firstCardMs": 1576,
+      "selectedJ": "CGHS Dispensary South Avenue",
+      "selectedDown": "Ram Manohar Lohia Hospital",
+      "selectedK": "CGHS Dispensary South Avenue",
+      "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=28.6092512,77.1998329",
+      "inspectorClosed": true,
+      "focusAfterClose": {
+        "tag": "BUTTON",
+        "className": "place-card__main",
+        "label": "View details for CGHS Dispensary South Avenue, Clinic, 1.0 kilometres away"
+      },
+      "callWithoutSelection": null,
+      "shortcutsOpen": 1,
+      "shortcutsClosed": true,
+      "callHref": "tel:+911123013490"
+    }
+  },
+  "baseline": {
+    "phone-locate-call": {
+      "taps": 2,
+      "clicks": null,
+      "hasCall": null,
+      "firstCardMs": 1951
+    },
+    "phone-locate-directions": {
+      "taps": 2,
+      "clicks": null,
+      "hasCall": null,
+      "firstCardMs": 2082
+    },
+    "phone-search-directions": {
+      "taps": 4,
+      "clicks": null,
+      "hasCall": null,
+      "firstCardMs": 1026
+    },
+    "phone-denied": {
+      "taps": null,
+      "clicks": null,
+      "hasCall": null,
+      "firstCardMs": null
+    },
+    "pc-locate-directions": {
+      "taps": null,
+      "clicks": 2,
+      "hasCall": null,
+      "firstCardMs": 920
+    },
+    "pc-search-call": {
+      "taps": null,
+      "clicks": 3,
+      "hasCall": false,
+      "firstCardMs": 730
+    }
+  }
+}
