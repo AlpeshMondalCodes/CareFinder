@@ -74,32 +74,6 @@ tsconfig*.json
 - Node.js 20 LTS or newer
 - npm
 
-## Install, configure, and run
-
-```sh
-npm ci
-npm run dev
-```
-
-Vite serves the Redesigned app at `http://127.0.0.1:5173/` by default. To open it on a phone on the same Wi-Fi network, run:
-
-```sh
-npm run dev:lan
-```
-
-This starts an HTTPS server on port 5173 with a self-signed certificate and an HTTP-to-HTTPS redirect on port 5174. Accept the browser certificate warning once on the phone.
-
-No credentials are required. The optional `VITE_OVERPASS_URL` in `.env.example` changes the public Overpass endpoint; Vite variables are delivered to the browser and must never contain secrets. Healthsites and other unresolved sources remain disabled, and no API key is needed for the website.
-
-Run the core tests, type check, and production build with:
-
-```sh
-npm test
-npx tsc -b --pretty false
-npm run build
-```
-
-The production files for both entries are written to `dist/`.
 
 ## Designs, map controls, and saved preferences
 
