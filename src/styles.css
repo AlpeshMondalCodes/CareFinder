@@ -3175,40 +3175,25 @@ kbd {
   isolation: isolate;
 }
 
-.map-wrap .leaflet-tile-pane {
+/* Grade each tile once instead of filtering the whole tile pane every zoom
+   frame; this lets zoom transforms scale the already-filtered tile textures. */
+.map-wrap .map-tile {
+  background-repeat: no-repeat;
   filter: saturate(0.82) contrast(0.95) brightness(1.02);
 }
 
-:root[data-theme="dark"] .map-wrap .leaflet-tile-pane {
+:root[data-theme="dark"] .map-wrap .map-tile {
   filter: invert(1) hue-rotate(180deg) brightness(0.8) contrast(0.9) saturate(0.68);
 }
 
-/* Cached tiles keep a low-resolution parent stretched behind the full tile so
-   a pan or zoom shows something immediately on slow connections. */
+/* A cached tile shows a correctly cropped parent quadrant as its background
+   until the full-resolution tile replaces it. */
 .map-wrap .map-tile.leaflet-tile {
   visibility: visible;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
 }
 
-.map-wrap .map-tile__img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: none !important;
-  opacity: 0;
-  transition: opacity 140ms ease;
-}
-
-.map-wrap .map-tile__img.is-loaded {
-  opacity: 1;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .map-wrap .map-tile__img {
-    transition: none;
-  }
+.map-wrap .leaflet-zoom-anim .leaflet-tile-container {
+  will-change: transform;
 }
 
 .map-wrap .leaflet-div-icon {

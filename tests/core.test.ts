@@ -87,6 +87,12 @@ import {
   nextClusterZoom,
   placeMarkerAccessibleLabel,
 } from "../src/lib/mapClusters.ts";
+import {
+  latToTileY,
+  lngToTileX,
+  placeholderGeometry,
+  selectPrefetchTiles,
+} from "../src/lib/tileGrid.ts";
 import { fetchHealthcareSource, geocodePlace } from "../src/lib/sources.ts";
 import {
   isSourceApprovedForQuery,
@@ -2030,6 +2036,62 @@ test("fast source result is available while another source is artificially delay
   assert.equal(progress.canShowEmptyState, false);
   assert.ok(firstResultAt - startedAt < delayMs);
   await delayed;
+});
+
+test("tile placeholders crop the matching parent quadrant instead of stretching it", () => {
+  assert.deepEqual(placeholderGeometry({ x: 10, y: 20, z: 5 }, 1), {
+    backgroundSize: "200% 200%",
+    backgroundPosition: "0% 0%",
+  });
+  assert.deepEqual(placeholderGeometry({ x: 11, y: 21, z: 5 }, 1), {
+    backgroundSize: "200% 200%",
+    backgroundPosition: "100% 100%",
+  });
+
+  const geometry = placeholderGeometry({ x: 9, y: 6, z: 6 }, 2);
+  assert.equal(geometry.backgroundSize, "400% 400%");
+  const [xPercent, yPercent] = geometry.backgroundPosition
+    .split(" ")
+    .map((value) => Number.parseFloat(value));
+  // 9 mod 4 = 1 -> second quadrant column; 6 mod 4 = 2 -> third row.
+  assert.ok(Math.abs(xPercent - 100 / 3) < 1e-9);
+  assert.ok(Math.abs(yPercent - 200 / 3) < 1e-9);
+
+  const level3 = placeholderGeometry({ x: 9, y: 6, z: 6 }, 3);
+  assert.equal(level3.backgroundSize, "800% 800%");
+  const [xPercent3, yPercent3] = level3.backgroundPosition
+    .split(" ")
+    .map((value) => Number.parseFloat(value));
+  // 9 mod 8 = 1 -> 1/7 of the width; 6 mod 8 = 6 -> 6/7 of the height.
+  assert.ok(Math.abs(xPercent3 - (1 / 7) * 100) < 1e-9);
+  assert.ok(Math.abs(yPercent3 - (6 / 7) * 100) < 1e-9);
+});
+
+test("prefetch covers every visible parent tile before adding margin tiles", () => {
+  const zoom = 11;
+  const bounds = { west: 77.5, east: 77.7, south: 12.9, north: 13.0 };
+  const minX = lngToTileX(bounds.west, zoom);
+  const maxX = lngToTileX(bounds.east, zoom);
+  const minY = latToTileY(bounds.north, zoom);
+  const maxY = latToTileY(bounds.south, zoom);
+  const visibleCount = (maxX - minX + 1) * (maxY - minY + 1);
+
+  const tiles = selectPrefetchTiles(bounds, zoom, 48);
+  const visible = tiles.filter(
+    (tile) =>
+      tile.x >= minX && tile.x <= maxX && tile.y >= minY && tile.y <= maxY,
+  );
+  assert.equal(visible.length, visibleCount);
+  assert.equal(new Set(tiles.map((tile) => `${tile.x}:${tile.y}`)).size, tiles.length);
+  assert.deepEqual(tiles.slice(0, visibleCount), visible);
+
+  const visibleOnly = selectPrefetchTiles(bounds, zoom, visibleCount);
+  assert.equal(visibleOnly.length, visibleCount);
+  for (const tile of visibleOnly) {
+    assert.ok(
+      tile.x >= minX && tile.x <= maxX && tile.y >= minY && tile.y <= maxY,
+    );
+  }
 });
 
 

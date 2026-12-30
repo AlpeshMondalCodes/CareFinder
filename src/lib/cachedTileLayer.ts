@@ -1,8 +1,27 @@
 import L from "leaflet";
+import {
+  latToTileY,
+  lngToTileX,
+  parentTileCoords,
+  placeholderGeometry,
+  selectPrefetchTiles,
+  tileKey,
+  type PlaceholderGeometry,
+  type TileBounds,
+  type TileCoords,
+} from "./tileGrid";
 
-export type TileCoords = { x: number; y: number; z: number };
-
-type TileBounds = { north: number; south: number; east: number; west: number };
+export {
+  latToTileY,
+  lngToTileX,
+  parentTileCoords,
+  placeholderGeometry,
+  selectPrefetchTiles,
+  tileKey,
+  type PlaceholderGeometry,
+  type TileBounds,
+  type TileCoords,
+};
 
 type NetworkInformationLike = {
   saveData?: boolean;
@@ -19,22 +38,10 @@ function resolveTileCacheBudget(): number {
   return 144;
 }
 
-const MAX_CACHED_TILES = resolveTileCacheBudget();
+export const TILE_CACHE_BUDGET = resolveTileCacheBudget();
 const cachedTileUrls = new Map<string, string>();
 const pendingTileFetches = new Map<string, Promise<string>>();
 const TILE_FETCH_TIMEOUT_MS = 20_000;
-
-export function tileKey(coords: TileCoords): string {
-  return `${coords.z}/${coords.x}/${coords.y}`;
-}
-
-export function parentTileCoords(coords: TileCoords, levels = 1): TileCoords {
-  return {
-    x: Math.floor(coords.x / 2 ** levels),
-    y: Math.floor(coords.y / 2 ** levels),
-    z: coords.z - levels,
-  };
-}
 
 function touchCachedTile(key: string): string | undefined {
   const url = cachedTileUrls.get(key);
@@ -58,7 +65,7 @@ function storeCachedTileUrl(key: string, url: string) {
   if (previous) URL.revokeObjectURL(previous);
   cachedTileUrls.delete(key);
   cachedTileUrls.set(key, url);
-  while (cachedTileUrls.size > MAX_CACHED_TILES) {
+  while (cachedTileUrls.size > TILE_CACHE_BUDGET) {
     const oldest = cachedTileUrls.keys().next();
     if (oldest.done) break;
     const oldestUrl = cachedTileUrls.get(oldest.value);
@@ -75,10 +82,10 @@ function isTilePending(key: string): boolean {
 }
 
 /**
- * Fetches a tile once and keeps its decoded bytes in a small in-memory LRU as
- * an object URL. The OSM tile server responds with `Cache-Control: no-cache`,
- * so without this cache every pan/zoom gesture revalidates tiles over the
- * network, which is painfully slow on poor connections.
+ * Fetches a tile once and keeps its bytes in a small in-memory LRU as an object
+ * URL. The OSM tile server responds with `Cache-Control: no-cache`, so without
+ * this cache every pan/zoom gesture revalidates tiles over the network, which
+ * is painfully slow on poor connections.
  */
 export function loadTileObjectUrl(key: string, sourceUrl: string): Promise<string> {
   const cached = touchCachedTile(key);
@@ -110,71 +117,53 @@ export function loadTileObjectUrl(key: string, sourceUrl: string): Promise<strin
   return promise;
 }
 
+export type CachedAncestorPlaceholder = {
+  url: string;
+  levels: number;
+  geometry: PlaceholderGeometry;
+};
+
 /**
- * Returns the closest cached lower-zoom tile so a missing tile can show an
- * instant low-quality placeholder while its full-resolution copy loads.
+ * Returns the closest cached lower-zoom tile plus the crop needed to show only
+ * the part of that parent which belongs to `coords`.
  */
-export function cachedAncestorUrl(coords: TileCoords): string | undefined {
+export function cachedAncestorPlaceholder(
+  coords: TileCoords,
+): CachedAncestorPlaceholder | undefined {
   for (let levels = 1; levels <= 4; levels += 1) {
     if (coords.z - levels < 0) break;
     const ancestor = parentTileCoords(coords, levels);
     const url = touchCachedTile(tileKey(ancestor));
-    if (url) return url;
+    if (url) {
+      return { url, levels, geometry: placeholderGeometry(coords, levels) };
+    }
   }
   return undefined;
 }
 
-function clampLatitude(lat: number): number {
-  return Math.min(Math.max(lat, -85.05112878), 85.05112878);
+function applyPlaceholder(tile: HTMLElement, coords: TileCoords) {
+  const placeholder = cachedAncestorPlaceholder(coords);
+  if (!placeholder) return;
+  tile.style.backgroundImage = `url("${placeholder.url}")`;
+  tile.style.backgroundSize = placeholder.geometry.backgroundSize;
+  tile.style.backgroundPosition = placeholder.geometry.backgroundPosition;
 }
 
-export function lngToTileX(lon: number, zoom: number): number {
-  return Math.floor(((lon + 180) / 360) * 2 ** zoom);
+function applyFullTile(tile: HTMLElement, url: string) {
+  tile.style.backgroundImage = `url("${url}")`;
+  tile.style.backgroundSize = "100% 100%";
+  tile.style.backgroundPosition = "0% 0%";
+  tile.classList.add("is-loaded");
 }
 
-export function latToTileY(lat: number, zoom: number): number {
-  const rad = (clampLatitude(lat) * Math.PI) / 180;
-  const value = Math.log(Math.tan(rad) + 1 / Math.cos(rad));
-  return Math.floor(((1 - value / Math.PI) / 2) * 2 ** zoom);
-}
+type GridLayerInternals = {
+  _levels?: Record<number, { el: HTMLElement }>;
+  _tileZoom?: number;
+  _update(center?: L.LatLng): void;
+  _pruneTiles(): void;
+};
 
-/**
- * Picks a small, centered set of parent-zoom tiles covering the viewport plus
- * one tile of margin. Fetching these as low-resolution placeholders keeps
- * nearby pans/zooms instant without downloading a large off-screen area.
- */
-export function selectPrefetchTiles(
-  bounds: TileBounds,
-  zoom: number,
-  limit = 8,
-): TileCoords[] {
-  if (zoom < 1) return [];
-  const world = 2 ** zoom;
-  const maxIndex = world - 1;
-  const westX = lngToTileX(bounds.west, zoom);
-  const eastX = lngToTileX(bounds.east, zoom);
-  const northY = latToTileY(bounds.north, zoom);
-  const southY = latToTileY(bounds.south, zoom);
-  const minX = Math.max(0, Math.min(westX, eastX) - 1);
-  const maxX = Math.min(maxIndex, Math.max(westX, eastX) + 1);
-  const minY = Math.max(0, Math.min(northY, southY) - 1);
-  const maxY = Math.min(maxIndex, Math.max(northY, southY) + 1);
-  const centerX = (westX + eastX) / 2;
-  const centerY = (northY + southY) / 2;
-  const tiles: TileCoords[] = [];
-  for (let y = minY; y <= maxY; y += 1) {
-    for (let x = minX; x <= maxX; x += 1) {
-      tiles.push({ x, y, z: zoom });
-    }
-  }
-  tiles.sort(
-    (a, b) =>
-      (a.x - centerX) ** 2 +
-      (a.y - centerY) ** 2 -
-      ((b.x - centerX) ** 2 + (b.y - centerY) ** 2),
-  );
-  return tiles.slice(0, limit);
-}
+type AnimatingMap = L.Map & { _animatingZoom?: boolean };
 
 export class CachedTileLayer extends L.TileLayer {
   private readonly template: string;
@@ -184,6 +173,69 @@ export class CachedTileLayer extends L.TileLayer {
     super(urlTemplate, options);
     this.template = urlTemplate;
   }
+
+  protected _abortLoading(): void {
+    // Tile elements here are <div>s, not <img>s, so Leaflet's default check for
+    // `img.complete` would treat every old tile as unfinished and remove the
+    // entire previous zoom level the moment a zoom starts. Keep those tiles
+    // painted through the CSS zoom transition; pruning removes them afterwards.
+  }
+
+  protected _pruneTiles(): void {
+    const map = this._map as AnimatingMap | undefined;
+    if (map?._animatingZoom) return;
+    const gridProto = L.GridLayer.prototype as unknown as {
+      _pruneTiles(this: L.GridLayer): void;
+    };
+    gridProto._pruneTiles.call(this);
+  }
+
+  _getTiledPixelBounds(center: L.LatLng): L.Bounds {
+    const map = this._map as AnimatingMap | undefined;
+    const internals = this as unknown as GridLayerInternals;
+    if (map?._animatingZoom && internals._tileZoom !== undefined) {
+      // Leaflet shrinks the requested bounds while zooming out (it divides by
+      // the zoom scale), so only a central strip of the incoming level is
+      // created before the transition ends and the viewport edges stay empty.
+      // Request the whole viewport at the target zoom instead.
+      const pixelCenter = map.project(center, internals._tileZoom).floor();
+      const halfSize = map.getSize().divideBy(2);
+      return L.bounds(
+        pixelCenter.subtract(halfSize),
+        pixelCenter.add(halfSize),
+      );
+    }
+    const gridProto = L.GridLayer.prototype as unknown as {
+      _getTiledPixelBounds(this: L.GridLayer, center: L.LatLng): L.Bounds;
+    };
+    return gridProto._getTiledPixelBounds.call(this, center);
+  }
+
+  private handleZoomAnim = () => {
+    queueMicrotask(() => {
+      const map = this._map as AnimatingMap | undefined;
+      if (!map?._animatingZoom) return;
+      const internals = this as unknown as GridLayerInternals;
+      // Some zoom animations start without an update (touch pinch end); make
+      // sure the complete incoming level is requested for the viewport.
+      internals._update(map.getCenter());
+      const levels = internals._levels;
+      const tileZoom = internals._tileZoom;
+      if (!levels || tileZoom === undefined) return;
+      const targetLevel = levels[tileZoom];
+      const targetZIndex = Number(targetLevel?.el.style.zIndex) || 0;
+      for (const key of Object.keys(levels)) {
+        const levelZoom = Number(key);
+        if (levelZoom > tileZoom) {
+          // On zoom-out keep the sharper previous level above the incoming
+          // level so it visibly shrinks over ready tiles at the edges.
+          levels[levelZoom].el.style.zIndex = String(
+            targetZIndex + (levelZoom - tileZoom),
+          );
+        }
+      }
+    });
+  };
 
   private urlForCoords(coords: TileCoords): string {
     const subdomains = this.options.subdomains;
@@ -205,21 +257,12 @@ export class CachedTileLayer extends L.TileLayer {
   }
 
   protected createTile(coords: L.Coords, done: L.DoneCallback): HTMLElement {
+    // A single background-painted div avoids the extra <img> node, opacity
+    // transition, and blend layer that Leaflet creates per tile.
     const tile = document.createElement("div");
     tile.className = "map-tile";
 
-    const placeholder = cachedAncestorUrl(coords);
-    if (placeholder) tile.style.backgroundImage = `url("${placeholder}")`;
-
-    const img = document.createElement("img");
-    img.alt = "";
-    img.decoding = "async";
-    img.draggable = false;
-    img.className = "map-tile__img";
-    tile.appendChild(img);
-
     const key = tileKey(coords);
-    const sourceUrl = this.urlForCoords(coords);
     let settled = false;
     const finish = (error?: Error) => {
       if (settled) return;
@@ -227,24 +270,45 @@ export class CachedTileLayer extends L.TileLayer {
       done(error, tile);
     };
 
-    const assignSource = (src: string) => {
-      img.onload = () => {
-        tile.style.backgroundImage = "";
-        img.classList.add("is-loaded");
+    const cached = getCachedTileUrl(key);
+    if (cached) {
+      applyFullTile(tile, cached);
+      // The element is inserted into the layer synchronously after createTile
+      // returns; finish on the following microtask so Leaflet has registered it.
+      queueMicrotask(() => finish());
+      return tile;
+    }
+
+    applyPlaceholder(tile, coords);
+
+    const sourceUrl = this.urlForCoords(coords);
+    let triedDirectFallback = false;
+    const preload = (src: string) => {
+      const loader = new Image();
+      loader.decoding = "async";
+      loader.onload = () => {
+        loader.onload = null;
+        loader.onerror = null;
+        applyFullTile(tile, src);
         finish();
       };
-      img.onerror = () => {
+      loader.onerror = () => {
+        loader.onload = null;
+        loader.onerror = null;
+        if (!triedDirectFallback && src !== sourceUrl) {
+          // A CORS fetch can be blocked while a plain image request still works.
+          triedDirectFallback = true;
+          preload(sourceUrl);
+          return;
+        }
         finish(new Error(`Tile ${key} failed to load`));
       };
-      img.src = src;
+      loader.src = src;
     };
 
     loadTileObjectUrl(key, sourceUrl)
-      .then(assignSource)
-      .catch(() => {
-        // If the CORS fetch is blocked, fall back to a direct image request.
-        assignSource(sourceUrl);
-      });
+      .then((url) => preload(url))
+      .catch(() => preload(sourceUrl));
 
     return tile;
   }
@@ -261,8 +325,22 @@ export class CachedTileLayer extends L.TileLayer {
     this.prefetchTimer = window.setTimeout(() => {
       this.prefetchTimer = null;
       this.prefetchAroundViewport();
-    }, 700);
+    }, 500);
   };
+
+  private prefetchBoundsAtZoom(zoom: number): TileBounds {
+    const map = this._map;
+    const centerPoint = map.project(map.getCenter(), zoom);
+    const half = map.getSize().divideBy(2);
+    const northWest = map.unproject(centerPoint.subtract(half), zoom);
+    const southEast = map.unproject(centerPoint.add(half), zoom);
+    return {
+      east: southEast.lng,
+      north: northWest.lat,
+      south: southEast.lat,
+      west: northWest.lng,
+    };
+  }
 
   private prefetchAroundViewport() {
     const map = this._map;
@@ -283,16 +361,12 @@ export class CachedTileLayer extends L.TileLayer {
     const zoom = Math.round(map.getZoom());
     const prefetchZoom = zoom - 1;
     if (prefetchZoom < 1) return;
-    const bounds = map.getBounds();
+    // Cover the whole viewport at the zoom-out level, not just the current
+    // centre, so zooming out never exposes uncached edges.
     const candidates = selectPrefetchTiles(
-      {
-        east: bounds.getEast(),
-        north: bounds.getNorth(),
-        south: bounds.getSouth(),
-        west: bounds.getWest(),
-      },
+      this.prefetchBoundsAtZoom(prefetchZoom),
       prefetchZoom,
-      8,
+      TILE_CACHE_BUDGET >= 144 ? 48 : 32,
     );
     for (const coords of candidates) {
       const key = tileKey(coords);
@@ -303,6 +377,7 @@ export class CachedTileLayer extends L.TileLayer {
 
   onAdd(map: L.Map): this {
     super.onAdd(map);
+    map.on("zoomanim", this.handleZoomAnim, this);
     map.on("movestart zoomstart", this.cancelPrefetch, this);
     map.on("moveend zoomend", this.schedulePrefetch, this);
     this.schedulePrefetch();
@@ -310,6 +385,7 @@ export class CachedTileLayer extends L.TileLayer {
   }
 
   onRemove(map: L.Map): this {
+    map.off("zoomanim", this.handleZoomAnim, this);
     map.off("movestart zoomstart", this.cancelPrefetch, this);
     map.off("moveend zoomend", this.schedulePrefetch, this);
     this.cancelPrefetch();

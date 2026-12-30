@@ -46,6 +46,7 @@ const categoryStyles: Record<PlaceCategory, string> = {
   hospital: "hospital",
   other: "other",
 };
+const MIN_MAP_ZOOM = 3;
 const pinIcons = new Map<string, L.DivIcon>();
 const clusterIcons = new Map<number, L.DivIcon>();
 const unconfirmedIcons = new Map<number, L.DivIcon>();
@@ -427,8 +428,79 @@ function TrackpadMapGestures() {
   useEffect(() => {
     const container = map.getContainer();
     let active = false;
-    let pinchActive = false;
-    let pinchTimeout = 0;
+    let panFrame = 0;
+    let pendingPanX = 0;
+    let pendingPanY = 0;
+    let pendingZoomSteps = 0;
+    let zooming = false;
+    let zoomToken = 0;
+    let zoomPoint = L.point(0, 0);
+    let zoomFallback = 0;
+    let pinchAccumulator = 0;
+    let pinchReset = 0;
+
+    function flushPan() {
+      panFrame = 0;
+      if (!pendingPanX && !pendingPanY) return;
+      const offset = L.point(pendingPanX, pendingPanY);
+      pendingPanX = 0;
+      pendingPanY = 0;
+      map.panBy(offset, { animate: false });
+    }
+
+    function queuePan(x: number, y: number) {
+      // Trackpads can emit several wheel events per frame; coalesce them into
+      // one map move so tile updates and React listeners run at most 60fps.
+      pendingPanX += x;
+      pendingPanY += y;
+      if (panFrame) return;
+      panFrame = window.requestAnimationFrame(flushPan);
+    }
+
+    function flushZoom() {
+      if (zooming || pendingZoomSteps === 0) return;
+      const step = Math.sign(pendingZoomSteps);
+      pendingZoomSteps -= step;
+      const current = map.getZoom();
+      const target = Math.max(
+        map.getMinZoom(),
+        Math.min(map.getMaxZoom(), current + step),
+      );
+      if (target === current) {
+        pendingZoomSteps = 0;
+        return;
+      }
+      const reduced = prefersReducedMotion();
+      zooming = true;
+      const token = ++zoomToken;
+      map.setZoomAround(zoomPoint, target, { animate: !reduced });
+      if (reduced) {
+        zooming = false;
+        flushZoom();
+        return;
+      }
+      // A non-animated fallback (or an interrupted animation) can fire
+      // zoomend synchronously and start the next queued step; let that step
+      // own the fallback timer.
+      if (token !== zoomToken || !zooming) return;
+      window.clearTimeout(zoomFallback);
+      zoomFallback = window.setTimeout(() => {
+        if (token !== zoomToken) return;
+        zooming = false;
+        flushZoom();
+      }, 320);
+    }
+
+    function onZoomEnd() {
+      window.clearTimeout(zoomFallback);
+      zooming = false;
+      flushZoom();
+    }
+
+    function queueZoomSteps(steps: number) {
+      pendingZoomSteps = Math.max(-4, Math.min(4, pendingZoomSteps + steps));
+      flushZoom();
+    }
 
     function activate() {
       active = true;
@@ -436,22 +508,36 @@ function TrackpadMapGestures() {
 
     function deactivate() {
       active = false;
+      if (panFrame) {
+        window.cancelAnimationFrame(panFrame);
+        panFrame = 0;
+        // Drop any pending trackpad pan; the gesture ended.
+        pendingPanX = 0;
+        pendingPanY = 0;
+      }
     }
 
     function onWheel(event: WheelEvent) {
       if (event.ctrlKey || event.metaKey) {
         event.preventDefault();
         event.stopPropagation();
-        if (!pinchActive) {
-          const rect = container.getBoundingClientRect();
-          const point = L.point(event.clientX - rect.left, event.clientY - rect.top);
-          map.setZoomAround(point, map.getZoom() + (event.deltaY < 0 ? 1 : -1));
-          pinchActive = true;
+        const rect = container.getBoundingClientRect();
+        zoomPoint = L.point(event.clientX - rect.left, event.clientY - rect.top);
+        pinchAccumulator += event.deltaY;
+        const threshold = 50;
+        let steps = 0;
+        while (Math.abs(pinchAccumulator) >= threshold) {
+          const direction = Math.sign(pinchAccumulator);
+          pendingZoomSteps = Math.max(-4, Math.min(4, pendingZoomSteps - direction));
+          pinchAccumulator -= direction * threshold;
+          steps += 1;
+          if (steps >= 4) break;
         }
-        window.clearTimeout(pinchTimeout);
-        pinchTimeout = window.setTimeout(() => {
-          pinchActive = false;
-        }, 280);
+        if (steps !== 0) flushZoom();
+        window.clearTimeout(pinchReset);
+        pinchReset = window.setTimeout(() => {
+          pinchAccumulator = 0;
+        }, 250);
         return;
       }
 
@@ -462,11 +548,11 @@ function TrackpadMapGestures() {
         event.deltaX !== 0 ||
         (event.deltaMode === WheelEvent.DOM_DELTA_PIXEL && Math.abs(event.deltaY) < 60);
       if (isTrackpad) {
-        map.panBy([-event.deltaX, -event.deltaY], { animate: false });
+        queuePan(-event.deltaX, -event.deltaY);
       } else {
         const rect = container.getBoundingClientRect();
-        const point = L.point(event.clientX - rect.left, event.clientY - rect.top);
-        map.setZoomAround(point, map.getZoom() + (event.deltaY < 0 ? 1 : -1));
+        zoomPoint = L.point(event.clientX - rect.left, event.clientY - rect.top);
+        queueZoomSteps(event.deltaY < 0 ? 1 : -1);
       }
     }
 
@@ -474,6 +560,7 @@ function TrackpadMapGestures() {
       if (event.key === "Escape") deactivate();
     }
 
+    map.on("zoomend", onZoomEnd);
     container.addEventListener("wheel", onWheel, { passive: false, capture: true });
     container.addEventListener("pointerdown", activate);
     container.addEventListener("focusin", activate);
@@ -482,6 +569,12 @@ function TrackpadMapGestures() {
     window.addEventListener("keydown", onKeyDown);
     window.addEventListener("blur", deactivate);
     return () => {
+      map.off("zoomend", onZoomEnd);
+      if (panFrame) window.cancelAnimationFrame(panFrame);
+      window.clearTimeout(zoomFallback);
+      window.clearTimeout(pinchReset);
+      pendingPanX = 0;
+      pendingPanY = 0;
       container.removeEventListener("wheel", onWheel, true);
       container.removeEventListener("pointerdown", activate);
       container.removeEventListener("focusin", activate);
@@ -489,7 +582,6 @@ function TrackpadMapGestures() {
       container.removeEventListener("blur", deactivate, true);
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("blur", deactivate);
-      window.clearTimeout(pinchTimeout);
     };
   }, [map]);
   return null;
@@ -1075,6 +1167,7 @@ export default function MapCanvas({
         ref={mapRef}
         scrollWheelZoom={false}
         zoom={initialZoom}
+        minZoom={MIN_MAP_ZOOM}
         zoomControl={false}
         zoomSnap={0}
       >
