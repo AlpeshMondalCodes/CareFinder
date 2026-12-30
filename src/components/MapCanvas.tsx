@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import L from "leaflet";
-import { Crosshair } from "lucide-react";
+import { Crosshair, LocateFixed } from "lucide-react";
 import {
   Circle,
   CircleMarker,
@@ -8,12 +8,12 @@ import {
   Marker,
   Polygon,
   Popup,
-  TileLayer,
   Tooltip,
   ZoomControl,
   useMap,
   useMapEvents,
 } from "react-leaflet";
+import { CachedTileLayer } from "../lib/cachedTileLayer";
 import {
   placeMatchesSelection,
   type Coordinates,
@@ -87,6 +87,39 @@ function MapAttributionPrefix() {
   return null;
 }
 
+function getSafeMapArea(map: L.Map, inset?: MapInset) {
+  const size = map.getSize();
+  const bounds = inset ?? {};
+  const left = bounds.left ?? 0;
+  const top = bounds.top ?? 0;
+  const safeWidth = Math.max(96, size.x - left - (bounds.right ?? 0));
+  const safeHeight = Math.max(96, size.y - top - (bounds.bottom ?? 0));
+  return {
+    safeCenter: L.point(left + safeWidth / 2, top + safeHeight / 2),
+    safeHeight,
+    safeWidth,
+    size,
+  };
+}
+
+/**
+ * Centers the map on `position` while leaving room for the bottom sheet or the
+ * inspector so the target pin is never tucked underneath the panel that
+ * selects it.
+ */
+function centerForPosition(
+  map: L.Map,
+  position: Coordinates,
+  zoom: number,
+  inset?: MapInset,
+): L.LatLng {
+  const { safeCenter, size } = getSafeMapArea(map, inset);
+  if (size.x <= 0 || size.y <= 0) return L.latLng(position.lat, position.lon);
+  const containerCenter = L.point(size.x / 2, size.y / 2);
+  const target = map.project([position.lat, position.lon], zoom);
+  return map.unproject(target.add(containerCenter.subtract(safeCenter)), zoom);
+}
+
 function MapRecenter({
   position,
   inset,
@@ -115,22 +148,78 @@ function MapRecenter({
       return;
     }
 
-    // Leave room for the bottom sheet or the inspector so the target pin is
-    // never tucked underneath the panel that selects it.
-    const bounds = insetRef.current ?? {};
-    const safeWidth = Math.max(96, size.x - (bounds.left ?? 0) - (bounds.right ?? 0));
-    const safeHeight = Math.max(96, size.y - (bounds.top ?? 0) - (bounds.bottom ?? 0));
-    const safeCenter = L.point(
-      (bounds.left ?? 0) + safeWidth / 2,
-      (bounds.top ?? 0) + safeHeight / 2,
-    );
-    const containerCenter = L.point(size.x / 2, size.y / 2);
-    const target = map.project([position.lat, position.lon], zoom);
-    const nextCenter = map.unproject(target.add(containerCenter.subtract(safeCenter)), zoom);
-
+    const nextCenter = centerForPosition(map, position, zoom, insetRef.current);
     const reduced = prefersReducedMotion();
     map.setView(nextCenter, zoom, { animate: !reduced });
   }, [map, position.lat, position.lon]);
+  return null;
+}
+
+function MapTileLayer({ url, onSettled }: { url: string; onSettled?: () => void }) {
+  const map = useMap();
+  const onSettledRef = useRef(onSettled);
+  onSettledRef.current = onSettled;
+
+  useEffect(() => {
+    const layer = new CachedTileLayer(url, {
+      attribution: sourceRegistry.osmTiles.mapAttribution,
+      keepBuffer: 3,
+      updateWhenZooming: false,
+    });
+    const handleSettled = () => onSettledRef.current?.();
+    layer.on("load", handleSettled);
+    layer.on("tileerror", handleSettled);
+    layer.addTo(map);
+    return () => {
+      layer.off("load", handleSettled);
+      layer.off("tileerror", handleSettled);
+      map.removeLayer(layer);
+    };
+  }, [map, url]);
+
+  return null;
+}
+
+function MapReturnWatcher({
+  target,
+  inset,
+  onFarChange,
+}: {
+  target: Coordinates;
+  inset?: MapInset;
+  onFarChange: (far: boolean) => void;
+}) {
+  const map = useMap();
+  const onFarChangeRef = useRef(onFarChange);
+  onFarChangeRef.current = onFarChange;
+  const insetRef = useRef(inset);
+  insetRef.current = inset;
+
+  useEffect(() => {
+    function update() {
+      const size = map.getSize();
+      if (size.x <= 0 || size.y <= 0) return;
+      const zoom = map.getZoom();
+      const center = map.getCenter();
+      const targetPoint = map.project([target.lat, target.lon], zoom);
+      const centerPoint = map.project(center, zoom);
+      const targetScreen = L.point(
+        size.x / 2 + targetPoint.x - centerPoint.x,
+        size.y / 2 + targetPoint.y - centerPoint.y,
+      );
+      const { safeCenter, safeHeight, safeWidth } = getSafeMapArea(map, insetRef.current);
+      const distance = targetScreen.distanceTo(safeCenter);
+      const threshold = Math.max(120, Math.min(safeWidth, safeHeight) * 0.38);
+      onFarChangeRef.current(distance > threshold);
+    }
+
+    update();
+    map.on("moveend zoomend resize", update);
+    return () => {
+      map.off("moveend zoomend resize", update);
+    };
+  }, [map, target.lat, target.lon, inset?.bottom, inset?.left, inset?.right, inset?.top]);
+
   return null;
 }
 
@@ -567,12 +656,18 @@ function ClusterMarkers({
       onShowAllPins();
       return;
     }
-    map.setView(bounds.getCenter(), nextZoom, { animate: false });
-    if (map.getZoom() === previousZoom) {
-      onShowAllPins();
+    map.closePopup();
+    if (prefersReducedMotion()) {
+      map.setView(bounds.getCenter(), nextZoom, { animate: false });
       return;
     }
-    map.closePopup();
+    // Glide out to the cluster's spread instead of snapping, matching how a
+    // place selected from the results list moves the map.
+    map.flyTo(bounds.getCenter(), nextZoom, {
+      animate: true,
+      duration: 0.6,
+      easeLinearity: 0.3,
+    });
   }
 
   return (
@@ -756,6 +851,8 @@ export default function MapCanvas({
   });
   const [mapZoom, setMapZoom] = useState(initialZoom);
   const [autoPinsZoom, setAutoPinsZoom] = useState<number | null>(null);
+  const [showReturnToSearch, setShowReturnToSearch] = useState(false);
+  const mapRef = useRef<L.Map | null>(null);
   const hasShownHoverInfo = useRef(false);
   const hoverTimer = useRef<number | null>(null);
   const hoverIdleTimer = useRef<number | null>(null);
@@ -960,24 +1057,30 @@ export default function MapCanvas({
     onSelectPlace(place);
   }
 
+  function returnToSearchPoint() {
+    const map = mapRef.current;
+    if (!map) return;
+    setShowReturnToSearch(false);
+    const zoom = map.getZoom();
+    const nextCenter = centerForPosition(map, mapPosition, zoom, recenterInset);
+    map.setView(nextCenter, zoom, { animate: !prefersReducedMotion() });
+  }
+
   return (
     <>
       <MapContainer
         center={[mapPosition.lat, mapPosition.lon]}
         doubleClickZoom={false}
+        fadeAnimation={false}
+        ref={mapRef}
         scrollWheelZoom={false}
         zoom={initialZoom}
         zoomControl={false}
         zoomSnap={0}
       >
         {sourceRegistry.osmTiles.status === "approved" && (
-          <TileLayer
-            attribution={sourceRegistry.osmTiles.mapAttribution}
-            eventHandlers={{
-              load: () => onTilesSettled?.(),
-              tileerror: () => onTilesSettled?.(),
-            }}
-            updateWhenZooming={false}
+          <MapTileLayer
+            onSettled={() => onTilesSettled?.()}
             url={sourceRegistry.osmTiles.endpoint}
           />
         )}
@@ -992,6 +1095,11 @@ export default function MapCanvas({
         <MapReady onReady={() => onReady?.()} />
         <MapRecenter inset={recenterInset} minZoom={initialZoom} position={mapPosition} />
         <MapSizeWatcher />
+        <MapReturnWatcher
+          inset={recenterInset}
+          onFarChange={setShowReturnToSearch}
+          target={mapPosition}
+        />
         <MapZoomWatcher
           onZoomChange={(zoom) => {
             setMapZoom(zoom);
@@ -1091,6 +1199,18 @@ export default function MapCanvas({
             />
           ))}
       </MapContainer>
+      {selectedLocation && showReturnToSearch && (
+        <button
+          aria-label="Return to search point"
+          className="map-return"
+          onClick={returnToSearchPoint}
+          title="Return to search point"
+          type="button"
+        >
+          <LocateFixed aria-hidden="true" size={17} />
+          <span className="map-return__label">Back to search</span>
+        </button>
+      )}
       <div className="map-key" aria-label="Map legend">
         <span><i className="key-practice" /> Practice</span>
         <span><i className="key-clinic" /> Clinic</span>
